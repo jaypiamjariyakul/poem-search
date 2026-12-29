@@ -45,12 +45,19 @@ jobs:
       - name: Verify FTS5 is compiled in
         run: |
           node -e '
+            const fs = require("fs");
             const initSqlJs = require("./site/vendor/sql-wasm.js");
-            initSqlJs({ locateFile: f => "./site/vendor/" + f }).then(SQL => {
+            // Read the file straight from disk so Node does not call fetch() on a relative path.
+            // new Uint8Array(...) copies it into a clean byte array with offset 0.
+            const wasmBinary = new Uint8Array(fs.readFileSync("./site/vendor/sql-wasm.wasm"));
+            initSqlJs({ wasmBinary }).then(SQL => {
               const db = new SQL.Database();
               const ok = db.exec("SELECT sqlite_compileoption_used(\x27ENABLE_FTS5\x27)")[0].values[0][0];
               if (!ok) throw new Error("FTS5 missing in this WASM build");
               console.log("FTS5 verified.");
+            }).catch(err => {
+              console.error(err);
+              process.exit(1);
             });
           '
 
