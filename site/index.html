@@ -15,7 +15,7 @@
   <h1>Poem Search</h1>
 
   <form id="search-form">
-    <input id="q" type="search" size="50" placeholder='e.g. "remember me" OR poet:"Christina Rossetti"' autofocus>
+    <input id="q" type="search" size="50" placeholder='e.g. "earthen pitcher" OR poet:"Yuan Zhen"' autofocus>
     <button type="submit">Search</button>
   </form>
 
@@ -25,6 +25,14 @@
     <code>-exclude</code>, <code>(...)</code>, <code>prefix*</code>,
     <code>poet:"Full Name"</code>, <code>title:Word</code>, <code>text:Word</code>
   </small></p>
+
+  <!-- Collapsible A-Z poet directory mirroring src/ folder buckets.
+       Closed by default so the search box stays front and center; populated
+       once search.worker.js sends `poetList` inside its "ready" message. -->
+  <details id="browse">
+    <summary>Browse by poet</summary>
+    <div id="poet-tree"><p><small>Loading poet list...</small></p></div>
+  </details>
 
   <!-- Loading progress, result counts, and errors -->
   <p id="status">Loading index...</p>
@@ -41,20 +49,30 @@
     const form = document.getElementById("search-form");
     const input = document.getElementById("q");
     const statusEl = document.getElementById("status");
+    const browseEl = document.getElementById("browse");
+    const poetTreeEl = document.getElementById("poet-tree");
     const resultsEl = document.getElementById("results");
     const moreBtn = document.getElementById("more");
 
     let workerReady = false;
+    // Track hard load failures so later form submits don't overwrite the error
+    // with "Still loading index; search queued...".
     let workerFailed = false;
     let workerError = "";
     let currentQuery = "";
     let currentOffset = 0;
+    // Monotonic ID attached to every search/poet request so out-of-order worker
+    // replies from superseded actions are silently ignored.
     let latestRequestId = 0;
 
 
-    // --- 3. Check the address bar for an initial ?q=... search ---
+    // --- 3. Check the address bar for an initial ?poet=... or ?q=... ---
+    // Lets shared/bookmarked links auto-run once the worker finishes loading.
+    // ?poet= wins if both query parameters appear; leave #q blank in that case
+    // so the input box does not imply a text filter is active.
     const urlParams = new URLSearchParams(window.location.search);
-    let pendingQuery = (urlParams.get("q") || "").trim();
+    let pendingPoet = (urlParams.get("poet") || "").trim();
+    let pendingQuery = pendingPoet ? "" : (urlParams.get("q") || "").trim();
     if (pendingQuery) {
       input.value = pendingQuery;
     }
@@ -74,7 +92,8 @@
         .replaceAll("'", "&#39;");
     }
 
-    // Escape poem text FIRST, then convert \u0001/\u0002 markers to <mark> tags.
+    // Escape poem text FIRST, then convert \u0001/\u0002 sentinels into <mark> tags
+    // so stray angle brackets in poem text can never inject HTML.
     function highlightHtml(text) {
       return escapeHtml(text)
         .replaceAll("\u0001", "<mark>")
@@ -82,7 +101,9 @@
     }
 
 
-    // --- 6. Render one database row ---
+    // --- 6. Rendering helpers ---
+    // Search hit card: shows highlighted title/poet, matched snippet, and a
+    // collapsed full-text disclosure.
     function makeResultHtml(item) {
       const datesText = item.dates ? ` (${escapeHtml(item.dates)})` : "";
       const idAttr = escapeHtml(`${item.poet_id}/${item.poem_id}`);
@@ -104,7 +125,59 @@
       `;
     }
 
-    // After initial results render, honor a #poet/poem deep link if present.
+    // Group the worker's pre-sorted poetList by folder letter using Map (which
+    // preserves SQLite's ORDER BY letter, poet order). Real ?poet=... anchors
+    // keep middle-click / open-in-new-tab working natively while plain clicks
+    // get intercepted below to query the in-memory worker directly.
+    function renderPoetTree(poetList) {
+      const groups = new Map();
+      for (const p of poetList) {
+        if (!groups.has(p.letter)) {
+          groups.set(p.letter, []);
+        }
+        groups.get(p.letter).push(p);
+      }
+
+      if (groups.size === 0) {
+        poetTreeEl.innerHTML = "<p>No poets found.</p>";
+        return;
+      }
+
+      let html = "";
+      for (const [letter, poets] of groups) {
+        let items = "";
+        for (const p of poets) {
+          const datesText = p.dates ? ` (${escapeHtml(p.dates)})` : "";
+          const href = `?poet=${encodeURIComponent(p.poet_id)}`;
+          items += `<li><a href="${href}" data-poet="${escapeHtml(p.poet_id)}">${escapeHtml(p.poet)}</a>${datesText} [${p.count}]</li>`;
+        }
+        html += `<details><summary>${escapeHtml(letter)} (${poets.length})</summary><ul>${items}</ul></details>`;
+      }
+      poetTreeEl.innerHTML = html;
+    }
+
+    // Per-poet browse entry: omits snippets since there is no search match and
+    // collapses every poem to just its title (falling back to "(Untitled)").
+    // [link] sits inside <details> above <pre> rather than inside <summary> so
+    // clicking it doesn't awkwardly toggle the disclosure in browsers.
+    function makePoetPoemHtml(item) {
+      const idAttr = escapeHtml(`${item.poet_id}/${item.poem_id}`);
+      const idHash = `${encodeURIComponent(item.poet_id)}/${encodeURIComponent(item.poem_id)}`;
+      const title = item.title || "(Untitled)";
+
+      return `
+        <article id="${idAttr}">
+          <details>
+            <summary>${escapeHtml(title)}</summary>
+            <p><small>[<a href="#${idHash}">link</a>]</small></p>
+            <pre>${escapeHtml(item.text)}</pre>
+          </details>
+        </article>
+      `;
+    }
+
+    // After initial search or poet results render, honor a #poet/poem deep link
+    // by expanding its <details> block and scrolling it into view.
     function scrollToHashTarget() {
       if (window.location.hash.length <= 1) {
         return;
@@ -125,7 +198,7 @@
     }
 
 
-    // --- 7. Send a search request to the worker ---
+    // --- 7. Send search and poet-browse requests to the worker ---
     function runSearch(rawQuery, offset, clearHash) {
       const q = rawQuery.trim();
       if (!q) {
@@ -135,9 +208,13 @@
       currentQuery = q;
       currentOffset = offset;
 
+      // Sync the URL on a fresh search (remove ?poet= so the address bar matches
+      // what's on screen). Only clear #... on user-triggered searches so initial
+      // ?q=...#poet/poem links still jump to the target poem.
       if (offset === 0) {
         const url = new URL(window.location.href);
         url.searchParams.set("q", q);
+        url.searchParams.delete("poet");
         if (clearHash) {
           url.hash = "";
         }
@@ -149,8 +226,11 @@
         return;
       }
 
+      // If the user submits before loading finishes, queue this search and drop
+      // any queued initial ?poet= view.
       if (!workerReady) {
         pendingQuery = q;
+        pendingPoet = "";
         statusEl.textContent = "Still loading index; search queued...";
         return;
       }
@@ -166,8 +246,51 @@
       });
     }
 
+    // Request all poems for one poet directly by `poet_id`. Leaves whatever is
+    // typed in `#q` alone so users don't lose an in-progress search query.
+    function runPoetBrowse(poetId, clearHash) {
+      const id = poetId.trim();
+      if (!id) {
+        return;
+      }
 
-    // --- 8. Wire up form submit and "Show more" ---
+      // Clear search pagination state so "Show more" cannot reuse an old query.
+      currentQuery = "";
+      currentOffset = 0;
+
+      // Switch the URL to ?poet=<id> and drop ?q=; keep #... on initial deep links.
+      const url = new URL(window.location.href);
+      url.searchParams.set("poet", id);
+      url.searchParams.delete("q");
+      if (clearHash) {
+        url.hash = "";
+      }
+      window.history.replaceState(null, "", url);
+
+      if (workerFailed) {
+        statusEl.textContent = `Error: ${workerError} (reload the page to retry)`;
+        return;
+      }
+
+      // If triggered before the worker finishes loading, replace any queued search.
+      if (!workerReady) {
+        pendingPoet = id;
+        pendingQuery = "";
+        statusEl.textContent = "Still loading index; poet view queued...";
+        return;
+      }
+
+      moreBtn.hidden = true;
+      const requestId = ++latestRequestId;
+      worker.postMessage({
+        type: "poet",
+        id: requestId,
+        poet_id: id,
+      });
+    }
+
+
+    // --- 8. Wire up form submit, "Show more", and poet-tree clicks ---
     form.addEventListener("submit", function (event) {
       event.preventDefault();
       runSearch(input.value, 0, true);
@@ -175,6 +298,24 @@
 
     moreBtn.addEventListener("click", function () {
       runSearch(currentQuery, currentOffset + PAGE_SIZE, false);
+    });
+
+    // Single delegated listener handles all poet links inside the browse tree.
+    poetTreeEl.addEventListener("click", function (event) {
+      const link = event.target.closest("a[data-poet]");
+      if (!link) {
+        return;
+      }
+      // Let modified or non-primary clicks (e.g. Ctrl/Cmd/middle-click) open
+      // ?poet=... in a new tab/window using the browser's default link behavior.
+      if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey || event.button !== 0) {
+        return;
+      }
+      event.preventDefault();
+      // Collapse the outer directory to show the selected poet immediately; any
+      // expanded letter folders stay open if the user reopens "Browse by poet".
+      browseEl.open = false;
+      runPoetBrowse(link.dataset.poet, true);
     });
 
 
@@ -197,8 +338,16 @@
       if (data.type === "ready") {
         workerReady = true;
         statusEl.textContent = `Ready: ${data.poems.toLocaleString()} poems by ${data.poets.toLocaleString()} poets.`;
+        // Populate the A-Z tree immediately, then execute whichever initial URL
+        // action was queued (?poet= takes priority over ?q=). Pass clearHash=false
+        // so #poet/poem deep links survive the initial render.
+        renderPoetTree(data.poetList || []);
 
-        if (pendingQuery) {
+        if (pendingPoet) {
+          const poetId = pendingPoet;
+          pendingPoet = "";
+          runPoetBrowse(poetId, false);
+        } else if (pendingQuery) {
           const q = pendingQuery;
           pendingQuery = "";
           runSearch(q, 0, false);
@@ -207,7 +356,7 @@
       }
 
       if (data.type === "error") {
-        // Ignore errors from superseded search requests.
+        // Ignore errors from superseded search or poet requests.
         if (data.id !== undefined && data.id !== latestRequestId) {
           return;
         }
@@ -241,6 +390,36 @@
         const shown = Math.min(data.offset + data.rows.length, data.total);
         statusEl.textContent = `Showing ${shown} of ${data.total} result(s) for: ${data.q}`;
         moreBtn.hidden = shown >= data.total;
+        return;
+      }
+
+      if (data.type === "poet_results") {
+        // Ignore stale poet responses if the user started a search or clicked another poet.
+        if (data.id !== undefined && data.id !== latestRequestId) {
+          return;
+        }
+
+        // Unknown ?poet= slug: show a clear empty state instead of a blank screen.
+        if (data.rows.length === 0) {
+          resultsEl.innerHTML = `<p>No poems found for poet: ${escapeHtml(data.poet_id)}</p>`;
+          statusEl.textContent = `No poet found for: ${data.poet_id}`;
+          moreBtn.hidden = true;
+          return;
+        }
+
+        // Render the poet heading plus a collapsed <details> entry for every poem,
+        // expand/scroll to any #poet/poem hash target, and keep "Show more" hidden
+        // because all poems for a poet are loaded in one shot.
+        const datesText = data.dates ? ` (${escapeHtml(data.dates)})` : "";
+        let html = `<h2>${escapeHtml(data.poet)}${datesText}</h2>`;
+        for (const item of data.rows) {
+          html += makePoetPoemHtml(item);
+        }
+
+        resultsEl.innerHTML = html;
+        scrollToHashTarget();
+        statusEl.textContent = `Showing ${data.rows.length} poem(s) by ${data.poet}${data.dates ? ` (${data.dates})` : ""}.`;
+        moreBtn.hidden = true;
         return;
       }
 

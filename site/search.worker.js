@@ -1,5 +1,7 @@
 /* global initSqlJs */
 // --- 1. Load SQLite WASM inside the worker ---
+// Running downloads, decompression, and SQL queries off the main thread keeps
+// the page responsive while the index loads or searches run.
 importScripts("./vendor/sql-wasm.js");
 
 const MARK_START = "\u0001";
@@ -9,7 +11,7 @@ const SEARCH_COLUMNS = ["poet", "title", "text"];
 let db = null;
 
 
-// --- 2. SQL query helper ---
+// --- 2. SQL and excerpt helpers ---
 function queryAll(sql, params = []) {
   const stmt = db.prepare(sql);
   try {
@@ -20,6 +22,7 @@ function queryAll(sql, params = []) {
     }
     return rows;
   } finally {
+    // Always free compiled statements inside the WASM heap, even on errors.
     stmt.free();
   }
 }
@@ -47,7 +50,7 @@ function isSeparator(ch) {
     ch === "\t" ||
     ch === "\n" ||
     ch === "\r" ||
-    ch === "," || // Commas act like implicit AND
+    ch === "," || // Commas act like implicit AND, matching classic search syntax.
     ch === "(" ||
     ch === ")" ||
     ch === "|"
@@ -55,6 +58,7 @@ function isSeparator(ch) {
 }
 
 function quoteFtsWord(word) {
+  // Reject bare "*" / "**" and internal trailing stars like "foo**".
   if (/^\*+$/.test(word)) {
     throw new Error('Wildcard "*" must follow a word (e.g. death*).');
   }
@@ -316,6 +320,7 @@ function translateQuery(raw) {
   }
 
   const root = parseTokens(tokens);
+  // Pure-exclusion queries cannot run directly in FTS5; invert them in SQL with NOT IN.
   if (isPureNeg(root)) {
     return {
       mode: "exclude_all",
@@ -343,6 +348,7 @@ async function init() {
     locateFile: (file) => `./vendor/${file}`,
   });
 
+  // Append ?v=<hash> so browsers bust cached indexes whenever the corpus changes.
   const dbRes = await fetch(`./poems.sqlite.gz?v=${encodeURIComponent(meta.hash)}`);
   if (!dbRes.ok) {
     throw new Error(`Failed to fetch poems.sqlite.gz (HTTP ${dbRes.status})`);
@@ -401,15 +407,35 @@ async function init() {
     throw new Error("Loaded SQLite WASM build does not have FTS5 enabled.");
   }
 
-  postMessage({ type: "ready", poems: meta.poems, poets: meta.poets });
+  // Build the "Browse by poet" summary list once at startup straight from `poems`,
+  // avoiding an extra JSON asset or fetch. build_db.py enforces unique `poet_id`
+  // values (with one letter, display name, and dates string per poet), so this
+  // GROUP BY yields one row per poet ordered by src/ folder letter, then display
+  // name (case-insensitive), with `poet_id` breaking ties deterministically.
+  const poetList = queryAll(
+    `SELECT letter, poet_id, poet, dates, COUNT(*) AS count
+     FROM poems
+     GROUP BY letter, poet_id, poet, dates
+     ORDER BY letter, poet COLLATE NOCASE, poet_id`
+  );
+
+  // Piggyback `poetList` onto `ready` so the UI populates the browse tree as soon
+  // as the database finishes loading.
+  postMessage({
+    type: "ready",
+    poems: meta.poems,
+    poets: meta.poets,
+    poetList: poetList,
+  });
 }
 
 
-// --- 6. Handle search requests ---
+// --- 6. Handle search and poet-browse requests ---
 self.addEventListener("message", function (event) {
   const data = event.data;
 
-  if (!data || data.type !== "search") {
+  // Accept both full-text searches ("search") and direct poet listings ("poet").
+  if (!data || (data.type !== "search" && data.type !== "poet")) {
     postMessage({ type: "error", message: `Unknown worker command: ${data && data.type}` });
     return;
   }
@@ -419,6 +445,49 @@ self.addEventListener("message", function (event) {
     return;
   }
 
+  // Direct poet lookup path: queries the base `poems` table by `poet_id` instead
+  // of running FTS5 `poet:"Name"`. That hits the leading column of build_db.py's
+  // UNIQUE (poet_id, poem_id) index, avoids name-token collisions if poets ever
+  // share name words, and skips BM25 scoring/highlighting overhead.
+  if (data.type === "poet") {
+    try {
+      const poetId = typeof data.poet_id === "string" ? data.poet_id.trim() : "";
+      if (!poetId) {
+        throw new Error("Missing poet_id.");
+      }
+
+      // Return every poem for the poet sorted alphabetically by title (with `id`
+      // as a deterministic tie-breaker for duplicate titles or untitled pieces).
+      const rows = queryAll(
+        `SELECT poet_id, poem_id, poet, dates, title, text
+         FROM poems
+         WHERE poet_id = ?
+         ORDER BY title COLLATE NOCASE, id`,
+        [poetId]
+      );
+
+      // Leave `poet` and `dates` empty when no rows match (e.g. an invalid ?poet=
+      // URL parameter) so index.html can render a clean not-found message. Echo
+      // `data.id` so rapid clicks or competing searches discard stale replies.
+      postMessage({
+        type: "poet_results",
+        id: data.id,
+        poet_id: poetId,
+        poet: rows.length > 0 ? rows[0].poet : "",
+        dates: rows.length > 0 ? rows[0].dates : "",
+        rows: rows,
+      });
+    } catch (err) {
+      postMessage({
+        type: "error",
+        id: data.id,
+        message: `${err.message} (poet: ${data.poet_id})`,
+      });
+    }
+    return;
+  }
+
+  // Full-text search path.
   const limit = Number(data.limit) || 50;
   const offset = Number(data.offset) || 0;
 
@@ -441,6 +510,8 @@ self.addEventListener("message", function (event) {
     let rows;
 
     if (parsed.mode === "exclude_all") {
+      // Pure exclusion query (e.g. "-death"): return poems NOT matched by FTS5,
+      // sorted deterministically with `id` as tie-breaker for pagination.
       const countRows = queryAll(
         "SELECT COUNT(*) AS total FROM poems WHERE id NOT IN (SELECT rowid FROM poems_fts WHERE poems_fts MATCH ?)",
         [parsed.fts]
@@ -461,7 +532,9 @@ self.addEventListener("message", function (event) {
         row.snippet = makeExcerpt(row.text, 220);
       }
     } else {
-      // Column indices match build_db.py: 0=poet, 1=title, 2=text.
+      // Standard FTS5 query. Column indices match build_db.py: 0=poet, 1=title, 2=text.
+      // `bm25()` returns negative scores where more negative = stronger match, so
+      // ascending order puts the best matches first; `p.id` stabilizes pagination ties.
       const countRows = queryAll(
         "SELECT COUNT(*) AS total FROM poems_fts WHERE poems_fts MATCH ?",
         [parsed.fts]

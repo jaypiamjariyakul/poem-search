@@ -8,7 +8,7 @@ from pathlib import Path
 
 import yaml
 
-# --- 1. File locations ---
+# --- 1. File locations and constants ---
 # __file__ is .../poem-search/scripts/build_db.py
 ROOT = Path(__file__).resolve().parent.parent
 SRC_DIR = ROOT / "src"
@@ -18,15 +18,18 @@ RAW_DB = SITE_DIR / "poems.sqlite"
 GZ_DB = SITE_DIR / "poems.sqlite.gz"
 META_FILE = SITE_DIR / "meta.json"
 
-# Use libyaml's C loader when installed; fall back cleanly to pure Python.
+# Use libyaml's C loader when installed for faster builds; fall back cleanly to pure Python.
 YAML_LOADER = getattr(yaml, "CSafeLoader", yaml.SafeLoader)
 
-# Reserved markers used by search.worker.js / index.html for <mark> highlighting.
+# Reserved highlight sentinels wrapped around matches by search.worker.js and
+# converted to <mark> tags by index.html after HTML escaping. Any occurrence in
+# source poem text would corrupt highlight tags.
 MARK_CHARS = ("\u0001", "\u0002")
 
 
 # --- 2. Validation and warning helpers ---
 def warn(message):
+    # Print soft anomalies to stderr so builds still succeed while surfacing issues in CI logs.
     print(f"WARNING: {message}", file=sys.stderr)
 
 
@@ -45,14 +48,15 @@ def as_text(value, path, context, *, allow_empty=True, allow_number=False):
         check_no_markers(value, path, context)
         return value
 
-    # YAML 1.1 parses unquoted Yes/No/On/Off/True/False as booleans.
+    # YAML 1.1 parses unquoted Yes/No/On/Off/True/False as booleans; fail loudly
+    # rather than silently inserting "True"/"False" into poem titles or text.
     if isinstance(value, bool):
         raise ValueError(
             f"{path} ({context}): got boolean {value!r} "
             "(if literal Yes/No/On/Off/True/False, wrap it in quotes in YAML)"
         )
 
-    # Unquoted numeric titles such as 1914 are harmless once converted to str.
+    # Unquoted numeric titles/lines such as 1914 are harmless once converted to str.
     if allow_number and isinstance(value, (int, float)):
         warn(f"{path} ({context}): unquoted numeric value {value!r}; converting to string")
         return str(value)
@@ -64,7 +68,7 @@ def as_text(value, path, context, *, allow_empty=True, allow_number=False):
 
 # --- 3. Date formatting helpers ---
 def ordinal(n):
-    # English exceptions: 11th, 12th, 13th (not 11st, 12nd, 13rd)
+    # English exceptions: 11th, 12th, 13th (not 11st, 12nd, 13rd).
     if 10 <= (n % 100) <= 20:
         return f"{n}th"
     suffixes = {1: "st", 2: "nd", 3: "rd"}
@@ -81,6 +85,7 @@ def parse_one_date(date_info, path, field_name):
     era = date_info["era"]
     num = date_info["num"]
 
+    # Unknown entries must carry no stray era or number.
     if known == "UNKNOWN":
         if era != "NONE" or num is not None:
             raise ValueError(
@@ -89,6 +94,7 @@ def parse_one_date(date_info, path, field_name):
             )
         return None, known, era, num
 
+    # Guard against bool because bool is a subclass of int in Python.
     if not isinstance(num, int) or isinstance(num, bool) or num <= 0:
         raise ValueError(
             f"{path} ({field_name}): expected positive integer num for "
@@ -152,9 +158,16 @@ def main():
     try:
         # --- 5. Create the SQLite database and tables ---
         with contextlib.closing(sqlite3.connect(RAW_DB)) as conn:
+            # `letter` stores the top-level folder under src/ (e.g. "A", "B") so
+            # the "Browse by poet" tree mirrors the repo layout without guessing
+            # surnames in JavaScript. Storing it on each poem row avoids adding a
+            # second table and compresses away almost completely under gzip.
+            # UNIQUE (poet_id, poem_id) also creates an index with `poet_id` as
+            # its leading column, making per-poet browse lookups fast.
             conn.execute("""
                 CREATE TABLE poems (
                     id INTEGER PRIMARY KEY,
+                    letter TEXT NOT NULL,
                     poet_id TEXT NOT NULL,
                     poem_id TEXT NOT NULL,
                     poet TEXT NOT NULL,
@@ -166,6 +179,8 @@ def main():
             """)
 
             # External-content FTS5 index (reads text from `poems` instead of duplicating it).
+            # `letter` is intentionally omitted here so full-text search ignores folder
+            # buckets and column indices stay 0=poet, 1=title, 2=text in search.worker.js.
             conn.execute("""
                 CREATE VIRTUAL TABLE poems_fts USING fts5(
                     poet, title, text,
@@ -185,6 +200,12 @@ def main():
 
                 if not isinstance(data, dict):
                     raise ValueError(f"{path}: expected top-level YAML mapping")
+
+                # Derive the browse-tree letter directly from the file's top-level
+                # directory under src/ (e.g. src/b/william_blake.yaml -> "B").
+                # Files placed straight inside src/ without a letter folder fall under "#".
+                rel_parts = path.relative_to(SRC_DIR).parts
+                letter = rel_parts[0].upper() if len(rel_parts) > 1 else "#"
 
                 poet_id = as_text(data["_poet"], path, "_poet", allow_empty=False)
                 if poet_id != path.stem:
@@ -247,10 +268,12 @@ def main():
                     ]
                     text = "\n".join(cleaned_lines)
 
+                    # Include `letter` alongside the poet and poem fields so the
+                    # worker can assemble the A-Z browse tree straight from `poems`.
                     conn.execute(
-                        "INSERT INTO poems (poet_id, poem_id, poet, dates, title, text) "
-                        "VALUES (?, ?, ?, ?, ?, ?)",
-                        (poet_id, poem_id, poet_name, dates, title, text),
+                        "INSERT INTO poems (letter, poet_id, poem_id, poet, dates, title, text) "
+                        "VALUES (?, ?, ?, ?, ?, ?, ?)",
+                        (letter, poet_id, poem_id, poet_name, dates, title, text),
                     )
                     poem_count += 1
 
@@ -268,6 +291,7 @@ def main():
         RAW_DB.unlink(missing_ok=True)
 
     # --- 8. Gzip deterministically and write meta.json ---
+    # mtime=0 omits the build timestamp so identical inputs produce identical bytes.
     GZ_DB.write_bytes(gzip.compress(db_bytes, compresslevel=9, mtime=0))
 
     digest = hashlib.sha256(db_bytes).hexdigest()[:12]
