@@ -1,0 +1,272 @@
+_poet: george_sterling
+metadata:
+  birth:
+    era: IS_AD
+    known: KNOWN_YEAR
+    num: 1869
+  death:
+    era: IS_AD
+    known: KNOWN_YEAR
+    num: 1926
+  name: George Sterling
+poems:
+- _poem: a_winter_dawn
+  text:
+  - Untouched by crimson or by gold,
+  - Its pure and fleeting marble rose
+  - Beyond the wall of eastern snows--
+  - Ethereal, Pentelic, cold.
+  - ''
+  - Its fragile towers were high and thin,
+  - Symbol of beauty passionless,
+  - Of all inviolate loveliness;
+  - And not of earth the pearl therein--
+  - ''
+  - The pearl too precious to endure,
+  - Seen where the heavens' ghostly shell
+  - Holds in its vast and sapphire cell
+  - A nacre infinitely pure.
+  - ''
+  - So the marmorean glory bleak
+  - Spoke of the snows of Beauty's home;
+  - Then that blue sea withdrew its foam,
+  - And we that witnessed could not speak.
+  title: A Winter Dawn
+- _poem: a_winter_sunset
+  text:
+  - There seems no wind in all the land.
+  - Austere against the fading light
+  - I see a lonely cypress stand,
+  - As carved from steel and malachite.
+  - ''
+  - Beyond, a single sea-bird flies
+  - To gain its far and craggy home
+  - Below the lemon-colored skies--
+  - An ocean-islet ringed with foam.
+  - ''
+  - In all the land there seems no stir
+  - Save that of pinions westward flown.
+  - Glad weather, fellow traveler!
+  - Tonight I also fare alone.
+  title: A Winter Sunset
+- _poem: at_the_grand_canyon
+  text:
+  - Thou settest splendors in my sight, O Lord!
+  - It seems as tho a deep-hued sunset falls
+  - Forever on these Cyclopean walls--
+  - These battlements where Titan hosts have warred,
+  - And hewn the world with devastating sword,
+  - And shook with trumpets the eternal halls
+  - Where seraphim lay hid by bloody palls
+  - And only Hell and Silence were adored.
+  - ''
+  - Lo! the abyss wherein great Satan's wings
+  - Might gender tempests, and his dragons' breath
+  - Fume up in pestilence. Beneath the sun
+  - Or starry outposts on terrestrial things,
+  - Is no such testimony unto Death
+  - Nor altars builded to Oblivion.
+  title: At the Grand Canyon
+- _poem: beyond_the_breakers
+  text:
+  - The world was full of the sound of a great wind out of the West,
+  - And the tracks of its feet were white on the trampled ocean's breast.
+  - And I said, "With the sea and wind I will mix my body and soul,
+  - Where the breath of the planet drives and the herded billows roll."
+  - ''
+  - And down through the pines I went, to the shore-sands warm and white,
+  - Till I saw from the ocean's verge the gulls in shrieking flight--
+  - Till the wind was sharp in my face, and pure and strong in its sweep
+  - From the smokeless dome of the world and a thousand leagues of the deep.
+  - ''
+  - The breakers rose before me where the hard, wet sands were grey--
+  - Each in its colored robe, fronting the newborn day;
+  - The singing waves of the sea, clean beyond all of clean,
+  - Beautiful, swift, alive, undulant, apple-green.
+  - ''
+  - Who shall grapple with lions or wrestle with seraphim?
+  - Even so can the surf come forth in its power to him--
+  - Legion crying to legion, hurled to the steadfast shore;
+  - Rampart answering rampart, where the flame-shaped summits roar.
+  - ''
+  - And I flung me forth at their strength, at their might of motion and sound,
+  - Till the foam-bolts stung my brow and the foam-chains ringed me around,
+  - And the hissing ridges ran like dragons driven by gods--
+  - Mad with the battle-cries and their unseen lashes and rods.
+  - ''
+  - From fighting nostrils to feet the ocean clad me in cold,
+  - Tingling, thrilling and sweet, a raiment none could behold,
+  - As I rose with urging of arms to the shattered foam-crests' rain,
+  - To look far over the deep and sink from the wind again.
+  - ''
+  - O hills of voices and snows, O valleys of sapphire and calm,
+  - That smote and wrenched and released to moments of respite and balm!
+  - Splendid, young and eternal, from bridals of wind and sea,
+  - Tho I sleep at last in your vaults, yet first ye shall war with me!
+  - ''
+  - Furious, swift, they came, the pulse and surge of the deep,
+  - Rank on rank in their beauty, poised for the shore-ward leap,
+  - Lifting my form in crystal to gaze out over the West--
+  - Grasping in sudden wrath at limbs and loins and breast.
+  - ''
+  - Then was it as tho companions, godlike, alert, unseen,
+  - Swam under and at my sides, with sight unerring and keen,
+  - Touching, splashing and laughing (and I hear their laughter still),
+  - Where the foam shot sudden veils in the waters torn and chill.
+  - ''
+  - And I shouted to them in kinship, in ocean ardor and love,
+  - Lifting an arm to the sun and the azure far above--
+  - Mixing my voice with theirs and the sea-wind's lordly song--
+  - Feeling them stir about me, the swimmers happy and strong.
+  - ''
+  - Felt I not with them, the invisible at mirth,
+  - The winds and wonder of life, the thrill and union of earth?
+  - More intimate, more sure, for the sea's high loneliness,
+  - Than the blinded sages dream, or the land-bound people guess.
+  - ''
+  - The great embrace of ocean was closer than love's can be;
+  - Its clasp was sharp on my limbs, yet went I supple and free.
+  - The breast of the deep unheaved as a mother's under a child--
+  - Terrible, tender, strong, imperial, undefiled.
+  - ''
+  - So for a space I lived with life intense and aware,
+  - Far from the human swarm and mortal folly and care--
+  - I, the foam of earth, assoiled by the ocean-foam,
+  - I, the homeless of worlds, forgetting the dream of Home.
+  - ''
+  - Yet in the end it was earth that called me in from the vast,
+  - Till the salt, wild waters boiled and the spray was thin on the blast,
+  - And the undertow swept out, laughing at strength like mine,
+  - Till I rode to shore on a wave that stung with its hurtled brine.
+  title: Beyond the Breakers
+- _poem: from_the_mountain
+  text:
+  - Let us go home with the sunset on our faces--
+  - We that went forth at morn,
+  - To follow on the wind's auroral paces,
+  - And find the desert bourn
+  - The frontier of our hope and Heaven's scorn.
+  - ''
+  - Let us go home with the sunset on our faces--
+  - We that have wandered far
+  - And stood by noon in high, disastrous places,
+  - And known what mountains are
+  - Between those eyries and the morning star.
+  - ''
+  - 'Let us go home with the sunset on our faces:'
+  - Although we have not found
+  - The pathway to the inviolable spaces,
+  - We see from holy ground
+  - An ocean far below without a sound.
+  title: From the Mountain
+- _poem: night_on_the_mountain
+  text:
+  - The fog has risen from the sea and crowned
+  - The dark, untrodden summits of the coast,
+  - Where roams a voice, in canyons uttermost,
+  - From midnight waters vibrant and profound.
+  - High on each granite altar dies the sound,
+  - Deep as the trampling of an armored host,
+  - Lone as the lamentation of a ghost,
+  - Sad as the diapason of the drowned.
+  - ''
+  - The mountain seems no more a soulless thing,
+  - But rather as a shape of ancient fear,
+  - In darkness and the winds of Chaos born
+  - Amid the lordless heavens' thundering--
+  - A Presence crouched, enormous and austere,
+  - Before whose feet the mighty waters mourn.
+  title: Night on the Mountain
+- _poem: nightfall
+  text:
+  - Pure and argent, westward far,
+  - Burns a solitary star,
+  - Trembling as in doubt
+  - If to linger, if to go.
+  - Now the blunt-faced owls are out,
+  - Soft of wing as falling snow.
+  - ''
+  - Now the moth awakes to be
+  - Part of evening's sorcery--
+  - White as firstling foam.
+  - '''Ware thee, witch''s butterfly!'
+  - Dryad mists from woodlands roam
+  - On her hidden rites to spy.
+  - ''
+  - Feel ye not the twilight awe?
+  - Youngest things more closely draw
+  - 'To the mother-breast:'
+  - That shall nevermore betray.
+  - Now ye know, who sought for rest,
+  - Why ye found it not in day.
+  title: Nightfall
+- _poem: the_last_monster
+  text:
+  - In backward vision, from the primal dusk
+  - "I saw them writhe, reptile and horn\xE9d asp,"
+  - Lizard and hydra, serpents of the fen,
+  - Abominable. Then the waddling bulks,
+  - With fangs of death emergent from the slime
+  - Primordial, rose to the light of suns.
+  - Thereafter quaked the rank and steaming earth
+  - To tread of mammoths, and the giant bear,
+  - Insatiate, loomed shaggy on the night,
+  - Contending with the tiger for his glut.
+  - Then sprang the apes, malevolent and swift,
+  - Upon the stage of being--part of life
+  - That lived on life. Then a new darkness fell,
+  - Pierced by the moans of mighty shapes that died.
+  - Whereat the sun rose elder and austere,
+  - And mute against the dawn, alert for death,
+  - With engines of destruction left and right,
+  - Scanning the skies stood the last monster, Man.
+  title: The Last Monster
+- _poem: war
+  text:
+  - The night was on the world, and in my sleep
+  - 'I heard a voice that cried across the dark:'
+  - '"Give steel!" And gazing I beheld a red,'
+  - Infernal stithy. There were Titans five
+  - Assembled, thewed and naked and malign
+  - Against the glare. One to the furnace-throat,
+  - Whence issued screams, fed shapes of human use--
+  - The hammer, axe and plow. Those molten soon,
+  - Another haled the dazzling ingot forth
+  - With tongs, and gave it to the anvil. Two,
+  - With massy sledges throbbing at the task,
+  - Harried the gloom with unenduring stars
+  - And poured a clangorous music on the dark,
+  - With loud, astounding shock and counter-shock
+  - Incessant. And the fifth colossus stood
+  - The captain of that labor. From his form
+  - Spread wings more black than Hell's high altar--ribbed
+  - As are the vampire bat's. The night grew old,
+  - And I was then aware they shaped a sword....
+  - ''
+  - In that domain and interval of dream
+  - '''Twas dawn upon the headlands of the world,'
+  - And I, appalled, beheld how men had reared
+  - A mountain, dark below the morning star--
+  - A peak made up of houses and of herds,
+  - Of cradles, yokes and all the handiwork
+  - Of man. Upon its crest were gems and gold,
+  - Rare fabrics, and the woof of humble looms.
+  - Harvests and groves and battlements were made
+  - Part of its ramparts, and the whole was drenched
+  - With oil and wine and honey. Then thereon
+  - Men bound their sons, the fair, alert and strong,
+  - Sparing no household. And when all were bound,
+  - 'Brands were brought forth: the mount became a pyre.'
+  - Black from that red immensity of flame,
+  - A tower of smoke, upcoiling to the sky,
+  - Was shapen by the winds, and took the form
+  - Of him who in the stithy gave command.
+  - A shadow between day and men he stood;
+  - His eyes looked forth on nothingness; his wings
+  - Domed desolations, and the scarlet sun
+  - Glowed thro their darkness like a seal that God
+  - Might set on Hell forever. Then the pyre
+  - Shrank, and he reeled. Whereat, to save that shape
+  - Their madness had evoked in death and pain,
+  - Men rose and made a second sacrifice.
+  title: War

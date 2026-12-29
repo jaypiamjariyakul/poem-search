@@ -1,0 +1,570 @@
+_poet: obadiah_cyrus_auringer
+metadata:
+  birth:
+    era: IS_AD
+    known: KNOWN_YEAR
+    num: 1849
+  death:
+    era: IS_AD
+    known: KNOWN_YEAR
+    num: 1937
+  name: Obadiah Cyrus Auringer
+poems:
+- _poem: a_wind_song
+  text:
+  - Blow, freely blow,
+  - Over the snow, O wind!
+  - As merrily blow o'er the hills of snow
+  - As if never a man had sinned,
+  - As if never a woman had wept,
+  - Or a delicate child grown pale,
+  - Or a maiden's warm tears crept
+  - To hallow a faithless tale!
+  - ''
+  - Blow, stoutly blow,
+  - Strong in thy heathen joy!
+  - Sorrow thou surely canst not know,
+  - For thine is the heart of a boy!
+  - For thine is the freedom and strength
+  - Of a rover careless and gay,
+  - Over the fair land's length
+  - Joyfully wandering away!
+  - ''
+  - Blow, bravely blow,
+  - Out of the fields of air!
+  - Till we see thy garments' airy flow,
+  - And the gleam of the flying hair;
+  - Till the light of thy broad bright wing
+  - And thy glad eyes set us free,
+  - And we feel in our hearts the spring
+  - Of a joy that was wont to be!
+  title: A Wind Song
+- _poem: fading_days
+  text:
+  - Filled with a quiet sadness nigh to tears,
+  - When tears come fresh from no ungentle spring,
+  - Beside this stream, whose tongue runs faltering,
+  - I watch this grateful fading of the year's.
+  - A breeze shakes all the host of grassy spears,
+  - Rustling their faded pennants where they cling,
+  - A brown rust widens round the fairies' ring,
+  - Pale on each bough a dying grace appears.
+  - The air is tremulous with hovering fears,
+  - Each moment some loved charm is taking wing;
+  - For every pearl that falls from summer's string
+  - Dies in my breast some song her love endears.
+  - O autumn, haste! blow fresh through heart and brain
+  - The riper notes of thy reviving strain!
+  title: Fading Days
+- _poem: glen_lake_at_twilight
+  text:
+  - How still she lies!
+  - A bride in all her wedding splendor dressed,
+  - After the day's sweet tumult and surprise
+  - Laid in soft rest.
+  - ''
+  - Ere yet the hour
+  - Has come that brings the bridegroom to her arms,
+  - In that mysterious pause 'twixt bud and flower
+  - Of royal charms.
+  - ''
+  - With dearest eyes
+  - Closed over dreams of glorious substance wrought,
+  - Placid as peace, in all content she lies,
+  - And still as thought.
+  - ''
+  - The tender flush
+  - Of twilight lingering warm on brow and cheek,
+  - Upturned in perfect slumber 'mid the hush,
+  - Serene and meek.
+  - ''
+  - Scarcely a gem
+  - Is shaken 'midst the clusters on her breast,
+  - Nor trembles there the red rose on its stem,
+  - So deep her rest.
+  - ''
+  - No faintest stir
+  - Of zephyrs playing unseen round her bed,
+  - Disturbs the folds of the bright robe round her
+  - In wealth outspread.
+  - ''
+  - '''Twixt low hills peaked'
+  - Hangs the bepainted couch on which she lies,
+  - Pillowed with mist and curtained by the streaked,
+  - Delightful skies.
+  - ''
+  - All life around
+  - Gives worship in a silence delicate,
+  - Soothed by the vision and the charm profound
+  - Of peace so great.
+  - ''
+  - In white undress,
+  - The moon, with two shy children at her side,
+  - Looks down on her in matron tenderness,
+  - Regret, and pride.
+  - ''
+  - Tranquil and fair,
+  - Untroubled by a thought of all the earth
+  - She sleeps, secure in kindly nature's care
+  - As at her birth.
+  - ''
+  - From thee, still lake,
+  - Passes the shadow of a peace unguessed
+  - By all the dreamless world, substance to take
+  - In this sure breast.
+  title: Glen Lake at Twilight
+- _poem: gods_country
+  text:
+  - I
+  - ''
+  - Dost thou not know God's country, where it lies?
+  - The land long dreamed of, more desired than gold,
+  - Which noble souls, by dauntless hope made bold,
+  - Have searched the future for with longing eyes!
+  - Hast thou not seen in heaven its hills arise?
+  - Hast thou not viewed its glories manifold,
+  - '''Midst sky-wide scenery splendidly unrolled,'
+  - Ripe for hearts' trust and godlike enterprise?
+  - Yes, thou hast known it in familiar guise,
+  - Its soil thy feet are keeping with fast hold;
+  - And thou dost love its songs, its flowers dost prize;
+  - 'Thy corn-land and thy wine-land is its mould:'
+  - '''T is here,--''t is here God''s land lies, the divine,'
+  - America, thy heart's true home and mine!
+  - ''
+  - II
+  - ''
+  - All lands are God's lands; yet is this indeed
+  - The home express of His divinity;
+  - His visible hand redeemed it from the sea,
+  - And sowed its fields with freedom's deathless seed.
+  - He succored it most swiftly in its need;
+  - In field and council men with awe did see
+  - His arm made manifest almightily,
+  - Scarce veiled in instruments of mortal breed.
+  - He laid a way here for the feet that bleed,
+  - A space for souls ayearn for liberty
+  - To grow immortal in,--no more to plead
+  - With nature for their portion which should be.
+  - '''T is here, O friend! the land lies that shall grow'
+  - The vine of sacred brotherhood below.
+  title: God's Country
+- _poem: the_first_phebe
+  text:
+  - Sweet latest herald of the spring,
+  - Fresh from thy rest at nature's heart,
+  - Where thou dost linger listening
+  - Till all her warm, strong pulses start.
+  - ''
+  - Last eve I heard thy fairy note
+  - Along the orchard arches blown;
+  - Faint,--faint it seemed, and far remote,
+  - And yet I knew it for thine own.
+  - ''
+  - Though wild the robin sang above,
+  - And bluebird carolled blithe and clear,
+  - Thy low voice, like the word of love,
+  - Found instant pathway to mine ear.
+  - ''
+  - And in my breast the pulse of spring
+  - Beat out an answering throb; I knew
+  - '''Midst rivals'' noisier carolling,'
+  - The one fine voice of prophet true.
+  - ''
+  - And thine, alas! a prophet's fate;
+  - All night the rains have fallen on thee;
+  - All night no comfort,--no, but hate,
+  - Darkness and doubt and misery.
+  - ''
+  - Thou comest not to me this morn
+  - With secrets of thy earth and air,
+  - But with thy poor drowned wings forlorn,
+  - Thrice weary with thy heart's despair!
+  - ''
+  - Where didst thou pass thy soul's unrest
+  - Through all those bitter hours and wild?
+  - Behold thy soft sky-woven vest
+  - With darkest stains of earth defiled!
+  - ''
+  - O welcome to my porch and vine,
+  - Thy singing-bower in other days!
+  - Make it thy house wherein to pine,
+  - Which once thou mad'st thy house of praise!
+  - ''
+  - Ay, welcome to my heart, dear bird!
+  - 'Come in, come in, and lodge with me:'
+  - This breast with greater griefs is stirred
+  - Than any fate can bring to thee.
+  - ''
+  - I'll tell thee of the wearing pain
+  - No human heart may share or know,--
+  - The slow worm that amidst the grain
+  - Robs harvest of its overflow.
+  - ''
+  - And thus with kindly sympathy
+  - We'll sun these lives with sorrows sown,
+  - Lest some approaching season see
+  - Their fields with bitter weeds o'ergrown.
+  - ''
+  - See now the clouds flow back! the sun
+  - Comes through the orchard's eastern gate;
+  - Adown the air fleet murmurs run,
+  - That break in song and soar elate.
+  - ''
+  - The scenes that coldly viewed thy plight
+  - With golden lights are hallowed now;
+  - The drops that beat on thee all night
+  - Are chains of diamonds on the bough.
+  title: The First Phebe
+- _poem: the_old_balsam
+  text:
+  - Year in, year out, unchanged thou standest there,
+  - And broodest in a visionary wise;
+  - Inscrutably the same in seasons rare
+  - As 'midst the winter's straits and stormy cries.
+  - ''
+  - Solemn and vast, and hard in reticence,
+  - That speaks not save in unremembered tongue,
+  - Thou standest an enigma and offence,
+  - Steadfast and old 'midst all that's frail and young.
+  - ''
+  - Looking on noble mountains from thy place,
+  - "And on still waters stayed in link\xE9d hills,--"
+  - A landscape with a chance capricious face,
+  - Now charmed with smiles, now vexed with winter ills.
+  - ''
+  - Alternate barrenness, bloom, snow, and flowers,
+  - Web sunbeam and frost crystal, now and then;
+  - All things in turn, and flowing like the hours,
+  - And neighbored by the near abodes of men.
+  - ''
+  - '''Midst these, and under skies as fair as joy,'
+  - Or hard as hate, and drawn in fierce distress,
+  - Thou keep'st the calm that nothing can annoy,
+  - The mark--the state no chance can dispossess.
+  - ''
+  - For why? what art thou, and from whence, that so
+  - Thou lettest pass the ineffectual world,
+  - Scornful of its vext strivings to and fro,--
+  - Sea without port, whose sails are nowhere furled?
+  - ''
+  - What art thou, with such matchless hardihood,
+  - That keep'st thy spirit while the fiery sway
+  - Of change unsettles e'en the brave and good,
+  - And leaves not one, but whirls them all away?
+  - ''
+  - Art thou a prophet, like of old, with feet
+  - Set steadfast on the ancient base of things,
+  - With mighty heart of uncorrupted heat,
+  - Whose thoughts are strong, fierce angels clad with wings?
+  - ''
+  - A living sign whereon the world shall gaze,
+  - And be reproved for its inconstancy,
+  - Confronting all its feeble pride of days
+  - With the calm purpose of eternity?
+  - ''
+  - I think thou art a prophet; yet thou hast
+  - At sudden times a glow of milder grace,
+  - That mellows o'er that mood,--that iron cast
+  - Of thought, which marks thee of prophetic race,
+  - ''
+  - Like moonlight over armor; and at night,
+  - Oft when sleep drugs the vulgar sense with dreams,
+  - Thou wear'st a look of rapture, and a light
+  - Of elfish wildness round thy figure gleams.
+  - ''
+  - Sad, yet withal not lonely, but as one,
+  - For his high heart exalted like a star,
+  - Cut off from kin, and understood by none,
+  - Thou hast thy precious visits from afar.
+  - ''
+  - Ere fields revive their green at Spring's behest,
+  - Robin, the orator from out the south,
+  - From the precarious vantage of thy crest
+  - Pleads loud his cause with eloquence of mouth.
+  - ''
+  - The meteor oriole, of golden fame,
+  - After all woods and orchards overflown,
+  - Cools in thy ample cloud his heart of flame,
+  - And plies the art so wondrously his own.
+  - ''
+  - The lady bluebird, quaint and delicate,
+  - And yellowbird the fairy, still and small,
+  - Have known thee long for some congenial trait,--
+  - Some grace, some charm familiar over all.
+  - ''
+  - In the black midnight, hark! a cry, a shout,
+  - As of a night sea roaring unto sea!
+  - The lightning and the storm have found thee out,
+  - Thy giant kindred hold converse with thee!
+  - ''
+  - For these thou hast a voice of speech, a tongue
+  - Confessed, or couched in mystic silences,
+  - That ancient speech unchanged since time was young--
+  - Ah, how forgot of all save such as these!
+  - ''
+  - Nay, not of all;--some few large hearts remain,
+  - Which heed the noble music nature makes,
+  - Which rest and listen, rise and toil again,
+  - Strong in the joy its melody awakes.
+  - ''
+  - Some sage, some prophet, surely thou must be,
+  - Since these esteem thee something more than friend;
+  - Yea, mine own heart hath apprehended thee,
+  - Henceforth thou art my brother to the end!
+  - ''
+  - A soul serene, that hath its dreams apart;
+  - A mind unmoved by blind Ambition's call;
+  - A noble, calm capacity of heart;
+  - A faithful vision glorifying all.
+  - ''
+  - Of strengths like these the present world hath need,
+  - If I, who question thee, have learned aright,--
+  - To give to time men of heroic breed,
+  - And bring the old sublimities to light.
+  - ''
+  - Ah, well, good night, brave friend; kind darkness keep
+  - This image of thee warm, which now I hold;
+  - I go awhile to walk the paths of sleep,
+  - '''Midst frailer forms and visions manifold.'
+  title: The Old Balsam
+- _poem: the_orchard
+  text:
+  - I
+  - ''
+  - The orchard stretches from the door,
+  - To right and left and far along,
+  - To where the gray fence winds before
+  - The slope where meadow grasses throng.
+  - ''
+  - The trunks, like graven columns old,
+  - Rise from the tight turf all arow,
+  - And breaking into arms uphold
+  - A roof of emerald and snow.
+  - ''
+  - Its breezy floor with gold is strown,
+  - As thick as stars on cloudless night,
+  - Where flower-enamored Spring has sown
+  - Her dandelions for delight.
+  - ''
+  - Adown the long aisles careless pass
+  - The wavering butterflies of May,
+  - And on the spreading mat of grass
+  - In troops the fitful shadows play.
+  - ''
+  - II
+  - ''
+  - Midway along the deep arcade
+  - The monarch of the orchard stands,
+  - For fifty years through light and shade
+  - The glory of the homestead lands.
+  - ''
+  - His massive trunk is straight and free,
+  - His great arms of heroic brawn
+  - Are spread abroad in majesty
+  - O'er many a rood of level lawn.
+  - ''
+  - His leaf is greenest emerald,
+  - His bloom is mottled blood and snow,
+  - His fruit is mellow globes of gold,
+  - With summer's choicest wines aglow.
+  - ''
+  - The tufted sod about his feet
+  - At morn is longest wet with dew,
+  - So close the leafy branches meet,
+  - So rare the rifts the sun shines through.
+  - ''
+  - Above his old root swells a mound,
+  - A royal pillow for the head
+  - Of one who on the fragrant ground
+  - Would lie and dream as on a bed.
+  - ''
+  - '''T is here at noon''s celestial hour,'
+  - When not with spirit weighed and worn,
+  - But fresh and open as a flower,
+  - Through which all wandering airs are borne,
+  - ''
+  - I come. Beneath the rustling tide
+  - Of leaves I lie upon the grass,
+  - While winds of heaven from far and wide
+  - Blow me a greeting as they pass.
+  - ''
+  - The farmer sun, whose harvest face
+  - The cloud of foliage shuts from view,
+  - Finds here and there unguarded space
+  - To shoot a shining message through.
+  - ''
+  - I feel the swift pulse of delight
+  - That thrills the wild bird on the wing;
+  - My spirit, in the joys of flight,
+  - Joins his exultant caroling.
+  - ''
+  - That wandering flower of groves and fields,
+  - The butterfly, luxurious guest,
+  - To me his dainty secret yields;
+  - I join him in his foolish quest.
+  - ''
+  - The pleasure-hunting bumblebee,
+  - Sipping from clover-cups his wine,
+  - I apprehend,--I am as he,
+  - And all his honeyed thoughts are mine.
+  - ''
+  - Ah! sweet wild friends of summer-time,
+  - By kindly love familiar made,
+  - That in the day's delicious prime
+  - Throng round me, and are not afraid!
+  - ''
+  - III
+  - ''
+  - Then hovering round me, lo! I hear
+  - Seraphic voices, tongue on tongue,
+  - In airy syllables as clear
+  - As e'er through brain of poet rung.
+  - ''
+  - Swift fade the fields, the birds grow mute,
+  - The winds fall faint and die away,
+  - Soft sounds, as of a lyre or lute,
+  - With voices, o'er my spirit stray.
+  - ''
+  - They speak to me sublimer things
+  - Than seer or master ever taught,
+  - Or mind has gleaned in wanderings
+  - Through all the universe of thought.
+  - ''
+  - The treasure of the secret place
+  - The passive soul may freely share,
+  - While he that runs with ardent pace
+  - Comes baffled back, and in despair.
+  - ''
+  - So in a trance I lie and hear
+  - That hidden stream in music flow,
+  - Whose happy current, still and clear,
+  - Sweeps brightly round our walls of woe.
+  - ''
+  - I rise as one by magic birth
+  - '''Mong new-created things set free,'
+  - To look upon a wondrous earth
+  - '''Neath skies of stainless purity.'
+  - ''
+  - 'It lies in floods of heaven immersed:'
+  - Gone is the curse, the sin, the stain;
+  - And glorious, as at the first,
+  - Man walks in joy with God again.
+  title: The Orchard
+- _poem: the_vale_of_spirits
+  text:
+  - In deep green woods there lies a fairy glade
+  - Shut in by tawny hemlocks wild and tall;
+  - Its floor is laid with richest moss, and all
+  - Its round is steeped in most delicious shade.
+  - It is a spot for listening silence made;
+  - Few sounds awake it, save the wild-bird's call,
+  - And winds that murmur round its forest wall,
+  - Like instruments at airy distance played.
+  - ''
+  - '''Tis there a still and stolen guest I lie,'
+  - And listen to the weird wood-spirits singing;
+  - I hear their bell-like voices floating nigh,
+  - From arches green and dewy dingles springing;
+  - They pass in elfin song and laughter by,
+  - I hear their clear ha! ha! in deep dells ringing.
+  title: The Vale of Spirits
+- _poem: to_a_summer_evening_wind
+  text:
+  - Soft wind of summer's eve,
+  - Fresh from blue fields and paradisial air,
+  - Methinks in happy vision I perceive
+  - Thee winged with floating hair,
+  - ''
+  - A spirit quaintly dight
+  - In robe of airiest gossamer outspread,
+  - Roaming the earth in innocent delight,
+  - By wayward fancy led;
+  - ''
+  - In sweet unconsciousness,
+  - Wafting the cool delights through breathless ways,
+  - That speak again in music, and confess
+  - Thy joys with grateful praise;
+  - ''
+  - Waking with magic wings
+  - Life and fresh grace in tree and vine and flower,
+  - Till all alive, with airy whisperings
+  - They fill the twilight hour.
+  - ''
+  - Out of the deep land's breast
+  - A murmur comes, of many glad sounds made,
+  - Gathered from lake and plain and mountain crest,
+  - And meadows bathed in shade;
+  - ''
+  - A universal sigh
+  - Of calm content and gratitude to thee,
+  - Who feignest not to listen, being shy,
+  - As such rare spirits be.
+  - ''
+  - Through all the arid day
+  - Hast thou been sleeping sweetly in the hill,
+  - Unseen by woodland fairies in their play,
+  - While all around was still;
+  - ''
+  - Save when some hidden bird,
+  - Full of sly wildwood mischief, suddenly
+  - Broke on thy dream 'mid foliage unstirred,
+  - In mocking melody,
+  - ''
+  - Waking at quiet eve
+  - In most divine refreshment and delight
+  - To bathe in air and over earth to weave
+  - Thy far erratic flight.
+  - ''
+  - Thy light approach unreels
+  - A band of dancing dimples o'er the lake,
+  - "Such as on charm\xE9d nights the skimming keels"
+  - Of fairies' shallops make.
+  - ''
+  - Thy breath is in the vine,
+  - That half my window's prospect serves to screen;
+  - Ah! are not those thy lovely eyes that shine
+  - The woven leaves between?
+  - ''
+  - Welcome, celestial guest!
+  - With what fond message comest thou to me,--
+  - What secret gift of hope or rapture blest,
+  - Of all thy fair eyes see?
+  - ''
+  - Thou art so shy a sprite!--
+  - Here! breathe it through the vine into my ear!
+  - From out the bosom of the deepening night
+  - Thy arch laugh answers clear.
+  - ''
+  - Thou art not here nor there,
+  - Thou comest not at this or that one's call,
+  - I know thee now, that thou art everywhere,
+  - Thy blessings free to all!
+  - ''
+  - Ah! what a bliss to feel
+  - Thy cool breath o'er hot cheek and forehead play,
+  - Delicious to the sense as airs that steal
+  - From flowery woods of May.
+  - ''
+  - How pleasant to the ear
+  - Thy songs are, that their ceaseless music keep,
+  - Soft--soft, like voices sleepy children hear
+  - Call from the shores of sleep.
+  title: To a Summer Evening Wind
+- _poem: winter_auringer
+  text:
+  - O Winter! thou art not that haggard Lear,
+  - With stormy beard and countenance of woe,
+  - Raving amain, or dumbly crouching low,
+  - In hoary desolation mocked with fear!
+  - To me thou art the white queen of the year,
+  - A stately virgin in her robes of snow,
+  - With royal lilies crowned, and all aglow
+  - With holy charms, and gems celestial clear.
+  - Nor dost thou come in barren majesty,--
+  - Thou hast thy dower of sunbeams, thrice refined,--
+  - Nor songless, but with cheerful minstrelsy,
+  - Rung from the singing harpstrings of the wind;
+  - And, ah! with such sweet dreams, such visions bright,
+  - Of flowers, and birds, and love's divine delight!
+  title: Winter

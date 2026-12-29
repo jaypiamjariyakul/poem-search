@@ -1,0 +1,110 @@
+_poet: bernard_mcevoy
+metadata:
+  birth:
+    era: IS_AD
+    known: KNOWN_YEAR
+    num: 1842
+  death:
+    era: IS_AD
+    known: KNOWN_YEAR
+    num: 1932
+  name: Bernard McEvoy
+poems:
+- _poem: farewell_to_summer
+  text:
+  - Weep! weep! oh, tearful skies,
+  - While summer gently dies,
+  - And let us bid her sad farewell;
+  - There are no tears so dear
+  - As yours, nor so sincere,
+  - Nor to our hearts such solace tell.
+  - Farewell!
+  - ''
+  - The trees with beauteous green
+  - The leaves no longer screen,
+  - But to the sun their verdure sell;
+  - He gives them glittering gold,
+  - And colors manifold,
+  - How short their day 'twere vain to tell.
+  - Farewell!
+  - ''
+  - Let the wind sadly sigh
+  - O'er flowers that withered lie,
+  - In sover mead, or verdant dell;
+  - Under the falling leaves,
+  - The shroud that autumn weaves,
+  - They sleep, that once we loved so well.
+  - Farewell!
+  - ''
+  - Not with rare flow'rets gay
+  - Make we a last bouquet,
+  - But mint, and rue, and asphodel;
+  - These are our chosen flowers,
+  - Now that the summer hours
+  - No more our hearts with gladness swell.
+  - Farewell!
+  - ''
+  - Early the waning light
+  - Fades from our pensive sight,
+  - While deeply tolls the evening bell;
+  - Over the tree-tops tall,
+  - Night treads her airy hall,
+  - And silent listens to the knell.
+  - Farewell!
+  - ''
+  - By the night coldly kissed,
+  - The silvery ghostly mist
+  - Wakes from its slumbrous earthy cell;
+  - Wanders beneath the trees,
+  - Moved by each passing breeze,
+  - Where late the burning sunshine fell.
+  - Farewell!
+  - ''
+  - Beneath the stars' faint gleam
+  - Moves on the placid stream,
+  - And towards the sea doth flow and swell;
+  - So doth our life-stream flee
+  - On towards infinity,
+  - Where no abiding sorrows dwell.
+  - Farewell!
+  title: Farewell to Summer
+- _poem: tarot
+  text:
+  - (An Artistic and Ephemeral Publication)
+  - ''
+  - Shot a notion on the wing,
+  - '''Twas lively as a sparrow,'
+  - But soon it smelt like anything,
+  - I took it unto Tarot;
+  - I saw a lank-haired, tearful wight,
+  - 'Who seemed borne down by sorrow:'
+  - '"The maggots in it are not right,"'
+  - 'He said: "Pray, try tomorrow."'
+  - ''
+  - I caught a mournful churchyard ghost,
+  - Who had nor bones nor marrow,
+  - '''Come here, thou varlet dim and lost,'''
+  - And him I lugged to Tarot.
+  - 'The lank-haired wight smiled thro'' his tears:'
+  - '"That''s more the sort of caper,"'
+  - He said--and with his curious shears
+  - He cut a shroud of paper.
+  - ''
+  - Emboldened--to the land of dreams,
+  - And fearsome wild abysses,
+  - I went, and brought home madmen's screams,
+  - And sad, dead women's kisses;
+  - That wight laughed for an hour on end
+  - 'Over my well-filled barrow:'
+  - '"Upon my word," said he, "my friend,"'
+  - '"You''re just the man for Tarot."'
+  - ''
+  - '"And can you stand like this?" He showed'
+  - An attitude most plastic;
+  - '"And let the Universe be blowed,'
+  - And live in dreams fantastic?"
+  - '"I can, I do, I shall, I will,'
+  - Love it like sow her farrow,"
+  - I cried. And now for good or ill
+  - I'm on the staff of Tarot!
+  title: Tarot

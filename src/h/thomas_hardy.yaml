@@ -1,0 +1,71 @@
+_poet: thomas_hardy
+metadata:
+  birth:
+    era: IS_AD
+    known: KNOWN_YEAR
+    num: 1840
+  death:
+    era: IS_AD
+    known: KNOWN_YEAR
+    num: 1928
+  name: Thomas Hardy
+poems:
+- _poem: a_broken_appointment
+  text:
+  - You did not come,
+  - And marching Time drew on, and wore me numb.
+  - Yet loss for loss of your dear presence there
+  - Than that I thus found lacking in your make
+  - That high compassion which can overbear
+  - Reluctance for pure lovingkindness' sake
+  - Grieved I, when, as the hope-hour stroked its sum,
+  - You did not come.
+  - ''
+  - You love not me,
+  - And love alone can lend you loyalty;
+  - --I know and knew it. But, unto the store
+  - Of human deeds divine in all but name,
+  - Was it not worth a little hour or more
+  - 'To add yet this: Once you, a woman, came'
+  - To soothe a time-torn man; even though it be
+  - You love not me?
+  title: A Broken Appointment
+- _poem: a_thunderstorm_in_town
+  text:
+  - 'A Reminiscence: 1893'
+  - ''
+  - She wore a new 'terra-cotta' dress,
+  - And we stayed, because of the pelting storm,
+  - Within the hansom's dry recess,
+  - Though the horse had stopped; yea, motionless
+  - We sat on, snug and warm.
+  - ''
+  - Then the downpour ceased, to my sharp sad pain,
+  - And the glass that had screened our forms before
+  - 'Flew up, and out she sprang to her door:'
+  - I should have kissed her if the rain
+  - Had lasted a minute more.
+  title: A Thunderstorm in Town
+- _poem: in_a_cathedral_city
+  text:
+  - These people have not heard your name;
+  - No loungers in this placid place
+  - Have helped to bruit your beauty's fame.
+  - ''
+  - The grey Cathedral, towards whose face
+  - Bend eyes untold, has met not yours;
+  - Your shade has never swept its base,
+  - ''
+  - Your form has never darked its doors,
+  - Nor have your faultless feet once thrown
+  - A pensive pit-pat on its floors.
+  - ''
+  - Along the streets to maids well known
+  - Blithe lovers hum their tender airs,
+  - But in your praise voice not a tone....
+  - ''
+  - --Since nought bespeaks you here, or bears,
+  - As I, your imprint through and through,
+  - Here might I rest, till my heart shares
+  - The spot's unconsciousness of you!
+  title: In a Cathedral City

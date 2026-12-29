@@ -1,0 +1,382 @@
+_poet: stephen_crane
+metadata:
+  birth:
+    era: IS_AD
+    known: KNOWN_YEAR
+    num: 1871
+  death:
+    era: IS_AD
+    known: KNOWN_YEAR
+    num: 1900
+  name: Stephen Crane
+poems:
+- _poem: a_life_of_fire
+  text:
+  - There was a man who lived a life of fire.
+  - Even upon the fabric of Time,
+  - Where purple becomes orange
+  - And orange purple,
+  - THis life glowed,
+  - A dire red stain, indelible;
+  - Yet when he was dead,
+  - He saw that he had not lived.
+  title: A Life of Fire
+- _poem: a_rite_in_the_desert
+  text:
+  - On the desert
+  - A silence from the moon's deepest valley.
+  - Fire rays fall athwart the robes
+  - Of hooded men, squat and dumb.
+  - Before them, a woman
+  - Moves to the blowing of shrill whistles
+  - And distant-thunder of drums,
+  - While mystic things, sinuous, dull with terrible color,
+  - Sleepily fondle her body
+  - Or move at her will, swishing stealthily over the sand.
+  - The snakes whisper softly;
+  - The whispering, whispering snakes,
+  - Dreaming and swaying and staring,
+  - But always whispering, softly whispering.
+  - The wind streams from the lone reaches
+  - Of Arabia, solemn with night,
+  - And the wild fire makes shimmer of blood
+  - Over the robes of the hooded men
+  - Squat and dumb.
+  - ''
+  - Bands of moving bronze, emerald, yellow,
+  - Circle the throat and arms of her,
+  - And over the sand serpents move warily
+  - Slow, menacing and submissive,
+  - Swinging to the whistles and drums,
+  - The whispering, whispering snakes,
+  - Dreaming and swaying and staring,
+  - But always whispering, softly whispering.
+  - "The dignity of the accurs\xE9d;"
+  - The glory of slavery, despair, death,
+  - Is in the dance of the whispering snakes.
+  title: A Rite in the Desert
+- _poem: a_womans_arms
+  text:
+  - God lay dead in Heaven;
+  - Angels sang the hymn of the end;
+  - Purple winds went moaning,
+  - Their wings drip-dripping
+  - With blood
+  - That fell upon the Earth.
+  - It, groaning thing,
+  - Turned black and sank.
+  - Then from the far caverns
+  - Of dead sins
+  - Came monsters, livid with desire.
+  - They fought,
+  - Wrangled over the world,
+  - A morsel.
+  - But of all sadness this was sad--
+  - A woman's arms tried to shield
+  - The head of a sleeping man
+  - From the jaws of the final Beast.
+  title: A Woman's Arms
+- _poem: black_waves
+  text:
+  - I explain the silvered passing of a ship at night,
+  - The sweep of each sad lost wave,
+  - The dwindling boom of the steel thing's striving,
+  - The little cry of a man to a man,
+  - A shadow falling across the greyer night,
+  - And the sinking of the small star;
+  - Then the waste, the far waste of waters,
+  - And the soft lashing of the black waves
+  - For long and in loneliness.
+  title: Black Waves
+- _poem: courage
+  text:
+  - There were many who went in huddled procession,
+  - They knew not whither;
+  - But, at any rate, success or calamity
+  - Would attend all in equality.
+  - ''
+  - There was one who sought a new road.
+  - He went into direful thickets,
+  - And ultimately he died thus, alone;
+  - But they said he had courage.
+  title: Courage
+- _poem: distant_beauty
+  text:
+  - There was, before me,
+  - Mile upon mile
+  - Of snow, ice, burning sand.
+  - And yet I could look beyond all this,
+  - To a place of infinite beauty;
+  - And I could see the loveliness of her
+  - Who walked in the shade of the trees.
+  - When I gazed,
+  - All was lost
+  - But this place of beauty and her.
+  - When I gazed,
+  - And in my gazing, desired,
+  - Then came again
+  - Mile upon mile,
+  - Of snow, ice, burning sand.
+  title: Distant Beauty
+- _poem: i_have_a_thousand_tongues
+  text:
+  - Yes, I have a thousand tongues,
+  - And nine and ninety-nine lie.
+  - Though I strive to use the one,
+  - It will make no melody at my will,
+  - But is dead in my mouth.
+  title: I Have a Thousand Tongues
+- _poem: in_search_of_the_almighty
+  text:
+  - A spirit sped
+  - Through spaces of night;
+  - And as he sped, he called,
+  - '"God! God!"'
+  - He went through valleys
+  - Of black death-slime,
+  - Ever calling,
+  - '"God! God!"'
+  - Their echoes
+  - From crevice and cavern
+  - 'Mocked him:'
+  - '"God! God! God!"'
+  - Fleetly into the plains of space
+  - He went, ever calling,
+  - '"God! God!"'
+  - Eventually, then, he screamed,
+  - Mad in denial,
+  - '"Ah, there is no God!"'
+  - ''
+  - A swift hand,
+  - A sword from the sky,
+  - Smote him,
+  - And he was dead.
+  title: In Search of the Almighty
+- _poem: in_the_desert
+  text:
+  - In the desert
+  - I saw a creature, naked, bestial,
+  - Who, squatting upon the ground,
+  - Held his heart in his hands,
+  - And ate of it.
+  - I said, "Is it good, friend?"
+  - '"It is bitter--bitter," he answered;'
+  - '"But I like it'
+  - Because it is bitter,
+  - And because it is my heart."
+  title: In the Desert
+- _poem: more_tender_lands
+  text:
+  - Friend, your white beard sweeps the ground.
+  - Why do you stand, expectant?
+  - Do you hope to see it
+  - In one of your withered days?
+  - With your old eyes
+  - Do you hope to see
+  - The triumphal march of Justice?
+  - Do not wait, friend!
+  - Take your white beard
+  - And your old eyes
+  - To more tender lands.
+  title: More Tender Lands
+- _poem: once_loved
+  text:
+  - I have seen thy face aflame
+  - For love of me,
+  - Thy fair arms go mad,
+  - Thy lips tremble and mutter and rave.
+  - And--surely--
+  - This should leave a man content?
+  - Thou lovest not me now,
+  - But thou didst love me,
+  - And in loving me once
+  - Thou gavest me an eternal privilege,
+  - For I can think of thee.
+  title: Once Loved
+- _poem: the_book_of_wisdom
+  text:
+  - I met a seer.
+  - He held in his hands
+  - The book of wisdom.
+  - '"Sir," I addressed him,'
+  - '"Let me read."'
+  - '"Child--" he began.'
+  - '"Sir," I said,'
+  - '"Think not that I am a child,'
+  - For already I know much
+  - Of that which you hold.
+  - Aye, much."
+  - ''
+  - He smiled.
+  - Then he opened the book
+  - And held it before me.--
+  - Strange that I should have grown so suddenly blind.
+  title: The Book of Wisdom
+- _poem: the_king_of_the_seas
+  text:
+  - The Ocean said to me once,
+  - '"Look!'
+  - Yonder on the shore
+  - Is a woman, weeping.
+  - I have watched her.
+  - Go you and tell her this--
+  - Her lover I have laid
+  - In cool green hall.
+  - There is wealth of golden sand
+  - And pillars, coral-red;
+  - Two white fish stand guard at his bier.
+  - ''
+  - Tell her this
+  - And more--
+  - That the king of the seas
+  - Weeps too, old, helpless man.
+  - The bustling Fates
+  - Heap his hands with corpses
+  - Until he stands like a child
+  - With surplus of toys."
+  title: The King of the Seas
+- _poem: the_successful_man
+  text:
+  - The successful man has thrust himself
+  - Through the water of the years,
+  - Reeking wet with mistakes--
+  - Bloody mistakes;
+  - Slimed with victories over the lesser,
+  - A figure thankful on the shore of money.
+  - Then, with the bones of fools
+  - He buys silken banners
+  - Limned with his triumphant face;
+  - With the skins of wise men
+  - He buys the trivial bows of all.
+  - Flesh painted with marrow
+  - Contributes a coverlet,
+  - A coverlet for his contented slumber.
+  - In guiltless ignorance, in ignorant guilt,
+  - He delivered his secrets to the riven multitude.
+  - '"Thus I defended; Thus I wrought."'
+  - Complacent, smiling,
+  - He stands heavily on the dead.
+  - Erect on a pillar of skulls
+  - He declaims his trampling of babes;
+  - Smirking, fat, dripping,
+  - He makes speech in guiltless ignorance,
+  - Innocence.
+  title: The Successful Man
+- _poem: the_voice_of_god
+  text:
+  - The livid lightning flashed in the clouds;
+  - The leaden thunders crashed.
+  - A worshipper raised his arm.
+  - '"Hearken! Hearken! The voice of God!"'
+  - ''
+  - '"Not so," said a man.'
+  - '"The voice of God whispers in the heart'
+  - So softly
+  - That the soul pauses,
+  - Making no noise,
+  - And strives for these melodies,
+  - Distant, sighing, like faintest breath,
+  - And all the being is still to hear."
+  title: The Voice of God
+- _poem: the_wayfarer
+  text:
+  - The wayfarer,
+  - Perceiving the pathway to truth,
+  - Was struck with astonishment.
+  - It was thickly grown with weeds.
+  - '"Ha," he said,'
+  - '"I see that none has passed here'
+  - In a long time."
+  - Later he saw that each weed
+  - Was a singular knife.
+  - '"Well," he mumbled at last,'
+  - '"Doubtless there are other roads."'
+  title: The Wayfarer
+- _poem: things_from_my_heart
+  text:
+  - Many red devils ran from my heart
+  - And out upon the page,
+  - They were so tiny
+  - The pen could mash them.
+  - And many struggled in the ink.
+  - It was strange
+  - To write in this red muck
+  - Of things from my heart.
+  title: Things from My Heart
+- _poem: thy_white_arms
+  text:
+  - Should the wide world roll away,
+  - Leaving Black Terror,
+  - Limitless night,
+  - Nor God, nor man, nor place to stand
+  - Would be to me essential,
+  - If thou and thy white arms were there,
+  - And the fall to doom a long way.
+  title: Thy White Arms
+- _poem: truth
+  text:
+  - '"Truth," said a traveller,'
+  - '"Is a rock, a mighty fortress;'
+  - Often have I been to it,
+  - Even to its highest tower,
+  - From whence the world looks black."
+  - ''
+  - '"Truth," said a traveller,'
+  - '"Is a breath, a wind,'
+  - A shadow, a phantom;
+  - Long have I pursued it,
+  - But never have I touched
+  - The hem of its garment."
+  - ''
+  - And I believed the second traveller;
+  - For Truth was to me
+  - A breath, a wind,
+  - A shadow, a phantom,
+  - And never had I touched
+  - The hem of its garment.
+  title: Truth
+- _poem: war
+  text:
+  - There was crimson clash of war.
+  - Lands turned black and bare;
+  - Women wept;
+  - Babes ran, wondering.
+  - There came one who understood not these things.
+  - He said, "Why is this?"
+  - Whereupon a million strove to answer him.
+  - There was such intricate clamour of tongues,
+  - That still the reason was not.
+  title: War
+- _poem: war_is_kind
+  text:
+  - Do not weep, maiden, for war is kind.
+  - Because your lover threw wild hands toward the sky
+  - And the affrighted steed ran on alone,
+  - Do not weep.
+  - War is kind.
+  - ''
+  - Hoarse, booming drums of the regiment,
+  - Little souls who thirst for fight,
+  - These men were born to drill and die.
+  - The unexplained glory flies above them,
+  - Great is the battle-god, great, and his kingdom--
+  - A field where a thousand corpses lie.
+  - ''
+  - Do not weep, babe, for war is kind.
+  - Because your father tumbled in the yellow trenches,
+  - Raged at his breast, gulped and died,
+  - Do not weep.
+  - War is kind.
+  - ''
+  - Swift blazing flag of the regiment,
+  - Eagle with crest of red and gold,
+  - These men were born to drill and die.
+  - Point for them the virtue of slaughter,
+  - Make plain to them the excellence of killing
+  - And a field where a thousand corpses lie.
+  - ''
+  - Mother whose heart hung humble as a button
+  - On the bright splendid shroud of your son,
+  - Do not weep.
+  - War is kind.
+  title: War is Kind

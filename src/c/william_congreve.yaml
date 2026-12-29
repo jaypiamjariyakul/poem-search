@@ -1,0 +1,36 @@
+_poet: william_congreve
+metadata:
+  birth:
+    era: IS_AD
+    known: KNOWN_YEAR
+    num: 1670
+  death:
+    era: IS_AD
+    known: KNOWN_YEAR
+    num: 1729
+  name: William Congreve
+poems:
+- _poem: false_though_she_be_to_me_and_love
+  text:
+  - False though she be to me and Love,
+  - I'll ne'er pursue revenge;
+  - For still the charmer I approve,
+  - Though I deplore the change.
+  - ''
+  - In hours of bliss we oft have met;
+  - They could not always last;
+  - And though the present I regret,
+  - I'm grateful for the past.
+  title: False though She Be to Me and Love
+- _poem: pious_selinda_goes_to_prayers
+  text:
+  - Pious Selinda goes to prayers,
+  - If I but ask the favour;
+  - And yet the tender fool's in tears,
+  - When she believes I'll leave her.
+  - ''
+  - Would I were free from this restraint,
+  - Or else had hopes to win her;
+  - Would she could make of me a saint,
+  - Or I of her a sinner.
+  title: Pious Selinda Goes to Prayers

@@ -1,0 +1,61 @@
+_poet: matthew_arnold
+metadata:
+  birth:
+    era: IS_AD
+    known: KNOWN_YEAR
+    num: 1822
+  death:
+    era: IS_AD
+    known: KNOWN_YEAR
+    num: 1888
+  name: Matthew Arnold
+poems:
+- _poem: absence
+  text:
+  - In this fair stranger's eyes of grey
+  - Thine eyes, my love, I see.
+  - 'I shudder: for the passing day'
+  - Had borne me far from thee.
+  - ''
+  - 'This is the curse of life: that not'
+  - A nobler calmer train
+  - Of wiser thoughts and feelings blot
+  - Our passions from our brain;
+  - ''
+  - But each day brings its petty dust
+  - Our soon-chok'd souls to fill,
+  - And we forget because we must,
+  - And not because we will.
+  - ''
+  - I struggle towards the light; and ye,
+  - Once-long'd-for storms of love!
+  - If with the light ye cannot be,
+  - I bear that ye remove.
+  - ''
+  - I struggle towards the light; but oh,
+  - While yet the night is chill,
+  - Upon Time's barren, stormy flow,
+  - Stay with me, Marguerite, still!
+  title: Absence
+- _poem: longing
+  text:
+  - Come to me in my dreams, and then
+  - By day I shall be well again.
+  - For then the night will more than pay
+  - The hopeless longing of the day.
+  - ''
+  - Come, as thou cam'st a thousand times
+  - A messenger from the radiant climes,
+  - And smile on thy new world, and be
+  - As kind to others as to me.
+  - ''
+  - Or, as thou never cam'st in sooth,
+  - Come now, and let me dream it truth.
+  - And part my hair, and kiss my brow,
+  - And say--My love! why sufferest thou?
+  - ''
+  - Come to me in my dreams, and then
+  - By day I shall be well again.
+  - For then the night will more than pay
+  - The hopeless longing of the day.
+  title: Longing

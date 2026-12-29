@@ -1,0 +1,31 @@
+_poet: james_kibble_paulding
+metadata:
+  birth:
+    era: IS_AD
+    known: KNOWN_YEAR
+    num: 1778
+  death:
+    era: IS_AD
+    known: KNOWN_YEAR
+    num: 1860
+  name: James Kibble Paulding
+poems:
+- _poem: pittsburgh
+  text:
+  - Here lay dark Pittsburgh, from whose site there broke
+  - The manufacturer's black and sparkling smoke,
+  - Where Industry and useful Science reigned,
+  - And man, by labor, all his wants sustained;
+  - There, mid the howling forest dark and drear,
+  - Roved the wild Indian, wilder than the deer,
+  - King of the woods--who other blessings prized,
+  - 'And arts and industry alike despised:'
+  - Hunting the trade, and war the sport he loved,
+  - Free as the winds, the dauntless chieftain roved,
+  - Taunting, with bitter ire, the pale-faced slave,
+  - Who toils for gold from cradle to the grave.
+  - Extremes of habits, manners, time and space,
+  - Brought close together, here stood face to face,
+  - And gave at once a contrast to the view
+  - That other lands and ages never knew.
+  title: Pittsburgh

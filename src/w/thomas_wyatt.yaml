@@ -1,0 +1,70 @@
+_poet: thomas_wyatt
+metadata:
+  birth:
+    era: IS_AD
+    known: KNOWN_YEAR
+    num: 1503
+  death:
+    era: IS_AD
+    known: KNOWN_YEAR
+    num: 1542
+  name: Thomas Wyatt
+poems:
+- _poem: an_appeal
+  text:
+  - An Earnest Suit to His Unkind Mistress, Not to Forsake Him
+  - ''
+  - And wilt thou leave me thus?
+  - Say nay, say nay, for shame!
+  - --To save thee from the blame
+  - Of all my grief and grame.
+  - And wilt thou leave me thus?
+  - Say nay! Say nay!
+  - ''
+  - And wilt thou leave me thus,
+  - That hath loved thee so long
+  - In wealth and woe among?
+  - And is thy heart so strong
+  - As for to leave me thus?
+  - Say nay! Say nay!
+  - ''
+  - And wilt thou leave me thus,
+  - That hath given thee my heart
+  - Never for to depart
+  - 'Neither for pain nor smart:'
+  - And wilt thou leave me thus?
+  - Say nay! Say nay!
+  - ''
+  - And wilt thou leave me thus,
+  - And have no more pity
+  - Of him that loveth thee?
+  - Alas, thy cruelty!
+  - And wilt thou leave me thus?
+  - Say nay! Say nay!
+  title: An Appeal
+- _poem: the_lover_showeth
+  text:
+  - They flee from me that sometime did me seek,
+  - With naked foot stalking in my chamber.
+  - I have seen them gentle, tame, and meek,
+  - That now are wild, and do not once remember
+  - That sometime they have put themselves in danger
+  - To take bread at my hand; and now they range,
+  - Busily seeking with a continual change.
+  - ''
+  - Thanked by fortune, it hath been otherwise
+  - Twenty times better; but once, in special,
+  - In thin array, after a pleasant guise,
+  - When her loose gown from her shoulders did fall,
+  - And she me caught in her arms long and small,
+  - Therewith all sweetly did me kiss,
+  - And softly said, 'Dear heart, how like you this?'
+  - ''
+  - 'It was no dream; I lay broad waking:'
+  - But all is turned, thorough my gentleness,
+  - Into a strange fashion for forsaking;
+  - And I have leave to go, of her goodness;
+  - And she also to use new-fangleness.
+  - But since that I so unkindly am served,
+  - I fain would know what she hath deserved.
+  title: The Lover Showeth How He Is Forsaken of Such as He Sometimes Enjoyed

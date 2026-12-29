@@ -1,0 +1,56 @@
+_poet: camille_mauclair
+metadata:
+  birth:
+    era: IS_AD
+    known: KNOWN_YEAR
+    num: 1872
+  death:
+    era: IS_AD
+    known: KNOWN_YEAR
+    num: 1945
+  name: Camille Mauclair
+poems:
+- _poem: a_minute
+  text:
+  - OPEN the door, my daughter, hark!
+  - Someone is knocking in the dark.
+  - --I cannot go to see what stranger knocks,
+  - Before the mirror I do dress my locks.
+  - ''
+  - Open the door, my daughter fair,
+  - There is someone who is fainting there!
+  - --I cannot open now, my hands
+  - Are through my corset threading silk ribands.
+  - ''
+  - O my daughter, open the door!
+  - I am old, I can rise no more ...
+  - --Father, I cannot go and look,
+  - I am busy with my button-hook.
+  - ''
+  - Perhaps a dead man there is lying,
+  - The wind behind the door is crying!
+  - '--Had he been handsome, I had felt the call:'
+  - My breasts have quivered not at all.
+  title: A Minute
+- _poem: presences
+  text:
+  - I HAVE seen women weave
+  - Their delicate way through the gloaming,
+  - I have seen their wraiths go roaming
+  - In the dim and deepening eve.
+  - ''
+  - Their voices in desolate eves
+  - Died long ago in the doorways,
+  - Their memories sleep in the porches
+  - Faded along with the leaves.
+  - ''
+  - As a poor man for a bed
+  - His leaves of gold will heap,
+  - Soul! lay them under thy head,
+  - Thy memories, and sleep.
+  - ''
+  - And take them unto thy breast,
+  - Warmly under them rest,
+  - So that their perfumes that stain
+  - Thy hands in thy heart may remain.
+  title: Presences

@@ -1,0 +1,93 @@
+_poet: richard_lovelace
+metadata:
+  birth:
+    era: IS_AD
+    known: KNOWN_YEAR
+    num: 1618
+  death:
+    era: IS_AD
+    known: KNOWN_YEAR
+    num: 1657
+  name: Richard Lovelace
+poems:
+- _poem: the_scrutiny
+  text:
+  - Why should you swear I am forsworn,
+  - Since thine I vow'd to be?
+  - Lady it is already morn,
+  - And 'twas last night I swore to thee
+  - That fond impossibility.
+  - ''
+  - Have I not lov'd thee much and long,
+  - A tedious twelve hours space?
+  - I must all other beauties wrong,
+  - And rob thee of a new embrace,
+  - Could I still dote upon thy face.
+  - ''
+  - Not, but all joy in thy brown hair,
+  - By others may be found;
+  - But I must search the black and fair
+  - Like skilfull mineralists that sound
+  - For treasure in unplow'd-up ground.
+  - ''
+  - Then, if when I have lov'd my round,
+  - Thou prov'st the pleasant she;
+  - With spoils of meaner beauties crown'd,
+  - I laden will return to thee,
+  - Ev'n sated with variety.
+  title: The Scrutiny
+- _poem: to_althea_from_prison
+  text:
+  - When Love with unconfined wings
+  - Hovers within my gates,
+  - And my divine Althea brings
+  - To whisper at the grates;
+  - When I lie tangled in her hair
+  - And fetter'd to her eye,
+  - The birds that wanton in the air
+  - Know no such liberty.
+  - ''
+  - When flowing cups run swiftly round
+  - With no allaying Thames,
+  - Our careless heads with roses bound,
+  - Our hearts with loyal flames;
+  - When thirsty grief in wine we steep,
+  - When healths and draughts go free--
+  - Fishes that tipple in the deep
+  - Know no such liberty.
+  - ''
+  - When, like committed linnets, I
+  - With shriller throat shall sing
+  - The sweetness, mercy, majesty,
+  - And glories of my King;
+  - When I shall voice aloud how good
+  - He is, how great should be,
+  - Enlarged winds, that curl the flood,
+  - Know no such liberty.
+  - ''
+  - Stone walls do not a prison make,
+  - Nor iron bars a cage;
+  - Minds innocent and quiet take
+  - That for an hermitage;
+  - If I have freedom in my love
+  - And in my soul am free,
+  - Angels alone, that soar above,
+  - Enjoy such liberty.
+  title: To Althea, from Prison
+- _poem: to_lucasta_going_to_the_wars
+  text:
+  - Tell me not, Sweet, I am unkind,
+  - That from the nunnery
+  - Of thy chaste breast and quiet mind
+  - To war and arms I fly.
+  - ''
+  - True, a new mistress now I chase,
+  - The first foe in the field;
+  - And with a stronger faith embrace
+  - A sword, a horse, a shield.
+  - ''
+  - Yet this inconstancy is such
+  - As thou too shalt adore;
+  - I could not love thee, Dear, so much,
+  - Loved I not Honour more.
+  title: To Lucasta, Going to the Wars

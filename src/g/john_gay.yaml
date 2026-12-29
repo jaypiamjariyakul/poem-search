@@ -1,0 +1,70 @@
+_poet: john_gay
+metadata:
+  birth:
+    era: IS_AD
+    known: KNOWN_YEAR
+    num: 1685
+  death:
+    era: IS_AD
+    known: KNOWN_YEAR
+    num: 1732
+  name: John Gay
+poems:
+- _poem: sweet_williams_farewell_to_black_eyed_susan
+  text:
+  - All in the Downs the fleet was moored,
+  - The streamers waving in the wind,
+  - When black eyed Susan came aboard;
+  - "\u201CO, where shall I my true-love find?"
+  - Tell me, ye jovial sailors, tell me true
+  - "If my sweet William sails among the crew.\u201D"
+  - ''
+  - William, who high upon the yard
+  - Rocked with the billow to and fro,
+  - Soon as her well-known voice he heard
+  - 'He sighed, and cast his eyes below:'
+  - The cord slides swiftly through his glowing hands,
+  - And quick as lighting on the deck he stands.
+  - ''
+  - So the sweet lark, high poised in the air,
+  - Shuts close his pinions to his breast
+  - "If chance his mate\u2019s shrill can he hear,"
+  - 'And drops at once into her nest: --'
+  - The noblest captain in the British fleet
+  - "Might envy William\u2019s lip those kisses sweet."
+  - ''
+  - "\u201CO, Susan, Susan, lovely dear,"
+  - My vows shall ever true remain;
+  - Let me kiss off that falling tear;
+  - We only part to meet again.
+  - Change as ye list, ye winds; my heart shall be
+  - The faithful compass that still points to thee.
+  - ''
+  - "\u201CBelieve not what the landmen say"
+  - 'Who tempt with doubts thy constant mind:'
+  - "They\u2019ll tell thee sailors, when away,"
+  - 'In every port a mistress find:'
+  - Yes, yes, believe them when they tell thee so,
+  - "For thou art present whereso\u2019er I go."
+  - ''
+  - "\u201CIf to fair India\u2019s coast we sail,"
+  - Thy eyes are seen in diamonds bright,
+  - "Thy breath is Afric\u2019s spicy gale,"
+  - Thy skin is ivory so white.
+  - Thus every beauteous object that I view
+  - Wakes in my soul some charm of lovely Sue.
+  - ''
+  - "\u201CThough battle call me from thy arms,"
+  - Let not my pretty Susan mourn;
+  - Though cannons roar, yet safe from harms
+  - William shall to his dear return.
+  - Love turns aside the balls that round me fly,
+  - "Lest precious tears should drop from Susan\u2019s eye.\u201D"
+  - ''
+  - The boatswain gave the dreadful word,
+  - The sails their swelling bosom spread;
+  - No longer must she say aboard;
+  - They kissed, she sighed, he hung his head.
+  - Her lessening boat unwilling rows to land;
+  - "\u201CAdieu! \u201D she cries; and waived her lily hand."
+  title: Sweet William's Farewell to Black-Eyed Susan

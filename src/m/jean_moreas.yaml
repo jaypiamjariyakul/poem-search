@@ -1,0 +1,130 @@
+_poet: jean_moreas
+metadata:
+  birth:
+    era: IS_AD
+    known: KNOWN_YEAR
+    num: 1856
+  death:
+    era: IS_AD
+    known: KNOWN_YEAR
+    num: 1910
+  name: "Jean Mor\xE9as"
+poems:
+- _poem: ah_who_should_make_my_heart_despond
+  text:
+  - AH who should make my heart despond,
+  - My heart untroubled pant and bleed?
+  - Queen Cleopatra it would need,
+  - And Melusina, and the blonde
+  - Aglaura whom the Soldan stark
+  - Sailed away with in his bark.
+  - ''
+  - Since Susan comes a-wooing,
+  - Let us go where the wood-doves are cooing.
+  - ''
+  - My warlike heart no pity has;
+  - Ah who should make my heart surrender?
+  - Princess Aurelia the tender,
+  - And Queen Ismene whose cheeks surpass
+  - Upon the snows the tints of rose
+  - The morning on the mountain throws.
+  - ''
+  - Since Alice comes a-wooing,
+  - Let us go where the wood-doves are cooing.
+  title: Ah Who Should Make My Heart Despond?
+- _poem: rebuking_juliet
+  text:
+  - TO guard you from disaster,
+  - Love-flags and standards flowing,
+  - I gave you my hair with the sheen of
+  - The sea when the North Wind is blowing.
+  - ''
+  - Bucklers with mottoes loyal
+  - Of love and charity,
+  - I gave you my proud eyes to guard you
+  - From your own vulgarity.
+  - ''
+  - Goblet of music and balm,
+  - I gave you for your delight,
+  - My live mouth never calm,
+  - As the rose on the rose-tree bright.
+  - ''
+  - Dames of the wardrobe and chamber,
+  - To bring you everything,
+  - I gave you my hands that are nobler
+  - Than the crown on the brow of a king.
+  - ''
+  - And I gave you for your pleasures,
+  - I gave you heaped on high,
+  - All my spirit's treasures,
+  - Like pearls cast into a sty.
+  title: Rebuking Juliet
+- _poem: the_investiture
+  text:
+  - WE will walk by the grating of the park,
+  - When the Great Bear is growing dark,
+  - And, as I wish it, you will wear
+  - Among the ribbons of your hair
+  - The flower called asphodel.
+  - ''
+  - Your eyes in mine will be shining,
+  - When the Great Bear is declining.--
+  - And mine eyes will have the rays
+  - Of the flower called asphodel.
+  - ''
+  - Your eyes into mine will gaze,
+  - And all my being shall with such
+  - A wavering shake as fables tell
+  - The mythic rock felt at the touch
+  - Of the flower called asphodel.
+  title: The Investiture
+- _poem: the_ruffian
+  text:
+  - IN the splendid casket of its scarlet lining
+  - His two and thirty teeth's enamel is shining.
+  - His hair, which once an Abbbess loved with sin,
+  - Curled into ringlets in most cunning wise,
+  - Falls--fairylike carbuncles--to his eyes,
+  - Whose curving brows seem dyed with curcumin.
+  - ''
+  - Upon his haunch resting his black-gloved fingers,
+  - With crested cap and trailing sword he lingers
+  - Under high balconies where ladies lean.
+  - His doublet is of silk; thrust in his sash,
+  - Hilted with silver sheaves his daggers flash,
+  - Set with white diamonds and emeralds green.
+  - ''
+  - And sultry is his alcove with the crushed
+  - Petals of flowers left by great ladies, flushed
+  - With love that cast them panting on his bed.
+  - To kiss his eyes as live as stars, their boons
+  - They bring of jewels, pistols and doubloons,
+  - And bite his lips like slaughtered cattle red.
+  - ''
+  - Thus, handsome as a god, brave as his dagger,
+  - Having killed in a duel the Marquis de Montmagre,
+  - Ten condottieri, four nephews of the Pope,
+  - With calm, high head he marches through the cities,
+  - And drags at his heels women he never pities,
+  - Whose hearts upon his flowering beauty dote.
+  title: The Ruffian
+- _poem: voices_returning
+  text:
+  - 'VOICES returning, cradle us, cradling voices:'
+  - Echoes extenuated of what we love as it passes,
+  - Bells of mules turning the mountain passes,
+  - --Voices returning, cradle us, cradling voices.
+  - ''
+  - 'Intoxicate us, you also, flasks that prison the yore:'
+  - Odours in harvests garnered, fleeces shorn from the hours,
+  - Flesh of amber and musk, mouths of gillyflowers,
+  - --Intoxicate us, you also, flasks that prison the yore.
+  - ''
+  - In this morning of winter, and of shadows chill,
+  - In this morning of winter the voice of the lark is still.
+  - --Voices returning, cradle us, cradling voices.
+  - ''
+  - The lilies are cut in the garden, and every rose,
+  - And the irises by the waters, waters morose.
+  - --Intoxicate us, you also, flasks that prison the yore.
+  title: Voices Returning

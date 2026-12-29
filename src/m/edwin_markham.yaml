@@ -1,0 +1,155 @@
+_poet: edwin_markham
+metadata:
+  birth:
+    era: IS_AD
+    known: KNOWN_YEAR
+    num: 1852
+  death:
+    era: IS_AD
+    known: KNOWN_YEAR
+    num: 1940
+  name: Edwin Markham
+poems:
+- _poem: how_oswald_dined_with_god
+  text:
+  - Over Northumbria's lone, gray lands,
+  - Over the frozen marl,
+  - Went flying the fogs from the fens and sands,
+  - And the wind with a wolfish snarl.
+  - ''
+  - Frosty and stiff by the gray York wall
+  - 'Stood the rusty grass and the yarrow:'
+  - Gone wings and songs to the southland, all--
+  - Robin and starling and sparrow.
+  - ''
+  - Weary with weaving the battle-woof,
+  - 'Came the king and his thanes to the Hall:'
+  - Feast fires reddened the beams of the roof,
+  - Torch flames waved from the wall.
+  - ''
+  - Bright was the gold that the table bore,
+  - 'Where platters and beakers shone:'
+  - Whining hounds on the sanded floor
+  - Looked hungrily up for a bone.
+  - ''
+  - Laughing, the king took his seat at the board,
+  - 'With his gold-haired queen at his right:'
+  - War-men sitting around them roared
+  - Like a crash of the shields in fight.
+  - ''
+  - Loud rose laughter and lusty cheer,
+  - And gleemen sang loud in their throats,
+  - Telling of swords and the whistling spear,
+  - Till their red beards shook with the notes.
+  - ''
+  - Varlets were bringing the smoking boar,
+  - Ladies were pouring the ale,
+  - 'When the watchmen called from the great hall door:'
+  - '"O King, on the wind is a wail.'
+  - ''
+  - '"Feebly the host of the hungry poor'
+  - 'Lift hands at the gate with a cry:'
+  - Grizzled and gaunt they come over the moor,
+  - Blasted by earth and sky."
+  - ''
+  - '"Ho!" cried the king to the thanes, "make speed--'
+  - Carry this food to the gates,
+  - Off with the boar and the cask of mead--
+  - Leave but a loaf on the plates."
+  - ''
+  - 'Still came a cry from the hollow night:'
+  - '"King, this is one day''s feast;'
+  - But days are coming with famine and blight;
+  - Wolf winds howl from the east!"
+  - ''
+  - Hot from the king's heart leaped a deed,
+  - 'High as his iron crown:'
+  - (Noble souls have a deathless need
+  - To stoop to the lowest down.)
+  - ''
+  - '"Thanes, I swear by Godde''s Bride'
+  - "This is a curs\xE8d thing--"
+  - Hunger for the folk outside,
+  - Gold inside for the king!"
+  - ''
+  - Whirling his war-ax over his head,
+  - He cleft each plate into four.
+  - '"Gather them up, O thanes," he said,'
+  - '"For the work-folk at the door.'
+  - ''
+  - '"Give them this for the morrow''s meat,'
+  - 'Then shall we feast in accord:'
+  - Our half of the loaf will then be sweet--
+  - Sweet as the bread of the Lord!"
+  title: How Oswald Dined with God
+- _poem: how_the_great_guest_came
+  text:
+  - Before the cathedral in grandeur rose
+  - At Ingelburg where the Danube goes;
+  - Before its forest of silver spire
+  - Went airily up to the clouds and fires;
+  - Before the oak had ready a beam,
+  - While yet the arch was stone and dream --
+  - There where the altar was later laid,
+  - Conrad the cobbler, plied his trade.
+  - ''
+  - It happened one day at the year's white end --
+  - Two neighbors called in on their old-time friend;
+  - And they found the shop, so meager and mean,
+  - Made gay with a hundred boughs of green.
+  - Conrad was stitching with face ashine,
+  - 'But suddenly stopped as he twitched a twine:'
+  - '"Old friends, good news! At dawn today,'
+  - As the cocks were scaring the night away,
+  - The Lord appeared in a dream to me,
+  - And said, `I am coming your Guest to be!'
+  - So I've been busy with feet astir,
+  - Strewing the floor with branches of fir.
+  - The wall is washed and the shelf is shined,
+  - And over the rafter the holly twined.
+  - He comes today, and the table is spread
+  - With milk and honey and wheaten bread."
+  - ''
+  - His friends went home; and his face grew still
+  - As he watched for the shadow across the sill.
+  - He lived all the moments o'er and o'er,
+  - When the Lord should enter the lowly door --
+  - The knock, the call, the latch pulled up,
+  - The lighted face, the offered cup.
+  - He would wash the feet where the spikes had been,
+  - He would kiss the hands where the nails went in,
+  - And then at the last would sit with Him
+  - And break the bread as the day grew dim.
+  - ''
+  - While the cobbler mused there passed his pane
+  - A beggar drenched by the driving rain.
+  - He called him in from the stony street
+  - And gave him shoes for his bruised feet.
+  - The beggar went and there came a crone,
+  - Her face with wrinkles of sorrow sown.
+  - A bundle of faggots bowed her back,
+  - And she was spent with the wrench and rack.
+  - He gave her his loaf and steadied her load
+  - As she took her way on the weary road.
+  - ''
+  - Then to his door came a little child,
+  - Lost and afraid in the world so wild,
+  - In the big, dark world. Catching it up,
+  - He gave it the milk in the waiting cup,
+  - And led it home to its mother's arms,
+  - Out of the reach of the world's alarms.
+  - ''
+  - The day went down in the crimson west
+  - And with it the hope of the blessed Guest,
+  - 'And Conrad sighed as the world turned gray:'
+  - '"Why is it, Lord, that your feet delay?'
+  - Did you forget that this was the day?"
+  - ''
+  - 'Then soft in the silence a Voice he heard:'
+  - '"Lift up your heart, for I have kept my word.'
+  - Three times I came to your friendly door;
+  - Three times my shadow was on your floor.
+  - I was the beggar with the bruised feet;
+  - I was the woman you gave to eat;
+  - I was the child on the homeless street!"
+  title: How the Great Guest Came

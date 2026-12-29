@@ -1,0 +1,50 @@
+_poet: algernon_charles_swinburne
+metadata:
+  birth:
+    era: IS_AD
+    known: KNOWN_YEAR
+    num: 1837
+  death:
+    era: IS_AD
+    known: KNOWN_YEAR
+    num: 1909
+  name: Algernon Charles Swinburne
+poems:
+- _poem: a_match
+  text:
+  - If love were what the rose is,
+  - And I were like the leaf,
+  - Our lives would grow together
+  - In sad or singing weather,
+  - Blown fields or flowerful closes,
+  - Green pleasure or gray grief;
+  - If love were what the rose is,
+  - And I were like the leaf.
+  - ''
+  - If I were what the words are,
+  - And love were like the tune,
+  - With double sound and single
+  - Delight our lips would mingle,
+  - With kisses glad as birds are
+  - That get sweet rain at noon;
+  - If I were what the words are,
+  - And love were like the tune.
+  title: A Match
+- _poem: love_and_sleep
+  text:
+  - Lying asleep between the strokes of night
+  - I saw my love lean over my sad bed,
+  - Pale as the duskiest lily's leaf or head,
+  - Smooth-skinned and dark, with bare throat made to bite,
+  - Too wan for blushing and too warm for white,
+  - But perfect-coloured without white or red.
+  - And her lips opened amorously, and said--
+  - I wist not what, saving one word--Delight.
+  - ''
+  - And all her face was honey to my mouth,
+  - And all her body pasture to my eyes;
+  - The long lithe arms and hotter hands than fire,
+  - The quivering flanks, hair smelling of the south,
+  - The bright light feet, the splendid supple thighs
+  - And glittering eyelids of my soul's desire.
+  title: Love and Sleep

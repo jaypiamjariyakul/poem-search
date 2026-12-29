@@ -1,0 +1,800 @@
+_poet: john_burroughs
+metadata:
+  birth:
+    era: IS_AD
+    known: KNOWN_YEAR
+    num: 1837
+  death:
+    era: IS_AD
+    known: KNOWN_YEAR
+    num: 1921
+  name: John Burroughs
+poems:
+- _poem: a_march_glee
+  text:
+  - I hear the wild geese honking
+  - From out the misty night,--
+  - A sound of moving armies
+  - On-sweeping in their might;
+  - The river ice is drifting
+  - Beneath their northward flight.
+  - ''
+  - I hear the bluebird plaintive
+  - From out the morning sky,
+  - Or see his wings a-twinkle
+  - That with the azure vie;
+  - No other bird more welcome,
+  - No more prophetic cry.
+  - ''
+  - I hear the sparrow's ditty
+  - Anear my study door;
+  - A simple song of gladness
+  - That winter days are o'er;
+  - My heart is singing with him,
+  - I love him more and more.
+  - ''
+  - I hear the starling fluting
+  - His liquid "O-ka-lee;"
+  - I hear the downy drumming,
+  - "His vernal reveill\xE9;"
+  - From out the maple orchard
+  - The nuthatch calls to me.
+  - ''
+  - Oh, spring is surely coming,
+  - Her couriers fill the air;
+  - Each morn are new arrivals,
+  - Each night her ways prepare;
+  - I scent her fragrant garments,
+  - Her foot is on the stair.
+  title: A March Glee
+- _poem: bobolink
+  text:
+  - Daisies, clover, buttercup,
+  - Red-top, trefoil, meadowsweet,
+  - Ecstatic pinions, soaring up,
+  - Then gliding down to grassy seat.
+  - ''
+  - Sunshine, laughter, mad desires,
+  - May day, June day, lucid skies,
+  - All reckless moods that love inspires--
+  - The gladdest bird that sings and flies.
+  - ''
+  - Meadows, orchards, bending sprays,
+  - Rushes, lilies, billowy wheat,
+  - Song and frolic fill his days,
+  - A feathered rondeau all complete.
+  - ''
+  - Pink bloom, gold bloom, fleabane white,
+  - Dewdrop, raindrop, cooling shade,
+  - Bubbling throat and hovering flight,
+  - And jocund heart as e'er was made.
+  title: Bobolink
+- _poem: columbine
+  text:
+  - I strolled along the beaten way,
+  - Where hoary cliffs uprear their heads,
+  - And all the firstlings of the May
+  - Were peeping from their leafy beds,
+  - When, dancing in its rocky frame,
+  - I saw th' columbine's flower of flame.
+  - ''
+  - Above a lichened niche it clung,
+  - Or did it leap from out a seam?--
+  - Some hidden fire had found a tongue
+  - And burst to light with vivid gleam.
+  - It thrilled the eye, it cheered the place,
+  - And gave the ledge a living grace.
+  - ''
+  - The redstart flashing up and down,
+  - The oriole whistling in the elm,
+  - The kinglet with his ruby crown--
+  - All wear the colors of thy realm;
+  - And starling, too, with glowing coals--
+  - So shine thy lamps by oak-tree boles.
+  - ''
+  - I saw them a-flaming
+  - Against the gray rocks;
+  - I saw them in couples,
+  - I saw them in flocks.
+  - They danced in the breezes,
+  - They glowed in the sun,
+  - They nodded and beckoned,
+  - Rejoiced every one.
+  - ''
+  - Some grew by the wayside,
+  - Some peered from the ledge,
+  - Some flamed from a crevice,
+  - And clung like a wedge;
+  - "Some rooted in d\xE9bris"
+  - Of rocks and of trees,
+  - And all were inviting
+  - The wild banded bees.
+  - ''
+  - Nature knows well the use of foils,
+  - And knoweth how to recompense;
+  - There lurks a grace in all her toils
+  - And in her ruder elements;
+  - And oft doth gleam a tenderness
+  - The eye to charm, the ear to bless.
+  title: Columbine
+- _poem: early_may
+  text:
+  - The time that hints the coming leaf,
+  - When buds are dropping chaff and scale,
+  - And, wafted from the greening vale,
+  - Are pungent odors, keen as grief.
+  - ''
+  - Now shad-bush wears a robe of white,
+  - And orchards hint a leafy screen;
+  - While willows drop their veils of green
+  - Above the limpid waters bright.
+  - ''
+  - New songsters come with every morn,
+  - And whippoorwill is overdue,
+  - While spice-bush gold is coined anew
+  - Before her tardy leaves are born.
+  - ''
+  - The cowslip now with radiant face
+  - Makes mimic sunshine in the shade,
+  - Anemone is not afraid,
+  - Although she trembles in her place.
+  - ''
+  - Now adder's-tongue new gilds the mould,
+  - The ferns unroll their woolly coils,
+  - And honey-bee begins her toils
+  - Where maple trees their fringe unfold.
+  - ''
+  - The goldfinch dons his summer coat,
+  - The wild bee drones her mellow bass,
+  - And butterflies of hardy race
+  - In genial sunshine bask and float.
+  - ''
+  - The Artist now is sketching in
+  - The outlines of his broad design
+  - So soon to deepen line on line,
+  - Till June and summer days begin.
+  - ''
+  - Now Shadow soon will pitch her tent
+  - Beneath the trees in grove and field,
+  - And all the wounds of life be healed,
+  - By orchard bloom and lilac scent.
+  title: Early May
+- _poem: hepatica
+  text:
+  - When April's in her genial mood,
+  - And leafy smells are in the wood,
+  - In sunny nook, by bank or brook,
+  - Behold this lovely sisterhood.
+  - ''
+  - A spirit sleeping in the mould,
+  - And tucked about by leafage old,
+  - Opens an eye blue as the sky,
+  - And trusting takes the sun or cold.
+  - ''
+  - Before a leaf is on the tree,
+  - Or booms the roving bumblebee,
+  - She hears a voice, "Arise, rejoice!"
+  - In furry vestments cometh she.
+  - ''
+  - Before the oven-bird has sung,
+  - Or thrush or chewink found a tongue,
+  - She ventures out and looks about,
+  - And once again the world is young.
+  - ''
+  - Sometimes she stands in white array,
+  - Someteims as pink as dawning day,
+  - Or every shade of azure made,
+  - And oft with breath as sweet as May.
+  - ''
+  - Sometimes she bideth all alone,
+  - And lifts her face beside a stone,--
+  - A child at play along the way,
+  - When all her happy mates have flown.
+  - ''
+  - Again in bands she beams around,
+  - And brightens all the littered ground,
+  - And holds the gaze in leafless ways--
+  - A concert sweet without a sound.
+  - ''
+  - Like robin's song or bluebird's wing,
+  - Or throats that make the marshes ring,
+  - Her beaming face and winsome grace
+  - Are greetings from the heart of spring.
+  title: Hepatica
+- _poem: in_may
+  text:
+  - When grosbeaks show a damask rose
+  - Amid the cherry blossoms white,
+  - And early robins' nests disclose
+  - To loving eyes a joyous sight;
+  - ''
+  - When columbines like living coals
+  - Are gleaming 'gainst the lichened rocks,
+  - And at the foot of mossy boles
+  - Are young anemones in flocks;
+  - ''
+  - When ginger-root beneath twin leaves
+  - Conceals its dusky floral bell,
+  - And showy orchid shyly weaves
+  - In humid nook its fragrant spell;
+  - ''
+  - When dandelion's coin of gold
+  - Anew is minted on the lawn,
+  - And apple trees their buds unfold,
+  - While warblers storm the groves at dawn;
+  - ''
+  - When such delights greet eye and ear,
+  - 'Then strike thy tasks and come away:'
+  - It is the joy-month of the year,
+  - And onward sweeps the tide of May.
+  - ''
+  - When farmhouse doors stand open wide
+  - To welcome in the balmy air,
+  - When truant boys plunge in the tide,
+  - And school-girls knots of violets wear;
+  - ''
+  - When grapevines crimson in the shoot,
+  - Like fin of trout in meadow stream,
+  - And morning brings the thrush's flute
+  - Where dappled lilies nod and dream;
+  - ''
+  - When varied tints outline the trees,
+  - Like figures sketched upon a screen,
+  - And all the forest shows degrees
+  - Of tawny red and yellow-green;
+  - ''
+  - When purple finches sing and soar,
+  - Then drop to perch on open wing,
+  - With vernal gladness running o'er--
+  - 'The feathered lyrist of the spring:'
+  - ''
+  - When joys like these salute the sense,
+  - And bloom and perfume fill the day,
+  - Then waiting long hath recompense,
+  - And all the world is glad with May.
+  title: In May
+- _poem: in_october
+  text:
+  - Now comes the sunset of the verdant year,
+  - Chemic fires, still and slow,
+  - Burn in the leaves, till trees and groves appear
+  - Dipped in the sunset's glow.
+  - ''
+  - Through many-stained windows of the wood
+  - The day sends down its beams,
+  - Till all the acorn-punctured solitude
+  - Of sunshine softly dreams.
+  - ''
+  - I take my way where sentry cedars stand
+  - Along the bushy lane,
+  - And whitethroats stir and call on every hand,
+  - Or lift their wavering strain;
+  - ''
+  - The hazel-bush holds up its crinkled gold
+  - And scents the loit'ring breeze--
+  - A nuptial wreath amid its leafage old
+  - That laughs at frost's decrees.
+  - ''
+  - A purple bloom is creeping o'er the ash--
+  - Dull wine against the day,
+  - While dusky cedars wear a crimson sash
+  - Of woodbine's kindled spray.
+  - ''
+  - I see the stolid oak tree's smould'ring fire
+  - Sullen against emerald rye;
+  - And yonder sugar maple's wild desire
+  - To match the sunset sky.
+  - ''
+  - On hedge and tree the bittersweet has hung
+  - Its fruit that looks a flower;
+  - While alder spray with coral berries strung
+  - Is part of autumn's dower.
+  - ''
+  - The plaintive calls of bluebirds fill the air,
+  - Wand'ring voices in the morn;
+  - The ruby kinglet, flitting here and there,
+  - Winds again his elfin horn.
+  - ''
+  - Now Downy shyly drills his winter cell,
+  - His white chips strew the ground;
+  - While squirrels bark from hill or acorned dell--
+  - A true autumnal sound.
+  - ''
+  - I hear the feathered thunder of the grouse
+  - Soft rolling through the wood,
+  - Or pause to note where hurrying mole or mouse
+  - Just stirs the solitude.
+  - ''
+  - Anon the furtive flock-call of the quail
+  - Comes up from weedy fields;
+  - Afar the mellow thud of lonely flail
+  - Its homely music yields.
+  - ''
+  - Behold the orchards piled with painted spheres
+  - New plucked from bending trees;
+  - "And bronz\xE8d huskers tossing golden ears"
+  - In genial sun and breeze.
+  - ''
+  - Once more the tranquil days brood o'er the hills,
+  - And soothe earth's toiling breast;
+  - A benediction all the landscape fills
+  - That breathes of peace and rest.
+  title: In October
+- _poem: junes_coming
+  text:
+  - Now have come the shining days
+  - When field and wood are robed anew,
+  - And o'er the world a silver haze
+  - Mingles the emerald with the blue.
+  - ''
+  - Summer now doth clothe the land
+  - In garments free from spot or stain--
+  - The lustrous leaves, the hills untanned,
+  - The vivid meads, the glaucous grain.
+  - ''
+  - The day looks new, a coin unworn,
+  - 'Freshly stamped in heavenly mint:'
+  - The sky keeps on its look of morn;
+  - Of age and death there is no hint.
+  - ''
+  - How soft the landscape near and far!
+  - A shining veil the trees infold;
+  - The day remembers moon and star;
+  - A silver lining hath its gold.
+  - ''
+  - Again I see the clover bloom,
+  - And wade in grasses lush and sweet;
+  - Again has vanished all my gloom
+  - With daisies smiling at my feet.
+  - ''
+  - Again from out the garden hives
+  - The exodus of frenzied bees;
+  - The humming cyclone onward drives,
+  - Or finds repose amid the trees.
+  - ''
+  - At dawn the river seems a shade--
+  - A liquid shadow deep as space;
+  - But when the sun the mist has laid,
+  - A diamond shower smites its face.
+  - ''
+  - The season's tide now nears its height,
+  - And gives to earth an aspect new;
+  - Now every shoal is hid from sight,
+  - With current fresh as morning dew.
+  title: June's Coming
+- _poem: midsummer_in_the_catskills
+  text:
+  - The strident hum of sickle-bar,
+  - Like giant insect heard afar,
+  - Is on the air again;
+  - I see the mower where he rides
+  - Above the level grassy tides
+  - That flood the meadow plain.
+  - ''
+  - The barns are fragrant with new hay,
+  - Through open doors the swallows play
+  - On wayward, glancing wing;
+  - The bobolinks are on the oats,
+  - And gorging stills the jocund throats
+  - That made the meadows ring.
+  - ''
+  - The cradlers twain, with right good-will,
+  - Leave golden lines across the hill
+  - Beneath the midday sun.
+  - The cattle dream 'neath leafy tent,
+  - Or chew the cud of sweet content
+  - Knee-deep in pond or run.
+  - ''
+  - July is on her burning throne,
+  - And binds the land with torrid zone,
+  - That hastes the ripening grain;
+  - While sleepers swelter in the night,
+  - The lusty corn is gaining might
+  - And darkening on the plain.
+  - ''
+  - The butterflies sip nectar sweet
+  - Where gummy milkweeds offer treat
+  - Or catnip bids them stay.
+  - On banded wing grasshoppers poise,
+  - With hovering flight and shuffling noise,
+  - Above the dusty way.
+  - ''
+  - The thistle-bird, midsummer's pet,
+  - In billowy flight on wings of jet,
+  - Is circling near his mate.
+  - The silent waxwing's pointed crest
+  - Is seen above her orchard nest,
+  - Where cherries linger late.
+  - ''
+  - The dome of day o'erbrims with sound
+  - From humming wings on errands bound
+  - Above the sleeping fields;
+  - The linden's bloom faint scents the breeze,
+  - And, sole and blessed 'mid forest trees,
+  - A honeyed harvest yields.
+  - ''
+  - "Pois\xE8d and full is summer's tide,"
+  - Brimming all the horizon wide,
+  - In varied verdure dressed;
+  - Its viewless currents surge and beat
+  - In airy billows at my feet
+  - Here on the mountain's crest.
+  - ''
+  - Through pearly depths I see the farms,
+  - "Where sweating forms and bronz\xE8d arms"
+  - Reap in the land's increase;
+  - In ripe repose the forests stand,
+  - "And veil\xE8d heights on every hand"
+  - Swim in a sea of peace.
+  title: Midsummer in the Catskills
+- _poem: snow_birds
+  text:
+  - From out the white and pulsing storm
+  - I hear the snow-birds calling;
+  - The sheeted winds stalk o'er the hills,
+  - And fast the snow is falling.
+  - ''
+  - Like children laughing at their play
+  - I hear the birds a-twitter,
+  - What care they that the skies are dim
+  - Or that the cold is bitter?
+  - ''
+  - On twinkling wings they eddy past,
+  - At home amid the drifting,
+  - Or seek the hills and weedy fields
+  - Where fast the snow is sifting.
+  - ''
+  - Their coats are dappled white and brown
+  - Like fields in winter weather,
+  - But on the azure sky they float
+  - Like snowflakes knit together.
+  - ''
+  - I've heard them on the spotless hills
+  - Where fox and hound were playing,
+  - The while I stood with eager ear
+  - Bent on the distant baying.
+  - ''
+  - The unmown fields are their preserves,
+  - Where weeds and grass are seeding;
+  - They know the lure of distant stacks
+  - Where houseless herds are feeding.
+  - ''
+  - O cheery bird of winter cold,
+  - I bless thy every feather;
+  - Thy voice brings back dear boyhood days
+  - When we were gay together.
+  title: Snow-Birds
+- _poem: the_bluebird
+  text:
+  - A wistful note from out the sky,
+  - '"Pure, pure, pure," in plaintive tone,'
+  - As if the wand'rer were alone,
+  - And hardly knew to sing or cry.
+  - ''
+  - But now a flash of eager wing,
+  - Flitting, twinkling by the wall,
+  - And pleading sweet and am'rous call,--
+  - Ah, now I know his heart doth sing!
+  - ''
+  - O bluebird, welcome back again,
+  - Thy azure coat and ruddy vest
+  - Are hues that April loveth best,--
+  - Warm skies above the furrowed plain.
+  - ''
+  - The farm boy hears thy tender voice,
+  - And visions come of crystal days,
+  - With sugar-camps in maple ways,
+  - And scenes that make his heart rejoice.
+  - ''
+  - The lucid smoke drifts on the breeze,
+  - The steaming pans are mantling white,
+  - And thy blue wing's a joyous sight,
+  - Among the brown and leafless trees.
+  - ''
+  - Now loosened currents glance and run,
+  - And buckets shine on sturdy boles,
+  - The forest folk peep from their holes,
+  - And work is play from sun to sun.
+  - ''
+  - The Downy beats his sounding limb,
+  - The nuthatch pipes his nasal call,
+  - And robin perched on treetop tall
+  - Heavenward lifts his evening hymn.
+  - ''
+  - Now go and bring thy homesick bride,
+  - Persuade her here is just the place
+  - To build a home and found a race
+  - In Downy's cell, my lodge beside.
+  title: The Bluebird
+- _poem: the_cardinal_flower
+  text:
+  - Like peal of a bugle
+  - Upon the still night,
+  - So flames her deep scarlet
+  - In dim forest light.
+  - ''
+  - A heart-throb of color
+  - Lit up the dim nook,
+  - A dash of deep scarlet
+  - The dark shadows shook.
+  - ''
+  - Thou darling of August,
+  - Thou flame of her flame,
+  - '''T is only bold Autumn'
+  - Thy ardor can tame.
+  title: The Cardinal Flower
+- _poem: the_crow
+  text:
+  - I
+  - ''
+  - My friend and neighbor through the year,
+  - Self-appointed overseer
+  - ''
+  - Of my crops of fruit and grain,
+  - Of my woods and furrowed plain,
+  - ''
+  - Claim thy tithings right and left,
+  - I shall never call it theft.
+  - ''
+  - Nature wisely made the law,
+  - And I fail to find a flaw
+  - ''
+  - In thy title to the earth,
+  - And all it holds of any worth.
+  - ''
+  - I like thy self-complacent air,
+  - I like thy ways so free from care,
+  - ''
+  - Thy landlord stroll about my fields,
+  - Quickly noting what each yields;
+  - ''
+  - Thy courtly mien and bearing bold,
+  - As if thy claim were bought with gold;
+  - ''
+  - Thy floating shape against the sky,
+  - When days are calm and clouds are high;
+  - ''
+  - Thy thrifty flight ere rise of sun,
+  - Thy homing clans when day is done.
+  - ''
+  - Hues protective are not thine,
+  - So sleek thy coat each quill doth shine.
+  - ''
+  - Diamond black to end of toe,
+  - Thy counter-point the crystal snow.
+  - ''
+  - II
+  - ''
+  - Never plaintive nor appealing,
+  - Quite at home when thou art stealing,
+  - ''
+  - Always groomed to tip of feather,
+  - Calm and trim in every weather,
+  - ''
+  - Morn till night my woods policing,
+  - Every sound thy watch increasing.
+  - ''
+  - Hawk and owl in treetop hiding
+  - Feel the shame of thy deriding.
+  - ''
+  - Naught escapes thy observation,
+  - None but dread thy accusation.
+  - ''
+  - III
+  - ''
+  - Hunters, prowlers, woodland lovers
+  - Vainly seek the leafy covers.
+  - ''
+  - Noisy, scheming, and predacious,
+  - With demeanor almost gracious.
+  - ''
+  - Dowered with leisure, void of hurry,
+  - Void of fuss and void of worry,
+  - ''
+  - Friendly bandit, Robin Hood,
+  - Judge and jury of the wood,
+  - ''
+  - Or Captain Kidd of sable quill,
+  - Hiding treasures in the hill.
+  - ''
+  - Nature made thee for each season,
+  - Gave thee wit for ample reason,
+  - ''
+  - Good crow wit that's always burnished
+  - Like the coat her care has furnished.
+  - ''
+  - May thy numbers ne'er diminish,
+  - I'll befriend thee till life's finish.
+  - ''
+  - May I never cease to meet thee,
+  - May I never have to eat thee.
+  - ''
+  - And mayest thou never have to fare so
+  - That thou playest the part of scarecrow.
+  title: The Crow
+- _poem: the_indigo_bird
+  text:
+  - Oh, late to come but long to sing,
+  - My little finch of deep-dyed wing,
+  - I welcome thee this day!
+  - Thou comest with the orchard bloom,
+  - The azure days, the sweet perfume
+  - That fills the breath of May.
+  - ''
+  - "A wing\xE8d gem amid the trees,"
+  - A cheery strain upon the breeze
+  - From treetop sifting down;
+  - A leafy nest in covert low,
+  - When daisies come and brambles blow,
+  - A mate in Quaker brown.
+  - ''
+  - But most I prize, past summer's prime,
+  - When other throats have ceased to chime,
+  - Thy faithful treetop strain;
+  - No brilliant bursts our ears enthrall--
+  - A prelude with a "dying fall"
+  - That soothes the summer's pain.
+  - ''
+  - Where blackcaps sweeten in the shade,
+  - And clematis a bower hath made,
+  - Or in the bushy fields,
+  - On breezy slopes where cattle graze,
+  - At noon on dreamy August days,
+  - Thy strain its solace yields.
+  - ''
+  - Oh, bird inured to sun and heat,
+  - And steeped in summer languor sweet,
+  - The tranquil days are thine.
+  - The season's fret and urge are o'er,
+  - Its tide is loitering on the shore;
+  - Make thy contentment mine!
+  title: The Indigo-Bird
+- _poem: the_partridge
+  text:
+  - List the booming from afar,
+  - Soft as hum of roving bee,
+  - Vague as when on distant bar
+  - Fall the cataracts of the sea.
+  - ''
+  - Yet again, a sound astray,
+  - Was it the humming of the mill?
+  - Was it cannon leagues away?
+  - Or dynamite beyond the hill?
+  - ''
+  - '''T is the grouse with kindled soul,'
+  - Wistful of his mate and nest,
+  - Sounding forth his vernal roll
+  - On his love-enkindled breast.
+  - ''
+  - List his fervid morning drum,
+  - List his summons soft and deep,
+  - Calling spice-bush till she come,
+  - Waking bloodroot from her sleep.
+  - ''
+  - Ah! ruffled drummer, let thy wings
+  - Beat a march the days will heed,
+  - Wake and spur the tardy spring,
+  - Till minstrel voices jocund ring,
+  - And spring is spring in very deed.
+  title: The Partridge
+- _poem: the_return
+  text:
+  - He sought the old scenes with eager feet--
+  - The scenes he had known as a boy;
+  - '"Oh, for a draught of those fountains sweet,'
+  - And a taste of that vanished joy!"
+  - ''
+  - He roamed the fields, he wooed the streams,
+  - His schoolboy paths essayed to trace;
+  - The orchard ways recalled his dreams,
+  - The hills were like his mother's face.
+  - ''
+  - O sad, sad hills! O cold, cold hearth!
+  - In sorrow he learned this truth--
+  - One may return to the place of his birth,
+  - He cannot go back to his youth.
+  title: The Return
+- _poem: the_song_of_the_toad
+  text:
+  - Have you heard the blinking toad
+  - Sing his solo by the river
+  - When April nights are soft and warm,
+  - And spring is all a-quiver?
+  - If there are jewels in his head,
+  - His wits they often muddle,--
+  - His mate full often lays her eggs
+  - Into a drying puddle.
+  - ''
+  - The jewel's in his throat, I ween,
+  - And song in ample measure,
+  - For he can make the welkin ring,
+  - And do it at his leisure.
+  - At ease he sits upon the pool,
+  - And, void of fuss or trouble,
+  - Makes vesper music fit for kings
+  - 'From out an empty bubble:'
+  - ''
+  - A long-drawn-out and tolling cry,
+  - That drifts above the chorus
+  - Of shriller voices from the marsh
+  - That April nights send o'er us;
+  - A tender monotone of song
+  - With vernal longings blending,
+  - That rises from the ponds and pools,
+  - And seems at times unending;
+  - ''
+  - "A link\xE8d chain of bubbling notes,"
+  - When birds have ceased their calling,
+  - That lulls the ear with soothing sound
+  - Like voice of water falling.
+  - It is the knell of Winter dead;
+  - Good-by, his icy fetter.
+  - 'Blessings on thy warty head:'
+  - No bird could do it better.
+  title: The Song of the Toad
+- _poem: to_the_oregon_robin
+  text:
+  - KADIAK, July, 1899
+  - ''
+  - O varied thrush! O robin strange!
+  - Behold my mute surprise.
+  - Thy form and flight I long have known,
+  - But not this new disguise.
+  - ''
+  - I do not know thy slaty coat,
+  - Thy vest with darker zone;
+  - I'm puzzled by thy recluse ways
+  - And song in monotone.
+  - ''
+  - I left thee 'mid my orchard's bloom,
+  - When May had crowned the year;
+  - Thy nest was on the apple-bough,
+  - Where rose thy carol clear.
+  - ''
+  - Thou lurest now through fragrant shades,
+  - Where hoary spruces grow;
+  - Where floor of moss infolds the foot,
+  - Like depths of fallen snow.
+  - ''
+  - I follow fast, or pause alert,
+  - To spy out thy retreat;
+  - Or see thee perched on tree or shrub,
+  - Where field and forest meet.
+  - ''
+  - Thy voice is like a hermit's reed
+  - That solitude beguiles;
+  - Again 't is like a silver bell
+  - Atune in forest aisles.
+  - ''
+  - Throw off, throw off this masquerade
+  - And don thy ruddy vest,
+  - And let me find thee, as of old,
+  - Beside thy orchard nest.
+  title: To the Oregon Robin
+- _poem: waiting
+  text:
+  - Serene, I fold my hands and wait,
+  - Nor care I for wind, nor tide, nor sea;
+  - I rave no more 'gainst time or fate,
+  - For lo! my own shall come to me.
+  - ''
+  - I stay my haste, I make delays;
+  - For what avails this eager pace?
+  - I stand amid the eternal ways,
+  - And what is mine shall know my face.
+  - ''
+  - Asleep, awake, by night or day,
+  - The friends I seek are seeking me;
+  - No wind can drive my bark astray,
+  - Nor change the tide of destiny.
+  - ''
+  - What matter if I stand alone?
+  - I wait with joy the coming years;
+  - My heart shall reap where it has sown,
+  - And garner up its fruit of tears.
+  - ''
+  - The waters know their own and draw
+  - The brook that springs in yonder heights;
+  - So flows the good with equal law
+  - Unto the soul of pure delights.
+  title: Waiting

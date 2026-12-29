@@ -1,0 +1,459 @@
+_poet: mary_morgan
+metadata:
+  birth:
+    era: IS_AD
+    known: KNOWN_YEAR
+    num: 1845
+  death:
+    era: IS_AD
+    known: KNOWN_YEAR
+    num: 1930
+  name: Mary Morgan
+poems:
+- _poem: a_dream_of_childhood
+  text:
+  - Little star so brightly shining
+  - Through my window-pane tonight,
+  - Bringing down to earth a message,
+  - From that distant world of light.
+  - ''
+  - Would that I might read the record
+  - Which within thy beams doth lie,
+  - Learn the story of the dwellers
+  - In that distant azure sky.
+  - ''
+  - Sun and moon and stars are yonder,
+  - Death and life--a dual play;
+  - This, perchance, thy ghost that wanders
+  - Over space to earth today.
+  - ''
+  - Or doth further glory wait thee?
+  - "Shalt thou distant \xE6ons see,"
+  - Be the queen of night and beauty,
+  - When our earth no more shall be?
+  - ''
+  - Grow until thou reach a splendour,
+  - Which the earth hath never seen?
+  - Be the dwelling of a nobler,
+  - Higher race than yet hath been?
+  - ''
+  - Little star! thy brightness dazzles
+  - Me with many a subtle ray;
+  - Charms my willing fancy, leads it
+  - O'er thy airy path away.
+  title: A Dream of Childhood
+- _poem: an_autumn_song
+  text:
+  - Cold blows the Autumn wind and drear,
+  - From out the lowering west;
+  - Low wail the crimson leaves and sere
+  - As if they longed for rest.
+  - ''
+  - Upon my heart they seem to fall,
+  - And stay its joyful tone,
+  - Awaking there a plaintive call--
+  - The echo of their own.
+  - ''
+  - O forest leaves, from yonder trees
+  - Borne upon languid wing,
+  - You hear not in the wandering breeze
+  - The whisper of the Spring.
+  - ''
+  - While far beyond the sky's dark cloud,
+  - I know the stars shine clear,
+  - And that beneath the Autumn shroud
+  - Awaits the future year.
+  title: An Autumn Song
+- _poem: destiny
+  text:
+  - In starry beauty falls the crystal flake,
+  - As if it caught from heaven's bright host the form,
+  - And, helplessly, upon the winter storm
+  - Is earthward swept--a brief abode to make.
+  - O soul of heaven-born beauty! out of space
+  - And time, thou, too, dost drift unto the earth
+  - Awhile to dwell; and, fading, leave no trace,
+  - Unknowing aught or of thy end or birth.
+  - Thy friends forsaking--though a chosen band;
+  - Alone departing--and perchance for aye;
+  - Ah, ruthless fate! What is thy stern command--
+  - That henceforth each pursue a separate way?
+  - Or do the paths divide but to unite?
+  - E'en as the darkness alternates with light.
+  title: Destiny
+- _poem: doubt_not
+  text:
+  - Repel dark doubt,
+  - Dismiss dread care,
+  - Ah! wherefore should we fear,
+  - When God is love,
+  - And merciful,
+  - And ever near?
+  - ''
+  - The humblest life
+  - That breathes on earth,
+  - Lives through His law divine;
+  - Let us not dream
+  - His power can fail,
+  - His wise design.
+  - ''
+  - No atom's lost,
+  - But ever change
+  - Has worked throughout all time;
+  - No end there seems--
+  - Our brightest dreams
+  - And most sublime.
+  - ''
+  - Can not discern
+  - The Source of all,
+  - Nor grasp His mighty plan;
+  - Each blade of grass
+  - Receives His care--
+  - Then, fear not, man!
+  - ''
+  - No rankling doubt--
+  - The spirit life
+  - Will ever bloom in higher forms;
+  - So we may live
+  - With present faith,
+  - Above life's storms.
+  - ''
+  - And hopeful hearts
+  - More hopeful grow,
+  - Though what shall be is dim;
+  - They look above,
+  - And see His love,
+  - And trust in Him.
+  title: Doubt Not
+- _poem: dreams
+  text:
+  - Fairy, flowery, fleeting dreams,
+  - Strange as moonlight's fitful gleams,
+  - Flitting over sorrow's night,
+  - Flooding it with sudden light;
+  - Flowers of fancy! could ye rest
+  - Constant in the human breast!
+  - ''
+  - Wondrous, eery, wavering dreams,
+  - Weird as hazy moonlight streams,
+  - Hailing from--we know not where,
+  - Falling softly into air,
+  - Wandering far through worlds above,
+  - Lost in clouds of light and love!
+  - ''
+  - Weary, woeful, wasting dreams,
+  - Pensive as pale moonlight beams,
+  - Anxious, through some bitter loss,
+  - Seeking shadows of the cross,
+  - Searching haunts of memory,
+  - Pondering life's mystery!
+  - ''
+  - '* * * * *'
+  - ''
+  - Calm and cold--too chill for dreams;
+  - Death o'er Life--the end--it seems;
+  - Cheerless sky and rayless mind--
+  - This, the all for human kind?
+  - Moons shall rise and moons shall set,
+  - Worlds revolving, we shall yet
+  - Dream again, and, dreaming, soar,
+  - Wondering, dreaming, more and more!
+  title: Dreams
+- _poem: friendship_morgan
+  text:
+  - When friend to friend hath spoken the farewell,
+  - And trembled at the thought that ne'er again
+  - Perchance they two shall meet,--the magic spell
+  - Of sacred friendship, is it rent in twain?
+  - ''
+  - From shore to shore the waves of ocean roll,
+  - From East to West the lonely breezes blow,
+  - And shall not soul commune with kindred soul
+  - In mutual sympathetic ebb and flow?
+  title: Friendship
+- _poem: george_eliot
+  text:
+  - As when the siren voices held in thrall,
+  - In days of old, the wanderers by sea,
+  - Enchanting them with wondrous melody,
+  - So did thy spirit to our spirits call,
+  - And keep them spell-bound in new realms of thought;
+  - And even as the song, divinely sweet,
+  - With undertone of sadness still is fraught,
+  - So, in thy voice did joy with woe compete.
+  - Thyself, a shining light, thou knew'st the shade;
+  - But, from the silence of the soul's recess,
+  - 'The lamp of thy great genius shone afar:'
+  - The weary worker in his loneliness
+  - Descried the ray, and dreamed it could not fade.
+  - To him thou art as an immortal star!
+  title: George Eliot
+- _poem: hope
+  text:
+  - Tis she that walks before us day by day
+  - Who wooed us in our early infancy,
+  - In shining robes as fair, as fair could be,
+  - Enchanting us with an harmonious lay.
+  - When later on we saw the alluring fay,
+  - Her voice resounded, if less merrily,
+  - With sweeter far and truer melody,
+  - While no less beautiful was her array.
+  - HOPE leadeth still; her path and ours are one;
+  - No nearer her we come, no farther go;
+  - Old age is fain to grasp her pure, white hand;
+  - For dimming eyes gaze wistfully--but lo!
+  - Just as our earthly pilgrimage is done,
+  - Her shadow falls upon the unknown land.
+  title: Hope
+- _poem: morning
+  text:
+  - The dawn had barely woke; the moon afar--
+  - A silver crescent on the lonely sky--
+  - Forsaken was by her vast company;
+  - But one alone remained--the morning star.
+  - From out the east arose a crimson glow
+  - That, falling softly on the lake, awoke
+  - Not e'en the earliest singing-bird, nor broke
+  - The deep tranquility of Time's dull flow.
+  - Most solemn hush! "Is this the death of Night?"
+  - I said within my heart; "In Autumn-time
+  - The woods grow crimson weeping summer's flight,
+  - While earth droops wearily and sighs forlorn."
+  - With wand-like touch, a flood of light sublime
+  - Dissolved the spell, and hailed the birth of Morn!
+  title: Morning
+- _poem: night_a_revery
+  text:
+  - The shades of night have fallen now,
+  - But clear and full shines out the moon,
+  - And by its side there gleams a star,
+  - Which, were I asked to give a name,
+  - I'd call fair Hope. Calm summer eve!
+  - The trees would seem to hold their breath,
+  - Or softly sing their songs of peace.
+  - ''
+  - O Nature! grand in all thy moods,
+  - 'And answering to our human need:'
+  - Ofttimes so dark and wild thou art,
+  - As if rude tempests shook thy frame;
+  - Anon quite clear and calm again,
+  - And stepping softly as a child!
+  - ''
+  - Unfathomed are the minds of men,
+  - Unspeakable their feelings deep;
+  - We can but search and dimly know,
+  - As if we peered through pale moonlight;
+  - We darkly see, or not at all,
+  - Like helpless children, crying, "where?"
+  title: 'Night: A Revery'
+- _poem: on_seeing_a_child_fall_asleep
+  text:
+  - The heavy eyelids slowly droop,
+  - The eyes grow less and less,
+  - The last of languid glances flown,
+  - Has left but peacefulness.
+  - '''Twas like the twilight''s mellow shades,'
+  - That, quivering o'er the snow,
+  - Seemed lingering glimpses from the sun,
+  - And almost loathe to go.
+  - ''
+  - Ere long shalt thou refreshed awake,
+  - Nor ever know surprise,
+  - That weariness from thee took flight,
+  - In such a strange, sweet guise.
+  - As suddenly the Spring anew,
+  - Starts from beneath the ground,
+  - Once more with fresh life to pursue,
+  - Its never-ending round.
+  title: On Seeing a Child Fall Asleep
+- _poem: on_the_beach
+  text:
+  - So thick the mist is hanging round,
+  - Vast ocean is not seen;
+  - But we may hear his rolling wave,
+  - And mark where he hath been.
+  - ''
+  - The veil is rent! a gleam of light!
+  - The forest lands appear!
+  - Again the brooding vapors dip;
+  - Earth looks more hopeless, drear.
+  - ''
+  - As mist upon the mountain side,
+  - Or as the tidal flow;
+  - So Doubt within the human breast
+  - Riseth and falleth low.
+  title: On the Beach
+- _poem: on_the_death_of_carlyle
+  text:
+  - Dumb stands the world beside a new-made tomb;
+  - Unuttered even is the burial prayer;
+  - Yet not unhallowed is the silent air;
+  - A grief too deep for tears or prayers; a gloom
+  - World-wide; for earth has seen her richest bloom
+  - Decay and pass into the vague 'somewhere'--
+  - That unknown sphere from which no traveller e'er
+  - Returned to tell humanity his doom.
+  - O mighty heart! like to the changing sea
+  - To fury lashed, and back with sudden awe
+  - Subsiding (as if Eolus set free
+  - The tempests, and, relenting, called them home),
+  - To thee--as once upon the Mount--a law
+  - Of Truth was given from yon celestial dome.
+  title: On the Death of Carlyle
+- _poem: silence
+  text:
+  - In silence do ye gather, shades of night!
+  - The sun in peaceful glory passed away;
+  - As quietly arises the new day;
+  - And gently fall the rays of the moon's light.
+  - How doth the sparkling eye with glances bright
+  - make revelation more than tongue can say--
+  - The inmost secrets of the heart betray!
+  - No speech is needed for the soul's insight.
+  - To thought, O silence, thou'rt a very sun;
+  - Without thee, genius withers and grows pale,
+  - 'And fails to charm us with his fairest flower:'
+  - High-born art thou; even the great gods hail
+  - Communion with thee--consecrate thy hour.
+  - In silence nature's grandest work is done!
+  title: Silence
+- _poem: spring_song
+  text:
+  - I wandered in the well-known path,
+  - The sky was bright and blue,
+  - The trees were clad in freshest green,
+  - The sunlight streaming through.
+  - ''
+  - The nightingales were singing loud
+  - Their love-songs from the vale,
+  - The purling brooklet, as it flowed
+  - Seemed chanting a sweet tale.
+  - ''
+  - O whence this gladness in the air?
+  - And wherefore do ye sing?
+  - The little birds were answering me:--
+  - '"Rejoice, for it is spring!"'
+  - ''
+  - Rejoice, for it is spring! I cried;
+  - Rejoice for all the year!
+  - For winter too--there is no death
+  - In Nature--have no fear!
+  - ''
+  - And joying thus for all the year,
+  - More joyful could I sing
+  - 'Than bird, or brooklet flowing by:'
+  - '"Rejoice, for it is spring!"'
+  title: Spring Song
+- _poem: summum_bonum
+  text:
+  - Inscribed to Felix Adler.
+  - ''
+  - To live in every thought
+  - A life so true and pure;
+  - To do in every deed
+  - The noblest, and endure;
+  - To hate with direst hate
+  - The wrong and sin we see;
+  - The sinner to restore
+  - With gentlest charity;--
+  - This is the heavenly mind,
+  - Wherever it be found;
+  - A soul at one with good,
+  - Knows only hallowed ground.
+  title: Summum Bonum
+- _poem: the_afterglow
+  text:
+  - It is the afterglow. The dying sun
+  - Went down behind yon distant purple hill
+  - Where sleep the quiet dead, while breezes still
+  - A solemn requiem chant ere day be done.
+  - Full o'er the city yet, in beauty rare,
+  - Shine rosy beams that touch the countless spires,
+  - And play upon the rushing river there,
+  - Illume the leaden sky with crimson fires
+  - More splendid far than when at noontide hour
+  - The sun was in the zenith of his power.
+  - ''
+  - O dead and gone--is this the afterglow!
+  - From hidden moss-grown graves behind yon hill
+  - A soft effulgence seemeth yet to flow--
+  - A subtle tie that binds us closer still,
+  - And kindles in our spirits' clouded skies
+  - 'A fire of hope that never, never dies:'
+  - Bright picture unto which souls trouble-tossed
+  - Have turned, in holy contemplation lost,
+  - Forgetting earth's wild turmoil, hate, and strife,
+  - To dream a dream of love's unending life.
+  title: The Afterglow
+- _poem: the_poets_hour
+  text:
+  - See where the twilight draweth nigh,
+  - Enswathing in the fold
+  - Of her capricious mantle grey,
+  - The woodland, stream, and wold!
+  - ''
+  - Still deeper grows the silence, while,
+  - In tenderest embrace,
+  - She clasps the Bluebell, and enveils
+  - The Daisy's modest face.
+  - ''
+  - With mystic rite of unseen hands
+  - She weaves her secret spell;
+  - Dull earth obscured, alone awhile
+  - With Fancy now we dwell,
+  - ''
+  - And tread her airy halls of light,
+  - Taste her ideal bliss;
+  - Behold on high a cloudless sky--
+  - The Poet's hour is this!
+  title: The Poet's Hour
+- _poem: time
+  text:
+  - I heard a strange voice calling unto me;
+  - Did it not fall from yon etherial air,
+  - So wonderfully pure its tone and rare;
+  - Or was it breathed across the lonely sea?
+  - Again the same voice sounded full and free:--
+  - '"Time am I called; behold me everywhere;'
+  - For destiny hath given to my care
+  - The Past, the Present, and the great To Be.
+  - Go up unto the hill-top. I will show
+  - Myself to thee when busy day is done,
+  - And twilight shadows gather thick below;
+  - For only to the great Infinite One
+  - 'Am I made visible in noon''s pure glow:'
+  - Man seeth me but in the setting sun."
+  title: Time
+- _poem: to_nature
+  text:
+  - Nature, I would be thy child,
+  - Sit and worship at thy feet;
+  - Read the truth upon thy face,
+  - 'Wait upon thine accent sweet:'
+  - I would put my hand in thine,
+  - Bow my head upon thy knee,
+  - Live upon thy love alone,
+  - Fearless, trusting all to thee.
+  title: To Nature
+- _poem: with_a_bunch_of_wild_roses
+  text:
+  - Ah, deem not that this simple little flower
+  - Unfolded all its tender bloom in vain;
+  - Did it not glorify a summer hour,
+  - And leave a sweetness in the summer rain?
+  - ''
+  - Then sigh not for its transitoriness,
+  - Or let this thought be joined to every sigh,
+  - That a frail blossom's passing loveliness
+  - Is lovelier for the thought that it must die!
+  - ''
+  - A human life is like a precious flower.
+  - 'One cannot truly live and be in vain:'
+  - A soul of beauty--nature's grandest dower--
+  - Must leave a glory on the world's wide plain.
+  - ''
+  - And e'en as zephyrs waft from shore to shore
+  - The fragrant essence of the flowery lea;
+  - So heaven-born Truth is floating evermore,
+  - From age to age of our humanity.
+  title: With a Bunch of Wild Roses

@@ -1,0 +1,97 @@
+_poet: pierre_jean_de_beranger
+metadata:
+  birth:
+    era: IS_AD
+    known: KNOWN_YEAR
+    num: 1780
+  death:
+    era: IS_AD
+    known: KNOWN_YEAR
+    num: 1857
+  name: "Pierre-Jean de B\xE9ranger"
+poems:
+- _poem: the_swallows
+  text:
+  - On the Moorish coast, chain-tethered,
+  - 'Thus a captive soldier spoke:'
+  - '"I behold you, shining feathered'
+  - Hosts that fly from Winter's yoke.
+  - You whom Hope, O! happy swallows
+  - Leaving France on truant wing,
+  - On your sunward journey follows,
+  - What home-tidings do you bring?
+  - ''
+  - '"Three long years have passed since dumbly'
+  - I implored some token gleaned
+  - From the valley where I humbly
+  - Dreamt of bliss the future screened.
+  - Where the limpid stream runs looping
+  - Round the lilac-scented garth,
+  - Have you glimpsed my cot, and swooping
+  - Gathered tidings of my hearth?
+  - ''
+  - '"One of you perchance did quicken'
+  - Under thatch where I was born;
+  - Of the mother sorely stricken
+  - You have wept the love forlorn.
+  - Prone in death she hears my coming,
+  - Grieving for the laggard beat
+  - 'Of my footsteps slowly homing:'
+  - Do you bear love-tiding sweet?
+  - ''
+  - '"Is my sister''s wedding over?'
+  - Have you seen the merry throng
+  - Toasting bride and toasting lover
+  - To the sound of happy song?
+  - And the brave lads once went leaping
+  - Into battle, do they see
+  - Home again--or are they sleeping?
+  - Have you news of friends for me?
+  - ''
+  - '"Over their slain bodies striding'
+  - The despoiling stranger may
+  - In my home as master biding
+  - Seek my sister to betray.
+  - There no more a mother praying,
+  - Here the heavy chains that cling--
+  - Swallows from my homeland straying,
+  - Sorrow's burden do you bring?"
+  title: The Swallows
+- _poem: vile_spring
+  text:
+  - I saw her at her window set,
+  - Myself at mine all winter through;
+  - And well we loved who'd never met,
+  - Our kisses crossed the avenue.
+  - Between the lindens bare of green
+  - The sight of her made all seem gay;
+  - But now you've made the boughs a screen,
+  - Vile Spring! Why can't you keep away?
+  - ''
+  - Their leafy arches serve to ban
+  - For me that lovely seraph bright
+  - I first saw feed her feathered clan
+  - One morning when the frost was white;
+  - They summoned her with songs that so
+  - 'Became the cue for Cupid''s play:'
+  - There's nothing lovelier than snow!
+  - Vile Spring! Why can't you keep away?
+  - ''
+  - When she awakes you are the cause
+  - I cannot see her leave her bed
+  - As fresh as when Aurora draws
+  - The rosy curtains overhead.
+  - Now too at night I'm left in doubt
+  - What time my fair star hides her ray,
+  - 'And when she blows her candle out:'
+  - Vile Spring! Why can't you keep away?
+  - ''
+  - '''Tis Winter that I''m pining for:'
+  - Ah! what I'd give to hear again
+  - The sound of pelting snows that pour
+  - In music on the window-pane.
+  - What good are all your flowers to me,
+  - Your zephyrs and your suns of May,
+  - When her sweet smile I cannot see?
+  - Vile Spring! Why can't you keep away?
+  title: Vile Spring

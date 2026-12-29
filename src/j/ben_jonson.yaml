@@ -1,0 +1,44 @@
+_poet: ben_jonson
+metadata:
+  birth:
+    era: IS_AD
+    known: KNOWN_YEAR
+    num: 1572
+  death:
+    era: IS_AD
+    known: KNOWN_YEAR
+    num: 1637
+  name: Ben Jonson
+poems:
+- _poem: the_hour_glass
+  text:
+  - Consider this small dust, here in the glass,
+  - 'By atom''s mov''d:'
+  - Could you believe that this the body was
+  - Of one that lov'd;
+  - And in his mistress' flame playing like a fly,
+  - 'Was turned to cinders by her eye:'
+  - Yes; and in death, as life unblest,
+  - To have 't exprest,
+  - Even ashes of lovers find no rest.
+  title: The Hour Glass
+- _poem: to_celia
+  text:
+  - Drink to me only with thine eyes,
+  - And I will pledge with mine;
+  - Or leave a kiss but in the cup
+  - And I'll not look for wine.
+  - The thirst that from the soul doth rise
+  - Doth ask a drink divine;
+  - But might I of Jove's nectar sup,
+  - I would not change for thine.
+  - ''
+  - I sent thee late a rosy wreath,
+  - Not so much honouring thee
+  - As giving it a hope that there
+  - It could not wither'd be;
+  - But thou thereon didst only breathe,
+  - And sent'st it back to me;
+  - Since when it grows, and smells, I swear,
+  - Not of itself but thee!
+  title: To Celia

@@ -1,0 +1,165 @@
+_poet: pierre_lievre
+metadata:
+  birth:
+    era: IS_AD
+    known: KNOWN_YEAR
+    num: 1882
+  death:
+    era: IS_AD
+    known: KNOWN_YEAR
+    num: 1939
+  name: "Pierre Li\xE8vre"
+poems:
+- _poem: a_gathering_of_gallants
+  text:
+  - WHERE orange lanterns light the gravel walk,
+  - And rust the leaves of chestnut trees, belated
+  - Diners in groups familiar congregated
+  - Are mildly entertained by polished talk.
+  - ''
+  - Around blue ponds which falling chestnuts strow,
+  - Jewels and feathers scintillate and flit;
+  - Sometimes a red point through the night will glow,
+  - When cigarettes are lit;
+  - ''
+  - And while the smoke of blonde tobacco curves,
+  - And blends its scent with that of flowers that wither,
+  - You hear a gipsy music wafting higher
+  - Its sweet narcotic to caress the nerves.
+  title: A Gathering of Gallants
+- _poem: frankness
+  text:
+  - I TELL you true, it is not you I love,
+  - It is not you for whom my spirit pines ...
+  - If in my eyes my dream arising shines,
+  - As does above a pallid pool the moon,
+  - And seems in rapture exquisite to swoon,
+  - O do not think that such a brief delight
+  - Can be the bloom matured in this one night;
+  - It is not you, it is not you I love,
+  - I tell you true.
+  - ''
+  - And yet this only night be kind to me.
+  - I am so tired ... Caress me tenderly,
+  - And let me dream another love than you.
+  - Your care is sweet, my heart is sad and riven.
+  - Fain would it give what unto it is given,
+  - I tell you true.
+  title: Frankness
+- _poem: heat
+  text:
+  - As tired women languorously undress,
+  - Summer divests her, breathing roses' scent;
+  - "The mirror in her clos\xE8d chamber bent"
+  - Palely reflects her easeful idleness.
+  - ''
+  - One single beam through lowered blinds caresses
+  - And gilds her chignon like a cake baked brown,
+  - Her fragrant bosom that the sweat runs down
+  - Out of her crumpled linen softly presses.
+  - ''
+  - And while unto her feet her garments fall,
+  - With brow bent backwards by her unbound tresses
+  - The summer shuts her eyes, weighs and caresses
+  - One of her breasts with hand mechanical.
+  title: Heat
+- _poem: orientalism
+  text:
+  - SHEHERAZADE, enchantress, love-adept,
+  - Bring back to me the passion exquisite
+  - Of queens who, while they pomegranates bit,
+  - Emasculated those who slept with them.
+  - ''
+  - How I desire the wheedling arms of her
+  - Who would with madness have my love enjoyed,
+  - I who have only found in pleasures cloyed
+  - Accomplices whom gold alone can stir.
+  - ''
+  - I am sick and tired, at last, of vice's lair,
+  - Where my sad youth has suffered all distress,
+  - I know too well the flaunting shamelessness
+  - Of women gathered where shop-windows flare.
+  - ''
+  - Girls from whose pendant breasts the sap is gone,
+  - They sicken me, and they whose dyed hair falls,
+  - And they whose red mouth like a sign-board calls,
+  - And those too that you have with corset on.
+  - ''
+  - If sometimes from these joys I have not fled,
+  - If ever I have sniffed the reek of lust,
+  - Now from my heart falls down on it disgust,
+  - As an old pillow falls down from a bed.
+  - ''
+  - Stifling I long for distant palaces,
+  - And for a maid ingenuously young,
+  - Whose savorous kiss should melt upon my tongue,
+  - Like sorbet drunk from crystal chalices.
+  - ''
+  - She would have thin knees, and her budding breast
+  - Would hold me till I lost the sting of grief;
+  - Or she would cool, with waft of handkerchief
+  - '''Broidered with two gazelles, my languorous rest.'
+  - ''
+  - Her fragrant veils, O cool and delicate laces,
+  - Would slowly wave. Her fertile tenderness
+  - Would every day invent some new caress,
+  - Where fountains play in lonely garden places.
+  - ''
+  - But, a remorseless, shameless despot, I,
+  - On silken carpets sitting free from care,
+  - Would follow in my heart a vision fair,
+  - Or ponder, listening to the tales of my
+  - Sultana with blue hair.
+  title: Orientalism
+- _poem: passions_brutality
+  text:
+  - SOME Lamia of the night my passion holds,
+  - Instead of you whose furtive eyes I met
+  - Flashed through your veil, O you whose silhouette
+  - I gazed on, moulding noble raiment folds.
+  - ''
+  - Your firm-knit figure with its guessed face swims
+  - Into my longing, and I dream your charms
+  - Crushed in the hollow of my empty arms,
+  - Your ample bosom and your fleshy limbs.
+  - ''
+  - Your ghost to-morrow from my bed will flee,
+  - But all one long night-tide you will have been
+  - The mistress yielded to my passion keen,
+  - Woman whose veiled eyes have not smiled on me,
+  - And who, perhaps, are chaste.
+  title: Passion's Brutality
+- _poem: sensuality
+  text:
+  - MY fingers squeeze your fat, bent neck, and while
+  - Your chignon yields and of itself falls down,
+  - Your capsized eye-balls in your rapture drown,
+  - Your lips half-open smile.
+  - ''
+  - A hair-pin falls upon your shoulder now,
+  - And sounds thin on the floor; your arms that beat
+  - The air with strength exhausted, fondling meet
+  - With naked wrists my brow.
+  - ''
+  - And in the low room where your mirrow pales
+  - The many-times repeated round-globed lamp,
+  - Like a thick vapour in the air's warm damp
+  - Your perfume floats, and stales.
+  title: Sensuality
+- _poem: wheedling
+  text:
+  - WHEN to my powdered breasts I bent his brow,
+  - How his voice trembled desperately! Surprise
+  - Melted the hardness of his wicked eyes,
+  - His heart was yielded now.
+  - ''
+  - Up to my narrow smile his keen lips seethed,
+  - Under my flowered hat's brim he flushed and paled,
+  - My corsage, opened half, its scents exhaled,
+  - Which he with panting breathed.
+  - ''
+  - Then slipping from his hands his rings, while he
+  - Bared to my kiss his teeth, with firm caress
+  - And wheedling arms I held him motionless,
+  - 'And said: Give them to me.'
+  title: Wheedling

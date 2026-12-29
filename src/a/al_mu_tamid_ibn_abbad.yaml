@@ -1,0 +1,103 @@
+_poet: al_mu_tamid_ibn_abbad
+metadata:
+  birth:
+    era: IS_AD
+    known: KNOWN_YEAR
+    num: 1040
+  death:
+    era: IS_AD
+    known: KNOWN_YEAR
+    num: 1095
+  name: Al-Mu'tamid ibn Abbad
+poems:
+- _poem: acrostic
+  text:
+  - I HOLD thee ever in my heart; absent, Mu'tamid prays
+  - That endless as his tearful nights may be thy pleasant days,
+  - Impatient of the bridle, 'tis but   thy small hands may guide me;
+  - My desire is all a longing till I see thee   stand beside me.
+  - Ah, love of mine, the days increase, forget not Ibn Abbad.
+  - "Dear name, I trace it on my heart for ever \u2014 Itimad."
+  title: Acrostic
+- _poem: death
+  text:
+  - My share of life is finished; I am laid
+  - On my death-bed.
+  - Did he not die, our father Adam, also,
+  - And Muhammad?
+  - Dead are the princes and the potentates
+  - And none shall wake them.
+  - Tell them that triumph at my death, that Death
+  - Shall overtake them.
+  title: Death
+- _poem: go_not_beloved_and_cruel
+  text:
+  - Go not, beloved and cruel; I have not strength
+  - To say farewell to thee, thou canst not go!
+  - Behold the fountain of my tears at length
+  - Consumed away, and I have sorrowed so
+  - that in the dry wells of these barren eyes
+  - No more, no more thy treasured image lies.
+  - ''
+  - Alas, what love is this that burns like fire?
+  - Look thou, my body is a useless thing,
+  - So worn it is, so wasted with desire,
+  - I am grown lean with love; the new days bring
+  - Only new pains that sap the blood of me,
+  - Because of thee, beloved, because of thee!
+  - ''
+  - And I, whose sport was ever with the spear
+  - To the glad music of the battle-cry,
+  - Who scorned to wear the panoply of Fear,
+  - The trappings of the prudent--even I,
+  - A conqueror always--I am vanquished now.
+  - Mercy I cry! Yet merciless art thou.
+  title: Go Not, Beloved and Cruel
+- _poem: the_fountain
+  text:
+  - The sea hath tempered it; the mighty sun
+  - Polished the blade,
+  - And from the limpid sheath the sword leaps forth;
+  - Man hath not made
+  - A better in Damascus--though for slaughter
+  - Hath steel somewhat advantage over water.
+  title: The Fountain
+- _poem: the_physician
+  text:
+  - Pale fingers of the drowsy dawn have rent
+  - The garment of the night, and thou, beloved,
+  - Tearest the sad weeds of my discontent
+  - With dawn-tipped fingers.
+  - Wherefore I invent
+  - A medicine from the moisture of thy lips
+  - And from the roses that thy cheeks have lent,
+  - To cure my melancholy.
+  title: The Physician
+- _poem: to_salma_from_battle
+  text:
+  - Salma, Salma, have I forgotten thee?
+  - In the glow of the fight I remember the night
+  - When we parted;
+  - (Axe on sword, sword on mace!)
+  - And we stood face to face
+  - Burning-hearted.
+  - In the forest of spears
+  - Thy vision appears
+  - To confound me;
+  - When the battle-alarms
+  - Threaten, Salma, thy arms
+  - Are around me.
+  - Salma, Salma, I have remembered thee!
+  title: To Salma, from Battle
+- _poem: woo_not_the_world
+  text:
+  - Woo not the world too rashly, for behold,
+  - Beneath the painted silk and broidering,
+  - It is a faithless and inconstant thing.
+  - (Listen to me, Mu'tamid growing old.)
+  - ''
+  - And we--that dreamed youth's blade would never rust,
+  - Hoped wells from the mirage, roses from the sand--
+  - The riddle of the world shall understand
+  - And put on wisdom with the robe of dust.
+  title: Woo Not the World

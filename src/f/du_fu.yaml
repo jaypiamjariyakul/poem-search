@@ -1,0 +1,589 @@
+_poet: du_fu
+metadata:
+  birth:
+    era: IS_AD
+    known: KNOWN_YEAR
+    num: 712
+  death:
+    era: IS_AD
+    known: KNOWN_YEAR
+    num: 770
+  name: Du Fu
+poems:
+- _poem: a_farewell_ode
+  text:
+  - The world is full of battle.
+  - Why wilt thou ride away?
+  - Thy friends all weeping round thee
+  - Because thou wilt not stay.
+  - And yet your horse you saddle
+  - For yon lone city gray.
+  - ''
+  - The leaves are falling, falling;
+  - The year is waxing old.
+  - The mountains and the rivers
+  - The frosty snows enfold.
+  - That parting but of yesterday
+  - Taught how they felt of old!
+  title: A Farewell Ode
+- _poem: an_autumn_view
+  text:
+  - Across our view no bounds clear Autumn throws.
+  - "Yet mass\xE9d shades along the distance rise."
+  - Yon waters take pure colors from the skies.
+  - O'er yon lone town the veiling mist wave flows.
+  - ''
+  - The few last leaves the breezes bear away.
+  - Yon hills though far, behind them sets the sun.
+  - Ah! why is not, lone Crane, thy journey done
+  - When all the Woods with dizzy cawings sway?
+  title: An Autumn View
+- _poem: chin_chou
+  text:
+  - This temple to the north of Ch'in-chou walls
+  - Is said to be the home of former kings.
+  - 'About its age creep moss and slimy things:'
+  - The colors peeling from its empty halls.
+  - ''
+  - The dew-pearled leaves against the moonbeams play.
+  - The mountain breeze the clouds across it brings.
+  - The River turns in mere contempt away,
+  - And eastward from this sullen sorrow flings.
+  - ''
+  - Where myriad peaks in wildered chaos peer,
+  - Covered with clouds although no wind be near,
+  - In rock-strewn valley cowers this lonely town.
+  - Ere night the Moon will o'er the Pass appear.
+  - ''
+  - In you far country why so long delay?
+  - He comes not back who Lou-lan went to slay.
+  - Across the clouds of dust and mist I stare
+  - Whose broken soughings brush my face all day.
+  title: Ch'in Chou
+- _poem: dawn
+  text:
+  - In Po-ti town the watchman's rap is over for tonight.
+  - On Yang-t'ai Hill the dawn grows up from darkness into light.
+  - Upon the lofty mountain peaks the sunlight glances chill.
+  - "Below o'er mass\xE9d ranges sleep the night-dark cloudlets still."
+  - ''
+  - Above the river's bank up peers a slowly gliding sail.
+  - The day so clear makes audible each falling leaflet frail.
+  - Beside the gate of woven thorn pass by a pair of deer.
+  - Ah! could I join your troop to go where fairies linger near!
+  title: Dawn
+- _poem: dreaming_of_li_bai
+  text:
+  - I
+  - ''
+  - If death parts us, the tears will dry one day,
+  - But separation in life feeds endless pain.
+  - Since you were exiled far away from your home
+  - "I\u2019ve heard no news from pestilent Jiangnan\u2014"
+  - After you came to visit my dreams last night
+  - "I know how much I miss the friend who\u2019s gone."
+  - Caught like a bird in the net of the law,
+  - How did you free your wings to soar at dawn?
+  - Oh, but I fear it was no living soul
+  - That flew through passes, over boundless plain.
+  - Your soul first crossed when maple woods were green;
+  - Passes grow dark as you head back again.
+  - "The sinking moon illumines my bedroom rafters\u2014"
+  - Is that your face I see by light of the moon?
+  - Rivers are deep, the waves run high and wide,
+  - And water dragons lurk to catch the crane!
+  - ''
+  - II
+  - ''
+  - "All day I\u2019ve watched the floating clouds in motion;"
+  - The restless wanderer still has not arrived.
+  - "Three nights running you\u2019ve visited my dreams\u2014"
+  - Affectionate concern, my friend, so kind!
+  - Each time you said goodbye you seemed on edge,
+  - "Ruefully said, \u201CIt isn\u2019t easy to find"
+  - My way down turbulent rivers, over the lakes;
+  - "My oars may break, my boat capsize in the wind!\u201D"
+  - "You\u2019d leave my door scratching your white-haired head"
+  - "As if your life\u2019s ambitions were undermined."
+  - "Dullards in caps of office swarm the city\u2014"
+  - The best of men alone remains deprived.
+  - Who says no one escapes the net of heaven?
+  - "This man grows old\u2014at best has just survived!"
+  - Immortal fame, hard to enjoy in the tomb,
+  - Will not replace joys that were never lived!
+  title: Dreaming of Li Bai
+- _poem: homesickness
+  text:
+  - Upon the river's whiteness the birds more clearly fly.
+  - And with the greenness of the hills the flowers more brightly vie.
+  - In gazing on them all this Spring has slowly passed away.
+  - The day that brings me home again--how long will Time deny?
+  title: Homesickness
+- _poem: hsi_shih
+  text:
+  - As Beauty is of all the world admired,
+  - Obscurity no longer her could hide.
+  - 'That morn a maiden washing by the brook:'
+  - That eve a Prince's bride.
+  - In humble state how different from the rest?
+  - When Fortune came they noted her how rare.
+  - Attendants then she had to tire her hair,
+  - And aiding hands arranged her silken vest.
+  - 'Her Lord''s love sought to aid her beauty fair:'
+  - In her all flaw his tenderness would hide
+  - Might not attend her in her chariot there.
+  - When she their busy offices declined,
+  - They, that they could not frown like her, repined.
+  title: Hsi Shih
+- _poem: my_reflection_by_night
+  text:
+  - Some scattered grass. A shore breeze blowing light.
+  - A giddy mast. A lonely boat at night.
+  - The wide-flung stars o'erhang all vasty space.
+  - The moonbeams with the Yangtze's current race.
+  - ''
+  - How by my pen can I to fame attain?
+  - Worn out, from office better to refrain.
+  - Drifting o'er life--and what in sooth am I?
+  - A sea-gull floating twixt the Earth and Sky.
+  title: My Reflection by Night
+- _poem: snow_at_changsha
+  text:
+  - Out of the north the snow
+  - 'Is assaulting Changsha:'
+  - Its clouds over Hunan go
+  - '(Where few snows are):'
+  - A myriad homes makes cold
+  - Far borne on the gale
+  - With scattered leaflets old
+  - Where raindrops hail,
+  - Not grown to flake-like flowers.
+  - ''
+  - Empty of angels pale
+  - Flaccid my purse.
+  - Yet a silver pot may bail
+  - Credit for wine.
+  - No one to fetch it? Why then
+  - I drain off the froth.
+  - Must I wait again and again
+  - Till the dizzy crows
+  - Come home to their roosting bowers?
+  title: Snow at Changsha
+- _poem: the_brides_lament
+  text:
+  - Where choked with hemp and weeds the dodder grows
+  - It lowly creeps and hides its drooping head.
+  - Your daughter better to have cast away
+  - Beside the road, than to a soldier wed.
+  - ''
+  - As your young wife I dressed my maiden hair;
+  - Yet had not time, alas, to warm your bed.
+  - At twilight married, Dawn brought sad farewell--
+  - Short hours of hurry that too quickly fled.
+  - ''
+  - Hoyang indeed is not so very far--
+  - That frontier post to which your steps are sped.
+  - But how can I before your parents serve
+  - Ere yet our marriage rites are finished?
+  - ''
+  - Both day and night my parents kept retired
+  - My tender life; until, the maiden's due,
+  - The time arrived that I should married be.
+  - Then my old pets accompanied me too.
+  - ''
+  - Beside the Realm of Death you live--Ah! me!--
+  - My heart is rung with anguish and with rue.
+  - In hesitation trembles all my frame.
+  - And yet I swear I long to go with you.
+  - ''
+  - Upon our recent marriage do not dwell!
+  - Set all your heart your duties stern to do.
+  - For if your wife were with you in the host,
+  - In vain, I fear, would arms or glory sue.
+  - ''
+  - Alas! that I, of humble parents born,
+  - Too long have tender silk and samite worn!
+  - My thoughts no more can silk or samite sway,
+  - As my sad tears wash all my rouge away.
+  - ''
+  - I lift my eyes to see the birds that fly--
+  - Both great and small, all pairing in the sky--
+  - All human things the gales of Fate constrain.
+  - Ah! were I only joined to you again!
+  title: The Bride's Lament
+- _poem: the_chariots_go_forth_to_war
+  text:
+  - 'Chariots rumble and roll: horses whinny and neigh.'
+  - footmen at their girdle bows and arrows display.
+  - Fathers, mothers, wives, and children by them go--
+  - '''Tis not the choking dust alone that strangles what they say!'
+  - Their clothes they clutch; their feet they stamp; their crush blocks up the way.
+  - The sounds of weeping mount above the clouds that gloom the day.
+  - ''
+  - The passers-by inquire of them, "But whither do you go?"
+  - 'They only say: "We''re mustering--do not disturb us so."'
+  - These fifteen years and upwards, the Northern Pass defend;
+  - And still at forty years of age their service does not end.
+  - All young they left their villages--just registered were they--
+  - The war they quitted sees again the same men worn and gray.
+  - And all along the boundary their blood has made a sea.
+  - But never till the World is his, will Wu Huang happy be!
+  - ''
+  - Have you not heard--in Shantung there two hundred districts lie.
+  - All overgrown with briar and weed and wasted utterly?
+  - The stouter women swing and hoe and guide the stubborn plough,
+  - The fields have lost their boundaries--the corn grows wildly now.
+  - And routed bands with hunger grim come down in disarray
+  - To rob and rend and outrage them, and treat them as a prey.
+  - ''
+  - Although the leaders question them, the soldiers' plaints resound.
+  - And winter has not stopped the war upon the western bound.
+  - And war needs funds; the Magistrates for taxes press each day.
+  - The land tax and the duties--Ah! how shall these be found?
+  - ''
+  - In times like this stout sons to bear is sorrow and dismay.
+  - Far better girls--to marry, to a home not far away.
+  - But sons!--are buried in the grass!--yon Tsaidam's waste survey!
+  - The bones of those who fell before are bleaching on the plain.
+  - Their spirits weep our ghosts to hear lamenting all their pain.
+  - Beneath the gloomy sky there runs a wailing in the rain.
+  title: The Chariots Go Forth to War
+- _poem: the_crescent_moon
+  text:
+  - The crescent Moon desired to mount on high.
+  - "Its slanting course ne'er grew to orb\xE9d sway."
+  - A little while it peered above the Hill;
+  - Then lost in cloudy Sunset passed away.
+  - ''
+  - The Milky Way no change of color knew.
+  - No lofty peaks gleamed chiller for its fears.
+  - The dews that fall so white within the Court
+  - The flowers' cups wept full with quiet tears.
+  title: The Crescent Moon
+- _poem: the_excursion
+  text:
+  - I
+  - ''
+  - How delighted, at sunset, to loosen the boat!
+  - A light wind is slow to raise waves.
+  - Deep in the bamboo grove, the guests linger;
+  - The lotus-flowers are pure and bright in the cool evening air.
+  - The young nobles stir the ice-water;
+  - The Beautiful Ones wash the lotus-roots, whose fibers are like silk threads.
+  - A layer of clouds above our heads is black.
+  - It will certainly rain, which impels me to write this poem.
+  - ''
+  - II
+  - ''
+  - The rain comes, soaking the mats upon which we are sitting.
+  - A hurrying wind strikes the bow of the boat.
+  - The rose-red rouge of the ladies from Yueh is wet;
+  - The Yen beauties are anxious about their kingfisher-eyebrows.
+  - We throw out a rope and draw in to the sloping bank. We tie the boat to the willow-trees.
+  - We roll up the curtains and watch the floating wave-flowers.
+  - Our return is different from our setting out. The wind whistles and blows in great
+    gusts.
+  - By the time we reach the shore, it seems as though the Fifth Month were Autumn.
+  title: The Excursion
+- _poem: the_fading_moon
+  text:
+  - 17th of 8th moon
+  - ''
+  - The Autumn Moon is rounded still this night.
+  - At Kiang-tsun I pass my lonely age.
+  - 'I roll the blind: she yet pours down her light.'
+  - She follows aye my staff-propped pilgrimage.
+  - ''
+  - Her piercing beams the hidden dragons know.
+  - Her radiance wakes the fluttering birds from rest.
+  - In orange groves stands my thatched bungalow.
+  - All purity in this fresh dew expressed.
+  title: The Fading Moon
+- _poem: the_firefly
+  text:
+  - Born from rotting grasses damp
+  - Still the daylight thou must fear,
+  - On my scroll thy tiny lamp
+  - Scarcely lets the words appear.
+  - But on stranger's dress from far
+  - Shinest thou a tender star.
+  - Or when wind-borne on the gauze
+  - Of my window making pause,
+  - Small thy phosphorescent beam
+  - As a fairy's eye doth gleam.
+  - From the rain you safely hide
+  - In the woodland undescried.
+  - But once November's frosts are chill
+  - Thou leaflike fadest from the hill.
+  title: The Firefly
+- _poem: the_harvest_moon
+  text:
+  - 15th of 8th moon
+  - ''
+  - The flying mirror of the Moon is dazzling in mine eyes.
+  - But, broken like a sword, my hope that distant home denies.
+  - I come from wandering o'er the Earth--a creeping weed am I!
+  - I seek the elixir of life--but ah! you Heaven is high.
+  - ''
+  - These moon-lit waters one would think were made of frost and snow.
+  - While in the woods each feathered bird the piercing moonbeams show.
+  - Upon the Rabbit in the Moon I stare, and gazing dote;
+  - As though I hoped to count the hairs upon his snowy coat.
+  title: The Harvest Moon
+- _poem: the_imperial_tombs
+  text:
+  - The girdle ornaments are chill
+  - Of those that serve about the Tomb,
+  - Lost in the chamber's vaulted gloom.
+  - And there the Hall of State is still;
+  - But when the wind of Autumn sere
+  - Comes wailing through the Palace drear.
+  - ''
+  - The Moon o'erpeers the land of Ch'in,
+  - 'Now sloping down unto the West:'
+  - The Dragon Pool comes creeping in
+  - The ancient building to invest.
+  - Another day of travel done,
+  - We anchor with the setting sun.
+  - ''
+  - The water clock with dripping clear
+  - 'As then marks out the passing Time:'
+  - And in my memory rise anear
+  - 'Those Gardens glittering white with rime:'
+  - A thousand miles away I view
+  - The Tombs and Yellow Hill anew.
+  title: The Imperial Tombs
+- _poem: the_kindly_rain
+  text:
+  - The kindly rain its proper season knows.
+  - With gentle Spring aye born in fitting hour.
+  - Along the Wind with cloaking Night it goes.
+  - Enmoistening, fine, inaudible it flows.
+  - ''
+  - The clouds the mountain paths in darkness hide.
+  - And lonely bright the vessels' lanterns glower.
+  - Dawn shows how damp the blushing buds divide.
+  - And flowers droop head-heavy in each bower.
+  title: The Kindly Rain
+- _poem: the_lost_beauty
+  text:
+  - Cut off from all--my beauty only left--
+  - My gloomy dwelling in a hollow vale.
+  - I sighing say, "Mid Trees and grass, ah me!
+  - What can my parents goodly name avail?"
+  - ''
+  - '"Within the Wall old days are swept away.'
+  - My brothers' lofty rank could nought prevail.
+  - 'For they are slain: our scattered flesh and bone'
+  - Unburied lies--All left me to bewail!"
+  - ''
+  - '"The world''s desire is overborne by woe.'
+  - The fate of Man a candle's flickering light.
+  - And my betrothed--alas! the wanton boy--
+  - Has made a lovelier face his heart's delight.
+  - ''
+  - '"Its time of flowering the Hibiscus knows.'
+  - The Birds of Love dispart not in the Night.
+  - But when He sees his new bride's happy smile
+  - The old love's sobbing is forgotten quite.
+  - ''
+  - '"Upon the Hill''s pure breast the Spring is clear;'
+  - But turbid when the Hill it leaves behind!
+  - My maid, returned with food my pearls have brought,
+  - To patch our humble roof has creepers twined.
+  - ''
+  - '"The flowers I pluck I place not in my hair.--'
+  - The cypress leaves my idle fingers bind.
+  - 'To this chill air my green silk sleeves are thin:'
+  - Mid bamboos tall my fading Day declined!"
+  title: The Lost Beauty
+- _poem: the_milky_way
+  text:
+  - Often hidden, often bright,
+  - Clearest on an autumn night,
+  - Sometimes covered with the shroud
+  - Of some fleecy streak of cloud,
+  - Yet, when passed, thou dost appear
+  - All the night both bright and clear.
+  - In and out thy starry doors
+  - Fly the fairies of the sky,
+  - For we see them opening, closing,
+  - As each spirit passes by.
+  - Thou descendest with the moon
+  - 'Down the high empyrean hill:'
+  - Ah, but thy most precious boon
+  - When thou holdest breathless still,
+  - Lest the weaver maid might miss
+  - Her herdboy lover's annual kiss.
+  title: The Milky Way
+- _poem: the_mockingbird
+  text:
+  - What! Is the mocking bird come?
+  - The Spring, he comes to say,
+  - The Spring is here today.
+  - All sounds, all words he knows.
+  - His feathers preen how he will,
+  - He is the same bird still.
+  - ''
+  - Where flowers most thickly screen,
+  - Difficult to be seen,
+  - His varying notes deride
+  - The topmost boughs between.
+  - If out of time he chide.
+  - Lo! slander at your side!
+  title: The Mockingbird
+- _poem: the_music_of_the_spheres
+  text:
+  - The flutes that pipe in Chin-ch'eng town confuse the light of day.
+  - Half lost in clouds, the river breeze the one half bears away.
+  - Such music is confined to heaven, for Spirits ears alone.
+  - How rarely can mere mortals catch the echo's distant play!
+  title: The Music of the Spheres
+- _poem: the_reinforcements
+  text:
+  - At dawn the camp I enter by Loyang's eastern gate.
+  - At eve upon the floating bridge I stand to meditate
+  - The rays of sunset glint upon the banner floating wide.
+  - A shrilling wind and horses' neighs resound on every side.
+  - ''
+  - A myriad of tents in ordered rows are set upon the sand,
+  - The men each other hailing as each one quits his band.
+  - In mid-sky high suspended the moon is sailing bright.
+  - This discipline makes desolate the loneliness of night.
+  - ''
+  - With wailings intermittently a mournful reed pipe sobs.
+  - Disheartened seem the warriors; no breast with ardour throbs.
+  - Were some one now to ask me who may the General be,
+  - At random guessing I would say, some flaunting Ko is he.
+  title: The Reinforcements
+- _poem: the_rivers_brim
+  text:
+  - One day of Spring went stealing to Chang-an River's side
+  - An ancient rustic-weeping. To check his sobs he tried.
+  - The Palace doors are firmly locked. Beside the river's brim
+  - Do willows slim and rushes put forth their green for him?
+  - ''
+  - He sees again, Ah! sadly, the rainbow banners play,
+  - And all the Southern Garden reflecting Love's array,
+  - And Yang Kuei-fei the lovely beside her lover ride
+  - Together in one chariot attending at his side.
+  - ''
+  - Before the chariot eunuchs their bows and arrows bear.
+  - The courser champs his golden bit. She turns her body fair,
+  - And looking up to heaven with one bright smile she brings
+  - From out the clouds a captive of Love with beating wings.
+  - ''
+  - Those eyes so bright--those teeth so white--today where may they be?
+  - The place her blood defiled her soul again my never see.
+  - As Eastward through the Gorges the shining waters bore,
+  - So flowing on or stopping these lovers meet no more.
+  - ''
+  - Ah! man is born for loving.--My breast is wet with tears.
+  - With river grass and river flowers if ended all our fears!
+  - Amid our country's twilight the Tatar horsemen ride.
+  - Their dust clouds fill the city; the very roads they hide.
+  title: The River's Brim
+- _poem: the_runners_of_shih_hao
+  text:
+  - An incident of civil war
+  - ''
+  - The twilight gloamed. At Shih-hao Tsun I stayed.
+  - Night soldiers brought the inmates to arrest.
+  - 'The old man leapt the wall and fled afraid:'
+  - To meet them issued his old wife distressed.
+  - ''
+  - Shouted the soldiers tones in anger strong.
+  - The woman's voice was broken with her woe.
+  - I heard her say that her three sons had gone
+  - To war at Yeh-ch'eng. They were forced to go.
+  - ''
+  - 'That two were dead the last one wrote to say:'
+  - And he in constant jeopardy, he wrote.
+  - Those dead were gone forever. Aye! Aye! Aye!
+  - (With what a choke the words tore up her throat.)
+  - ''
+  - Within the house there now was no one left--
+  - Only her infant grandson at the breast,
+  - And his poor mother, thus of all bereft,
+  - In worn and tattered robe was scantily dressed.
+  - ''
+  - The poor old soul, enfeebled, aged and worn,
+  - Through the dark night must with the soldiers go--
+  - Her enemies! With agitation torn,
+  - To cook a meal she hurries to and fro.
+  - ''
+  - 'Their voices'' sound the lengthening hours consume:'
+  - And weeping dies in strangling sobs away.
+  - The light returns.--As I my road resume,
+  - But sad farewells to that old man I say.
+  title: The Runners of Shih Hao
+- _poem: the_setting_sun
+  text:
+  - The curtain-hooks were gilt as sunset sank.
+  - Springtide along the torrents turns to gloom.
+  - Wafts from green shores yon gardens' sweet perfume.
+  - The gatherers of fuel, their meal to cook,
+  - Have stayed their vessel on a sandy bank.
+  - ''
+  - The shrieking birds that fight to settle there
+  - Fall down. And all about the garden--look!--
+  - A cloud of insects flying in the air.
+  - Oh! muddy lees of wine!--who made you so
+  - That one deep draught will scatter all my woe?
+  title: The Setting Sun
+- _poem: the_tatar_horse
+  text:
+  - A Tatar horse from Derbend, all slimness, muscle, bone,
+  - 'By ears erect like bamboo shoots its fiery spirit shown:'
+  - 'Hoofs swift as wind that spurn at space in rapid light career:'
+  - Fit to be trusted with your life in peril far or near.--
+  - Ah, since a steed like this you own of such a haughty strength,
+  - To burst across a thousand miles were but a journey's length.
+  title: The Tatar Horse
+- _poem: the_waning_moon
+  text:
+  - 16th of 8th moon
+  - ''
+  - Last night poured forth the Moon's bright golden waves.
+  - And all shall tell how pure this Autumn's dew.
+  - The mountains seemed to spread across the Earth.
+  - The Milky Way flowed past high Heaven through.
+  - ''
+  - Fuel seekers from ravines with songs return.
+  - A lone flute in the town its woe uplifts.
+  - 'From dreams disordered starts the fisher boy:'
+  - At midnight's hour across the stream he drifts.
+  title: The Waning Moon
+- _poem: thoughts_of_home
+  text:
+  - Amid the jade-green willow trees two golden orioles sing.
+  - Across the clear blue sky a flight of soaring egrets wing.
+  - The sighs of chilly Autumn, that breathe eternal snow
+  - From Ormei's lofty mountain, about the casement flow.
+  - Ah! would that they could take me back the thousand miles and more
+  - From hence to home--those goodly ships that anchor at my door.
+  title: Thoughts of Home
+- _poem: to_the_moon
+  text:
+  - The Autumn drawing up along the Night,
+  - Amidst mankind the Moon casts shadows bright.
+  - The Toad sinks not amid the Milky Way.
+  - His elixirs the Hare pounds on for aye.
+  - ''
+  - All brings but sorrow to my heart sincere!
+  - And makes my whitening hair more white appear.
+  - O'er all the earth resound loud war's alarms.
+  - Illume no more, oh Moon! these traitors' arms.
+  title: To the Moon
+- _poem: yo_yang_tower
+  text:
+  - Long since the fame of Tung-ting Lake I knew.
+  - At last from Yo-yang Tower its truth I view.
+  - To south and east two countries it divides;
+  - While Earth and Sky swim ever on its tides.
+  - ''
+  - No friend and no relation here engage.
+  - This lonely boat my all in sickly age.
+  - The war horse tramps the hills 'twixt home and me.
+  - Yea, o'er this rail my tears fall bitterly.
+  title: Yo-Yang Tower

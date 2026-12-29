@@ -1,0 +1,19 @@
+_poet: gelett_burgess
+metadata:
+  birth:
+    era: IS_AD
+    known: KNOWN_YEAR
+    num: 1866
+  death:
+    era: IS_AD
+    known: KNOWN_YEAR
+    num: 1951
+  name: Gelett Burgess
+poems:
+- _poem: the_purple_cow
+  text:
+  - I Never saw a Purple Cow,
+  - I never hope to see one;
+  - But I can tell you, anyhow,
+  - I'd rather see than be one.
+  title: The Purple Cow

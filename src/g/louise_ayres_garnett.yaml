@@ -1,0 +1,38 @@
+_poet: louise_ayres_garnett
+metadata:
+  birth:
+    era: IS_AD
+    known: KNOWN_YEAR
+    num: 1877
+  death:
+    era: IS_AD
+    known: KNOWN_YEAR
+    num: 1937
+  name: Louise Ayres Garnett
+poems:
+- _poem: outcast
+  text:
+  - 'The waters cast him out:'
+  - A toppled tower of ivory,
+  - His naked body lies upon the sands--
+  - Nameless,
+  - Beautiful,
+  - Unreachable.
+  - ''
+  - Like a cloudy breath
+  - The Seeking-thing within him
+  - Has gone forth
+  - To claim identity.
+  - ''
+  - I cannot weep as I see him--
+  - Beautiful,
+  - Venturesome,
+  - Stripped and free.
+  title: Outcast
+- _poem: the_tree_of_hope
+  text:
+  - I plant a seed of Hope, and ere the tread
+  - Of nimble-footed Day has run the hours,
+  - The seed has grown a tree that woos the skies,
+  - Its verdant branches starred with golden flowers.
+  title: The Tree of Hope

@@ -1,0 +1,195 @@
+_poet: horace
+metadata:
+  birth:
+    era: IS_BC
+    known: KNOWN_YEAR
+    num: 65
+  death:
+    era: IS_BC
+    known: KNOWN_YEAR
+    num: 8
+  name: Horace
+poems:
+- _poem: the_immortality_of_verse
+  text:
+  - Lest you should think that verse shall die,
+  - Which sounds the silver Thames along,
+  - Taught on the wings of truth to fly
+  - Above the reach of vulgar song;
+  - ''
+  - Though daring Milton sits sublime,
+  - In Spenser native Muses play;
+  - Nor yet shall Waller yield to time,
+  - Nor pensive Cowley's mortal lay.
+  - ''
+  - Sages and chiefs long since had birth
+  - Ere Caesar was, or Newton named;
+  - These raised new empires o'er the earth,
+  - And those, new heavens and systems framed.
+  - Vain was the chief's, the sage's pride!
+  - They had no poet, and they died.
+  - In vain they schemed, in vain they bled!
+  - They had no poet, and are dead.
+  title: The Immortality of Verse
+- _poem: to_maecenas
+  text:
+  - Descended of an ancient line,
+  - That long the Tuscan scepter sway'd,
+  - Make haste to meet the generous wine,
+  - 'Whose piercing is for thee delayl''d:'
+  - The rosy wreath is made;
+  - And artful hands prepare
+  - The fragrant Syrian oil, that shall perfume thy hair.
+  - ''
+  - When the wine sparkles from afar,
+  - An the well-natur'd friend cries, come away;
+  - Make haste and leave thy business and thy care,
+  - Nor mortal interest can be worth thy stay.
+  - Leave, for a while, thy costly country seat;
+  - And, to be great indeed, forget
+  - The nauseous pleasures of the great.
+  - ''
+  - 'Make haste and come:'
+  - Come and forsake thy cloying store;
+  - Thy turret that surveys from high
+  - The smoke, and wealth, and noise of Rome,
+  - And all the busy pageantry
+  - That wise men scorn, and fools adore.
+  - Come, give thy soul a loose, and taste the pleasures of the poor.
+  - ''
+  - Sometimes 'tis grateful for the rich to try
+  - 'A short vicissitude, and fit of poverty:'
+  - A savory dish, a homely treat,
+  - Where all is plain, where all is neat,
+  - Without the stately spacious room,
+  - The Persian carpet, or the Tyrian loom,
+  - Clear up the cloudy foreheads of the great.
+  - ''
+  - The sun is in the Lion mounted high;
+  - The Syrian star barks from afar,
+  - And with his sultry breath infects the sky;
+  - The ground below is parch'd, the heavens above us fry.
+  - The shepherd drives his fainting flock
+  - Beneath the covert of a rock,
+  - 'And seeks refreshing rivulets nigh:'
+  - The sylvans to their shades retire,
+  - Those very shades and streams new shades and streams require,
+  - And want a cooling breeze of wind to fan the raging fire.
+  - Thou, what befits the new Lord Mayor;
+  - And what the city factions dare,
+  - And what the Gallic arms will do,
+  - And what the quiver-bearing foe,
+  - 'Art anxiously inquisitive to know:'
+  - ''
+  - But God has wisely hid from human sight
+  - The dark decrees of future fate,
+  - And sown their seeds in depths of night.
+  - He laughs at all the giddy turns of state.
+  - Where mortals search too soon, and fear too late.
+  - ''
+  - Enjoy the present smiling hour,
+  - And put it out of Fortune's power;
+  - The tide of business, like the running stream,
+  - Is sometimes high and sometimes low,
+  - A quiet ebb or a tempestuous flow,
+  - And always in extreme.
+  - ''
+  - Now with a noiseless gentle course
+  - It keeps within the middle bed;
+  - Anon it lifts aloft its head,
+  - And bears down all before it with impetuous force;
+  - And trunks of trees come rolling down,
+  - 'Sheep and their folds together drown:'
+  - Both house and homestead into seas are borne,
+  - And rocks are from their old foundations torn,
+  - And woods, made thin with winds, their scatter'd honors mourn.
+  - ''
+  - Happy the man, and happy he alone,
+  - 'He, who can call today his own:'
+  - He who secure within, can say,
+  - Tomorrow do thy worst, for I have lived today.
+  - Be fair or foul, or rain or shine,
+  - The joys I have possess'd, in spite of fate, are mine.
+  - Not Heaven itself upon the past has power,
+  - But what has been, has been, and I have had my hour.
+  - ''
+  - Fortune that with malicious joy
+  - Does man, her slave, oppress,
+  - Proud of her office to destroy,
+  - 'Is seldom pleased to bless:'
+  - Still various, and inconstant still,
+  - But with an inclination to be ill,
+  - Promotes, degrades, delights in strife,
+  - And makes a lottery of life.
+  - I can enjoy her while she is kind;
+  - But when she dances in the wind,
+  - And shakes her wings, and will not stay,
+  - I puff the prostitute away;
+  - 'The little or the much she gave, is quietly resign''d:'
+  - Content with poverty my soul I arm,
+  - And Virtue, though in rags, will keep me warm.
+  - ''
+  - What is 't to me,
+  - Who never sail in her unfaithful sea,
+  - If storms arise, and clouds grow black;
+  - If the mast split, and threaten wreck?
+  - Then let the greedy merchant fear
+  - For his ill-gotten gain,
+  - And pray to gods that will not hear
+  - While the debating winds and billows bear
+  - His wealth unto the main.
+  - For me, secure from Fortune's blows,
+  - Secure of what I cannot lose,
+  - In my small pinnace I can sail,
+  - Contemning all the blustering roar;
+  - And running with a merry glee,
+  - With friendly stars my safety seek
+  - Within some little winding creek,
+  - And see the storm ashore.
+  title: "To M\xE6cenas"
+- _poem: to_thaliarchus
+  text:
+  - Behold yon mountain's hoary height,
+  - Made higher with new mounts of snow;
+  - Again behold the winter's weight
+  - 'Oppress the laboring woods below:'
+  - And streams with icy fetters bound,
+  - Benumb'd and cramp'd to solid ground.
+  - ''
+  - With well-heap'd logs dissolve the cold,
+  - And feed the genial hearth with fires;
+  - Produce the wine, that makes us bold,
+  - And sprightly wit of love inspires.
+  - For what hereafter shall betide,
+  - God, if 'tis worth his care, provide.
+  - ''
+  - Let him alone, with what he made,
+  - 'To toss and turn the world below:'
+  - At his command the storms invade;
+  - The winds by his commission blow;
+  - Till with a nod he bids them cease,
+  - And then the calm returns, and all is peace.
+  - ''
+  - Tomorrow and her works defy,
+  - Lay hold upon the present hour,
+  - And snatch the pleasures passing by,
+  - To put them out of Fortune's power.
+  - Nor Love, nor Love's delights, disdain;
+  - Whate'er thou gett'st today is gain.
+  - ''
+  - Secure those golden, early joys,
+  - That youth, unsour'd by sorrow, bears,
+  - Ere withering Time the taste destroys
+  - With sickness and unwieldy years.
+  - For active sports, for pleasing rest,
+  - This is the time to be possessed;
+  - The best is but in season best.
+  - ''
+  - The appointed hour of promis'd bliss,
+  - The pleasing whisper in the dark,
+  - The half-unwilling, willing kiss,
+  - The laugh that guides thee to the mark,
+  - When the kind nymph would coyness feign,
+  - 'And hides but to be found again:'
+  - These, these are joys, the gods for youth ordain.
+  title: To Thaliarchus

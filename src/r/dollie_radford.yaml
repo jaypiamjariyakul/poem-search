@@ -1,0 +1,453 @@
+_poet: dollie_radford
+metadata:
+  birth:
+    era: IS_AD
+    known: KNOWN_YEAR
+    num: 1858
+  death:
+    era: IS_AD
+    known: KNOWN_YEAR
+    num: 1920
+  name: Dollie Radford
+poems:
+- _poem: a_bride
+  text:
+  - I saw your portrait yesterday,
+  - Set in a golden frame;
+  - Around it twines a blossom-spray,
+  - Beneath it is your name.
+  - ''
+  - And tender smiles are round your mouth,
+  - High thoughts are on your brow,
+  - The world is beautiful as Youth,
+  - You are so happy now.
+  - ''
+  - The shining gates are opened wide,
+  - Love stretches forth his hand
+  - And bids the bridegroom bring his bride
+  - Into the promised land.
+  - ''
+  - And you and he dwell there alone,
+  - Beneath Love's radiant sky,
+  - While all the world's great grief and moan,
+  - As a sad dream pass by.
+  - ''
+  - Yet on Love's flowers strange and rare,
+  - Your saddest tears may fall,
+  - And in Love's country you may fare
+  - The loneliest of all.
+  title: A Bride
+- _poem: a_modern_polypheme
+  text:
+  - A flash of colour through the trees,
+  - A step upon the trembling plank,
+  - A white sail flapping in the breeze,
+  - And then a maiden leaves the bank.
+  - ''
+  - Each day I watch her, as she guides
+  - Her little boat with dexterous hand,
+  - And like a river goddess rides
+  - In gracious triumph through the land.
+  - ''
+  - I watch her as she lightly tacks,
+  - And marvel at the art which steers
+  - Her boat into the quiet "backs,"
+  - And sorrow when it disappears.
+  - ''
+  - Who, in the summer evening, knows
+  - What gentle feelings fill her breast,
+  - Or by what bower the water flows
+  - Which bears her dingy to its rest?
+  - ''
+  - Perchance a lover, dark and tall,
+  - Awaits her in some flowery nook,
+  - And gazing at her gathers all
+  - Her thoughts, as from an open book.
+  - ''
+  - Perchance--I have not learnt her name,
+  - I know not where her home may be,
+  - For one brief space alone I claim
+  - Her beauty, as she passes me.
+  - ''
+  - For then the Heaven-winged dreams, which smile
+  - And fade in youth's first golden hour,
+  - Come back and soothe my soul awhile
+  - As the sweet perfume of a flower.
+  - ''
+  - And so I watch for her nor care
+  - Where Acis tarries down the stream--
+  - Enough to see her, I forswear
+  - Thy black emotions, Polypheme!
+  title: A Modern Polypheme
+- _poem: amid_a_crown_of_radiant_hills
+  text:
+  - Amid a crown of radiant hills,
+  - A little wood with blossoms rare
+  - Breathes sweetly, while the young lark trills
+  - His new learnt melody and fills
+  - The fragrant air.
+  - ''
+  - Among its boughs the fresh winds play,
+  - And, where the spreading branches part,
+  - The sun-light drops from spray to spray,
+  - And seeks the ferny streams which stray
+  - Within its heart.
+  - ''
+  - And there the wild bee fills his cells,
+  - And murmurs through the golden hours,
+  - "And charm\xE8d fancies and sweet spells,"
+  - Are woven in the tall blue-bells
+  - And cuckoo-flowers.
+  - ''
+  - There many a mossy bank entwined
+  - With shining leaves awaits our choice,
+  - Come swiftly love, my soul unbind
+  - With thy dear looks, that it may find
+  - Its prisoned voice.
+  title: Amid a Crown of Radiant Hills
+- _poem: chrysanthemums
+  text:
+  - November with mysterious feet
+  - Creeps slowly through the land,
+  - And on the bridge and in the street,
+  - Amid the town's tumultuous beat,
+  - Spreads out a quiet hand,
+  - And wraps around us unaware
+  - His mantle grey and cold;
+  - 'But he has blossoms still to spare:'
+  - We find fresh flowers rich and rare
+  - Hid in each misty fold.
+  title: Chrysanthemums
+- _poem: cold_stone
+  text:
+  - Cold, quite cold, I could only see
+  - Beauty of curve and line,
+  - I could not find that deeper thing
+  - That secret which dwells in everything,
+  - I could not make it mine.
+  - The marble stood so cold and still,
+  - And yet within her breast,
+  - I knew lay hid a wondrous spell
+  - To open dreams too fair to tell,
+  - Where I might stay and rest.
+  - I find it even in the flowers,
+  - In tints and perfumes sweet,
+  - And in the silent stars at night,
+  - And in the rays of sunset light
+  - Their meaning is complete.
+  - I cried for light to find it here,
+  - And waited, till one day
+  - The hand that hid the wondrous gift
+  - Came from the past the clouds to lift
+  - And drew the veil away.
+  title: Cold Stone
+- _poem: evening_radford
+  text:
+  - Listen and we shall hear the voice
+  - Of Evening, her name she told
+  - When we stayed our boat by the shore to know
+  - What wee flower shone 'neath the willow so,
+  - And her hair was radiant gold.
+  - ''
+  - Now veiled in grey with silent step,
+  - She walks where shades are deep,
+  - And the great trees hear, and the blossoms know,
+  - The song she sings, and her music low
+  - Is charming them to sleep.
+  - ''
+  - My unseen brother and sister
+  - Who dwell 'neath the roofs we pass,
+  - Are you sad and weary with toil and care,
+  - My rest is full, I have rest to spare,
+  - I whisper it through your grass.
+  title: Evening
+- _poem: her_hair
+  text:
+  - Each morning, as the day begins,
+  - Her hair is sunlight to my eyes,
+  - Each morning, as a new day wins
+  - The changeful skies.
+  - ''
+  - In silken mist the tresses wind
+  - And float about her hair, while my hands
+  - With loving care each day unbind
+  - The yellow strands.
+  - ''
+  - And then a dancing cloud of gold
+  - Plays all around my darling's face.
+  - Each morning while the days still hold
+  - My hour of grace.
+  - ''
+  - And lightly, from my finger tips
+  - The sadness I no more can stay,
+  - Into the golden glory slips
+  - And dies away.
+  title: Her Hair
+- _poem: if_love_should_fail
+  text:
+  - I could not through the burning day
+  - In hope prevail,
+  - Beside my task I could not stay,
+  - If love should fail.
+  - ''
+  - Nor underneath the evening sky,
+  - When labours cease,
+  - Fold both my tired hands and lie
+  - At last in peace.
+  - ''
+  - Ah, what to me in death or life
+  - Could then avail!
+  - I dare not ask for rest or strife
+  - If love should fail.
+  title: If Love Should Fail
+- _poem: in_the_first_light_of_the_morning
+  text:
+  - In the first light of the morning,
+  - When the thrush sang loud and clear,
+  - And the blackbird hailed day's dawning,
+  - How I wished my love could hear.
+  - ''
+  - When the sun shone on the sand there,
+  - And the roses bloomed above,
+  - And the blue waves kissed the land there,
+  - How I longed to see my love.
+  - ''
+  - Now the birds goodnight are calling,
+  - And the moonbeams come and go,
+  - And my tears are falling, falling,
+  - Because I want him so.
+  title: In the First Light of the Morning
+- _poem: little_maiden
+  text:
+  - Little maiden are you lonely,
+  - Standing there beside the sea,
+  - Are your blue eyes sad or only
+  - Filled with dreams too fair for me.
+  - Are the summer breezes making
+  - Fairy music on the sand,
+  - And the quiet ripples breaking,
+  - From some sea-girt fairyland.
+  - ''
+  - Ah, the fragrant flowers never
+  - Fade in that sweet sunny air,
+  - And the fairy people ever
+  - Send you dreams and fancies rare.
+  - Little maiden, you must only
+  - Keep your blue eyes clear and free,
+  - And you never will be lonely,
+  - Standing there beside the sea.
+  title: Little Maiden
+- _poem: night
+  text:
+  - And art thou come again, Oh Night;
+  - I know thee by thy starry crown,
+  - And by the mists of violet light
+  - Which gather where thy robes fall down.
+  - I knoww thee by the purple clouds
+  - Thy strong wings spread around the moon,
+  - And by the stillness which enshrouds
+  - Thy presence, thou art come too soon,
+  - Too soon, for lo thy fair love Sleep
+  - Turns not her sweet face to the skies,
+  - She lingers where the shadows creep,
+  - And stays to kiss our children's eyes.
+  - ''
+  - But when her gentle hands have blest
+  - Our homesteads, she will come to thee,
+  - And through the holy hours of rest
+  - Thine arms will hold her safe, and she
+  - Will hear the promises again
+  - Thou bringest from the distant spheres,
+  - And learn the reason of our pain,
+  - And meaning of our bitter tears.
+  - Thine eyes are steadfast and I dare
+  - Their mighty mystery to read,
+  - But mine are dimmed by thought and care,
+  - And fail me in my greatest need.
+  - ''
+  - I watch for thee, wilt thou not bring
+  - One message to my fainting heart?
+  - Through summertime and snow and spring
+  - I watch for thee, must thou depart
+  - Thus silently--when will it come,
+  - That perfect day which we await?
+  - For us thy lips are ever dumb,
+  - And voiceless is thy calm estate.
+  - Ah! tell thy fair love Sleep, that she
+  - May touch me when she passes by,
+  - And whisper what she hears from thee
+  - In some sweet lullaby.
+  title: Night
+- _poem: october
+  text:
+  - From falling leaf to falling leaf,
+  - How strange it was, through all the year,
+  - In all its joy and all its grief.
+  - 'You did not know I loved you dear:'
+  - Through all the wintertime and spring,
+  - You smiled and watched me come and go,
+  - Through all the summer blossoming,
+  - How strange it was you did not know!
+  - ''
+  - Your face shone from my earth and sky,
+  - Your voice was in my heart always,
+  - Days were as dreams when you were by,
+  - 'And nights of dreaming linked the days:'
+  - In my great joy I craved so much.
+  - My life lay trembling at your hand.
+  - I prayed you for one magic touch,
+  - How strange you did not understand!
+  - ''
+  - From leaf to leaf, the trees are bare.
+  - The autumn wind is cold and stern.
+  - And oulined in the clear sharp air
+  - Lies a new world for me to learn;
+  - Stranger than all, dear friend, today.
+  - You take my hand and do not know
+  - A thousand years have passed away
+  - Since last year--when I loved you so.
+  title: October
+- _poem: orpheus
+  text:
+  - We wandered in that shadowland,
+  - My fair love, you and I,
+  - Through all its strangeness hand in hand
+  - We journeyed silently.
+  - ''
+  - My lyre is hanging cold and dumb,
+  - Mute with our triumph song,
+  - I have no voice now you are come,
+  - Whom I have sought so long.
+  - ''
+  - But I will bring you in Love's land,
+  - Into Love's highest place,
+  - And crown you there, and understand
+  - The wonder of your face.
+  - ''
+  - And then my joyous song shall rise
+  - To sun and moon and star;
+  - And all the worlds beyond the skies
+  - Shall tell how fair you are.
+  title: Orpheus
+- _poem: out_on_the_moor
+  text:
+  - I have been wandering today
+  - Out on the moor, and have seen
+  - The country stretching far away,
+  - In stony slopes and wastes of green.
+  - ''
+  - And watched the distant hilltops lie
+  - Far in the sunset fair and free,
+  - Like purple clouds across the sky,
+  - --And further still the line of sea.
+  - ''
+  - And heard the lark above me sing,
+  - And seen the plover flying near,
+  - And many a little hidden spring,
+  - And twinkling water brown and clear.
+  - ''
+  - And brightest sun, and darkest shower,
+  - And day and night-time, come to rest,
+  - And toiling wind and tender flower,
+  - Upon the moor's untiring breast.
+  - ''
+  - We falter in our smiles and tears,
+  - And faint with joys and sorrows won,
+  - The moors stretch out through all the years,
+  - In perfect peace--till Time is done.
+  - ''
+  - And peace is love, dear love I know
+  - There is no greater thing than this,
+  - It is the utmost love can show,
+  - It is the utmost love can miss.
+  - ''
+  - The love within my soul for thee
+  - Before the world was had its birth,
+  - It is the part God gives to me
+  - Of the great wisdom of the earth.
+  title: Out On the Moor
+- _poem: spring_song
+  text:
+  - Ah love, the sweet spring blossoms cling
+  - To many a broken wind-tossed bough,
+  - And young birds among branches sing
+  - That mutely hung till now.
+  - ''
+  - The little newborn things which lie
+  - In dewy meadows, sleep and dream
+  - Beside the brook that twinkles by
+  - To some great lonely stream.
+  - ''
+  - And children, now the day is told,
+  - From many a warm and cosy nest,
+  - Look up to see the young moon hold
+  - The old moon to her breast.
+  - ''
+  - Dear love, my pulses throb and start
+  - Tonight with longings sweet and new,
+  - And young hopes beat within a heart
+  - Grown old in loving you.
+  title: Spring Song
+- _poem: springtime
+  text:
+  - In the distant woods are blowing
+  - Tender buds and blossoms sweet,
+  - Fragrant leaves and grasses glowing
+  - From the touch of fairy feet.
+  - In the woods a spirit singing
+  - Stays and touches every tree,
+  - And to loving branches clinging
+  - Flowers open tremblingly.
+  title: Springtime
+- _poem: the_snow_queen
+  text:
+  - The snow queen passed our way last night,
+  - Between the darkness and the light,
+  - And flowers from an enchanted star,
+  - Fell showerlike from her flying car.
+  - ''
+  - And silently through all the hours,
+  - The trees have born their magic flowers,
+  - And now stand up with dauntless head,
+  - To catch the morning's gold and red.
+  title: The Snow Queen
+- _poem: tonight
+  text:
+  - The hours of the day have departed,
+  - They folded their wings to rest,
+  - When the last red ray of sunlight
+  - Faded away in the west,
+  - And fleecy clouds cover the stars,
+  - And beyond is a world of blue,
+  - And my soul awakes from a slumber
+  - Tonight, and I see right through--
+  - ''
+  - Away to a world of azure,
+  - Where white-wing'd spirits meet,
+  - While the clouds float and fade below them,
+  - And the stars shine at their feet.
+  - They hold out their hands in welcome,
+  - And now, for a moment of time,
+  - Limitless worlds, and boundless space,
+  - And planets--they all are mine.
+  title: Tonight
+- _poem: when_you_are_lonely
+  text:
+  - When you are lonely, full of care,
+  - Or sad with some new sorrow,
+  - And when your tired fancy hides
+  - The brightness of the morrow,
+  - Ah, turn your footsteps to the woods
+  - And meadows, where the rills
+  - Are quietly flowing, when the moon
+  - And stars shine on the hills.
+  - ''
+  - Upon your brow the great wise trees
+  - Will breathe, and something sweet
+  - Will reach you from the fragrant grass
+  - You press beneath your feet,
+  - And some fair spirit of the fields,
+  - Peaceful and happy-eyed,
+  - Will find a way into your heart,
+  - I think, and there abide.
+  title: When You Are Lonely

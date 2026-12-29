@@ -1,0 +1,74 @@
+_poet: john_james_piatt
+metadata:
+  birth:
+    era: IS_AD
+    known: KNOWN_YEAR
+    num: 1835
+  death:
+    era: IS_AD
+    known: KNOWN_YEAR
+    num: 1917
+  name: John James Piatt
+poems:
+- _poem: fires_in_illinois
+  text:
+  - How bright this weird autumnal eve--
+  - While the wild twilight clings around,
+  - Clothing the grasses everywhere,
+  - With scarce a dream of sound!
+  - ''
+  - The high horizon's northern line,
+  - With many a silent-leaping spire,
+  - Seems a dark shore--a sea of flame--
+  - Quick, crawling waves of fire!
+  - ''
+  - I stand in dusky solitude,
+  - October breathing low and chill,
+  - And watch the far-off blaze that leaps
+  - At the wind's wayward will.
+  - ''
+  - These boundless fields, behold, once more,
+  - Sea-like in vanished summers stir;
+  - From vanished autumns comes the Fire--
+  - A lone, bright harvester!
+  - ''
+  - I see wide terror lit before--
+  - Wild steeds, fierce herds of bison here,
+  - And, blown before the flying flame,
+  - The flying-footed deer!
+  - ''
+  - Long trains (with shaken bells, that moved
+  - Along red twilights sinking slow)
+  - Whose wheels grew weary on their way,
+  - Far westward, long ago;
+  - ''
+  - Lone wagons bivouacked in the blaze,
+  - That, long ago, streamed wildly past;
+  - Faces from that bright solitude
+  - In the hot gleam aghast!
+  - ''
+  - A glare of faces like a dream,
+  - No history after or before,
+  - Inside the horizon with the flames,
+  - The flames--nobody more!
+  - ''
+  - That vision vanishes in me,
+  - Sudden and swift and fierce and bright;
+  - Another gentler vision falls
+  - 'The solitude, tonight:'
+  - ''
+  - The horizon lightens everywhere,
+  - The sunshine rocks on windy maize;
+  - Hark, everywhere are busy men,
+  - And children at their plays!
+  - ''
+  - Far church-spires twinkle at the sun,
+  - From villages of quiet born,
+  - And, far and near, and everywhere,
+  - Homes stand amid the corn.
+  - ''
+  - No longer driven by wind, the Fire
+  - Makes all the vast horizon glow,
+  - But, numberless as the stars above,
+  - The windows shine below!
+  title: Fires in Illinois

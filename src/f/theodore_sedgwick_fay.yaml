@@ -1,0 +1,34 @@
+_poet: theodore_sedgwick_fay
+metadata:
+  birth:
+    era: IS_AD
+    known: KNOWN_YEAR
+    num: 1807
+  death:
+    era: IS_AD
+    known: KNOWN_YEAR
+    num: 1898
+  name: Theodore Sedgwick Fay
+poems:
+- _poem: new_york
+  text:
+  - But see! the broadening river deeper flows,
+  - Its tribute floods intent to reach the sea,
+  - While, from the west, the fading sunlight throws
+  - Its softening hues on stream, and field, and tree;
+  - All silent nature bathing, wondrously,
+  - In charms that soothe the heart with sweet desires,
+  - And thoughts of friends we ne'er again may see,
+  - Till lo! ahead, Manhattan's bristling spires,
+  - Above her thousand roofs red with day's dying fires,
+  - ''
+  - May greet the wanderer of Columbia's shore,
+  - Proud Venice of the west! no lovelier scene.
+  - Of thy vast throngs now faintly comes the roar,
+  - Though late like beating ocean surf I ween--
+  - And everywhere thy various varks are seen,
+  - Cleaving the limpid floods that round thee flow,
+  - Encircled by the banks of sunny green--
+  - The panting steamer plying to and fro,
+  - Or the tall sea-bound ship abroad on wings of snow.
+  title: New York

@@ -1,0 +1,312 @@
+_poet: a_e_housman
+metadata:
+  birth:
+    era: IS_AD
+    known: KNOWN_YEAR
+    num: 1859
+  death:
+    era: IS_AD
+    known: KNOWN_YEAR
+    num: 1936
+  name: A. E. Housman
+poems:
+- _poem: along_the_field_as_we_came_by
+  text:
+  - Along the field as we came by
+  - A year ago, my love and I,
+  - The aspen over stile and stone
+  - Was talking to itself alone.
+  - '''Oh who are these that kiss and pass?'
+  - A country lover and his lass;
+  - Two lovers looking to be wed;
+  - And time shall put them both to bed,
+  - But she shall lie with earth above,
+  - And he beside another love.'
+  - ''
+  - And sure enough beneath the tree
+  - There walks another love with me,
+  - And overhead the aspen heaves
+  - Its rainy-sounding silver leaves;
+  - And I spell nothing in their stir,
+  - But now perhaps they speak to her,
+  - And plain for her to understand
+  - They talk about a time at hand
+  - When I shall sleep with clover clad,
+  - And she beside another lad.
+  title: Along the Field as We Came By
+- _poem: hells_gate
+  text:
+  - Onward led the road again
+  - Through the sad uncoloured plain
+  - Under twilight brooding dim,
+  - And along the utmost rim
+  - Wall and rampart risen to sight
+  - Cast a shadow not of night,
+  - And beyond them seemed to glow
+  - Bonfires lighted long ago.
+  - And my dark conductor broke
+  - Silence at my side and spoke,
+  - 'Saying, "You conjecture well:'
+  - Yonder is the gate of hell."
+  - ''
+  - Ill as yet the eye could see
+  - The eternal masonry,
+  - But beneath it on the dark
+  - To and fro there stirred a spark.
+  - And again the sombre guide
+  - 'Knew my question, and replied:'
+  - '"At hell gate the damned in turn'
+  - Pace for sentinel and burn."
+  - ''
+  - Dully at the leaden sky
+  - Staring, and with idle eye
+  - Measuring the listless plain,
+  - I began to think again.
+  - Many things I thought of then,
+  - Battle, and the loves of men,
+  - Cities entered, oceans crossed,
+  - Knowledge gained and virtue lost,
+  - Cureless folly done and said,
+  - And the lovely way that led
+  - To the slimepit and the mire
+  - And the everlasting fire.
+  - And against a smoulder dun
+  - And a dawn without a sun
+  - Did the nearing bastion loom,
+  - And across the gate of gloom
+  - Still one saw the sentry go,
+  - Trim and burning, to and fro,
+  - One for women to admire
+  - In his finery of fire.
+  - Something, as I watched him pace,
+  - Minded me of time and place,
+  - Soldiers of another corps
+  - And a sentry known before.
+  - ''
+  - Ever darker hell on high
+  - Reared its strength upon the sky,
+  - And our footfall on the track
+  - Fetched the daunting echo back.
+  - But the soldier pacing still
+  - The insuperable sill,
+  - Nursing his tormented pride,
+  - Turned his head to neither side,
+  - Sunk into himself apart
+  - And the hell-fire of his heart.
+  - But against our entering in
+  - From the drawbridge Death and Sin
+  - Rose to render key and sword
+  - To their father and their lord.
+  - And the portress foul to see
+  - Lifted up her eyes on me
+  - 'Smiling, and I made reply:'
+  - '"Met again, my lass," said I.'
+  - Then the sentry turned his head,
+  - Looked, and knew me, and was Ned.
+  - ''
+  - Once he looked, and halted straight,
+  - Set his back against the gate,
+  - Caught his musket to his chin,
+  - While the hive of hell within
+  - Sent abroad a seething hum
+  - As of towns whose king is come
+  - Leading conquest home from far
+  - And the captives of his war,
+  - And the car of triumph waits,
+  - And they open wide the gates.
+  - But across the entry barred
+  - Straddled the revolted guard,
+  - Weaponed and accoutred well
+  - From the arsenals of hell;
+  - And beside him, sick and white,
+  - Sin to left and Death to right
+  - Turned a countenance of fear
+  - On the flaming mutineer.
+  - Over us the darkness bowed,
+  - And the anger in the cloud
+  - Clenched the lightning for the stroke;
+  - But the traitor musket spoke.
+  - ''
+  - And the hollowness of hell
+  - Sounded as its master fell,
+  - And the mourning echo rolled
+  - Ruin through his kingdom old.
+  - Tyranny and terror flown
+  - Left a pair of friends alone,
+  - And beneath the nether sky
+  - All that stirred was he and I.
+  - ''
+  - Silent, nothing found to say,
+  - We began the backward way;
+  - And the ebbing luster died
+  - From the soldier at my side,
+  - As in all his spruce attire
+  - Failed the everlasting fire.
+  - Midmost of the homeward track
+  - Once we listened and looked back;
+  - But the city, dusk and mute,
+  - Slept, and there was no pursuit.
+  title: Hell's Gate
+- _poem: oh_stay_at_home_my_lad_and_plough
+  text:
+  - Oh stay at home, my lad, and plough
+  - The land and not the sea,
+  - And leave the soldiers at their drill,
+  - And all about the idle hill
+  - Shepherd your sheep with me.
+  - ''
+  - Oh stay with company and mirth
+  - And daylight and the air;
+  - Too full already is the grave
+  - Of fellows that were good and brave
+  - And died because they were.
+  title: Oh, Stay at Home, My Lad, and Plough
+- _poem: oh_when_i_was_in_love_with_you
+  text:
+  - Oh, when I was in love with you,
+  - Then I was clean and brave,
+  - And miles around the wonder grew
+  - How well did I behave.
+  - ''
+  - And now the fancy passes by,
+  - And nothing will remain,
+  - And miles around they'll say that I
+  - Am quite myself again.
+  title: Oh, When I Was in Love with You
+- _poem: revolution
+  text:
+  - West and away the wheels of darkness roll,
+  - Day's beamy banner up the east is borne,
+  - Spectres and fears, the nightmare and her foal,
+  - Drown in the golden deluge of the morn.
+  - ''
+  - But over sea and continent from sight
+  - Safe to the Indies has the earth conveyed
+  - The vast and moon-eclipsing cone of night,
+  - Her towering foolscap of eternal shade.
+  - ''
+  - See, in mid heaven the sun is mounted; hark,
+  - The belfries tingle to the noonday chime.
+  - '''Tis silent, and the subterranean dark'
+  - Has crossed the nadir, and begins to climb.
+  title: Revolution
+- _poem: spring_morning
+  text:
+  - Star and coronal and bell
+  - April underfoot renews,
+  - And the hope of man as well
+  - Flowers among the morning dews.
+  - ''
+  - Now the old come out to look,
+  - Winter past and winter's pains.
+  - How the sky in pool and brook
+  - Glitters on the grassy plains.
+  - ''
+  - Easily the gentle air
+  - Wafts the turning season on;
+  - Things to comfort them are there,
+  - Though 'tis true the best are gone.
+  - ''
+  - Now the scorned unlucky lad
+  - Rousing from his pillow gnawn
+  - Mans his heart and deep and glad
+  - Drinks the valiant air of dawn.
+  - ''
+  - Half the night he longed to die,
+  - Now are sown on hill and plain
+  - Pleasures worth his while to try
+  - Ere he longs to die again.
+  - ''
+  - Blue the sky from east to west
+  - Arches, and the world is wide,
+  - Though the girl he loves the best
+  - Rouses from another's side.
+  title: Spring Morning
+- _poem: when_summers_end_is_nighing
+  text:
+  - When summer's end is nighing
+  - And skies at evening cloud,
+  - I muse on change and fortune
+  - And all the feats I vowed
+  - When I was young and proud.
+  - ''
+  - The weathercock at sunset
+  - Would lose the slanted ray,
+  - And I would climb the beacon
+  - That looked to Wales away
+  - And saw the last of day.
+  - ''
+  - From hill and cloud and heaven
+  - The hues of evening died;
+  - Night welled through lane and hollow
+  - And hushed the countryside,
+  - But I had youth and pride.
+  - ''
+  - And I with earth and nightfall
+  - In converse high would stand,
+  - Late, till the west was ashen
+  - And darkness hard at hand,
+  - And the eye lost the land.
+  - ''
+  - The year might age, and cloudy
+  - The lessening day might close,
+  - But air of other summers
+  - Breathed from beyond the snows,
+  - And I had hope of those.
+  - ''
+  - They came and were and are not
+  - And come no more anew;
+  - And all the years and seasons
+  - That ever can ensue
+  - Must now be worse and few.
+  - ''
+  - So here's an end of roaming
+  - 'On eves when autumn nighs:'
+  - The ear too fondly listens
+  - For summer's parting sighs,
+  - And then the heart replies.
+  title: When Summer's End is Nighing
+- _poem: when_the_eye_of_day_is_shut
+  text:
+  - When the eye of day is shut,
+  - And the stars deny their beams,
+  - And about the forest hut
+  - Blows the roaring wood of dreams,
+  - ''
+  - From deep clay, from desert rock,
+  - From the sunk sands of the main,
+  - Come not at my door to knock,
+  - Hearts that loved me not again.
+  - ''
+  - Sleep, be still, turn to your rest
+  - In the lands where you are laid;
+  - In far lodgings east and west
+  - Lie down on the beds you made.
+  - ''
+  - In gross marl, in blowing dust,
+  - In the drowned ooze of the sea,
+  - Where you would not, lie you must,
+  - Lie you must, and not with me.
+  title: When the Eye of Day Is Shut
+- _poem: white_in_the_moon_the_long_road_lies
+  text:
+  - White in the moon the long road lies,
+  - The moon stands blank above;
+  - White in the moon the long road lies
+  - That leads me from my love.
+  - ''
+  - Still hangs the hedge without a gust,
+  - 'Still, still the shadows stay:'
+  - My feet upon the moonlit dust
+  - Pursue the ceaseless way.
+  - ''
+  - The world is round, so travellers tell,
+  - And straight though reach the track,
+  - Trudge on, trudge on, 'twill all be well,
+  - The way will guide one back.
+  - ''
+  - But ere the circle homeward hies
+  - 'Far, far must it remove:'
+  - White in the moon the long road lies
+  - That leads me from my love.
+  title: White in the Moon the Long Road Lies

@@ -1,0 +1,2440 @@
+_poet: william_blake
+metadata:
+  birth:
+    era: IS_AD
+    known: KNOWN_YEAR
+    num: 1757
+  death:
+    era: IS_AD
+    known: KNOWN_YEAR
+    num: 1827
+  name: William Blake
+poems:
+- _poem: a_divine_image
+  text:
+  - Cruelty has a human heart,
+  - And Jealousy a human face;
+  - Terror the human form divine,
+  - And Secresy the human dress.
+  - ''
+  - The human dress is forged iron,
+  - The human form a fiery forge,
+  - The human face a furnace sealed,
+  - The human heart its hungry gorge.
+  title: A Divine Image
+- _poem: a_dream
+  text:
+  - Once a dream did weave a shade
+  - O'er my angel-guarded bed,
+  - That an emmet lost its way
+  - Where on grass methought I lay.
+  - ''
+  - Troubled, wildered, and forlorn,
+  - Dark, benighted, travel-worn,
+  - Over many a tangle spray,
+  - 'All heart-broke, I heard her say:'
+  - ''
+  - '"Oh my children! do they cry,'
+  - Do they hear their father sigh?
+  - Now they look abroad to see,
+  - Now return and weep for me."
+  - ''
+  - 'Pitying, I dropped a tear:'
+  - But I saw a glow-worm near,
+  - Who replied, "What wailing wight
+  - Calls the watchman of the night?
+  - ''
+  - '"I am set to light the ground,'
+  - 'While the beetle goes his round:'
+  - Follow now the beetle's hum;
+  - Little wanderer, hie thee home!"
+  title: A Dream
+- _poem: a_little_boy_lost
+  text:
+  - '"Nought loves another as itself,'
+  - Nor venerates another so,
+  - Nor is it possible to thought
+  - A greater than itself to know.
+  - ''
+  - '"And, father, how can I love you'
+  - Or any of my brothers more?
+  - I love you like the little bird
+  - That picks up crumbs around the door."
+  - ''
+  - The Priest sat by and heard the child;
+  - In trembling zeal he seized his hair,
+  - He led him by his little coat,
+  - And all admired the priestly care.
+  - ''
+  - And standing on the altar high,
+  - '"Lo, what a fiend is here!" said he:'
+  - '"One who sets reason up for judge'
+  - Of our most holy mystery."
+  - ''
+  - The weeping child could not be heard,
+  - 'The weeping parents wept in vain:'
+  - They stripped him to his little shirt,
+  - And bound him in an iron chain,
+  - ''
+  - And burned him in a holy place
+  - Where many had been burned before;
+  - The weeping parents wept in vain.
+  - Are such thing done on Albion's shore?
+  title: A Little Boy Lost
+- _poem: a_little_girl_lost
+  text:
+  - Children of the future age,
+  - Reading this indignant page,
+  - Know that in a former time
+  - Love, sweet love, was thought a crime.
+  - ''
+  - In the age of gold,
+  - Free from winter's cold,
+  - Youth and maiden bright,
+  - To the holy light,
+  - Naked in the sunny beams delight.
+  - ''
+  - Once a youthful pair,
+  - Filled with softest care,
+  - Met in garden bright
+  - Where the holy light
+  - Had just removed the curtains of the night.
+  - ''
+  - Then, in rising day,
+  - On the grass they play;
+  - Parents were afar,
+  - Strangers came not near,
+  - And the maiden soon forgot her fear.
+  - ''
+  - Tired with kisses sweet,
+  - They agree to meet
+  - When the silent sleep
+  - Waves o'er heaven's deep,
+  - And the weary tired wanderers weep.
+  - ''
+  - To her father white
+  - Came the maiden bright;
+  - But his loving look,
+  - Like the holy book
+  - All her tender limbs with terror shook.
+  - ''
+  - '"Ona, pale and weak,'
+  - To thy father speak!
+  - Oh the trembling fear!
+  - Oh the dismal care
+  - That shakes the blossoms of my hoary hair!"
+  title: A Little Girl Lost
+- _poem: a_poison_tree
+  text:
+  - 'I was angry with my friend:'
+  - I told my wrath, my wrath did end.
+  - 'I was angry with my foe:'
+  - I told it not, my wrath did grow.
+  - ''
+  - And I watered it in fears
+  - Night and morning with my tears,
+  - And I sunned it with smiles
+  - And with soft deceitful wiles.
+  - ''
+  - And it grew both day and night,
+  - Till it bore an apple bright,
+  - And my foe beheld it shine,
+  - and he knew that it was mine, --
+  - ''
+  - And into my garden stole
+  - When the night had veiled the pole;
+  - In the morning, glad, I see
+  - My foe outstretched beneath the tree.
+  title: A Poison Tree
+- _poem: a_song
+  text:
+  - Sweet dreams, form a shade
+  - O'er my lovely infant's head!
+  - Sweet dreams of pleasant streams
+  - By happy, silent, moony beams!
+  - ''
+  - Sweet Sleep, with soft down
+  - Weave thy brows an infant crown
+  - Sweet Sleep, angel mild,
+  - Hover o'er my happy child!
+  - ''
+  - Sweet smiles, in the night
+  - Hover over my delight!
+  - Sweet smiles, mother's smile,
+  - All the livelong night beguile.
+  - ''
+  - Sweet moans, dovelike sighs,
+  - Chase not slumber from thine eyes!
+  - Sweet moan, sweeter smile,
+  - All the dovelike moans beguile.
+  - ''
+  - Sleep, sleep, happy child!
+  - All creation slept and smiled.
+  - Sleep, sleep, happy sleep,
+  - While o'er thee doth mother weep.
+  - ''
+  - Sweet babe, in thy face
+  - Holy image I can trace;
+  - Sweet babe, once like thee
+  - 'Thy Maker lay, and wept for me:'
+  - ''
+  - Wept for me, for thee, for all,
+  - When He was an infant small.
+  - Thou His image ever see,
+  - Heavenly face that smiles on thee!
+  - ''
+  - Smiles on thee, on me, on all,
+  - Who became an infant small;
+  - Infant smiles are his own smiles;
+  - Heaven and earth to peace beguiles.
+  title: A Song
+- _poem: ah_sunflower
+  text:
+  - Ah Sunflower, weary of time,
+  - Who countest the steps of the sun;
+  - Seeking after that sweet golden clime
+  - Where the traveller's journey is done;
+  - ''
+  - Where the Youth pined away with desire,
+  - And the pale virgin shrouded in snow,
+  - Arise from their graves, and aspire
+  - Where my Sunflower wishes to go!
+  title: Ah Sunflower
+- _poem: divine_image
+  text:
+  - To Mercy, Pity, Peace, and Love,
+  - All pray in their distress,
+  - And to these virtues of delight
+  - Return their thankfulness.
+  - ''
+  - For Mercy, Pity, Peace, and Love,
+  - Is God our Father dear;
+  - And Mercy, Pity, Peace, and Love,
+  - Is man, his child and care.
+  - ''
+  - For Mercy has a human heart
+  - Pity, a human face;
+  - And Love, the human form divine;
+  - And Peace, the human dress.
+  - ''
+  - Then every man, of every clime,
+  - That prays in his distress,
+  - 'Prays to the human form divine:'
+  - Love, Mercy, Pity, Peace.
+  - ''
+  - And all must love the human form,
+  - In heathen, Turk, or Jew.
+  - Where Mercy, Love, and Pity dwell,
+  - There God is dwelling too.
+  title: Divine Image
+- _poem: earths_answer
+  text:
+  - Earth raised up her head
+  - From the darkness dread and drear,
+  - Her light fled,
+  - Stony, dread,
+  - And her locks covered with grey despair.
+  - ''
+  - '"Prisoned on watery shore,'
+  - Starry jealousy does keep my den
+  - Cold and hoar;
+  - Weeping o'er,
+  - I hear the father of the ancient men.
+  - ''
+  - '"Selfish father of men!'
+  - Cruel, jealous, selfish fear!
+  - Can delight,
+  - Chained in night,
+  - The virgins of youth and morning bear?
+  - ''
+  - '"Does spring hide its joy,'
+  - When buds and blossoms grow?
+  - Does the sower
+  - Sow by night,
+  - Or the plowman in darkness plough?
+  - ''
+  - '"Break this heavy chain,'
+  - That does freeze my bones around!
+  - Selfish, vain,
+  - Eternal bane,
+  - That free love with bondage bound."
+  title: Earth's Answer
+- _poem: europe_a_prophecy
+  text:
+  - Five windows light the cavern'd Man; thro' one he breathes the air;
+  - Thro' one, hears music of the spheres; thro' one, the eternal vine
+  - Flourishes, that he may recieve the grapes; thro' one can look.
+  - And see small portions of the eternal world that ever groweth;
+  - Thro' one, himself pass out what time he please, but he will not;
+  - For stolen joys are sweet, & bread eaten in secret pleasant.
+  - ''
+  - So sang a Fairy mocking as he sat on a streak'd Tulip,
+  - 'Thinking none saw him: when he ceas''d I started from the trees!'
+  - And caught him in my hat as boys knock down a butterfly.
+  - How know you this said I small Sir? where did you learn this song?
+  - 'Seeing himself in my possession thus he answered me:'
+  - My master, I am yours. command me, for I must obey.
+  - ''
+  - Then tell me, what is the material world, and is it dead?
+  - 'He laughing answer''d: I will write a book on leaves of flowers,'
+  - If you will feed me on love-thoughts, & give me now and then
+  - A cup of sparkling poetic fancies; so when I am tipsie,
+  - I'll sing to you to this soft lute; and shew you all alive
+  - The world, when every particle of dust breathes forth its joy.
+  - ''
+  - 'I took him home in my warm bosom: as we went along'
+  - 'Wild flowers I gatherd; & he shew''d me each eternal flower:'
+  - He laugh'd aloud to see them whimper because they were pluck'd.
+  - 'They hover''d round me like a cloud of incense: when I came'
+  - 'Into my parlour and sat down, and took my pen to write:'
+  - My Fairy sat upon the table, and dictated EUROPE.
+  - ''
+  - PRELUDIUM
+  - ''
+  - 'The nameless shadowy female rose from out the breast of Orc:'
+  - Her snaky hair brandishing in the winds of Enitharmon;
+  - And thus her voice arose.
+  - ''
+  - O mother Enitharmon wilt thou bring forth other sons?
+  - To cause my name to vanish, that my place may not be found.
+  - For I am faint with travel!
+  - Like the dark cloud disburdend in the day of dismal thunder.
+  - ''
+  - My roots are brandish'd in the heavens. my fruits in earth beneath
+  - Surge, foam, and labour into life, first born & first consum'd!
+  - Consumed and consuming!
+  - Then why shouldst thou accursed mother bring me into life?
+  - ''
+  - I wrap my turban of thick clouds around my lab'ring head;
+  - And fold the sheety waters as a mantle round my limbs.
+  - Yet the red sun and moon,
+  - And all the overflowing stars rain down prolific pains.
+  - ''
+  - Unwilling I look up to heaven! unwilling count the stars!
+  - Sitting in fathomless abyss of my immortal shrine.
+  - I sieze their burning power
+  - And bring forth howling terrors, all devouring fiery kings.
+  - ''
+  - Devouring & devoured roaming on dark and desolate mountains
+  - In forests of eternal death, shrieking in hollow trees.
+  - Ah mother Enitharmon!
+  - Stamp not with solid form this vig'rous progeny of fires.
+  - ''
+  - I bring forth from my teeming bosom myriads of flames.
+  - And thou dost stamp them with a signet, then they roam abroad
+  - 'And leave me void as death:'
+  - Ah! I am drown'd in shady woe, and visionary joy.
+  - ''
+  - And who shall bind the infinite with an eternal band?
+  - To compass it with swaddling bands? and who shall cherish it
+  - With milk and honey?
+  - I see it smile & I roll inward & my voice is past.
+  - ''
+  - She ceast & rolld her shady clouds
+  - Into the secret place.
+  - ''
+  - A PROPHECY
+  - ''
+  - The deep of winter came;
+  - What time the secret child,
+  - 'Descended thro'' the orient gates of the eternal day:'
+  - War ceas'd, & all the troops like shadows fled to their abodes.
+  - ''
+  - Then Enitharmon saw her sons & daughters rise around.
+  - 'Like pearly clouds they meet together in the crystal house:'
+  - 'And Los, possessor of the moon, joy''d in the peaceful night:'
+  - Thus speaking while his num'rous sons shook their bright fiery wings
+  - ''
+  - Again the night is come
+  - That strong Urthona takes his rest,
+  - And Urizen unloos'd from chains
+  - Glows like a meteor in the distant north
+  - Stretch forth your hands and strike the elemental strings!
+  - Awake the thunders of the deep.
+  - ''
+  - The shrill winds wake
+  - 'Till all the sons of Urizen look out and envy Los:'
+  - Sieze all the spirits of life and bind
+  - Their warbling joys to our loud strings
+  - ''
+  - Bind all the nourishing sweets of earth
+  - To give us bliss, that we may drink the sparkling wine of Los
+  - And let us laugh at war,
+  - Despising toil and care,
+  - Because the days and nights of joy, in lucky hours renew.
+  - ''
+  - Arise O Orc from thy deep den,
+  - First born of Enitharmon rise!
+  - And we will crown thy head with garlands of the ruddy vine;
+  - For now thou art bound;
+  - And I may see thee in the hour of bliss, my eldest born.
+  - ''
+  - The horrent Demon rose, surrounded with red stars of fire,
+  - Whirling about in furious circles round the immortal fiend.
+  - ''
+  - Now comes the night of Enitharmons joy!
+  - Who shall I call? Who shall I send?
+  - That Woman, lovely Woman! may have dominion?
+  - Arise O Rintrah thee I call! & Palamabron thee!
+  - Go! tell the human race that Womans love is Sin!
+  - That an Eternal life awaits the worms of sixty winters
+  - 'In an allegorical abode where existence hath never come:'
+  - Forbid all joy, & from her childhood shall the little female
+  - Spread nets in every secret path.
+  - ''
+  - My weary eyelids draw towards the evening, my bliss is yet but new.
+  - ''
+  - 'Arise O Rintrah eldest born: second to none but Orc:'
+  - 'O lion Rintrah raise thy fury from thy forests black:'
+  - 'Bring Palamabron horned priest, skipping upon the mountains:'
+  - 'And silent Elynittria the silver bowed queen:'
+  - Rintrah where hast thou hid thy bride!
+  - Weeps she in desart shades?
+  - Alas my Rintrah! bring the lovely jealous Ocalythron.
+  - ''
+  - Arise my son! bring all thy brethren O thou king of fire.
+  - 'Prince of the sun I see thee with thy innumerable race:'
+  - 'Thick as the summer stars:'
+  - But each ramping his golden mane shakes,
+  - And thine eyes rejoice because of strength O Rintrah furious king.
+  - ''
+  - Enitharmon slept,
+  - 'Eighteen hundred years: Man was a Dream!'
+  - 'The night of Nature and their harps unstrung:'
+  - She slept in middle of her nightly song,
+  - Eighteen hundred years, a female dream!
+  - 'Shadows of men in fleeting bands upon the winds:'
+  - 'Divide the heavens of Europe:'
+  - Till Albions Angel smitten with his own plagues fled with his bands
+  - 'The cloud bears hard on Albions shore:'
+  - 'Fill''d with immortal demons of futurity:'
+  - In council gather the smitten Angels of Albion
+  - The cloud bears hard upon the council house; down rushing
+  - On the heads of Albions Angels.
+  - ''
+  - One hour they lay buried beneath the ruins of that hall;
+  - But as the stars rise from the salt lake they arise in pain,
+  - In troubled mists o'erclouded by the terrors of strugling times.
+  - ''
+  - In thoughts perturb'd, they rose from the bright ruins silent following
+  - The fiery King, who sought his ancient temple serpent-form'd
+  - That stretches out its shady length along the Island white.
+  - Round him roll'd his clouds of war; silent the Angel went,
+  - Along the infinite shores of Thames to golden Verulam.
+  - There stand the venerable porches that high-towering rear
+  - Their oak-surrounded pillars, form'd of massy stones, uncut
+  - With tool; stones precious; such eternal in the heavens,
+  - Of colours twelve, few known on earth, give light in the opake,
+  - Plac'd in the order of the stars, when the five senses whelm'd
+  - In deluge o'er the earth-born man; then turn'd the fluxile eyes
+  - Into two stationary orbs, concentrating all things.
+  - The ever-varying spiral ascents to the heavens of heavens
+  - Were bended downward; and the nostrils golden gates shut
+  - Turn'd outward, barr'd and petrify'd against the infinite.
+  - ''
+  - 'Thought chang''d the infinite to a serpent; that which pitieth:'
+  - To a devouring flame; and man fled from its face and hid
+  - In forests of night; then all the eternal forests were divided
+  - Into earths rolling in circles of space, that like an ocean rush'd
+  - And overwhelmed all except this finite wall of flesh.
+  - Then was the serpent temple form'd, image of infinite
+  - Shut up in finite revolutions, and man became an Angel;
+  - Heaven a mighty circle turning; God a tyrant crown'd.
+  - ''
+  - Now arriv'd the ancient Guardian at the southern porch,
+  - That planted thick with trees of blackest leaf, & in a vale
+  - ''
+  - Obscure, inclos'd the Stone of Night; oblique it stood, o'erhung
+  - With purple flowers and berries red; image of that sweet south,
+  - Once open to the heavens and elevated on the human neck,
+  - Now overgrown with hair and coverd with a stony roof,
+  - Downward 'tis sunk beneath th' attractive north, that round the feet
+  - 'A raging whirlpool draws the dizzy enquirer to his grave:'
+  - ''
+  - Albions Angel rose upon the Stone of Night.
+  - He saw Urizen on the Atlantic;
+  - And his brazen Book,
+  - That Kings & Priests had copied on Earth
+  - Expanded from North to South.
+  - ''
+  - And the clouds & fires pale rolld round in the night of Enitharmon
+  - Round Albions cliffs & Londons walls; still Enitharmon slept!
+  - 'Rolling volumes of grey mist involve Churches, Palaces, Towers:'
+  - 'For Urizen unclaspd his Book: feeding his soul with pity'
+  - The youth of England hid in gloom curse the paind heavens; compell'd
+  - Into the deadly night to see the form of Albions Angel
+  - Their parents brought them forth & aged ignorance preaches canting,
+  - 'On a vast rock, perciev''d by those senses that are clos''d from thought:'
+  - Bleak, dark, abrupt, it stands & overshadows London city
+  - 'They saw his boney feet on the rock, the flesh consum''d in flames:'
+  - 'They saw the Serpent temple lifted above, shadowing the Island white:'
+  - They heard the voice of Albions Angel howling in flames of Orc,
+  - Seeking the trump of the last doom
+  - ''
+  - 'Above the rest the howl was heard from Westminster louder & louder:'
+  - The Guardian of the secret codes forsook his ancient mansion,
+  - Driven out by the flames of Orc; his furr'd robes & false locks
+  - Adhered and grew one with his flesh, and nerves & veins shot thro' them
+  - 'With dismal torment sick hanging upon the wind: he fled'
+  - Groveling along Great George Street thro' the Park gate; all the soldiers
+  - Fled from his sight; he drag'd his torments to the wilderness.
+  - ''
+  - Thus was the howl thro Europe!
+  - For Orc rejoic'd to hear the howling shadows
+  - But Palamabron shot his lightnings trenching down his wide back
+  - And Rintrah hung with all his legions in the nether deep
+  - ''
+  - Enitharmon laugh'd in her sleep to see (O womans triumph)
+  - Every house a den, every man bound; the shadows are filld
+  - 'With spectres, and the windows wove over with curses of iron:'
+  - 'Over the doors Thou shalt not; & over the chimneys Fear is written:'
+  - With bands of iron round their necks fasten'd into the walls
+  - 'The citizens: in leaden gyves the inhabitants of suburbs'
+  - 'Walk heavy: soft and bent are the bones of villagers'
+  - ''
+  - Between the clouds of Urizen the flames of Orc roll heavy
+  - Around the limbs of Albions Guardian, his flesh consuming.
+  - Howlings & hissings, shrieks & groans, & voices of despair
+  - Arise around him in the cloudy
+  - Heavens of Albion, Furious
+  - ''
+  - The red limb'd Angel siez'd, in horror and torment;
+  - The Trump of the last doom; but he could not blow the iron tube!
+  - Thrice he assay'd presumptuous to awake the dead to Judgment.
+  - ''
+  - A mighty Spirit leap'd from the land of Albion,
+  - Nam'd Newton; he siez'd the Trump, & blow'd the enormous blast!
+  - Yellow as leaves of Autumn the myriads of Angelic hosts,
+  - Fell thro' the wintry skies seeking their graves;
+  - Rattling their hollow bones in howling and lamentation.
+  - ''
+  - Then Enitharmon woke, nor knew that she had slept
+  - And eighteen hundred years were fled
+  - As if they had not been
+  - She calld her sons & daughters
+  - To the sports of night,
+  - Within her crystal house;
+  - And thus her song proceeds.
+  - ''
+  - Arise Ethinthus! tho' the earth-worm call;
+  - Let him call in vain;
+  - Till the night of holy shadows
+  - And human solitude is past!
+  - ''
+  - 'Ethinthus queen of waters, how thou shinest in the sky:'
+  - My daughter how do I rejoice! for thy children flock around
+  - Like the gay fishes on the wave, when the cold moon drinks the dew.
+  - 'Ethinthus! thou art sweet as comforts to my fainting soul:'
+  - For now thy waters warble round the feet of Enitharmon.
+  - ''
+  - Manathu-Vorcyon! I behold thee flaming in my halls,
+  - Light of thy mothers soul! I see thy lovely eagles round;
+  - Thy golden wings are my delight, & thy flames of soft delusion.
+  - ''
+  - Where is my lureing bird of Eden! Leutha silent love!
+  - 'Leutha, the many colourd bow delights upon thy wings:'
+  - Soft soul of flowers Leutha!
+  - 'Sweet smiling pestilence! I see thy blushing light:'
+  - Thy daughters many changing,
+  - Revolve like sweet perfumes ascending O Leutha silken queen!
+  - ''
+  - Where is the youthful Antamon. prince of the pearly dew,
+  - O Antamon, why wilt thou leave thy mother Enitharmon?
+  - ''
+  - Alone I see thee crystal form,
+  - 'Floting upon the bosomd air:'
+  - With lineaments of gratified desire.
+  - My Antamon the seven churches of Leutha seek thy love.
+  - ''
+  - 'I hear the soft Oothoon in Enitharmons tents:'
+  - Why wilt thou give up womans secrecy my melancholy child?
+  - 'Between two moments bliss is ripe:'
+  - O Theotormon robb'd of joy, I see thy salt tears flow
+  - Down the steps of my crystal house.
+  - ''
+  - Sotha & Thiralatha, secret dwellers of dreamful caves,
+  - Arise and please the horrent fiend with your melodious songs.
+  - Still all your thunders golden hoofd, & bind your horses black.
+  - Orc! smile upon my children!
+  - Smile son of my afflictions.
+  - Arise O Orc and give our mountains joy of thy red light.
+  - ''
+  - She ceas'd, for All were forth at sport beneath the solemn moon
+  - Waking the stars of Urizen with their immortal songs,
+  - That nature felt thro' all her pores the enormous revelry,
+  - Till morning ope'd the eastern gate.
+  - Then every one fled to his station, & Enitharmon wept.
+  - ''
+  - But terrible Orc, when he beheld the morning in the east,
+  - ''
+  - Shot from the heights of Enitharmon;
+  - And in the vineyards of red France appear'd the light of his fury.
+  - ''
+  - The sun glow'd fiery red!
+  - The furious terrors flew around!
+  - On golden chariots raging, with red wheels dropping with blood;
+  - The Lions lash their wrathful tails!
+  - 'The Tigers couch upon the prey & suck the ruddy tide:'
+  - And Enitharmon groans & cries in anguish and dismay.
+  - ''
+  - 'Then Los arose his head he reard in snaky thunders clad:'
+  - And with a cry that shook all nature to the utmost pole,
+  - Call'd all his sons to the strife of blood.
+  title: 'Europe: a Prophecy'
+- _poem: holy_thursday
+  text:
+  - '''Twas on a Holy Thursday, their innocent faces clean,'
+  - 'Came children walking two and two, in read, and blue, and green:'
+  - Grey-headed beadles walked before, with wands as white as snow,
+  - Till into the high dome of Paul's they like Thames waters flow.
+  - ''
+  - Oh what a multitude they seemed, these flowers of London town!
+  - Seated in companies they sit, with radiance all their own.
+  - The hum of multitudes was there, but multitudes of lambs,
+  - Thousands of little boys and girls raising their innocent hands.
+  - ''
+  - Now like a mighty wild they raise to heaven the voice of song,
+  - 'Or like harmonious thunderings the seats of heaven among:'
+  - Beneath them sit the aged man, wise guardians of the poor.
+  - Then cherish pity, lest you drive an angel from your door.
+  title: Holy Thursday
+- _poem: holy_thursday_ii
+  text:
+  - Is this a holy thing to see
+  - In a rich and fruitful land, --
+  - Babes reduced to misery,
+  - Fed with cold and usurous hand?
+  - ''
+  - Is that trembling cry a song?
+  - Can it be a song of joy?
+  - And so many children poor?
+  - It is a land of poverty!
+  - ''
+  - And their son does never shine,
+  - And their fields are bleak and bare,
+  - 'And their ways are filled with thorns:'
+  - It is eternal winter there.
+  - ''
+  - For where'er the sun does shine,
+  - And where'er the rain does fall,
+  - Babes should never hunger there,
+  - Nor poverty the mind appall.
+  title: Holy Thursday
+- _poem: infant_joy
+  text:
+  - '"I have no name;'
+  - I am but two days old."
+  - What shall I call thee?
+  - '"I happy am,'
+  - Joy is my name."
+  - Sweet joy befall thee!
+  - ''
+  - Pretty joy!
+  - Sweet joy, but two days old.
+  - 'Sweet Joy I call thee:'
+  - Thou dost smile,
+  - I sing the while;
+  - Sweet joy befall thee!
+  title: Infant Joy
+- _poem: infant_sorrow
+  text:
+  - 'My mother groaned, my father wept:'
+  - Into the dangerous world I leapt,
+  - Helpless, naked, piping loud,
+  - Like a fiend hid in a cloud.
+  - ''
+  - Struggling in my father's hands,
+  - Striving against my swaddling-bands,
+  - Bound and weary, I thought best
+  - To sulk upon my mother's breast.
+  title: Infant Sorrow
+- _poem: laughing_song
+  text:
+  - When the green woods laugh with the voice of joy,
+  - And the dimpling stream runs laughing by;
+  - When the air does laugh with our merry wit,
+  - And the green hill laughs with the noise of it;
+  - ''
+  - when the meadows laugh with lively green,
+  - And the grasshopper laughs in the merry scene,
+  - When Mary and Susan and Emily
+  - With their sweet round mouths sing "Ha, ha he!"
+  - ''
+  - When the painted birds laugh in the shade,
+  - 'Where our table with cherries and nuts is spread:'
+  - Come live, and be merry, and join with me,
+  - To sing the sweet chorus of "Ha, ha, he!"
+  title: Laughing Song
+- _poem: london
+  text:
+  - I wandered through each chartered street,
+  - Near where the chartered Thames does flow,
+  - A mark in every face I meet,
+  - Marks of weakness, marks of woe.
+  - ''
+  - In every cry of every man,
+  - In every infant's cry of fear,
+  - In every voice, in every ban,
+  - 'The mind-forged manacles I hear:'
+  - ''
+  - How the chimney-sweeper's cry
+  - Every blackening church appalls,
+  - And the hapless soldier's sigh
+  - Runs in blood down palace-walls.
+  - ''
+  - But most, through midnight streets I hear
+  - How the youthful harlot's curse
+  - Blasts the new-born infant's tear,
+  - And blights with plagues the marriage-hearse.
+  title: London
+- _poem: loves_secret
+  text:
+  - Never seek to tell thy love,
+  - Love that never told can be,
+  - For the gentle wind doth move
+  - Silently, invisibly.
+  - ''
+  - I told my love, I told my love,
+  - I told her all my heart,
+  - Trembling, cold, in ghastly fears.
+  - Ah! she did depart!
+  - ''
+  - Soon after she was gone from me,
+  - A traveller came by,
+  - Silently, invisibly,
+  - He took her with a sigh.
+  title: Love's Secret
+- _poem: my_pretty_rose_tree
+  text:
+  - A flower was offered to me,
+  - Such a flower as May never bore;
+  - But I said "I've a pretty rose tree,"
+  - And I passed the sweet flower o'er.
+  - ''
+  - Then I went to my pretty rose tree,
+  - To tend her by day and by night;
+  - But my rose turned away with jealousy,
+  - And her thorns were my only delight.
+  title: My Pretty Rose Tree
+- _poem: night
+  text:
+  - The sun descending in the west,
+  - The evening star does shine;
+  - The birds are silent in their nest,
+  - And I must seek for mine.
+  - The moon, like a flower
+  - In heaven's high bower,
+  - With silent delight,
+  - Sits and smiles on the night.
+  - ''
+  - Farewell, green fields and happy grove,
+  - Where flocks have ta'en delight.
+  - Where lambs have nibbled, silent move
+  - The feet of angels bright;
+  - Unseen they pour blessing,
+  - And joy without ceasing,
+  - On each bud and blossom,
+  - And each sleeping bosom.
+  - ''
+  - They look in every thoughtless nest
+  - Where birds are covered warm;
+  - They visit caves of every beast,
+  - 'To keep them all from harm:'
+  - If they see any weeping
+  - That should have been sleeping,
+  - They pour sleep on their head,
+  - And sit down by their bed.
+  - ''
+  - When wolves and tigers howl for prey,
+  - They pitying stand and weep;
+  - Seeking to drive their thirst away,
+  - And keep them from the sheep.
+  - But, if they rush dreadful,
+  - The angels, most heedful,
+  - Receive each mild spirit,
+  - New worlds to inherit.
+  - ''
+  - And there the lion's ruddy eyes
+  - 'Shall flow with tears of gold:'
+  - And pitying the tender cries,
+  - 'And walking round the fold:'
+  - 'Saying: "Wrath by His meekness,'
+  - And, by His health, sickness,
+  - Are driven away
+  - From our immortal day.
+  - ''
+  - '"And now beside thee, bleating lamb,'
+  - I can lie down and sleep,
+  - Or think on Him who bore thy name,
+  - Graze after thee, and weep.
+  - For, washed in life's river,
+  - My bright mane for ever
+  - Shall shine like the gold,
+  - As I guard o'er the fold."
+  title: Night
+- _poem: nurses_song
+  text:
+  - When the voices of children are heard on the green,
+  - And laughing is heard on the hill,
+  - My heart is at rest within my breast,
+  - And everything else is still.
+  - '"Then come home, my children, the sun is gone down,'
+  - And the dews of night arise;
+  - Come, come, leave off play, and let us away,
+  - Till the morning appears in the skies."
+  - ''
+  - '"No, no, let us play, for it is yet day,'
+  - And we cannot go to sleep;
+  - Besides, in the sky the little birds fly,
+  - And the hills are all covered with sheep."
+  - '"Well, well, go and play till the light fades away,'
+  - And then go home to bed."
+  - The little ones leaped, and shouted, and laughed,
+  - And all the hills echoed.
+  title: Nurse's Song
+- _poem: nurses_song_ii
+  text:
+  - When voices of children are heard on the green,
+  - And whisperings are in the dale,
+  - The days of my youth rise fresh in my mind,
+  - My face turns green and pale.
+  - ''
+  - Then come home, my children, the sun is gone down,
+  - And the dews of night arise;
+  - Your spring and your day are wasted in play,
+  - And your winter and night in disguise.
+  title: Nurse's Song
+- _poem: on_anothers_sorrow
+  text:
+  - Can I see another's woe,
+  - And not be in sorrow too?
+  - Can I see another's grief,
+  - And not seek for kind relief?
+  - ''
+  - Can I see a falling tear,
+  - And not feel my sorrow's share?
+  - Can a father see his child
+  - Weep, nor be with sorrow filled?
+  - ''
+  - Can a mother sit and hear
+  - An infant groan, an infant fear?
+  - No, no!  never can it be!
+  - Never, never can it be!
+  - ''
+  - And can He who smiles on all
+  - Hear the wren with sorrows small,
+  - Hear the small bird's grief and care,
+  - Hear the woes that infants bear --
+  - ''
+  - And not sit beside the next,
+  - Pouring pity in their breast,
+  - And not sit the cradle near,
+  - Weeping tear on infant's tear?
+  - ''
+  - And not sit both night and day,
+  - Wiping all our tears away?
+  - Oh no! never can it be!
+  - Never, never can it be!
+  - ''
+  - 'He doth give his joy to all:'
+  - He becomes an infant small,
+  - He becomes a man of woe,
+  - He doth feel the sorrow too.
+  - ''
+  - Think not thou canst sigh a sigh,
+  - 'And thy Maker is not by:'
+  - Think not thou canst weep a tear,
+  - And thy Maker is not year.
+  - ''
+  - Oh He gives to us his joy,
+  - 'That our grief He may destroy:'
+  - Till our grief is fled an gone
+  - He doth sit by us and moan.
+  title: On Another's Sorrow
+- _poem: spring
+  text:
+  - Sound the flute!
+  - Now it's mute!
+  - Bird's delight,
+  - Day and night,
+  - Nightingale,
+  - In the dale,
+  - Lark in sky,--
+  - Merrily,
+  - Merrily merrily, to welcome in the year.
+  - ''
+  - Little boy,
+  - Full of joy;
+  - Little girl,
+  - Sweet and small;
+  - Cock does crow,
+  - So do you;
+  - Merry voice,
+  - Infant noise;
+  - Merrily, merrily, to welcome in the year.
+  - ''
+  - Little lamb,
+  - Here I am;
+  - Come and lick
+  - My white neck;
+  - Let me pull
+  - Your soft wool;
+  - Let me kiss
+  - Your soft face;
+  - Merrily, merrily, to welcome in the year.
+  title: Spring
+- _poem: the_angel
+  text:
+  - I dreamt a dream!  What can it mean?
+  - And that I was a maiden Queen
+  - 'Guarded by an Angel mild:'
+  - Witless woe was ne'er beguiled!
+  - ''
+  - And I wept both night and day,
+  - And he wiped my tears away;
+  - And I wept both day and night,
+  - And hid from him my heart's delight.
+  - ''
+  - So he took his wings, and fled;
+  - Then the morn blushed rosy red.
+  - I dried my tears, and armed my fears
+  - With ten-thousand shields and spears.
+  - ''
+  - Soon my Angel came again;
+  - I was armed, he came in vain;
+  - For the time of youth was fled,
+  - And grey hairs were on my head.
+  title: The Angel
+- _poem: the_argument
+  text:
+  - Rintrah roars & shakes his fires in the burden'd air;
+  - Hungry clouds swag on the deep.
+  - ''
+  - Once meek, and in a perilous path,
+  - The just man kept his course along
+  - The vale of death.
+  - Roses are planted where thorns grow,
+  - And on the barren heath
+  - Sing the honey bees.
+  - ''
+  - 'Then the perilous path was planted:'
+  - And a river and a spring
+  - 'On every cliff and tomb:'
+  - And on the bleached bones
+  - Red clay brought forth.
+  - ''
+  - Till the villain left the paths of ease,
+  - To walk in perilous paths, and drive
+  - The just man into barren climes.
+  - ''
+  - Now the sneaking serpent walks
+  - In mild humility,
+  - And the just man rages in the wilds
+  - Where lions roam.
+  - ''
+  - Rintrah roars & shakes his fires in the burden'd air;
+  - Hungry clouds swag on the deep.
+  title: The Argument
+- _poem: the_blossom
+  text:
+  - Merry, merry sparrow!
+  - Under leaves so green
+  - A happy blossom
+  - Sees you, swift as arrow,
+  - Seek your cradle narrow,
+  - Near my bosom.
+  - Pretty, pretty robin!
+  - Under leaves so green
+  - A happy blossom
+  - Hears you sobbing, sobbing,
+  - Pretty, pretty robin,
+  - Near my bosom.
+  title: The Blossom
+- _poem: the_book_of_thel
+  text:
+  - I
+  - ''
+  - The daughters of Mne Seraphim led round their sunny flocks,
+  - 'All but the youngest: she in paleness sought the secret air.'
+  - 'To fade away like morning beauty from her mortal day:'
+  - Down by the river of Adona her soft voice is heard;
+  - And thus her gentle lamentation falls like morning dew.
+  - ''
+  - O life of this our spring!  why fades the lotus of the water?
+  - Why fade these children of the spring? born but to smile & fall.
+  - Ah! Thel is like a watry bow, and like a parting cloud,
+  - 'Like a reflection in a glass: like shadows in the water'
+  - Like dreams of infants, like a smile upon an infants face.
+  - 'Like the doves voice, like transient day, like music in the air:'
+  - Ah! gentle may I lay me down and gentle rest my head.
+  - And gentle sleep the sleep of death, and gently hear the voice
+  - Of him that walketh in the garden in the evening time.
+  - ''
+  - The Lilly of the valley breathing in the humble grass
+  - 'Answerd the lovely maid and said: I am a watry weed,'
+  - 'And I am very small and love to dwell in lowly vales:'
+  - So weak the gilded butterfly scarce perches on my head
+  - Yet I am visited from heaven and he that smiles on all
+  - Walks in the valley, and each morn over me spreads his hand
+  - Saying, rejoice thou humble grass, thou new-born lily flower.
+  - 'Thou gentle maid of silent valleys and of modest brooks:'
+  - 'For thou shall be clothed in light, and fed with morning manna:'
+  - Till summers heat melts thee beside the fountains and the springs
+  - 'To flourish in eternal vales: they why should Thel complain.'
+  - Why should the mistress of the vales of Har, utter a sigh.
+  - ''
+  - She ceasd & smild in tears, then sat down in her silver shrine.
+  - ''
+  - Thel answerd, O thou little virgin of the peaceful valley.
+  - Giving to those that cannot crave, the voiceless, the o'er tired
+  - The breath doth nourish the innocent lamb, he smells the milky garments
+  - He crops thy flowers while thou sittest smiling in his face,
+  - Wiping his mild and meekin mouth from all contagious taints.
+  - Thy wine doth purify the golden honey; thy perfume.
+  - Which thou dost scatter on every little blade of grass that springs
+  - Revives the milked cow, & tames the fire-breathing steed.
+  - 'But Thel is like a faint cloud kindled at the rising sun:'
+  - I vanish from my pearly throne, and who shall find my place.
+  - ''
+  - Queen of the vales the Lily answered, ask the tender cloud,
+  - And it shall tell thee why it glitters in the morning sky.
+  - And why it scatters its bright beauty thro the humid air.
+  - Descend O little cloud & hover before the eyes of Thel.
+  - ''
+  - 'The Cloud descended and the Lily bowd her modest head:'
+  - And went to mind her numerous charge among the verdant grass.
+  - ''
+  - II
+  - ''
+  - O little Cloud the virgin said, I charge thee to tell me
+  - 'Why thou complainest now when in one hour thou fade away:'
+  - 'Then we shall seek thee but not find: ah Thel is like to thee.'
+  - I pass away, yet I complain, and no one hears my voice.
+  - ''
+  - The Cloud then shewd his golden head & his bright form emerg'd.
+  - Hovering and glittering on the air before the face of Thel.
+  - ''
+  - O virgin know'st thou not our steeds drink of the golden springs
+  - 'Where Luvah doth renew his horses: lookst thou on my youth.'
+  - And fearest thou because I vanish and am seen no more.
+  - Nothing remains; O maid I tell thee, when I pass away.
+  - 'It is to tenfold life, to love, to peace, and raptures holy:'
+  - 'Unseen descending, weigh my light wings upon balmy flowers:'
+  - And court the fair eyed dew, to take me to her shining tent
+  - The weeping virgin, trembling kneels before the risen sun.
+  - 'Till we arise link''d in a golden band and never part:'
+  - But walk united bearing food to all our tender flowers.
+  - ''
+  - 'Dost thou O little cloud?  I fear that I am not like thee:'
+  - 'For I walk through the vales of Har, and smell the sweetest flowers:'
+  - 'But I feed not the little flowers: I hear the warbling birds,'
+  - 'But I feed not the warbling birds, they fly and seek their food:'
+  - But Thel delights in these no more because I fade away
+  - And all shall say, without a use this shining women liv'd,
+  - Or did she only live to be at death the food of worms.
+  - ''
+  - The Cloud reclind upon his airy throne and answerd thus.
+  - ''
+  - Then if thou art the food of worms, O virgin of the skies,
+  - How great thy use, how great thy blessing, every thing that lives.
+  - 'Lives not alone nor or itself: fear not and I will call,'
+  - The weak worm from its lowly bed, and thou shalt hear its voice.
+  - Come forth worm and the silent valley, to thy pensive queen.
+  - ''
+  - The helpless worm arose and sat upon the Lillys leaf,
+  - And the bright Cloud saild on, to find his partner in the vale.
+  - ''
+  - III
+  - ''
+  - Then Thel astonish'd view'd the Worm upon its dewy bed.
+  - ''
+  - Art thou a Worm?  image of weakness,  art thou but a Worm?
+  - I see thee like an infant wrapped in the Lillys leaf;
+  - 'Ah weep not little voice, thou can''st not speak, but thou can''st weep:'
+  - 'Is this a Worm?  I see they lay helpless & naked: weeping'
+  - And none to answer, none to cherish thee with mothers smiles.
+  - ''
+  - 'The Clod of Clay heard the Worms voice & rais''d her pitying head:'
+  - She bowd over the weeping infant, and her life exhald
+  - In milky fondness, then on Thel she fix'd her humble eyes;
+  - ''
+  - O beauty of the vales of Har, we live not for ourselves,
+  - 'Thou seest me the meanest thing, and so I am indeed:'
+  - My bosom of itself is cold, and of itself is dark,
+  - ''
+  - But he that loves the lowly, pours his oil upon my head
+  - And kisses me, and binds his nuptial bands around my breast.
+  - And says; Thou mother of my children, I have loved thee
+  - And I have given thee a crown that none can take away.
+  - But how this is sweet maid, I know not, and I cannot know
+  - I ponder, and I cannot ponder; yet I live and love.
+  - ''
+  - The daughter of beauty wip'd her pitying tears with her white veil,
+  - 'And said, Alas!  I knew not this, and therefore did I weep:'
+  - That God would love a Worm I knew, and punish the evil foot
+  - 'That wilful bruis''d its helpless form: but that he cherish''d it'
+  - With milk and oil I never knew, and therefore did I weep,
+  - And I complaind in the mild air, because I fade away.
+  - And lay me down in thy cold bed, and leave my shining lot.
+  - ''
+  - 'Queen of the vales, the matron Clay answered: I heard thy sighs.'
+  - 'And all thy moans flew o''er my roof, but I have call''d them down:'
+  - Wilt thou O Queen enter my house, tis given thee to enter,
+  - 'And to return: fear nothing, enter with thy virgin feet.'
+  - ''
+  - IV
+  - ''
+  - 'The eternal gates terrific porter lifted the northern bar:'
+  - Thel enter'd in & saw the secrets of the land unknown;
+  - She saw the couches of the dead, & where the fibrous roots
+  - 'Of every heart on earth infixes deep its restless twists:'
+  - A land of sorrows & of tears where never smile was seen.
+  - ''
+  - She wandered in the land of clouds thro' valleys dark, listning
+  - 'Dolors & lamentations: waiting oft beside the dewy grave'
+  - She stood in silence, listning to the voices of the ground,
+  - Till to her own grave plot she came, & there she sat down.
+  - And heard this voice of sorrow breathed from the hollow pit.
+  - ''
+  - Why cannot the Ear be closed to its own destruction?
+  - Or the glistening Eye to the poison of a smile!
+  - Why are Eyelids stord with arrows ready drawn,
+  - Where a thousand fighting men in ambush lie!
+  - Or an Eye of gifts & graces showring fruits & coined gold!
+  - ''
+  - Why a Tongue impress'd with honey from every wind?
+  - Why an Ear, a whirlpool fierce to draw creations in?
+  - Why a Nostril wide inhaling terror trembling & affright
+  - Why a tender curb upon the youthful burning boy?
+  - Why a little curtain of flesh on the bed of our desire?
+  - ''
+  - The Virgin started from her seat, & with a shriek,
+  - Fled back unhinderd till she came into the vales of Har.
+  title: The Book of Thel
+- _poem: the_chimney_sweeper
+  text:
+  - When my mother died I was very young,
+  - And my father sold me while yet my tongue
+  - Could scarcely cry "Weep! weep! weep! weep!"
+  - So your chimneys I sweep, and in soot I sleep.
+  - ''
+  - There's little Tom Dacre, who cried when his head,
+  - That curled like a lamb's back, was shaved; so I said,
+  - '"Hush, Tom! never mind it, for, when your head''s bare,'
+  - You know that the soot cannot spoil your white hair."
+  - ''
+  - And so he was quiet, and that very night,
+  - As Tom was a-sleeping, he had such a sight! --
+  - That thousands of sweepers, Dick, Joe, Ned, and Jack,
+  - Were all of them locked up in coffins of black.
+  - ''
+  - And by came an angel, who had a bright key,
+  - And he opened the coffins, and let them all free;
+  - Then down a green plain, leaping, laughing, they run,
+  - And wash in a river, and shine in the sun.
+  - ''
+  - Then naked and white, all their bags left behind,
+  - They rise upon clouds, and sport in the wind;
+  - And the Angel told Tom, if he'd be a good boy,
+  - He'd have God for his father, and never want joy.
+  - ''
+  - And so Tom awoke, and we rose in the dark,
+  - And got with our bags and our brushes to work.
+  - 'Though the morning was cold, Tom was happy and warm:'
+  - So, if all do their duty, they need not fear harm.
+  title: The Chimney-Sweeper
+- _poem: the_chimney_sweeper_ii
+  text:
+  - A little black thing in the snow,
+  - Crying "weep! weep!" in notes of woe!
+  - '"Where are thy father and mother? Say!"--'
+  - '"They are both gone up to the church to pray.'
+  - ''
+  - '"Because I was happy upon the heath,'
+  - And smiled among the winter's snow,
+  - They clothed me in the clothes of death,
+  - And taught me to sing the notes of woe.
+  - ''
+  - '"And because I am happy and dance and sing,'
+  - They think they have done me no injury,
+  - And are gone to praise God and his priest and king,
+  - Who make up a heaven of our misery."
+  title: The Chimney Sweeper
+- _poem: the_clod_and_the_pebble
+  text:
+  - '"Love seeketh not itself to please,'
+  - Nor for itself hath any care,
+  - But for another gives it ease,
+  - And builds a heaven in hell's despair."
+  - ''
+  - So sang a little clod of clay,
+  - Trodden with the cattle's feet,
+  - But a pebble of the brook
+  - 'Warbled out these metres meet:'
+  - ''
+  - '"Love seeketh only Self to please,'
+  - To bind another to its delight,
+  - Joys in another's loss of ease,
+  - And builds a hell in heaven's despite."
+  title: The Clod and the Pebble
+- _poem: the_echoing_green
+  text:
+  - The sun does arise,
+  - And make happy the skies;
+  - The merry bells ring
+  - To welcome the Spring;
+  - The skylark and thrush,
+  - The birds of the bush,
+  - Sing louder around
+  - To the bells' cheerful sound;
+  - While our sports shall be seen
+  - On the echoing Green.
+  - ''
+  - Old John, with white hair,
+  - Does laugh away care,
+  - Sitting under the oak,
+  - Among the old folk.
+  - They laugh at our play,
+  - And soon they all say,
+  - '"Such, such were the joys'
+  - When we all -- girls and boys --
+  - In our youth-time were seen
+  - On the echoing Green."
+  - ''
+  - Till the little ones, weary,
+  - 'No more can be merry:'
+  - The sun does descend,
+  - And our sports have an end.
+  - Round the laps of their mothers
+  - Many sisters and brothers,
+  - Like birds in their nest,
+  - Are ready for rest,
+  - And sport no more seen
+  - On the darkening green.
+  title: The Echoing Green
+- _poem: the_fly
+  text:
+  - Little Fly,
+  - Thy summer's play
+  - My thoughtless hand
+  - Has brushed away.
+  - ''
+  - Am not I
+  - A fly like thee?
+  - Or art not thou
+  - A man like me?
+  - ''
+  - For I dance
+  - And drink, and sing,
+  - Till some blind hand
+  - Shall brush my wing.
+  - ''
+  - If thought is life
+  - And strength and breath
+  - And the want
+  - Of thought is death;
+  - ''
+  - Then am I
+  - A happy fly,
+  - If I live,
+  - Or if I die.
+  title: The Fly
+- _poem: the_garden_of_love
+  text:
+  - I laid me down upon a bank,
+  - Where Love lay sleeping;
+  - I heard among the rushes dank
+  - Weeping, weeping.
+  - ''
+  - Then I went to the heath and the wild,
+  - To the thistles and thorns of the waste;
+  - And they told me how they were beguiled,
+  - Driven out, and compelled to the chaste.
+  - ''
+  - I went to the Garden of Love,
+  - And saw what I never had seen;
+  - A Chapel was built in the midst,
+  - Where I used to play on the green.
+  - ''
+  - And the gates of this Chapel were shut
+  - And "Thou shalt not," writ over the door;
+  - So I turned to the Garden of Love
+  - That so many sweet flowers bore.
+  - ''
+  - And I saw it was filled with graves,
+  - And tombstones where flowers should be;
+  - And priests in black gowns were walking their rounds,
+  - And binding with briars my joys and desires.
+  title: The Garden of Love
+- _poem: the_human_abstract
+  text:
+  - Pity would be no more
+  - If we did not make somebody poor,
+  - And Mercy no more could be
+  - If all were as happy as we.
+  - ''
+  - And mutual fear brings Peace,
+  - Till the selfish loves increase;
+  - Then Cruelty knits a snare,
+  - And spreads his baits with care.
+  - ''
+  - He sits down with his holy fears,
+  - And waters the ground with tears;
+  - Then Humility takes its root
+  - Underneath his foot.
+  - ''
+  - Soon spreads the dismal shade
+  - Of Mystery over his head,
+  - And the caterpillar and fly
+  - Feed on the Mystery.
+  - ''
+  - And it bears the fruit of Deceit,
+  - Ruddy and sweet to eat,
+  - And the raven his nest has made
+  - In its thickest shade.
+  - ''
+  - The gods of the earth and sea
+  - Sought through nature to find this tree,
+  - 'But their search was all in vain:'
+  - There grows one in the human Brain.
+  title: The Human Abstract
+- _poem: the_lamb
+  text:
+  - Little Lamb, who made thee
+  - Dost thou know who made thee,
+  - Gave thee life, and bid thee feed
+  - By the stream and o'er the mead;
+  - Gave thee clothing of delight,
+  - Softest clothing, woolly, bright;
+  - Gave thee such a tender voice,
+  - Making all the vales rejoice?
+  - Little Lamb, who made thee?
+  - Dost thou know who made thee?
+  - ''
+  - Little Lamb, I'll tell thee;
+  - 'Little Lamb, I''ll tell thee:'
+  - He is called by thy name,
+  - For He calls Himself a Lamb
+  - He is meek, and He is mild,
+  - He became a little child.
+  - I a child, and thou a lamb,
+  - We are called by His name.
+  - Little Lamb, God bless thee!
+  - Little Lamb, God bless thee!
+  title: The Lamb
+- _poem: the_lily
+  text:
+  - The modest Rose puts forth a thorn,
+  - 'The humble sheep a threat''ning horn:'
+  - While the Lily white shall in love delight,
+  - Nor a thorn nor a threat stain her beauty bright.
+  title: The Lily
+- _poem: the_little_black_boy
+  text:
+  - My mother bore me in the southern wild,
+  - And I  am black, but oh my soul is white!
+  - White as an angel is the English child,
+  - But I am black, as if bereaved of light.
+  - ''
+  - My mother taught me underneath a tree,
+  - And, sitting down before the heat of day,
+  - She took me on her lap and kissed me,
+  - 'And, pointed to the east, began to say:'
+  - ''
+  - '"Look on the rising sun: there God does live,'
+  - And gives His light, and gives His heat away,
+  - And flowers and trees and beasts and men receive
+  - Comfort in morning, joy in the noonday.
+  - ''
+  - '"And we are put on earth a little space,'
+  - That we may learn to bear the beams of love
+  - And these black bodies and this sunburnt face
+  - Is but a cloud, and like a shady grove.
+  - ''
+  - '"For when our souls have learn''d the heat to bear,'
+  - The cloud will vanish, we shall hear His voice,
+  - Saying, 'Come out from the grove, my love and care
+  - And round my golden tent like lambs rejoice',"
+  - ''
+  - Thus did my mother say, and kissed me;
+  - And thus I say to little English boy.
+  - When I from black and he from white cloud free,
+  - And round the tent of God like lambs we joy
+  - ''
+  - I'll shade him from the heat till he can bear
+  - To lean in joy upon our Father's knee;
+  - And then I'll stand and stroke his silver hair,
+  - And be like him, and he will then love me.
+  title: The Little Black Boy
+- _poem: the_little_boy_found
+  text:
+  - The little boy lost in the lonely fen,
+  - Led by the wandering light,
+  - Began to cry, but God, ever nigh,
+  - Appeared like his father, in white.
+  - ''
+  - He kissed the child, and by the hand led,
+  - And to his mother brought,
+  - Who in sorrow pale, through the lonely dale,
+  - The little boy weeping sought.
+  title: The Little Boy Found
+- _poem: the_little_boy_lost
+  text:
+  - '"Father, father, where are you going?'
+  - Oh do not walk so fast!
+  - Speak, father, speak to your little boy,
+  - Or else I shall be lost."
+  - ''
+  - The night was dark, no father was there,
+  - The child was wet with dew;
+  - The mire was deep, and the child did weep,
+  - And away the vapour flew.
+  title: The Little Boy Lost
+- _poem: the_little_girl_found
+  text:
+  - All the night in woe
+  - Lyca's parents go
+  - Over valleys deep,
+  - While the deserts weep.
+  - ''
+  - Tired and woe-begone,
+  - Hoarse with making moan,
+  - Arm in arm, seven days
+  - They traced the desert ways.
+  - ''
+  - Seven nights they sleep
+  - Among shadows deep,
+  - And dream they see their child
+  - Starved in desert wild.
+  - ''
+  - Pale through pathless ways
+  - The fancied image strays,
+  - Famished, weeping, weak,
+  - With hollow piteous shriek.
+  - ''
+  - Rising from unrest,
+  - The trembling woman pressed
+  - With feet of weary woe;
+  - She could no further go.
+  - ''
+  - In his arms he bore
+  - Her, armed with sorrow sore;
+  - Till before their way
+  - A couching lion lay.
+  - ''
+  - 'Turning back was vain:'
+  - Soon his heavy mane
+  - Bore them to the ground,
+  - Then he stalked around,
+  - ''
+  - Smelling to his prey;
+  - But their fears allay
+  - When he licks their hands,
+  - And silent by them stands.
+  - ''
+  - They look upon his eyes,
+  - Filled with deep surprise;
+  - And wondering behold
+  - A spirit armed in gold.
+  - ''
+  - On his head a crown,
+  - On his shoulders down
+  - Flowed his golden hair.
+  - Gone was all their care.
+  - ''
+  - '"Follow me," he said;'
+  - '"Weep not for the maid;'
+  - In my palace deep,
+  - Lyca lies asleep."
+  - ''
+  - Then they followed
+  - Where the vision led,
+  - And saw their sleeping child
+  - Among tigers wild.
+  - ''
+  - To this day they dwell
+  - In a lonely dell,
+  - Nor fear the wolvish howl
+  - Nor the lion's growl.
+  title: The Little Girl Found
+- _poem: the_little_girl_lost
+  text:
+  - In futurity
+  - I prophetic see
+  - That the earth from sleep
+  - (Grave the sentence deep)
+  - ''
+  - Shall arise, and seek
+  - for her Maker meek;
+  - And the desert wild
+  - Become a garden mild.
+  - ''
+  - In the southern clime,
+  - Where the summer's prime
+  - Never fades away,
+  - Lovely Lyca lay.
+  - ''
+  - Seven summers old
+  - Lovely Lyca told.
+  - She had wandered long,
+  - Hearing wild birds' song.
+  - ''
+  - '"Sweet sleep, come to me'
+  - Underneath this tree;
+  - Do father, mother, weep?
+  - Where can Lyca sleep?
+  - ''
+  - '"Lost in desert wild'
+  - Is your little child.
+  - How can Lyca sleep
+  - If her mother weep?
+  - ''
+  - '"If her heart does ache,'
+  - Then let Lyca wake;
+  - If my mother sleep,
+  - Lyca shall not weep.
+  - ''
+  - '"Frowning, frowning night,'
+  - O'er this desert bright
+  - Let thy moon arise,
+  - While I close my eyes."
+  - ''
+  - Sleeping Lyca lay
+  - While the beasts of prey,
+  - Come from caverns deep,
+  - Viewed the maid asleep.
+  - ''
+  - The kingly lion stood,
+  - 'And the virgin viewed:'
+  - Then he gambolled round
+  - O'er the hallowed ground.
+  - ''
+  - Leopards, tigers, play
+  - Round her as she lay;
+  - While the lion old
+  - Bowed his mane of gold,
+  - ''
+  - And her breast did lick
+  - And upon her neck,
+  - From his eyes of flame,
+  - Ruby tears there came;
+  - ''
+  - While the lioness
+  - Loosed her slender dress,
+  - And naked they conveyed
+  - To caves the sleeping maid.
+  title: The Little Girl Lost
+- _poem: the_little_vagabond
+  text:
+  - Dear mother, dear mother, the Church is cold;
+  - But the Alehouse is healthy, and pleasant, and warm.
+  - Besides, I can tell where I am used well;
+  - The poor parsons with wind like a blown bladder swell.
+  - ''
+  - But, if at the Church they would give us some ale,
+  - And a pleasant fire our souls to regale,
+  - We'd sing and we'd pray all the livelong day,
+  - Nor ever once wish from the Church to stray.
+  - ''
+  - Then the Parson might preach, and drink, and sing,
+  - And we'd be as happy as birds in the spring;
+  - And modest Dame Lurch, who is always at church,
+  - Would not have bandy children, nor fasting, nor birch.
+  - ''
+  - And God, like a father, rejoicing to see
+  - His children as pleasant and happy as he,
+  - Would have no more quarrel with the Devil or the barrel,
+  - But kiss him, and give him both drink and apparel.
+  title: The Little Vagabond
+- _poem: the_schoolboy
+  text:
+  - I love to rise on a summer morn,
+  - When birds are singing on every tree;
+  - The distant huntsman winds his horn,
+  - 'And the skylark sings with me:'
+  - Oh what sweet company!
+  - ''
+  - But to go to school in a summer morn, --
+  - Oh it drives all joy away!
+  - Under a cruel eye outworn,
+  - The little ones spend the day
+  - In sighing and dismay.
+  - ''
+  - Ah then at times I drooping sit,
+  - And spend many an anxious hour;
+  - Nor in my book can I take delight,
+  - Nor sit in learning's bower,
+  - Worn through with the dreary shower.
+  - ''
+  - How can the bird that is born for joy
+  - Sit in a cage and sing?
+  - How can a child, when fears annoy,
+  - But droop his tender wing,
+  - And forget his youthful spring?
+  - ''
+  - Oh father and mother, if buds are nipped,
+  - And blossoms blown away;
+  - And if the tender plants are stripped
+  - Of their joy in the springing day,
+  - By sorrow and care's dismay, --
+  - ''
+  - How shall the summer arise in joy,
+  - Or the summer fruits appear?
+  - Or how shall we gather what griefs destroy,
+  - Or bless the mellowing year,
+  - When the blasts of winter appear?
+  title: The Schoolboy
+- _poem: the_shepherd
+  text:
+  - How sweet is the Shepherd's sweet lot!
+  - From the morn to the evening he stays;
+  - He shall follow his sheep all the day,
+  - And his tongue shall be filled with praise.
+  - ''
+  - For he hears the lambs' innocent call,
+  - And he hears the ewes' tender reply;
+  - He is watching while they are in peace,
+  - For they know when their Shepherd is nigh.
+  title: The Shepherd
+- _poem: the_sick_rose
+  text:
+  - O rose, thou art sick!
+  - The invisible worm,
+  - That flies in the night,
+  - In the howling storm,
+  - ''
+  - Has found out thy bed
+  - Of crimson joy,
+  - And his dark secret love
+  - Does thy life destroy.
+  title: The Sick Rose
+- _poem: the_tyger
+  text:
+  - Tyger, tyger, burning bright
+  - In the forests of the night,
+  - What immortal hand or eye
+  - Could frame thy fearful symmetry?
+  - ''
+  - In what distant deeps or skies
+  - Burnt the fire of thine eyes?
+  - On what wings dare he aspire?
+  - What the hand dare seize the fire?
+  - ''
+  - And what shoulder and what art
+  - Could twist the sinews of thy heart?
+  - And, when thy heart began to beat,
+  - What dread hand and what dread feet?
+  - ''
+  - What the hammer?  what the chain?
+  - In what furnace was thy brain?
+  - What the anvil? what dread grasp
+  - Dare its deadly terrors clasp?
+  - ''
+  - When the stars threw down their spears,
+  - And watered heaven with their tears,
+  - Did he smile his work to see?
+  - Did he who made the lamb make thee?
+  - ''
+  - Tyger, tyger, burning bright
+  - In the forests of the night,
+  - What immortal hand or eye
+  - Dare frame thy fearful symmetry?
+  title: The Tyger
+- _poem: the_voice_of_the_ancient_bard
+  text:
+  - Youth of delight!  come hither
+  - And see the opening morn,
+  - Image of Truth new-born.
+  - Doubt is fled, and clouds of reason,
+  - Dark disputes and artful teazing.
+  - Folly is an endless maze;
+  - Tangled roots perplex her ways;
+  - How many have fallen there!
+  - They stumble all night over bones of the dead;
+  - And feel -- they know not what but care;
+  - And wish to lead others, when they should be led.
+  title: The Voice of the Ancient Bard
+- _poem: tiriel
+  text:
+  - '1'
+  - ''
+  - And Aged Tiriel. stood before the Gates of his beautiful palace
+  - With Myratana. once the Queen of all the western plains
+  - But now his eyes were darkned. & his wife fading in death
+  - They stood before their once delightful palace. & thus the Voice
+  - Of aged Tiriel. arose. that his sons might hear in their gates
+  - Accursed race of Tiriel. behold your father
+  - Come forth & look on her that bore you. come you accursed sons.
+  - In my weak arms. I here have borne your dying mother
+  - Come forth sons of the Curse come forth. see the death of Myratana
+  - His sons ran from their gates. & saw their aged parents stand
+  - And thus the eldest son of Tiriel raisd his mighty voice
+  - Old man unworthy to be calld. the father of Tiriels race
+  - For evry one of those thy wrinkles. each of those grey hairs
+  - Are cruel as death. & as obdurate as the devouring pit
+  - Why should thy sons care for thy curses thou accursed man
+  - Were we not slaves till we rebeld. Who cares for Tiriels curse
+  - His blessing was a cruel curse. His curse may be a blessing
+  - He ceast the aged man raisd up his right hand to the heavens
+  - His left supported Myratana shrinking in pangs of death
+  - The orbs of his large eyes he opend. & thus his voice went forth
+  - Serpents not sons. wreathing around the bones of Tiriel
+  - Ye worms of death feasting upon your aged parents flesh
+  - Listen & hear your mothers groans. No more accursed Sons
+  - She bears. she groans not at the birth of Heuxos or Yuva
+  - These are the groans of death ye serpents These are the groans of death
+  - Nourishd with milk ye serpents. nourishd with mothers tears & cares
+  - Look at my eyes blind as the orbless scull among the stones
+  - Look at my bald head. Hark listen ye serpents listen
+  - What Myratana. What my wife. O Soul O Spirit O fire
+  - What Myratana. art thou dead. Look here ye serpents look
+  - The serpents sprung from her own bowels have draind her dry as this[.]
+  - Curse on your ruthless heads. for I will bury her even here
+  - So saying he began to dig a grave with his aged hands
+  - But Heuxos calld a son of Zazel. to dig their mother a grave
+  - Old cruelty desist & let us dig a grave for thee
+  - Thou hast refusd our charity thou hast refusd our food
+  - Thou hast refusd our clothes our beds our houses for thy dwelling
+  - Chusing to wander like a Son of Zazel in the rocks
+  - Why dost thou curse. is not the curse now come upon your head
+  - Was it not you enslavd the sons of Zazel. & they have cursd
+  - And now you feel it. Dig a grave & let us bury our mother
+  - There take the body. cursed sons. & may the heavens rain wrath
+  - As thick as northern fogs. around your gates. to choke you up
+  - That you may lie as now your mother lies. like dogs. cast out
+  - The stink. of your dead carcases. annoying man & beast
+  - Till your white bones are bleachd with age for a memorial.
+  - No your remembrance shall perish. for when your carcases
+  - Lie stinking on the earth. the buriers shall arise from the east
+  - And. not a bone of all the soils of Tiriel remain
+  - Bury your mother but you cannot bury the curse of Tiriel
+  - He ceast & darkling oer the mountains sought his pathless way
+  - ''
+  - '2'
+  - ''
+  - He wanderd day & night to him both day & night were dark
+  - The sun he felt but the bright moon was now a useless globe
+  - Oer mountains & thro vales of woe. the blind & aged man
+  - Wanderd till he that leadeth all. led him to the vales of Har
+  - And Har & Heva like two children sat beneath the Oak
+  - Mnetha now aged waited on them. & brought them food & clothing
+  - But they were as the shadow of Har. & as the years forgotten
+  - Playing with flowers. & running after birds they spent the day
+  - And in the night like infants slept delighted with infant dreams
+  - Soon as the blind wanderer enterd the pleasant gardens of Har
+  - They ran weeping like frighted infants for refuge in Mnethas arms
+  - The blind man felt his way & cried peace to these open doors
+  - Let no one fear for poor blind Tiriel hurts none but himself
+  - Tell me O friends where am I now. & in what pleasant place
+  - This is the valley of Har said Mnetha & this the tent of Har
+  - Who art thou poor blind man. that takest the name of Tiriel on thee
+  - Tiriel is king of all the west. who art thou I am Mnetha
+  - And this is Har & Heva. trembling like infants by my side
+  - I know Tiriel is king of the west & there he lives in joy
+  - No matter who I am O Mnetha. if thou hast any food
+  - Give it me. for I cannot stay my journey is far from hence
+  - Then Har said O my mother Mnetha venture not so near him
+  - For he is the king of rotten wood & of the bones of death
+  - He wanders. without eyes. & passes thro thick walls & doors
+  - Thou shalt not smite my mother Mnetha O thou eyeless man
+  - A wanderer. I beg for food. you see I cannot weep
+  - I cast away my staff the kind companion of my travel
+  - And I kneel down that you may see I am a harmless man
+  - He kneeled down & Mnetha said Come Har & Heva rise
+  - He is an innocent old man & hungry with his travel
+  - Then Har arose & laid his hand upon old Tiriels head
+  - God bless thy poor bald pate. God bless. thy hollow winking eyes
+  - God bless thy shriveld beard. God. bless. thy many wrinkled forehead
+  - Thou hast no teeth old man & thus I kiss thy sleek bald head
+  - Heva come kiss his bald head for he will not hurt us Heva
+  - Then Heva came & took old Tiriel in her mothers arms
+  - Bless thy poor eyes old man. & bless the old father of Tiriel
+  - Thou art my Tiriels old father. I know thee thro thy wrinkles
+  - Because thou smellest. like the figtree. thou smellest like ripe figs
+  - How didst thou lose thy eyes old Tiriel. bless thy wrinkled face
+  - Mnetha said come in aged wanderer tell us of thy name
+  - Why shouldest thou conceal thyself from those of thine own flesh
+  - I am not of this region. said Tiriel dissemblingly
+  - I am an aged wanderer once father of a race
+  - Far in the north. but they were wicked & were all destroyd
+  - And I their father sent an outcast. I have told you all
+  - Ask me no more I pray for grief hath seald my precious sight
+  - O Lord said Mnetha how I tremble are there then more people
+  - More human creatures on this earth beside the sons of Har
+  - No more said Tiriel but I remain on all this globe
+  - And I remain an outcast. hast thou any thing to drink
+  - Then Mnetha gave him milk & fruits. & they sat down together
+  - ''
+  - '3'
+  - ''
+  - They sat & eat & Har & Heva smild on Tiriel
+  - Thou art a very old old man but I am older than thou
+  - How came thine hair to leave thy forehead how came thy face so brown
+  - My hair is very long my beard. doth cover all my breast
+  - God bless thy piteous face. to count the wrinkles in thy face
+  - Would puzzle Mnetha. bless thy face for thou art Tiriel
+  - Tiriel I never saw but once I sat with him & eat
+  - He was as chearful as a prince & gave me entertainment
+  - But long I staid not at his palace for I am forcd to wander
+  - What wilt thou leave us too said Heva thou shalt not leave us too
+  - For we have many sports to shew thee & many songs to sing
+  - And after dinner we will walk into the cage of Har
+  - And thou shalt help us to catch birds. & gather them ripe cherries
+  - Then let thy name be Tiriel & never leave us more
+  - If thou dost go said Har I wish thine eyes may see thy folly
+  - My sons have left me did thine leave thee O twas very cruel
+  - No venerable man said Tiriel ask me not such things
+  - For thou dost make my heart to bleed my sons were not like thine
+  - But worse O never ask me more or I must flee away
+  - Thou shalt not go said Heva till thou hast seen our singing birds
+  - And heard Har sing in the great cage & slept upon our fleeces
+  - Go not for thou art so like Tiriel. that I love thine head
+  - Tho it is wrinkled like the earth parchd with the summer heat
+  - Then Tiriel rose up from the seat & said god bless these tents
+  - My Journey is oer rocks & mountains. not in pleasant vales
+  - I must not sleep nor rest because of madness & dismay
+  - And Mnetha said Thou must not go to wander dark. alone
+  - But dwell with us & let us be to thee instead of eyes
+  - And I will bring thee food old man. till death shall call thee hence
+  - Then Tiriel frownd & answerd. Did I not command you saying
+  - Madness & deep dismay posses[s] the heart of the blind man
+  - The wanderer who seeks the woods leaning upon his staff
+  - Then Mnetha trembling at his frowns led him to the tent door
+  - And gave to him his staff & blest him. he went on his way
+  - But Har & Heva stood & watchd him till he enterd the wood
+  - And then they went & wept to Mnetha. but they soon forgot their tears
+  - ''
+  - '4'
+  - ''
+  - Over the weary hills the blind man took his lonely way
+  - To him the day & night alike was dark & desolate
+  - But far he had not gone when Ijim from his woods come down
+  - Met him at entrance of the forest in a dark & lonely way
+  - Who art thou Eyeless wretch that thus obstructst the lions path
+  - Ijim shall rend thy feeble joints thou tempter of dark Ijim
+  - Thous hast the form of Tiriel but I know thee well enough
+  - Stand from my path foul fiend is this the las of thy deceits
+  - To be a hypocrite & stand in shape of a blind beggar
+  - The blind man heard his brothers voice & kneeld down on his knee
+  - O brother Ijim if it is thy voice that speaks to me
+  - Smite not thy brother Tiriel tho weary of his life
+  - My sons have smitten me already. and if thou smitest me
+  - The curse that rolls over their heads will rest itself on thine
+  - Tis now seven years since in my palace I beheld thy face
+  - Come thou dark fiend I dare thy cunning know that Ijim scorns
+  - To smite the[e] in the form of helpless age & eyeless policy
+  - Rise up for I discern thee & I dare thy eloquent tongue
+  - Come I will lead thee on thy way & use thee as a scoff
+  - O Brother Ijim thou beholdest wretched Tiriel
+  - Kiss me my brother & then leave me to wander desolate
+  - No artful fiend. but I will lead thee dost thou want to go
+  - Reply not lest I bind thee with the green flags of the brook
+  - Ay now thou art discoverd I will use thee like a slave
+  - When Tiriel heard the words of Ijim he sought not to reply
+  - He knew twas vain for Ijims words were as the voice of Fate
+  - And they went on together over hills thro woody dales
+  - Blind to the pleasures of the sight & deaf to warbling birds
+  - All day they walkd & all the night beneath the pleasant Moon
+  - Westwardly journeying till Tiriel grew weary with his travel
+  - O Ijim I am faint & weary for my knees forbid
+  - To bear me further. urge me not lest I should die with travel
+  - A little rest I crave a little water from a brook
+  - Or I shall soon discover that I am a mortal man
+  - And you will lose your once lovd Tiriel alas how fain I am
+  - Impudent fiend said Ijim hold thy glib & eloquent tongue
+  - Tiriel is a king. & thou the tempter of dark Ijim
+  - Drink of this runing brook. & I will bear thee on my shoulders
+  - He drank & Ijim raisd him up & bore him on his shoulders
+  - All day he bore him & when evening drew her solemn curtain
+  - Enterd the gates of Tiriels palace. & stood & calld aloud
+  - Heuxos come forth I here have brought the fiend that troubles Ijim
+  - Look knowst thou aught of this grey beard. or of these blinded eyes
+  - Heuxos & Lotho ran forth at the sound of Ijims voice
+  - And saw their aged father borne upon his mighty shoulders
+  - Their eloquent tongues were dumb & sweat stood on. their trembling limbs
+  - They knew twas vain to strive with Ijim they bowd & silent stood
+  - What Heuxos call thy father for I mean to sport to night
+  - This is the Hypocritc that sometimes roars a dreadful lion
+  - Then I have rent his limbs & left him rotting in the forest
+  - For birds to eat but I have scarce departed from the place
+  - But like a tyger he would come & so I rent him too
+  - Then like a river be would seek to drown me in his waves
+  - But soon I buffetted the torrent anon like to a cloud
+  - Fraught with the swords of lightning. but I bravd the vengeance too
+  - Then he would creep like a bright serpent till around my neck
+  - While I was Sleeping he would twine I squeezd his poisnous soul
+  - Then like a toad or like a newt. would whisper in my ears
+  - Or like a rock stood in my way. or like a poisnous shrub
+  - At last I caught him in the form of Tiriel blind & old
+  - And so Ill keep him fetch your father fetch forth Myratana
+  - They stood confounded. and Thus Tiriel raisd his silver voice
+  - Serpents not sons why do you stand fetch hither Tiriel
+  - Fetch hither Myratana & delight yourselves with scoffs
+  - For poor blind Tiriel is returnd & this much injurd head
+  - Is ready for your bitter taunts. come forth sons of the curse
+  - Mean time the other sons of Tiriel ran around their father
+  - Confounded at the terrible strength of Ijim they knew twas vain
+  - Both spear & shield were useless & the coat of iron mail
+  - When Ijim stretchd his mighty arm. the arrow from his limbs
+  - Rebounded & the piercing sword broke on his naked flesh
+  - Then is it true Heuxos that thou hast turnd thy aged parent
+  - To be the sport of wintry winds. (said Ijim) is this true
+  - It is a lie & I am like the tree torn by the wind
+  - Thou eyeless fiend. & you dissemblers. Is this Tiriels house
+  - It is as false [as] Matha. & as dark as vacant Orcus
+  - Escape ye fiends for Ijim will not lift his hand against ye
+  - So saying. Ijim gloomy turnd his back & silent sought
+  - The secret forests & all night wanderd in desolate ways
+  - ''
+  - '5'
+  - ''
+  - And aged Tiriel stood & said where does the thunder sleep
+  - Where doth he hide his terrible head & his swift & fiery daughters
+  - Where do they shroud their fiery wings & the terrors of their hair
+  - Earth thus I stamp thy bosom rouse the earthquake from his den
+  - To raise his dark & burning visage thro the cleaving ground
+  - To thrust these towers with his shoulders. let his fiery dogs
+  - Rise from the center belching flames & roarings. dark smoke
+  - Where art thou Pestilence that bathest in fogs & standing lakes
+  - Rise up thy sluggish limbs. & let the loathsomest of poisons
+  - Drop from thy garments as thou walkest. wrapt in yellow clouds
+  - Here take thy seat. in this wide court. let it be strewn with dead
+  - And sit & smile upon these cursed sons of Tiriel
+  - Thunder & fire & pestilence. here you not Tiriels curse
+  - He ceast the heavy clouds confusd rolld round the lofty towers
+  - Discharging their enormous voices. at the fathers curse
+  - The earth trembled fires belched from the yawning clefts
+  - And when the shaking ceast a fog possest the accursed clime
+  - The cry was great in Tiriels palace his five daughters ran
+  - And caught him by the garments weeping with cries of bitter woe
+  - Aye now you feel the curse you cry. but may all ears be deaf
+  - As Tiriels & all eyes as blind as Tiriels to your woes
+  - May never stars shine on your roofs may never sun nor moon
+  - Visit you but eternal fogs hover around your walls
+  - Hela my youngest daughter you shall lead me from this place
+  - And let the curse fall on the rest & wrap them up together
+  - He ceast & Hela led her father from the noisom place
+  - In haste they fled while all the sons & daughters of Tiriel
+  - Chaind in thick darkness utterd cries of mourning all the night
+  - And in the morning Lo an hundred men in ghastly death
+  - The four daughters stretchd on the marble pavement silent all
+  - falln by the pestilence the rest moped round in guilty fears
+  - And all the children in their beds were cut off in one night
+  - Thirty of Tiriels sons remaind. to wither in the palace
+  - Desolate. Loathed. Dumb Astonishd waiting for black death
+  - ''
+  - '6'
+  - ''
+  - And Hela led her father thro the silent of the night
+  - Astonishd silent. till the morning beams began to spring
+  - Now Hela I can go with pleasure & dwell with Har & Heva
+  - Now that the curse shall clean devour all those guilty sons
+  - This is the right & ready way I know it by the sound
+  - That our feet make. Remember Hela I have savd thee from death
+  - Then be obedient to thy father for the curse is taken off thee
+  - I dwelt with Myratana five years in the desolate rock
+  - And all that time we waited for the fire to fall from heaven
+  - Or for the torrents of the sea to overwhelm you all
+  - But now my wife is dead & all the time of grace is past
+  - You see the parents curse. Now lead me where I have commanded
+  - O Leagued with evil spirits thou accursed man of sin
+  - "True I was born thy slave who askd thee to save me from death\u2014"
+  - Twas for thy self thou cruel man because thou wantest eyes
+  - True Hela this is the desert of all those cruel ones
+  - Is Tiriel cruel look. his daughter & his youngest daughter
+  - "Laughs at affection glories in rebellion. scoffs at Love:\u2014"
+  - I have not eat these two days lead me to Har & Hevas tent
+  - Or I will wrap the[e] up in such a terrible fathers curse
+  - That thou shalt feel worms in thy marrow creeping thro thy bones
+  - Yet thou shalt lead me. Lead me I command to Har & Heva
+  - O cruel O destroyer O consumer. O avenger
+  - To Har & Heva I will lead thee then would that they would curse
+  - Then would they curse as thou hast cursed but they are not like thee
+  - O they are holy. & forgiving filld with loving mercy
+  - Forgetting the offences of their most rebellious children
+  - Or else thou wouldest not have livd to curse thy helpless children
+  - Look on my eyes Hela & see for thou has eyes to see
+  - The tears swell from my stony fountains. wherefore do I weep
+  - Wherefore from my blind orbs art thou not siezd with poisnous stings
+  - Laugh serpent youngest venomous reptile of the flesh of Tiriel
+  - Laugh. for thy father Tiriel shall give the[e] cause to laugh
+  - Unless thou lead me to the tent of Har child of the curse
+  - Silence thy evil tongue thou murderer of thy helpless children
+  - I lead thee to the tent of Har not that I mind thy curse
+  - But that I feel they will curse thee & hang upon thy bones
+  - Fell shaking agonies. & in each wrinkle of that face
+  - Plant worms of death to feast upon the tongue of terrible curses
+  - Hela my daughter listen. thou art the daughter of Tiriel
+  - Thy father calls. Thy father lifts his hand unto the heavens
+  - For thou hast laughed at my tears. & curst thy aged father
+  - Let snakes rise from thy bedded locks & laugh among thy curls
+  - He ceast her dark hair upright stood while snakes infolded round
+  - Her madding brows. her shrieks apalld the soul of Tiriel
+  - What have I done Hela my daughter fearst thou now the curse
+  - Or wherefore dost thou cry Ah wretch to curse thy aged father
+  - Lead me to Har & Heva & the curse of Tiriel
+  - Shall fail. If thou refuse howl in the desolate mountains
+  - ''
+  - '7'
+  - ''
+  - She howling led him over mountains & thro frighted vales
+  - Till to the caves of Zazel they approachd at even tide
+  - Forth from their caves old Zazel & his sons ran. when they saw
+  - Their tyrant prince blind & his daughter howling & leading him
+  - They laughd & mocked some threw dirt & stones as they passd by
+  - But when Tiriel turnd around & raisd his awful voice
+  - Some fled away but Zazel stood still & thus began
+  - Bald tyrant. wrinkled cunning listen to Zazels chains
+  - Twas thou that chaind thy brother Zazel where are now thine eyes
+  - Shout beautiful daughter of Tiriel. thou singest a sweet song
+  - Where are you going. come & eat some roots & drink some water
+  - Thy crown is bald old man. the sun will dry thy brains away
+  - And thou wilt be as foolish as thy foolish brother Zazel
+  - The blind man heard. & smote his breast & trembling passed on
+  - They threw dirt after them. till to the covert of a wood
+  - The howling maiden led her father where wild beasts resort
+  - Hoping to end her woes. but from her cries the tygers fled
+  - All night they wanderd thro the wood & when the sun arose
+  - They enterd on the mountains of Har at Noon the happy tents
+  - Were frighted by the dismal cries of Hela on the mountains
+  - But Har & Heva slept fearless as babes. on loving breasts
+  - Mnetha awoke she ran & stood at the tent door & saw
+  - The aged wanderer led towards the tents she took her bow
+  - And chose her arrows then advancd to meet the terrible pair
+  - ''
+  - '8'
+  - ''
+  - And Mnetha hasted & met them at the gate of the lower garden
+  - Stand still or from my bow recieve a sharp & winged death
+  - Then Tiriel stood. saying what soft voice threatens such bitter things
+  - Lead me to Har & Heva I am Tiriel King of the west
+  - And Mnetha led them to the tent of Har. and Har & Heva
+  - Ran to the door. when Tiriel felt the ankles of aged Har
+  - He said. O weak mistaken father of a lawless race
+  - Thy laws O Har & Tiriels wisdom end together in a curse
+  - Why is one law given to the lion & th patient Ox
+  - And why men bound beneath the heavens in a reptile form
+  - A worm of sixty winters creeping on the dusky ground
+  - The child springs from the womb. the father ready stands to form
+  - The infant head while the mother idle plays with her dog on her couch
+  - The young bosom is cold for lack of mothers nourishment & milk
+  - Is cut off from the weeping mouth with difficulty & pain
+  - The little lids are lifted & the little nostrils opend
+  - The father forms a whip to rouze the sluggish senses to act
+  - And scourges off all youthful fancies from the newborn man
+  - Then walks the weak infant in sorrow compelld to number footsteps
+  - Upon the sand. &c
+  - And when the drone has reachd his crawling length
+  - Black berries appear that poison all around him. Such was Tiriel
+  - Compelld to pray repugnant & to humble the immortal spirit
+  - Till I am subtil as a serpent in a paradise
+  - Consuming all both flowers & fruits insects & warbling birds
+  - And now my paradise is falln & a drear sandy plain
+  - Returns my thirsty hissings in a curse on thee O Har
+  - Mistaken father of a lawless race my voice is past
+  - He ceast outstretchd at Har & Hevas feet in awful death
+  title: Tiriel
+- _poem: to_autumn
+  text:
+  - O Autumn, laden with fruit, and stain'd
+  - With the blood of the grape, pass not, but sit
+  - Beneath my shady roof; there thou may'st rest,
+  - And tune thy jolly voice to my fresh pipe,
+  - And all the daughters of the year shall dance!
+  - Sing now the lusty song of fruits and flowers.
+  - ''
+  - '''The narrow bud opens her beauties to'
+  - The sun, and love runs in her thrilling veins;
+  - Blossoms hang round the brows of Morning, and
+  - Flourish down the bright cheek of modest Eve,
+  - Till clust'ring Summer breaks forth into singing,
+  - And feather'd clouds strew flowers round her head.
+  - ''
+  - '''The spirits of the air live in the smells'
+  - Of fruit; and Joy, with pinions light, roves round
+  - The gardens, or sits singing in the trees.'
+  - Thus sang the jolly Autumn as he sat,
+  - Then rose, girded himself, and o'er the bleak
+  - Hills fled from our sight; but left his golden load.
+  title: To Autumn
+- _poem: to_morning
+  text:
+  - O holy virgin! clad in purest white,
+  - Unlock heav'n's golden gates, and issue forth;
+  - Awake the dawn that sleeps in heaven; let light
+  - Rise from the chambers of the east, and bring
+  - The honey'd dew that cometh on waking day.
+  - O radiant morning, salute the sun
+  - Rous'd like a huntsman to the chase, and with
+  - Thy buskin'd feet appear upon our hills.
+  title: To Morning
+- _poem: to_spring
+  text:
+  - O thou with dewy locks, who lookest down
+  - Thro' the clear windows of the morning, turn
+  - Thine angel eyes upon our western isle,
+  - Which in full choir hails thy approach, O Spring!
+  - ''
+  - The hills tell each other, and the listening
+  - Valleys hear; all our longing eyes are turned
+  - 'Up to thy bright pavilions: issue forth,'
+  - And let thy holy feet visit our clime.
+  - ''
+  - Come o'er the eastern hills, and let our winds
+  - Kiss thy perfumed garments; let us taste
+  - Thy morn and evening breath; scatter thy pearls
+  - Upon our love-sick land that mourns for thee.
+  - ''
+  - O deck her forth with thy fair fingers; pour
+  - Thy soft kisses on her bosom; and put
+  - Thy golden crown upon her languished head,
+  - Whose modest tresses were bound up for thee.
+  title: To Spring
+- _poem: to_summer
+  text:
+  - O thou who passest thro' our valleys in
+  - Thy strength, curb thy fierce steeds, allay the heat
+  - That flames from their large nostrils! thou, O Summer,
+  - Oft pitched'st here thy goldent tent, and oft
+  - Beneath our oaks hast slept, while we beheld
+  - With joy thy ruddy limbs and flourishing hair.
+  - ''
+  - Beneath our thickest shades we oft have heard
+  - Thy voice, when noon upon his fervid car
+  - Rode o'er the deep of heaven; beside our springs
+  - Sit down, and in our mossy valleys, on
+  - Some bank beside a river clear, throw thy
+  - 'Silk draperies off, and rush into the stream:'
+  - Our valleys love the Summer in his pride.
+  - ''
+  - 'Our bards are fam''d who strike the silver wire:'
+  - 'Our youth are bolder than the southern swains:'
+  - 'Our maidens fairer in the sprightly dance:'
+  - We lack not songs, nor instruments of joy,
+  - Nor echoes sweet, nor waters clear as heaven,
+  - Nor laurel wreaths against the sultry heat.
+  title: To Summer
+- _poem: to_the_evening_star
+  text:
+  - Thou fair-haired angel of the evening,
+  - Now, whilst the sun rests on the mountains, light
+  - Thy bright torch of love; thy radiant crown
+  - Put on, and smile upon our evening bed!
+  - Smile on our loves, and while thou drawest the
+  - Blue curtains of the sky, scatter thy silver dew
+  - On every flower that shuts its sweet eyes
+  - In timely sleep. Let thy west wing sleep on
+  - The lake; speak silence with thy glimmering eyes,
+  - And wash the dusk with silver. Soon, full soon,
+  - Dost thou withdraw; then the wolf rages wide,
+  - And the lion glares through the dun forest.
+  - The fleeces of our flocks are covered with
+  - Thy sacred dew; protect with them with thine influence.
+  title: To the Evening Star
+- _poem: to_tirzah
+  text:
+  - Whate'er is born of mortal birth
+  - Must be consumed with the earth,
+  - 'To rise from generation free:'
+  - Then what have I to do with thee?
+  - The sexes sprang from shame and pride,
+  - Blown in the morn, in evening died;
+  - But mercy changed death into sleep;
+  - The sexes rose to work and weep.
+  - ''
+  - Thou, mother of my mortal part,
+  - With cruelty didst mould my heart,
+  - And with false self-deceiving tears
+  - Didst bind my nostrils, eyes, and ears,
+  - ''
+  - Didst close my tongue in senseless clay,
+  - And me to mortal life betray.
+  - 'The death of Jesus set me free:'
+  - Then what have I to do with thee?
+  title: To Tirzah
+- _poem: to_winter
+  text:
+  - 'O Winter! bar thine adamantine doors:'
+  - The north is thine; there hast thou built thy dark
+  - Deep-founded habitation. Shake not thy roofs,
+  - Nor bend thy pillars with thine iron car.'
+  - ''
+  - He hears me not, but o'er the yawning deep
+  - Rides heavy; his storms are unchain'd, sheathd
+  - In ribbd steel; I dare not lift mine eyes,
+  - For he hath rear'd his sceptre o'er the world.
+  - ''
+  - Lo! now the direful monster, whose 1000 skin clings
+  - 'To his strong bones, strides o''er the groaning rocks:'
+  - He withers all in silence, and in his hand
+  - Unclothes the earth, and freezes up frail life.
+  - ''
+  - He takes his seat upon the cliffs,--the mariner
+  - Cries in vain. Poor little wretch, that deal'st
+  - With storms!--till heaven smiles, and the monster
+  - Is driv'n yelling to his caves beneath mount Hecla.
+  title: To Winter
+- _poem: visions_of_the_daughters_of_albion
+  text:
+  - The Argument
+  - ''
+  - "I lov\xE8d Theotormon,"
+  - "And I was not asham\xE8d;"
+  - I trembled in my virgin fears
+  - And I hid in Leutha's vale!
+  - "I pluck\xE8d Leutha's flower,"
+  - And I rose up from the vale;
+  - But the terrible thunders tore
+  - My virgin mantle in twain.
+  - ''
+  - Visions
+  - ''
+  - Enslav'd, the Daughters of Albion weep; a trembling lamentation
+  - Upon their mountains; in their valleys, sighs toward America.
+  - For the soft soul of America, Oothoon, wander'd in woe
+  - Along the vales of Leutha, seeking flowers to comfort her;
+  - And thus she spoke to the bright Marigold of Leutha's vale:-
+  - ''
+  - Art thou a flower? art thou a nymph? I see thee now a flower,
+  - Now a nymph! I dare not pluck thee from thy dewy bed!
+  - ''
+  - 'The Golden nymph replied: `Pluck thou my flower, Oothoon the mild!'
+  - Another flower shall spring, because the soul of sweet delight
+  - Can never pass away.' She ceas'd, and clos'd her golden shrine.
+  - ''
+  - 'Then Oothoon pluck''d the flower, saying: `I pluck thee from thy bed,'
+  - Sweet flower, and put thee here to glow between my breasts;
+  - And thus I turn my face to where my whole soul seeks.'
+  - ''
+  - Over the waves she went in wing'd exulting swift delight,
+  - And over Theotormon's reign took her impetuous course.
+  - ''
+  - Bromion rent her with his thunders; on his stormy bed
+  - Lay the faint maid, and soon her woes appall'd his thunders hoarse.
+  - ''
+  - 'Bromion spoke: `Behold this harlot here on Bromion''s bed,'
+  - And let the jealous dolphins sport around the lovely maid!
+  - 'Thy soft American plains are mine, and mine thy north and south:'
+  - Stamp'd with my signet are the swarthy children of the sun;
+  - They are obedient, they resist not, they obey the scourge;z
+  - Their daughters worship terrors and obey the violent.
+  - Now thou may'st marry Bromion's harlot, and protect the child
+  - Of Bromion's rage, that Oothoon shall put forth in nine moons' time.'
+  - ''
+  - 'Then storms rent Theotormon''s limbs: he roll''d his waves around,'
+  - And folded his black jealous waters round the adulterate pair.
+  - 'Bound back to back in Bromion''s caves, terror and meekness dwell:'
+  - ''
+  - At entrance Theotormon sits, wearing the threshold hard
+  - With secret tears; beneath him sound like waves on a desert shore
+  - The voice of slaves beneath the sun, and children bought with money,
+  - That shiver in religious caves beneath the burning fires
+  - Of lust, that belch incessant from the summits of the earth.
+  - ''
+  - "Oothoon weeps not; she cannot weep, her tears are lock\xE8d up;"
+  - But she can howl incessant, writhing her soft snowy limbs,
+  - And calling Theotormon's Eagles to prey upon her flesh.
+  - ''
+  - '`I call with holy voice! Kings of the sounding air,'
+  - "Rend away this defil\xE8d bosom that I may reflect"
+  - The image of Theotormon on my pure transparent breast.'
+  - ''
+  - 'The Eagles at her call descend and rend their bleeding prey:'
+  - Theotormon severely smiles; her soul reflects the smile,
+  - As the clear spring, muddied with feet of beasts, grows pure and smiles.
+  - ''
+  - The Daughters of Albion hear her woes, and echo back her sighs.
+  - ''
+  - '`Why does my Theotormon sit weeping upon the threshold,'
+  - And Oothoon hovers by his side, per 1000 suading him in vain?
+  - 'I cry: Arise, O Theotormon! for the village dog'
+  - Barks at the breaking day; the nightingale has done lamenting;
+  - ''
+  - The lark does rustle in the ripe corn, and the eagle returns
+  - From nightly prey, and lifts his golden beak to the pure east,
+  - Shaking the dust from his immortal pinions to awake
+  - The sun that sleeps too long. Arise, my Theotormon! I am pure,
+  - Because the night is gone that clos'd me in its deadly black.
+  - They told me that the night and day were all that I could see;
+  - They told me that I had five senses to enclose me up;
+  - And they enclos'd my infinite brain into a narrow circle,
+  - And sunk my heart into the Abyss, a red, round globe, hot burning,
+  - "Till all from life I was obliterated and eras\xE8d."
+  - Instead of morn arises a bright shadow, like an eye
+  - In the eastern cloud; instead of night a sickly charnel-house,
+  - That Theotormon hears me not. To him the night and morn
+  - Are both alike; a night of sighs, a morning of fresh tears;
+  - And none but Bromion can hear my lamentations.
+  - '`With what sense is it that the chicken shuns the ravenous hawk?'
+  - With what sense does the tame pigeon measure out the expanse?
+  - With what sense does the bee form cells? Have not the mouse and frog
+  - Eyes and ears and sense of touch? Yet are their habitations
+  - And their pursuits as different as their forms and as their joys.
+  - Ask the wild ass why he refuses burdens, and the meek camel
+  - Why he loves man. Is it because of eye, ear, mouth, or skin,
+  - Or breathing nostrils? No! for these the wolf and tiger have.
+  - Ask the blind worm the secrets of the grave, and why her spires
+  - Love to curl round the bones of death; and ask the rav'nous snake
+  - Where she gets poison, and the wing'd eagle why he loves the sun;
+  - And then tell me the thoughts of man, that have been hid of old.
+  - ''
+  - '`Silent I hover all the night, and all day could be silent,'
+  - "If Theotormon once would turn his lov\xE8d eyes upon me."
+  - How can I be defil'd when I reflect thy image pure?
+  - Sweetest the fruit that the worm feeds on, and the soul prey'd on by woe,
+  - The new-wash'd lamb ting'd with the village smoke, and the bright swan
+  - By the red earth of our immortal river. I bathe my wings,
+  - And I am white and pure to hover round Theotormon's breast.'
+  - ''
+  - "Then Theotormon broke his silence, and he answer\xE8d:-- `Tell me what is the\
+    \ night or day to one o'erflow'd with woe?"
+  - ''
+  - Tell me what is a thought, and of what substance is it made?
+  - Tell me what is a joy, and in what gardens do joys grow?
+  - And in what rivers swim the sorrows? And upon what mountains
+  - Wave shadows of discontent? And in what houses dwell the wretched,
+  - Drunken with woe, forgotten, and shut up from cold despair?
+  - '`Tell me where dwell the thoughts, forgotten till thou call them forth?'
+  - Tell me where dwell the joys of old, and where the ancient loves,
+  - And when will they renew again, and the night of oblivion past,
+  - That I might traverse times and spaces far remote, and bring
+  - Comforts into a present sorrow and a night of pain?
+  - Where goest thou, O thought? to what remote land is thy flight?
+  - If thou returnest to the present moment of affliction,
+  - Wilt thou bring comforts on thy wings, and dews and honey and balm,
+  - Or poison from the desert wilds, from the eyes of the envier?'
+  - ''
+  - Then Bromion said, and shook the cavern with his lamentation:--
+  - ''
+  - '`Thou knowest that the ancient trees seen by thine eyes have fruit;'
+  - But knowest thou that trees and fruits flourish upon the earth
+  - To gratify senses unknown -- trees, beasts, and birds unknown;
+  - Unknown, not unperceiv'd, spread in the infinite microscope,
+  - In places yet unvisited by the voyager, and in worlds
+  - Over another kind of seas, a 1000 nd in atmospheres unknown?
+  - Ah! are there other wars, beside the wars of sword and fire?
+  - And are there other sorrows beside the sorrows of poverty?
+  - And are there other joys beside the joys of riches and ease?
+  - And is there not one law for both the lion and the ox?
+  - And is there not eternal fire, and eternal chains
+  - To bind the phantoms of existence from eternal life?'
+  - ''
+  - Then Oothoon waited silent all the day and all the night;
+  - But when the morn arose, her lamentation renew'd;
+  - The Daughters of Albion hear her woes, and echo back her sighs.
+  - ''
+  - '`O Urizen! Creator of men! mistaken Demon of heaven!'
+  - Thy joys are tears, thy labour vain to form men to thine image.
+  - How can one joy absorb another? Are not different joys
+  - Holy, eternal, infinite? and each joy is a Love.
+  - ''
+  - '`Does not the great mouth laugh at a gift, and the narrow eyelids mock'
+  - At the labour that is above payment? And wilt thou take the ape
+  - For thy counsellor, or the dog for a schoolmaster to thy children?
+  - Does he who contemns poverty, and he who turns with abhorrence
+  - "From usury feel the same passion, or are they mov\xE8d alike?"
+  - How can the giver of gifts experience the delights of the merchant?
+  - How the industrious citizen the pains of the husbandman?
+  - How different far the fat fed hireling with hollow drum,
+  - Who buys whole corn-fields into wastes, and sings upon the heath!
+  - How different their eye and ear! How different the world to them!
+  - With what sense does the parson claim the labour of the farmer?
+  - What are his nets and gins and traps; and how does he surround him
+  - With cold floods of abstraction, and with forests of solitude,
+  - To build him castles and high spires, where kings and priests may dwell;
+  - "Till she who burns with youth, and knows no fix\xE8d lot, is bound"
+  - In spells of law to one she loathes? And must she drag the chain
+  - Of life in weary lust? Must chilling, murderous thoughts obscure
+  - The clear heaven of her eternal spring; to bear the wintry rage
+  - Of a harsh terror, driv'n to madness, bound to hold a rod
+  - Over her shrinking shoulders all the day, and all the night
+  - To turn the wheel of false desire, and longings that wake her womb
+  - "To the abhorr\xE8d birth of cherubs in the human form,"
+  - That live a pestilence and die a meteor, and are no more;
+  - Till the child dwell with one he hates, and do the deed he loathes,
+  - And the impure scourge force his seed into its unripe birth,
+  - Ere yet his eyelids can behold the arrows of the day?
+  - '`Does the whale worship at thy footsteps as the hungry dog;'
+  - Or does he scent the mountain prey because his nostrils wide
+  - Draw in the ocean? Does his eye discern the flying cloud
+  - As the raven's eye; or does he measure the expanse like the vulture?
+  - Does the still spider view the cliffs where eagles hide their young;
+  - Or does the fly rejoice because the harvest is brought in?
+  - Does not the eagle scorn the earth, and despise the treasures beneath?
+  - But the mole knoweth what is there, and the worm shall tell it thee.
+  - Does not the worm erect a pillar in the mouldering churchyard
+  - And a palace of eternity in the jaws of the hungry grave?
+  - 'Over his porch these words are written: "Take thy bliss, O Man!'
+  - And sweet shall be thy taste, and sweet thy infant joys renew!"
+  - ''
+  - '`Infancy! fearless, lustful, happy, nestling for delight'
+  - 'In laps of pleasure: Innocence! honest, open, seeking'
+  - The vigorous joys of morning light, open to virgin bliss,
+  - Who taught thee modesty, subtil modesty, child of night and sleep?
+  - When thou awakest wilt thou dissemble all thy secret joys,
+  - Or wert thou not awake when all this mystery was disclos'd?
+  - Then com'st thou forth a modest virgin knowing to dissemble,
+  - With nets found under thy night pillow, to catch virgin joy
+  - And brand it wit 1000 h the name of whore, and sell it in the night
+  - In silence, ev'n without a whisper, and in seeming sleep.
+  - 'Religious dreams and holy vespers light thy smoky fires:'
+  - Once were thy fires lighted by the eyes of honest morn.
+  - And does my Theotormon seek this hypocrite modesty,
+  - This knowing, artful, secret, fearful, cautious, trembling hypocrite?
+  - Then is Oothoon a whore indeed! and all the virgin joys
+  - Of life are harlots; and Theotormon is a sick man's dream;
+  - And Oothoon is the crafty slave of selfish holiness.
+  - '`But Oothoon is not so, a virgin fill''d with virgin fancies,'
+  - 'Open to joy and to delight wherever beauty appears:'
+  - If in the morning sun I find it, there my eyes are fix'd
+  - "In happy copulation; if in evening mild, weari\xE8d with work,"
+  - Sit on a bank and draw the pleasures of this free-born joy.
+  - ''
+  - '`The moment of desire! the moment of desire! The virgin'
+  - That pines for man shall awaken her womb to enormous joys
+  - 'In the secret shadows of her chamber: the youth shut up from'
+  - The lustful joy shall forget to generate, and create an amorous image
+  - In the shadows of his curtains and in the folds of his silent pillow
+  - Are not these the places of religion, the rewards of continence,
+  - The self-enjoyings of self-denial? Why dost thou seek religion?
+  - Is it because acts are not lovely that thou seekest solitude,
+  - "Where the horrible darkness is impress\xE8d with reflections of desire?"
+  - ''
+  - "`Father of Jealousy, be thou accurs\xE8d from the earth!"
+  - "Why hast thou taught my Theotormon this accurs\xE8d thing,"
+  - Till beauty fades from off my shoulders, darken'd and cast out,
+  - A solitary shadow wailing on the margin of nonentity?
+  - ''
+  - '`I cry: Love! Love! Love! happy happy Love! free as the mountain wind!'
+  - ''
+  - Can that be Love, that drinks another as a sponge drinks water,
+  - That clouds with jealousy his nights, with weepings all the day,
+  - To spin a web of age around him, grey and hoary, dark;
+  - Till his eyes sicken at the fruit that hangs before his sight?
+  - Such is self-love that envies all, a creeping skeleton,
+  - With lamplike eyes watching around the frozen marriage bed!
+  - '`But silken nets and traps of adamant will Oothoon spread,'
+  - And catch for thee girls of mild silver, or of furious gold.
+  - I'll lie beside thee on a bank, and view their wanton play
+  - 'In lovely copulation, bliss on bliss, with Theotormon:'
+  - Red as the rosy morning, lustful as the first-born beam,
+  - Oothoon shall view his dear delight; nor e'er with jealous cloud
+  - Come in the heaven of generous love, nor selfish blightings bring.
+  - ''
+  - '`Does the sun walk, in glorious raiment, on the secret floor'
+  - Where the cold miser spreads his gold; or does the bright cloud drop
+  - On his stone threshold? Does his eye behold the beam that brings
+  - Expansion to the eye of pity; or will he bind himself
+  - Beside the ox to thy hard furrow? Does not that mild beam blot
+  - The bat, the owl, the glowing tiger, and the king of night?
+  - The sea-fowl takes the wintry blast for a cov'ring to her limbs,
+  - And the wild snake the pestilence to adorn him with gems and gold;
+  - And trees, and birds, and beasts, and men behold their eternal joy.
+  - Arise, you little glancing wings, and sing your infant joy!
+  - Arise, and drink your bliss, for everything that lives is holy!'
+  - ''
+  - Thus every morning wails Oothoon; but Theotormon sits
+  - Upon the margin'd ocean conversing with shadows dire.
+  - ''
+  - The Daughters of Albion hear her woes, and echo back her sighs.
+  title: Visions of the Daughters of Albion

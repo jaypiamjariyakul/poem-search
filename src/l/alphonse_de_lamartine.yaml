@@ -1,0 +1,181 @@
+_poet: alphonse_de_lamartine
+metadata:
+  birth:
+    era: IS_AD
+    known: KNOWN_YEAR
+    num: 1790
+  death:
+    era: IS_AD
+    known: KNOWN_YEAR
+    num: 1869
+  name: Alphonse de Lamartine
+poems:
+- _poem: memory_and_hope
+  text:
+  - "I rebehold you, O belov\xE9d Dead"
+  - "About these doors and windows gather\xE9d;"
+  - With hands held out your own I seem to seize,
+  - As water to the eye shows mirrored faces
+  - That lean to meet our own in fond embraces
+  - Till on love-kindled lips our kisses freeze.
+  - ''
+  - O! Thou who madest memory, must it be
+  - For nought at all?... Nay, we must render Thee,
+  - When life is over in one stream to pour
+  - What hath gone past and what is beyond knowing,
+  - The two halves of our life together flowing,
+  - This saying "Never," and that "For evermore."
+  - ''
+  - Shall not this bygone Eden that we knew
+  - In our Eternal Life have shape and hue?
+  - For where Time is not shall not all Time be?
+  - In that calm breast whereto our souls are cleaving
+  - Shall we not find our loved ones beyond grieving
+  - About the hearth-stone of Eternity?
+  title: Memory and Hope
+- _poem: the_butterfly
+  text:
+  - Coming with the daffodils and dying with the roses,
+  - Wafted by the zephyr's wing athwart the spaces high,
+  - Lurking in the flower's bloom or e'er its breast uncloses,
+  - Reeling with sweet draughts of scent, and light, and deep blue sky;
+  - Shaking wide its dusty wings and like the breezes breasting
+  - Burdenless and innocent the sky's eternal steep:--
+  - Thus doth fare the butterfly like hope that never resting,
+  - Rifles all but cannot quench desire that ever questing,
+  - Bears it home to heaven again for lasting joy and deep.
+  title: The Butterfly
+- _poem: the_lake
+  text:
+  - Thus ever drawn toward far shores uncharted,
+  - Into eternal darkness borne away,
+  - May we not ever on Time's sea, unthwarted,
+  - Cast anchor for a day?
+  - ''
+  - O lake! Now hardly by a year grown older,
+  - And nigh the well-known waves her eyes should greet,
+  - Behold! I sit alone on this same boulder
+  - Thou knewest for her seat.
+  - ''
+  - Thus didst thou murmur in thy rocky haven,
+  - Thus didst thou shatter on its stony breast;
+  - Thus fell the wind-flung foam on sands engraven
+  - Where her dear feet had pressed.
+  - ''
+  - One eve--remembering thou?--in silence drifting,
+  - '''Twixt deep and sky no sound had echo save'
+  - Afar the rowers dipping oars and lifting
+  - Over thy waters suave.
+  - ''
+  - When all at once a voice that made earth wonder
+  - From the charmed shore drove all the echoes wide,
+  - And rapt the wave, not fain as I nor fonder,
+  - 'And with sweet words did chide:'
+  - ''
+  - '"Stay thou thy flight, O Time! and happy hours'
+  - Trail by with laggard feet!
+  - Let all the savour of your delight be ours
+  - Of all our days most sweet!
+  - ''
+  - '"Too many grieving souls to thee are praying;'
+  - Nay, leave not these immune;
+  - Bear off with thee their sorrows undelaying;
+  - Leave happy souls their boon.
+  - ''
+  - '"Nay, but in vain I ask one gracious hour;'
+  - Time flies and will not hark.
+  - I bid the night abide and dawn doth shower
+  - His splendour down the dark.
+  - ''
+  - '"Ah! let us love, my Love, for Time is heartless,'
+  - Be happy while you may!
+  - Man hath no Heaven and Time's coast is chartless.
+  - He speeds; we pass away!"
+  - ''
+  - Churl Time, and can it be sweet moments cherished,
+  - Wherein love fills our lives with teeming bliss,
+  - Speed far away and be as swiftly perished
+  - As days when sorrow is?
+  - ''
+  - Nay! Ere we go may we not leave sure traces?
+  - Nay! Passed for ever? Beyond all reprieve?
+  - What Time bestows on us, what Time effaces
+  - He nevermore shall give?
+  - ''
+  - O! everlasting night, deep pit unsounded,
+  - "What dost thou with engulph\xE9d days untold?"
+  - Speak! Wilt thou yield us back the bliss unbounded
+  - Once ravished from our hold?
+  - ''
+  - O! lake, mute rocks, caves, leafy woodland shading,
+  - You whom Time spares or clothes with newer sheen,
+  - Keep of this night, fair Nature, keep unfading
+  - The memory ever green!
+  - ''
+  - In all thy calms and all thy tempests blending,
+  - Fair lake, and in thy forelands' smiling fronts,
+  - In thy dark pines and thy wild cliffs impending
+  - Over thy crystal fonts,
+  - ''
+  - In the winds passing, with a trembling lightness,
+  - Heard in the echoes that thy shores throw far,
+  - Seen in the beams that fall with sheeny whiteness
+  - Wave-borne from the clear star!
+  - ''
+  - Let moaning breezes thro' the rushes gliding,
+  - All perfume stirring thy sweet air above,
+  - "All seen or heard or breath\xE9d bear this tiding,"
+  - '"Hereby they once did love!"'
+  title: The Lake
+- _poem: the_west
+  text:
+  - The sea grew silent like a seething bowl
+  - That falls as the flame dwindles; backward led
+  - Her waves still fuming in their wrath did roll
+  - As seeking sleep in her unfathomed bed;
+  - ''
+  - And the spent sun-star in his cloudy race
+  - Stayed on the waves a rayless orb that sank,
+  - Then plunged one half of his ensanguined face,
+  - A flaming ship that the horizon drank;
+  - ''
+  - Half heaven grew wan, and swooned away the wind
+  - On the limp canvas, still and mute; the host
+  - Of shadows fell, and under their gray blind
+  - Both sky and water were together lost;
+  - ''
+  - And in my soul that waned as the day slept
+  - The sounds of earthly commerce no more stirred;
+  - And something in me as in Nature wept
+  - In grief and hope and gratitude unheard.
+  - ''
+  - And on the west a sudden door flung wide
+  - Poured floods of light that surged upon the gaze;
+  - The empurpled sky was like a tent to hide
+  - A hearthstone burning with unmeasured rays;
+  - ''
+  - Clouds, winds, and waters to the blazing arc
+  - Seemed all to haste as though a final doom
+  - Should fall on all things with the falling dark,
+  - And Nature perish in a world of gloom.
+  - ''
+  - Thereto the dust of evening was fanned,
+  - Thereto the white spray of the waters set;
+  - And long and sad, unconsciously I scanned
+  - The light they followed, with wide eyelids wet.
+  - ''
+  - Till all was hidden; like an empty cup
+  - My soul was even as the horizon hid;
+  - But lo! in me a sudden thought rose up
+  - 'As on the desert a lone pyramid:'
+  - ''
+  - O light! where goest thou? O flameless sphere!
+  - O clouds, winds, waters, whither do you race?
+  - Dust, foam, and night; you eyes; thou soul, speak clear!
+  - Where is the goal to which you speed apace?
+  - ''
+  - To Thee, Great All, of whom the sun's a ray,
+  - In whom Night, Day, and the deep Spirit sink,
+  - To whose divine impulsion all things sway,
+  - Vast sea of Being that all life doth drink!
+  title: The West

@@ -1,0 +1,1225 @@
+_poet: walter_savage_landor
+metadata:
+  birth:
+    era: IS_AD
+    known: KNOWN_YEAR
+    num: 1775
+  death:
+    era: IS_AD
+    known: KNOWN_YEAR
+    num: 1864
+  name: Walter Savage Landor
+poems:
+- _poem: a_pastoral
+  text:
+  - Damon was sitting in the grove
+  - With Phyllis, and protesting love;
+  - And she was listening; but no word
+  - Of all he loudly swore she heard.
+  - How! was she deaf then? no, not she,
+  - Phyllis was quite the contrary.
+  - "Tapping his elbow, she said, \u2018Hush!"
+  - O what a darling of a thrush!
+  - I think he never sang so well
+  - "As now, below us, in the dell.\u2019"
+  title: A Pastoral
+- _poem: a_seashell_speaks
+  text:
+  - Of late among the rocks I lay,
+  - But just behind the fretful spray,
+  - When suddenly a step drew near,
+  - And a man's voice, distinct and clear,
+  - Convey'd this solace--
+  - '"Come with me,'
+  - Thou little outcast of the sea!
+  - Our destiny, poor shell, is one;
+  - 'We both may shine, but shine alone:'
+  - Both are deprived of all we had
+  - In earlier days to make us glad,
+  - 'Or ask us why we should be sad:'
+  - Which (you may doubt it as you will)
+  - To manly hearts is dearer still."
+  - I felt, ere half these words were o'er,
+  - A few salt drops on me once more.
+  title: A Sea-Shell Speaks
+- _poem: age
+  text:
+  - "Death, tho\u2019 I see him not, is near"
+  - And grudges me my eightieth year.
+  - Now, I would give him all these last
+  - For one that fifty have run past.
+  - Ah! he strikes all things, all alike,
+  - 'But bargains: those he will not strike.'
+  title: Age
+- _poem: along_this_coast_i_led_the_vacant_hours
+  text:
+  - Along this coast I led the vacant Hours
+  - To the lone sunshine on the uneven strand,
+  - And nipt the stubborn grass and juicier flowers
+  - With one unconscious inobservant hand,
+  - While crept the other by degrees more near
+  - Until it rose the cherisht form around,
+  - And prest it closer, only that the ear
+  - Might lean, and deeper drink some half-heard sound.
+  title: Along this Coast I Led the Vacant Hours
+- _poem: as_round_the_parting_ray_the_busy_motes
+  text:
+  - As round the parting ray the busy motes
+  - In eddying circles play'd,
+  - Some little bird threw dull and broken notes
+  - Amid an elder's shade.
+  - ''
+  - My soul was tranquil as the scene around,
+  - Ianthe at my side;
+  - Both leaning silent on the turfy mound,
+  - Lowly and soft and wide.
+  - ''
+  - I had not lookt, that evening, for the part
+  - One hand could disengage,
+  - To make her arms cling round me, with a start
+  - 'My bosom must assuage:'
+  - ''
+  - Silence and soft inaction please as much
+  - Sometimes the silent breast,
+  - Which passion now has thrill'd with milder touch
+  - And love in peace possest.
+  - ''
+  - '"Hark! hear you not the nightingale?" I said,'
+  - To strike her with surprise.
+  - '"The nightingale?" she cried, and raised her head,'
+  - And beam'd with brighter eyes.
+  - ''
+  - '"Before you said ''twas he that piped above,'
+  - At every thrilling swell
+  - He pleas'd me more and more; he sang of love
+  - So plaintively, so well."
+  - ''
+  - Where are ye, happy days, when every bird
+  - Pour'd love in every strain?
+  - Ye days, when true was every idle word,
+  - Return, return again!
+  title: As Round the Parting Ray the Busy Motes
+- _poem: beloved_the_last_beloved_the_most
+  text:
+  - Beloved the last! Beloved the most!
+  - With willing arms and brow benign
+  - Receive a bosom tempest-tost,
+  - And bid it ever beat to thine.
+  - ''
+  - The Nereid maids, in days of yore,
+  - Saw the lost pilot loose the helm,
+  - Saw the wreck blacken all the shore,
+  - And every wave some head o'erwhelm.
+  - ''
+  - Afar the youngest of the train
+  - Beheld (but fear'd and aided not)
+  - A minstrel from the billowy main
+  - Borne breathless near her coral grot.
+  - ''
+  - Then terror fled, and pity rose--
+  - '"Ah me!" she cried, "I came too late!'
+  - Rather than not have sooth'd his woes,
+  - I would, but may not, share his fate."
+  - ''
+  - She rais'd his hand. "What hand like this
+  - Could reach the heart athwart the lyre!
+  - What lips like these return my kiss,
+  - Or breathe, incessant, soft desire!"
+  - ''
+  - From eve to morn, from morn to eve,
+  - She gazed his features o'er and o'er,
+  - And those who love and who believe
+  - May hear her sigh along the shore.
+  title: Beloved the Last! Beloved the Most!
+- _poem: daniel_defoe
+  text:
+  - Few will acknowledge what they owe
+  - To persecuted, brave Defoe.
+  - Achilles, in Homeric song,
+  - May, or he may not, live so long
+  - As Crusoe; few their strength had tried
+  - Without so staunch and safe a guide.
+  - What boy is there who never laid
+  - Under his pillow, half afraid,
+  - That precious volume, lest the morrow
+  - For unlearnt lessons might bring sorrow?
+  - But nobler lessons he has taught
+  - "Wide-awake scholars who fear\u2019d naught:"
+  - A Rodney and a Nelson may
+  - Without him not have won the day.
+  title: Daniel Defoe
+- _poem: death_stands_above_me
+  text:
+  - Death stands above me, whispering low
+  - 'I know not what into my ear:'
+  - Of his strange language all I know
+  - Is, there is not a word of fear.
+  title: Death Stands above Me, Whispering Low
+- _poem: farewell_to_italy
+  text:
+  - I leave thee, beauteous Italy! no more
+  - From the high terraces, at eventide,
+  - To look supine into thy depths of sky,
+  - Thy golden moon between the cliff and me,
+  - Or thy dark spires of fretted cypresses
+  - Bordering the channel of the milky-way.
+  - Fiesole and Valdarno must be dreams
+  - Hereafter, and my own lost Affrico
+  - Murmur to me but in the poet's song.
+  - I did believe (what have I not believed?)
+  - Weary with age, but unopprest by pain,
+  - To close in thy soft clime my quiet day
+  - And rest my bones in the Mimosa's shade.
+  - Hope! Hope! few ever cherisht thee so little;
+  - Few are the heads thou hast so rarely raised;
+  - But thou didst promise this, and all was well.
+  - For we are fond of thinking where to lie
+  - When every pulse hath ceast, when the lone heart
+  - Can lift no aspiration--reasoning
+  - As if the sight were unimpared by death,
+  - Were unobstructed by the coffin-lid,
+  - And the sun cheered corruption! Over all
+  - The smiles of Nature shed a potent charm,
+  - And light us to our chamber at the grave.
+  title: Farewell to Italy
+- _poem: fate_i_have_asked_few_things_of_thee
+  text:
+  - Fate! I have askt few things of thee,
+  - And fewer have to ask.
+  - Shortly, thou knowest, I shall be
+  - 'No more: then con thy task.'
+  - ''
+  - If one be left on earth so late
+  - Whose love is like the past,
+  - Tell her in whispers, gentle Fate!
+  - Not even love must last.
+  - ''
+  - Tell her I leave the noisy feast
+  - Of life, a little tired,
+  - Amid its pleasures few possest
+  - And many undesired.
+  - ''
+  - Tell her with steady pace to come
+  - And, where my laurels lie,
+  - To throw the freshest on the tomb,
+  - When it has caught her sigh.
+  - ''
+  - Tell her to stand some steps apart
+  - From others on that day,
+  - And check the tear (if tear should start)
+  - Too precious for dull clay.
+  title: Fate! I Have Asked Few Things of Thee
+- _poem: fiesole_idyl
+  text:
+  - Here, where precipitate Spring, with one light bound
+  - "Into hot Summer\u2019s lusty arms, expires,"
+  - And where go forth at morn, at eve, at night,
+  - "Soft airs that want the lute to play with \u2019em,"
+  - And softer sighs that know not what they want,
+  - Aside a wall, beneath an orange-tree,
+  - Whose tallest flowers could tell the lowlier ones
+  - Of sights in Fiesole right up above,
+  - While I was gazing a few paces off
+  - "At what they seem\u2019d to show me with their nods,"
+  - Their frequent whispers and their pointing shoots,
+  - A gentle maid came down the garden-steps
+  - And gathered the pure treasure in her lap.
+  - I heard the branches rustle, and stept forth
+  - To drive the ox away, or mule, or goat,
+  - Such I believed it must be. How could I
+  - "Let beast o\u2019erpower them? When hath wind or rain"
+  - Borne hard upon weak plant that wanted me,
+  - And I (however they might bluster round)
+  - "Walkt off? \u2019Twere most ungrateful: for sweet scents"
+  - Are the swift vehicles of still sweeter thoughts,
+  - And nurse and pillow the dull memory
+  - That would let drop without them her best stores.
+  - They bring me tales of youth and tones of love,
+  - "And \u2019tis and ever was my wish and way"
+  - To let all flowers live freely, and all die
+  - "(Whene\u2019er their Genius bids their souls depart)"
+  - Among their kindred in their native place.
+  - "I never pluck the rose; the violet\u2019s head"
+  - Hath shaken with my breath upon its bank
+  - And not reproacht me; the ever-sacred cup
+  - Of the pure lily hath between my hands
+  - "Felt safe, unsoil\u2019d, nor lost one grain of gold."
+  - I saw the light that made the glossy leaves
+  - More glossy; the fair arm, the fairer cheek
+  - Warmed by the eye intent on its pursuit;
+  - I saw the foot that, although half-erect
+  - From its grey slipper, could not lift her up
+  - 'To what she wanted: I held down a branch'
+  - "And gather\u2019d her some blossoms; since their hour"
+  - Was come, and bees had wounded them, and flies
+  - "Of harder wing were working their way thro\u2019"
+  - And scattering them in fragments under-foot.
+  - So crisp were some, they rattled unevolved,
+  - Others, ere broken off, fell into shells,
+  - For such appear the petals when detacht,
+  - Unbending, brittle, lucid, white like snow,
+  - "And like snow not seen thro\u2019, by eye or sun:"
+  - Yet every one her gown received from me
+  - Was fairer than the first. I thought not so,
+  - But so she praised them to reward my care.
+  - "I said, \u2018You find the largest.\u2019"
+  - "\u2018This indeed,\u2019"
+  - "Cried she, \u2018is large and sweet.\u2019 She held one forth,"
+  - Whether for me to look at or to stake
+  - She knew not, nor did I; but taking it
+  - Would best have solved (and this she felt) her doubt.
+  - I dared not touch it; for it seemed a part
+  - Of her own self; fresh, full, the most mature
+  - Of blossoms, yet a blossom; with a touch
+  - To fall, and yet unfallen. She drew back
+  - "The boon she tender\u2019d, and then, finding not"
+  - The ribbon at her waist to fix it in,
+  - Dropt it, as loath to drop it, on the rest.
+  title: Fiesole Idyl
+- _poem: from_yonder_wool_mark
+  text:
+  - 'From yonder wool-mark blue-eyed Eve proceed:'
+  - First thro' the deep and warm and secret glens,
+  - Thro' the pale-glimmering privet-scented lane,
+  - 'And thro'' those alders by the river-side:'
+  - Now the soft dust impedes her, which the sheep
+  - Have hollow'd out beneath their hawthorn shade.
+  - But ah! look yonder! see a misty tide
+  - Rise up the hill, lay low the frowning grove,
+  - Enwrap the gay white mansion, sap its sides
+  - Until they sink and melt away like chalk;
+  - Now it comes down against our village-tower,
+  - Covers its base, floats o'er its arches, tears
+  - The clinging ivy from the battlements,
+  - Mingles in broad embrace the obdurate stone,
+  - (All one vast ocean), and goes swelling on
+  - In slow and silent, dim and deepening waves.
+  title: From Yonder Wool-Mark Blue-Eyed Eve Proceed
+- _poem: here_ever_since_you_went_abroad
+  text:
+  - Here, ever since you went abroad,
+  - If there be change, no change I see,
+  - I only walk our wonted road,
+  - The road is only walkt by me.
+  - Yes; I forgot; a change there is;
+  - Was it of that you bade me tell?
+  - I catch at times, at times I miss
+  - The sight, the tone, I know so well.
+  - Only two months since you stood here!
+  - Two shortest months! then tell me why
+  - Voices are harsher than they were,
+  - And tears are longer ere they dry.
+  title: Here, ever since You went Abroad
+- _poem: i_cannot_tell_not_i_why_she
+  text:
+  - I cannot tell, not I, why she
+  - Awhile so gracious, now should be
+  - 'So grave: I cannot tell you why'
+  - The violet hangs its head awry.
+  - It shall be cull'd, it shall be worn,
+  - In spite of every sign of scorn,
+  - Dark look, and overhanging thorn.
+  title: I Cannot Tell, Not I, Why She
+- _poem: i_come_to_visit_thee_again
+  text:
+  - I come to visit thee again,
+  - My little flowerless cyclamen!
+  - To touch the hands, almost to press,
+  - That cheer'd thee in thy loneliness.
+  - What could those lovely sisters find,
+  - Of thee in form, of me in mind,
+  - What is there in us rich or rare,
+  - To make us worth a moment's care?
+  - Unworthy to be so carest,
+  - We are but wither'd leaves at best.
+  title: I Come to Visit Thee Again
+- _poem: i_strove_with_none
+  text:
+  - I strove with none, for none was worth my strife.
+  - Nature I loved, and, next to Nature, Art;
+  - I warmed both hands before the fire of Life;
+  - It sinks, and I am ready to depart.
+  title: I Strove with None, for None was Worth My Strife
+- _poem: ianthe_you_are_calld_to_cross_the_sea
+  text:
+  - "Ianthe! you are call\u2019d to cross the sea!"
+  - A path forbidden me!
+  - Remember, while the Sun his blessing sheds
+  - Upon the mountain-heads,
+  - How often we have watcht him laying down
+  - His brow, and dropt our own
+  - "Against each other\u2019s, and how faint and short"
+  - And sliding the support!
+  - What will succeed it now? Mine is unblest,
+  - Ianthe! nor will rest
+  - But on the very thought that swells with pain.
+  - O bid me hope again!
+  - O give me back what Earth, what (without you)
+  - Not Heaven itself can do,
+  - One of the golden days that we have past;
+  - And let it be my last!
+  - Or else the gift would be, however sweet,
+  - Fragile and incomplete.
+  title: "Ianthe! You are Call\u2019d to Cross the Sea!"
+- _poem: idle_words
+  text:
+  - They say that every idle word
+  - Is numbered by the Omniscient Lord.
+  - "O Parliament! \u2019tis well that He"
+  - Endureth for Eternity,
+  - And that a thousand Angels wait
+  - To write them at thy inner gate.
+  title: Idle Words
+- _poem: if_i_am_proud
+  text:
+  - If I am proud, you surely know,
+  - Ianthe! who has made me so,
+  - And only should condemn the pride
+  - That can arise from aught beside.
+  title: If I Am Proud, You Surely Know
+- _poem: if_mutable_is_she_i_love
+  text:
+  - If mutable is she I love,
+  - If rising doubts demand their place,
+  - I would adjure them not to move
+  - Beyond her fascinating face.
+  - ''
+  - Let it be question'd, while there flashes
+  - A liquid light of fleeting blue,
+  - Whether it leaves the eyes or lashes,
+  - Plays on the surface or peeps through.
+  - ''
+  - With every word let there appear
+  - So modest yet so sweet a smile,
+  - That he who hopes must gently fear,
+  - Who fears may fondly hope the while.
+  title: If Mutable is She I Love
+- _poem: in_clementinas_artless_mien
+  text:
+  - In Clementina's artless mien
+  - Lucilla asks me what I see,
+  - And are the roses of sixteen
+  - Enough for me?
+  - ''
+  - Lucilla asks, if that be all,
+  - 'Have I not cull''d as sweet before:'
+  - Ah yes Lucilla! and their fall
+  - I still deplore.
+  - ''
+  - I now behold another scene,
+  - Where Pleasure beams with heaven's own light,
+  - More pure, more constant, more serene,
+  - 'And not less bright:'
+  - ''
+  - Faith, on whose breast the Loves repose,
+  - Whose chain of flowers no force can sever,
+  - And Modesty who, when she goes,
+  - Is gone for ever.
+  title: In Clementina's Artless Mien
+- _poem: in_spring_and_summer_winds_may_blow
+  text:
+  - In spring and summer winds may blow,
+  - And rain fall after, hard and fast;
+  - The tender leaves, if beaten low,
+  - Shine but the more for shower and blast.
+  - ''
+  - But when their fated hour arrives,
+  - When reapers long have left the field,
+  - When maidens rifle turn'd-up hives,
+  - And their last juice fresh apples yield,
+  - ''
+  - A leaf perhaps may still remain
+  - Upon some solitary tree,
+  - Spite of the wind and of the rain--
+  - A thing you heed not if you see--
+  - ''
+  - 'At last it falls. Who cares? Not one:'
+  - And yet no power on earth can ever
+  - Replace the fallen leaf upon
+  - Its spray, so easy to dissever.
+  - ''
+  - If such be love I dare not say,
+  - Friendship is such, too well I know;
+  - I have enjoy'd my summer day;
+  - '''Tis past: my leaf now lies below.'
+  title: In Spring and Summer Winds may Blow
+- _poem: leaf_after_leaf
+  text:
+  - Leaf after leaf drops off, flower after flower,
+  - 'Some in the chill, some in the warmer hour:'
+  - Alike they flourish and alike they fall,
+  - And Earth who nourisht them receives them all.
+  - Should we, her wiser sons, be less content
+  - To sink into her lap when life is spent?
+  title: Leaf after Leaf
+- _poem: mild_is_the_parting_year
+  text:
+  - Mild is the parting year, and sweet
+  - The odour of the falling spray;
+  - Life passes on more rudely fleet,
+  - And balmless is its closing day.
+  - I wait its close, I court its gloom,
+  - But mourn that never must there fall
+  - Or on my breast or on my tomb
+  - The tear that would have sooth'd it all.
+  title: Mild is the Parting Year, and Sweet
+- _poem: mother_i_cannot_mind_my_wheel
+  text:
+  - Mother, I cannot mind my wheel;
+  - 'My fingers ache, my lips are dry:'
+  - Oh! if you felt the pain I feel!
+  - But oh, who ever felt as I?
+  - No longer could I doubt him true--
+  - All other men may use deceit;
+  - He always said my eyes were blue,
+  - And often swore my lips were sweet.
+  title: Mother, I Cannot Mind my Wheel
+- _poem: often_i_have_heard_it_said
+  text:
+  - Often I have heard it said
+  - That her lips are ruby-red.
+  - Little heed I what they say,
+  - I have seen as red as they.
+  - Ere she smiled on other men,
+  - Real rubies were they then.
+  - ''
+  - When she kist me once in play,
+  - Rubies were less bright than they,
+  - And less bright were those which shone
+  - In the palace of the Sun.
+  - Will they be as bright again?
+  - Not if kist by other men.
+  title: Often I Have Heard it Said
+- _poem: on_seeing_a_hair_of_lucretia_borgia
+  text:
+  - Borgia, thou once wert almost too august
+  - "And high for adoration; now thou\u2019rt dust."
+  - All that remains of thee these plaits unfold,
+  - Calm hair, meandering in pellucid gold.
+  title: On Seeing a Hair of Lucretia Borgia
+- _poem: once_and_once_only_have_i_seen_thy_face
+  text:
+  - Once, and once only, have I seen thy face,
+  - Elia! once only has thy tripping tongue
+  - "Run o\u2019er my breast, yet never has been left"
+  - Impression on it stronger or more sweet.
+  - Cordial old man! what youth was in thy years,
+  - What wisdom in thy levity, what truth
+  - In every utterance of that purest soul!
+  - Few are the spirits of the glorified
+  - "I\u2019d spring to earlier at the gate of Heaven."
+  title: Once, and Once Only, Have I Seen Thy Face
+- _poem: one_year_ago_my_path_was_green
+  text:
+  - One year ago my path was green,
+  - My footstep light, by brow serene;
+  - Alas! and could it have been so
+  - One year ago?
+  - There is a love that is to last
+  - 'When the hot days of youth are past:'
+  - Such love did a sweet maid bestow
+  - One year ago.
+  - I took a leaflet from her braid
+  - And gave it to another maid.
+  - Love! broken should have been thy bow
+  - One year ago.
+  title: One Year Ago My Path was Green
+- _poem: past_ruind_ilion_helen_lives
+  text:
+  - Past ruin'd Ilion Helen lives,
+  - Alcestis rises from the shades;
+  - Verse calls them forth; 'tis verse that gives
+  - Immortal youth to mortal maids.
+  - ''
+  - Soon shall Oblivion's deepening veil
+  - Hide all the peopled hills you see,
+  - The gay, the proud, while lovers hail
+  - These many summers you and me.
+  title: Past Ruin'd Ilion Helen Lives
+- _poem: pleasure_why_thus_desert_the_heart
+  text:
+  - Pleasure! why thus desert the heart
+  - In its spring-tide?
+  - I could have seen her, I could part,
+  - "And but have sigh\u2019d!"
+  - "O\u2019er every youthful charm to stray,"
+  - To gaze, to touch....
+  - Pleasure! why take so much away,
+  - Or give so much?
+  title: Pleasure! Why thus Desert the Heart
+- _poem: proud_word_you_never_spoke
+  text:
+  - Proud word you never spoke, but you will speak
+  - Four not exempt from pride some future day.
+  - Resting on one white hand a warm wet cheek,
+  - Over my open volume you will say,
+  - '''This man loved me''--then rise and trip away.'
+  title: Proud Word You Never Spoke, but You Will Speak
+- _poem: pursuits_alas
+  text:
+  - Pursuits! alas, I now have none,
+  - But idling where were once pursuits,
+  - Often, all morning quite alone,
+  - I sit upon those twisted roots
+  - Which rise above the grass, and shield
+  - Our harebell, when the churlish year
+  - Catches her coming first afield,
+  - And she looks pale tho' spring is near;
+  - I chase the violets, that would hide
+  - Their little prudish heads away,
+  - And argue with the rills, that chide
+  - When we discover them at play.
+  title: Pursuits! Alas, I Now Have None
+- _poem: rose_aylmer
+  text:
+  - Ah, what avails the sceptred race!
+  - Ah, what the form divine!
+  - What every virtue, every grace!
+  - Rose Aylmer, all were thine.
+  - ''
+  - Rose Aylmer, whom these wakeful eyes
+  - May weep, but never see,
+  - A night of memories and sighs
+  - I consecrate to thee.
+  title: Rose Aylmer
+- _poem: she_i_love
+  text:
+  - She I love (alas in vain!)
+  - 'Floats before my slumbering eyes:'
+  - When she comes she lulls my pain,
+  - When she goes what pangs arise!
+  - Thou whom love, whom memory flies,
+  - Gentle Sleep! prolong thy reign!
+  - If even thus she soothe my sighs,
+  - Never let me wake again!
+  title: She I Love (Alas in Vain!)
+- _poem: tell_me_not_things_past_all_belief
+  text:
+  - Tell me not things past all belief;
+  - One truth in you I prove;
+  - The flame of anger, bright and brief,
+  - Sharpens the barb of Love.
+  title: Tell Me Not Things Past all Belief
+- _poem: ternissa_you_are_fled
+  text:
+  - Ternissa! you are fled!
+  - I say not to the dead,
+  - 'But to the happy ones who rest below:'
+  - For, surely, surely, where
+  - Your voice and graces are,
+  - Nothing of death can any feel or know.
+  - Girls who delight to dwell
+  - Where grows most asphodel,
+  - 'Gather to their calm breasts each word you speak:'
+  - The mild Persephone
+  - Places you on her knee,
+  - "And your cool palm smooths down stern Pluto\u2019s cheek."
+  title: Ternissa! You are Fled!
+- _poem: thank_heaven_ianthe_once_again
+  text:
+  - Thank Heaven, Ianthe, once again
+  - Our hands and ardent lips shall meet,
+  - And Pleasure, to assert his reign,
+  - 'Scatter ten thousand kisses sweet:'
+  - Then cease repeating while you mourn,
+  - '"I wonder when he will return."'
+  - ''
+  - Ah wherefore should you so admire
+  - The flowing words that fill my song,
+  - Why call them artless, yet require
+  - '"Some promise from that tuneful tongue?"'
+  - I doubt if heaven itself could part
+  - A tuneful tongue and tender heart.
+  title: Thank Heaven, Ianthe, Once Again
+- _poem: the_burden_of_an_ancient_rhyme
+  text:
+  - The burden of an ancient rhyme
+  - Is, "By the forelocks seize on Time."
+  - Time in some corner heard it said;
+  - Pricking his ears, away he fled;
+  - And, seeing me upon the road,
+  - A hearty curse on me bestow'd.
+  - '"What if I do the same by thee?'
+  - How wouldst thou like it?" thunder'd he,
+  - And, without answer thereupon,
+  - Seizing my forelock--it was gone.
+  title: The Burden of an Ancient Rhyme
+- _poem: the_leaves_are_falling
+  text:
+  - The leaves are falling; so am I;
+  - The few late flowers have moisture in the eye;
+  - So have I too.
+  - Scarcely on any bough is heard
+  - Joyous, or even unjoyous, bird
+  - The whole wood through.
+  - 'Winter may come: he brings but nigher'
+  - His circle (yearly narrowing) to the fire
+  - 'Where old friends meet:'
+  - Let him; now heaven is overcast,
+  - And spring and summer both are past,
+  - And all things sweet.
+  title: The Leaves are Falling; So am I
+- _poem: the_lover
+  text:
+  - "Now thou art gone, tho\u2019 not gone far,"
+  - It seems that there are worlds between us;
+  - Shine here again, thou wandering star!
+  - "Earth\u2019s planet! and return with Venus."
+  - ''
+  - At times thou broughtest me thy light
+  - When restless sleep had gone away;
+  - At other times more blessed night
+  - Stole over, and prolonged thy stay.
+  title: The Lover
+- _poem: the_maid_i_love_neer_thought_of_me
+  text:
+  - The maid I love ne'er thought of me
+  - Amid the scenes of gaiety;
+  - But when her heart or mine sank low,
+  - Ah then it was no longer so.
+  - From the slant palm she rais'd her head,
+  - And kist the cheek whence youth had fled.
+  - Angels! some future day for this,
+  - Give her as sweet and pure a kiss.
+  title: The Maid I Love Ne'er Thought of Me
+- _poem: the_place_where_soon_i_think_to_lie
+  text:
+  - The place where soon I think to lie,
+  - In its old creviced nook hard-by
+  - 'Rears many a weed:'
+  - If parties bring you there, will you
+  - Drop slily in a grain or two
+  - Of wall-flower seed?
+  - ''
+  - I shall not see it, and (too sure!)
+  - I shall not ever hear that your
+  - Light step was there;
+  - But the rich odour some fine day
+  - Will, what I cannot do, repay
+  - That little care.
+  title: The Place Where Soon I Think to Lie
+- _poem: the_poet_who_sleeps
+  text:
+  - One day, when I was young, I read
+  - About a poet, long since dead,
+  - Who fell asleep, as poets do
+  - "In writing\u2014and make others too."
+  - "But herein lies the story\u2019s gist,"
+  - How a gay queen came up and kist
+  - The sleeper.
+  - "\u2018Capital!\u2019 thought I."
+  - "\u2018A like good fortune let me try.\u2019"
+  - Many the things we poets feign.
+  - "I feign\u2019d to sleep, but tried in vain."
+  - "I tost and turn\u2019d from side to side,"
+  - With open mouth and nostrils wide.
+  - At last there came a pretty maid,
+  - And gazed; then to myself I said,
+  - "\u2018Now for it!\u2019 She, instead of kiss,"
+  - "Cried, \u2018What a lazy lout is this!\u2019"
+  title: The Poet who Sleeps
+- _poem: the_torch_of_love_dispels_the_gloom
+  text:
+  - The torch of Love dispels the gloom
+  - Of life, and animates the tomb;
+  - But never let it idly flare
+  - On gazers in the open air,
+  - Nor turn it quite away from one
+  - To whom it serves for moon and sun,
+  - And who alike in night or day
+  - Without it could not find his way.
+  title: The Torch of Love Dispels the Gloom
+- _poem: there_are_some_wishes_that_may_start
+  text:
+  - There are some wishes that may start
+  - Nor cloud the brow nor sting the heart.
+  - Gladly then would I see how smiled
+  - One who now fondles with her child;
+  - How smiled she but six years ago,
+  - Herself a child, or nearly so.
+  - Yes, let me bring before my sight
+  - The silken tresses chain'd up tight,
+  - The tiny fingers tipt with red
+  - By tossing up the strawberry-bed;
+  - Half-open lips, long violet eyes,
+  - A little rounder with surprise,
+  - And then (her chin against the knee)
+  - '"Mamma! who can that stranger be?'
+  - How grave the smile he smiles on me!"
+  title: There are Some Wishes that may Start
+- _poem: to_barry_cornwall
+  text:
+  - Barry! your spirit long ago
+  - Has haunted me; at last I know
+  - 'The heart it sprung from: one more sound'
+  - "Ne\u2019er rested on poetic ground."
+  - But, Barry Cornwall! by what right
+  - Wring you my breast and dim my sight,
+  - And make me wish at every touch
+  - My poor old hand could do as much?
+  - No other in these later times
+  - Has bound me in so potent rhymes.
+  - I have observed the curious dress
+  - And jewelry of brave Queen Bess,
+  - "But always found some o\u2019ercharged thing,"
+  - Some flaw in even the brightest ring,
+  - Admiring in her men of war,
+  - A rich but too argute guitar.
+  - Our foremost now are more prolix,
+  - And scrape with three-fell fiddlesticks,
+  - And, whether bound for griefs or smiles,
+  - Are slow to turn as crocodiles.
+  - Once, every court and country bevy
+  - Chose the gallant of loins less heavy,
+  - And would have laid upon the shelf
+  - Him who could talk but of himself.
+  - Reason is stout, but even Reason
+  - "May walk too long in Rhyme\u2019s hot season."
+  - I have heard many folks aver
+  - They have caught horrid colds with her.
+  - "Imagination\u2019s paper kite,"
+  - Unless the string is held in tight,
+  - Whatever fits and starts it takes,
+  - Soon bounces on the ground, and breaks.
+  - You, placed afar from each extreme,
+  - Nor dully drowse nor wildly dream,
+  - But, ever flowing with good-humour,
+  - Are bright as spring and warm as summer.
+  - Mid your Penates not a word
+  - Of scorn or ill-report is heard;
+  - Nor is there any need to pull
+  - A sheaf or truss from cart too full,
+  - "Lest it o\u2019erload the horse, no doubt,"
+  - Or clog the road by falling out.
+  - We, who surround a common table,
+  - And imitate the fashionable,
+  - 'Wear each two eyeglasses: this lens'
+  - "Shows us our faults, that other men\u2019s."
+  - We do not care how dim may be
+  - This by whose aid our own we see,
+  - But, ever anxiously alert
+  - That all may have their whole desert,
+  - We would melt down the stars and sun
+  - "In our heart\u2019s furnace, to make one"
+  - "Thro\u2019 which the enlighten\u2019d world might spy"
+  - "A mote upon a brother\u2019s eye."
+  title: To Barry Cornwall
+- _poem: to_charles_dickens
+  text:
+  - Go then to Italy; but mind
+  - To leave the pale low France behind;
+  - Pass through that country, nor ascend
+  - 'The Rhine, nor over Tyrol wend:'
+  - Thus all at once shall rise more grand
+  - The glories of the ancient land.
+  - Dickens! how often, when the air
+  - "Breath\u2019d genially, I\u2019ve thought me there,"
+  - "And rais\u2019d to heaven my thankful eyes"
+  - To see three spans of deep blue skies.
+  - In Genoa now I hear a stir,
+  - A shout ... Here comes the Minister!
+  - Yes, thou art he, although not sent
+  - 'By cabinet or parliament:'
+  - "Yes, thou art he. Since Milton\u2019s youth"
+  - "Bloom\u2019d in the Eden of the South,"
+  - Spirit so pure and lofty none
+  - Hath heavenly Genius from his throne
+  - Deputed on the banks of Thames
+  - To speak his voice and urge his claims.
+  - Let every nation know from thee
+  - How less than lovely Italy
+  - Is the whole world beside; let all
+  - Into their grateful breasts recall
+  - How Prospero and Miranda dwelt
+  - 'In Italy: the griefs that melt'
+  - The stoniest heart, each sacred tear
+  - One lacrymatory gathered here;
+  - "All Desdemona\u2019s, all that fell"
+  - "In playful Juliet\u2019s bridal cell."
+  - "Ah! could my steps in life\u2019s decline"
+  - Accompany or follow thine!
+  - But my own vines are not for me
+  - To prune, or from afar to see.
+  - I miss the tales I used to tell
+  - With cordial Hare and joyous Gell,
+  - And that good old Archbishop whose
+  - "Cool library, at evening\u2019s close"
+  - (Soon as from Ischia swept the gale
+  - "And heav\u2019d and left the dark\u2019ning sail),"
+  - "Its lofty portal open\u2019d wide"
+  - 'To me, and very few beside:'
+  - Yet large his kindness. Still the poor
+  - "Flock round Taranto\u2019s palace door,"
+  - And find no other to replace
+  - The noblest of a noble race.
+  - Amid our converse you would see
+  - Each with white cat upon his knee,
+  - 'And flattering that grand company:'
+  - For Persian kings might proudly own
+  - Such glorious cats to share the throne.
+  - "Write me few letters: I\u2019m content"
+  - With what for all the world is meant;
+  - 'Write then for all: but, since my breast'
+  - Is far more faithful than the rest,
+  - Never shall any other share
+  - With little Nelly nestling there.
+  title: To Charles Dickens
+- _poem: to_e_f
+  text:
+  - No doubt thy little bosom beats
+  - When sounds a wedding bell,
+  - No doubt it pants to taste the sweets
+  - That song and stories tell.
+  - ''
+  - Awhile in shade content to lie,
+  - Prolong life's morning dream,
+  - While others rise at the first fly
+  - That glitters on the stream.
+  title: To E. F.
+- _poem: to_robert_browning
+  text:
+  - "There is delight in singing, tho\u2019 none hear"
+  - 'Beside the singer: and there is delight'
+  - "In praising, tho\u2019 the praiser sit alone"
+  - "And see the prais\u2019d far off him, far above."
+  - "Shakespeare is not our poet, but the world\u2019s,"
+  - Therefore on him no speech! and brief for thee,
+  - Browning! Since Chaucer was alive and hale,
+  - No man hath walkt along our roads with step
+  - So active, so inquiring eye, or tongue
+  - So varied in discourse. But warmer climes
+  - 'Give brighter plumage, stronger wing: the breeze'
+  - Of Alpine highths thou playest with, borne on
+  - Beyond Sorrento and Amalfi, where
+  - The Siren waits thee, singing song for song.
+  title: To Robert Browning
+- _poem: to_the_river_avon
+  text:
+  - Avon! why runnest thou away so fast?
+  - Rest thee before that Chancel where repose
+  - The bones of him whose spirit moves the world.
+  - I have beheld thy birthplace, I have seen
+  - Thy tiny ripples where they play amid
+  - The golden cups and ever-waving blades.
+  - I have seen mighty rivers, I have seen
+  - Padus, recovered from his fiery wound,
+  - And Tiber, prouder than them all to bear
+  - Upon his tawny bosom men who crusht
+  - The world they trod on, heeding not the cries
+  - Of culprit kings and nations many-tongued.
+  - "What are to me these rivers, once adorn\u2019d"
+  - With crowns they would not wear but swept away?
+  - Worthier art thou of worship, and I bend
+  - My knees upon thy bank, and call thy name,
+  - And hear, or think I hear, thy voice reply.
+  title: To the River Avon
+- _poem: to_the_sister_of_elia
+  text:
+  - Comfort thee, O thou mourner, yet awhile!
+  - Again shall Elia's smile
+  - Refresh thy heart, where heart can ache no more.
+  - What is it we deplore?
+  - ''
+  - He leaves behind him, freed from griefs and years,
+  - Far worthier things than tears.
+  - 'The love of friends without a single foe:'
+  - Unequalled lot below!
+  - ''
+  - His gentle soul, his genius, these are thine;
+  - For these dost thou repine?
+  - He may have left the lowly walks of men;
+  - Left them he has; what then?
+  - ''
+  - Are not his footsteps followed by the eyes
+  - Of all the good and wise?
+  - Tho' the warm day is over, yet they seek
+  - Upon the lofty peak
+  - ''
+  - Of his pure mind the roseate light that glows
+  - O'er death's perennial snows.
+  - Behold him! from the region of the blest
+  - 'He speaks: he bids thee rest.'
+  title: To the Sister of Elia
+- _poem: to_wordsworth
+  text:
+  - Those who have laid the harp aside
+  - "And turn\u2019d to idler things,"
+  - From very restlessness have tried
+  - The loose and dusty strings.
+  - And, catching back some favourite strain,
+  - "Run with it o\u2019er the chords again."
+  - ''
+  - But Memory is not a Muse,
+  - "O Wordsworth! though \u2019tis said"
+  - They all descend from her, and use
+  - 'To haunt her fountain-head:'
+  - That other men should work for me
+  - In the rich mines of Poesie,
+  - Pleases me better than the toil
+  - Of smoothing under hardened hand,
+  - With Attic emery and oil,
+  - "The shining point for Wisdom\u2019s wand,"
+  - "Like those thou temperest \u2019mid the rills"
+  - Descending from thy native hills.
+  - ''
+  - Without his governance, in vain
+  - Manhood is strong, and Youth is bold
+  - "If oftentimes the o\u2019er-piled strain"
+  - Clogs in the furnace, and grows cold
+  - Beneath his pinions deep and frore,
+  - And swells and melts and flows no more,
+  - That is because the heat beneath
+  - Pants in its cavern poorly fed.
+  - Life springs not from the couch of Death,
+  - Nor Muse nor Grace can raise the dead;
+  - "Unturn\u2019d then let the mass remain,"
+  - Intractable to sun or rain.
+  - ''
+  - A marsh, where only flat leaves lie,
+  - And showing but the broken sky,
+  - Too surely is the sweetest lay
+  - That wins the ear and wastes the day,
+  - Where youthful Fancy pouts alone
+  - And lets not Wisdom touch her zone.
+  - ''
+  - He who would build his fame up high,
+  - The rule and plummet must apply,
+  - "Nor say, \u2018I\u2019ll do what I have plann\u2019d,\u2019"
+  - Before he try if loam or sand
+  - Be still remaining in the place
+  - "Delved for each polisht pillar\u2019s base."
+  - With skilful eye and fit device
+  - Thou raisest every edifice,
+  - Whether in sheltered vale it stand
+  - Or overlook the Dardan strand,
+  - Amid the cypresses that mourn
+  - "Laodameia\u2019s love forlorn."
+  - ''
+  - "We both have run o\u2019er half the space"
+  - "Listed for mortal\u2019s earthly race;"
+  - "We both have crost life\u2019s fervid line,"
+  - 'And other stars before us shine:'
+  - May they be bright and prosperous
+  - As those that have been stars for us!
+  - "Our course by Milton\u2019s light was sped,"
+  - 'And Shakespeare shining overhead:'
+  - Chatting on deck was Dryden too,
+  - The Bacon of the rhyming crew;
+  - None ever crost our mystic sea
+  - More richly stored with thought than he;
+  - "Tho\u2019 never tender nor sublime,"
+  - He wrestles with and conquers Time.
+  - "To learn my lore on Chaucer\u2019s knee,"
+  - I left much prouder company;
+  - Thee gentle Spenser fondly led,
+  - But me he mostly sent to bed.
+  - ''
+  - I wish them every joy above
+  - That highly blessed spirits prove,
+  - 'Save one: and that too shall be theirs,'
+  - But after many rolling years,
+  - "When \u2019mid their light thy light appears."
+  title: To Wordsworth
+- _poem: twenty_years_hence_my_eyes_may_grow
+  text:
+  - Twenty years hence my eyes may grow
+  - If not quite dim, yet rather so,
+  - Still yours from others they shall know
+  - Twenty years hence.
+  - "Twenty years hence tho\u2019 it may hap"
+  - "That I be call\u2019d to take a nap"
+  - In a cool cell where thunder-clap
+  - Was never heard,
+  - "There breathe but o\u2019er my arch of grass"
+  - "A not too sadly sigh\u2019d Alas,"
+  - And I shall catch, ere you can pass,
+  - That winged word.
+  title: Twenty Years Hence My Eyes may Grow
+- _poem: various_the_roads_of_life
+  text:
+  - Various the roads of life; in one
+  - All terminate, one lonely way
+  - "We go; and \u2018Is he gone?\u2019"
+  - Is all our best friends say.
+  title: Various the Roads of Life
+- _poem: well_i_remember_how_you_smiled
+  text:
+  - Well I remember how you smiled
+  - To see me write your name upon
+  - "The soft sea-sand\u2014\u2018O! what a child!"
+  - "You think you\u2019re writing upon stone!\u2019"
+  - I have since written what no tide
+  - Shall ever wash away, what men
+  - "Unborn shall read o\u2019er ocean wide"
+  - "And find Ianthe\u2019s name again."
+  title: Well I Remember How You Smiled
+- _poem: where_three_huge_dogs_are_ramping_yonder
+  text:
+  - Where three huge dogs are ramping yonder
+  - Before that villa with its tower,
+  - No braver boys, no father fonder,
+  - Ever prolong'd the moonlight hour.
+  - ''
+  - Often, to watch their sports unseen,
+  - Along the broad stone bench he lies,
+  - The oleander-stems between
+  - And citron-boughs to shade his eyes.
+  - ''
+  - The clouds now whiten far away,
+  - And villas glimmer thick below,
+  - And windows catch the quivering ray,
+  - Obscure one minute's space ago.
+  - ''
+  - Orchards and vine-knolls maple-propt
+  - 'Rise radiant round: the meads are dim,'
+  - As if the milky-way had dropt
+  - And fill'd Valdarno to the brim.
+  - ''
+  - Unseen beneath us, on the right,
+  - The abbey with unfinisht front
+  - Of checker'd marble, black and white,
+  - And on the left the Doccia's font.
+  - ''
+  - Eastward, two ruin'd castles rise
+  - Beyond Maiano's mossy mill,
+  - Winter and Time their enemies,
+  - Without their warder, stately still.
+  - ''
+  - The heaps around them there will grow
+  - Higher, as years sweep by, and higher,
+  - Till every battlement laid low
+  - Is seized and trampled by the briar.
+  - ''
+  - That line so lucid is the weir
+  - 'Of Rovezzano: but behold'
+  - The graceful tower of Giotto there,
+  - And Duomo's cross of freshen'd gold.
+  - ''
+  - We cannot tell, so far away,
+  - Whether the city's tongue be mute,
+  - We only hear some lover play
+  - (If sighs be play) the sighing flute.
+  title: Where Three Huge Dogs are Ramping Yonder
+- _poem: why_why_repine_my_pensive_friend
+  text:
+  - Why, why repine, my pensive friend,
+  - At pleasures slipt away?
+  - Some the stern Fates will never lend,
+  - And all refuse to stay.
+  - ''
+  - I see the rainbow in the sky,
+  - The dew upon the grass,
+  - I see them, and I ask not why
+  - They glimmer or they pass.
+  - ''
+  - With folded arms I linger not
+  - To call them back; 'twere vain;
+  - In this, or in some other spot,
+  - I know they'll shine again.
+  title: Why, Why Repine, My Pensive Friend
+- _poem: with_rosy_hand_a_little_girl_prest_down
+  text:
+  - With rosy hand a little girl prest down
+  - "A boss of fresh-cull\u2019d cowslips in a rill:"
+  - Often as they sprang up again, a frown
+  - "Show\u2019d she disliked resistance to her will:"
+  - But when they droopt their heads and shone much less,
+  - She shook them to and fro, and threw them by,
+  - "And tript away. \u2018Ye loathe the heaviness"
+  - "Ye love to cause, my little girls!\u2019 thought I,"
+  - "\u2018And what had shone for you, by you must die.\u2019"
+  title: With Rosy Hand a Little Girl Prest Down
+- _poem: yes_i_write_verses_now_and_then
+  text:
+  - Yes; I write verses now and then,
+  - But blunt and flaccid is my pen,
+  - No longer talkt of by young men
+  - 'As rather clever:'
+  - ''
+  - In the last quarter are my eyes,
+  - You see it by their form and size;
+  - Is it not time then to be wise?
+  - Or now or never.
+  - ''
+  - Fairest that ever sprang from Eve!
+  - While Time allows the short reprieve,
+  - Just look at me! would you believe
+  - "\u2019Twas once a lover?"
+  - ''
+  - I cannot clear the five-bar gate,
+  - "But, trying first its timber\u2019s state,"
+  - Climb stiffly up, take breath, and wait
+  - To trundle over.
+  - ''
+  - "Thro\u2019 gallopade I cannot swing"
+  - "The entangling blooms of Beauty\u2019s spring:"
+  - I cannot say the tender thing,
+  - "Be \u2019t true or false,"
+  - ''
+  - And am beginning to opine
+  - Those girls are only half-divine
+  - Whose waists yon wicked boys entwine
+  - In giddy waltz.
+  - ''
+  - I fear that arm above that shoulder,
+  - I wish them wiser, graver, older,
+  - Sedater, and no harm if colder
+  - And panting less.
+  - ''
+  - Ah! people were not half so wild
+  - In former days, when, starchly mild,
+  - "Upon her high-heel\u2019d Essex smiled"
+  - The brave Queen Bess.
+  title: Yes; I Write Verses Now and Then
+- _poem: yes_in_this_chancel_once_we_sat_alone
+  text:
+  - Yes, in this chancel once we sat alone
+  - O Dorothea! thou wert bright with youth,
+  - Freshness like Morning's dwelt upon thy cheek,
+  - While here and there above the level pews,
+  - Above the housings of the village dames,
+  - The musky fan its groves and zephyrs waved.
+  - I know not why (since we had each our book
+  - And lookt upon it stedfastly) first one
+  - Outran the learned labourer from the desk,
+  - Then tript the other and limpt far behind,
+  - And smiles gave blushes birth, and blushes smiles.
+  - Ah me! where are they flown, my lovely friend!
+  - Two seasons like that season thou hast lain
+  - Cold as the dark-blue stone beneath my feet,
+  - While my heart beats as then, but not with joy.
+  - O my lost friends! why where ye once so dear?
+  - And why were ye not fewer, O ye few?
+  - Must winter, spring, and summer, thus return,
+  - Commemorating some one torn away,
+  - Till half the months at last shall take, with me,
+  - Their names from those upon your scatter'd graves!
+  title: Yes, in This Chancel Once We Sat Alone
+- _poem: you_smiled_you_spoke_and_i_believed
+  text:
+  - You smiled, you spoke, and I believed,
+  - By every word and smile deceived.
+  - Another man would hope no more;
+  - 'Nor hope I what I hoped before:'
+  - But let not this last wish be vain;
+  - Deceive, deceive me once again!
+  title: You Smiled, You Spoke, and I Believed
+- _poem: you_tell_me_i_must_come_again
+  text:
+  - You tell me I must come again
+  - Now buds and blooms appear;
+  - Ah! never fell one word in vain
+  - Of yours on mortal ear.
+  - You say the birds are busy now
+  - In hedgerow, brake, and grove,
+  - And slant their eyes to find the bough
+  - 'That best conceals their love:'
+  - How many warble from the spray!
+  - How many on the wing!
+  - '"Yet, yet," say you, "one voice away'
+  - I miss the sound of spring."
+  - How little could that voice express,
+  - Beloved, when we met!
+  - But other sounds hath tenderness,
+  - Which neither shall forget.
+  title: You Tell Me I Must Come Again

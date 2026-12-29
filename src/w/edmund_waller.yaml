@@ -1,0 +1,55 @@
+_poet: edmund_waller
+metadata:
+  birth:
+    era: IS_AD
+    known: KNOWN_YEAR
+    num: 1606
+  death:
+    era: IS_AD
+    known: KNOWN_YEAR
+    num: 1687
+  name: Edmund Waller
+poems:
+- _poem: go_lovely_rose
+  text:
+  - Go, lovely Rose--
+  - Tell her that wastes her time and me,
+  - That now she knows,
+  - When I resemble her to thee,
+  - How sweet and fair she seems to be.
+  - ''
+  - Tell her that's young,
+  - And shuns to have her graces spied,
+  - That hadst thou sprung
+  - In deserts where no men abide,
+  - Thou must have uncommended died.
+  - ''
+  - Small is the worth
+  - 'Of beauty from the light retired:'
+  - Bid her come forth,
+  - Suffer herself to be desired,
+  - And not blush so to be admired.
+  - ''
+  - Then die--that she
+  - The common fate of all things rare
+  - May read in thee;
+  - How small a part of time they share
+  - That are so wondrous sweet and fair!
+  title: Go, Lovely Rose
+- _poem: on_a_girdle
+  text:
+  - That which her slender waist confined
+  - Shall now my joyful temples bind;
+  - No monarch but would give his crown
+  - His arms might do what this has done.
+  - ''
+  - It was my Heaven's extremest sphere,
+  - 'The pale which held that lovely deer:'
+  - My joy, my grief, my hope, my love,
+  - Did all within this circle move.
+  - ''
+  - A narrow compass! and yet there
+  - Dwelt all that's good, and all that's fair!
+  - Give me but what this ribband bound,
+  - Take all the rest the sun goes round!
+  title: On a Girdle

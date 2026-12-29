@@ -1,0 +1,511 @@
+_poet: euripides
+metadata:
+  birth:
+    era: IS_BC
+    known: KNOWN_YEAR
+    num: 480
+  death:
+    era: IS_BC
+    known: KNOWN_YEAR
+    num: 406
+  name: Euripides
+poems:
+- _poem: chorus_of_phoenician_women
+  text:
+  - Chorus of Phoenician Women
+  - ''
+  - I
+  - ''
+  - Borne from Phoenician shores I cross'd the deep,
+  - My tender years to Phoebus they consign
+  - To sprinkle incense on his shrine,
+  - And dwell beneath Parnassus' steep
+  - 'O''erspread with everlasting snow:'
+  - Our dashing oars were plied in haste
+  - Thro' the Ionian wave, whose eddies flow
+  - Round Sicily's inhospitable waste;
+  - Then vernal Zephyrs breath'd, our sails around,
+  - And Heaven's high-vaulted roof convey'd the murmuring sound.
+  - ''
+  - II
+  - ''
+  - A chosen offering to the Delphic God,
+  - I from my native city, to this land
+  - Where aged Cadmus bore command,
+  - Am come, obedient to the nod
+  - Of those who from Agenor spring,
+  - To the proud towers of Laius' race,
+  - Our kindred govern'd by a kindred king.
+  - Here stand I, like an image on its base,
+  - Tho' destin'd to partake refin'd delights,
+  - Bathe in Castalia's stream, and tend Apollo's rites.
+  - ''
+  - III
+  - ''
+  - O mountain, from whose cloven height,
+  - There darts a double stream of light,
+  - Oft on thy topmost ridge the Menades are seen,
+  - And thou, each day distilling generous wine,
+  - O plant of Bacchus, whose ripe clusters shine,
+  - Blushing thro' the leaf's faint green;
+  - Ye caves, in which the Python lay,
+  - And hills, from whence Apollo twang'd his bow,
+  - Around your heights o'erspread with snow,
+  - '''Midst my lov''d virgin comrades may I stray,'
+  - Each anxious fear expelling from my breast,
+  - In the world's center, that auspicious fane
+  - The residence of Phoebus blessed,
+  - And bid adieu to Dirce's plain.
+  - ''
+  - IV
+  - ''
+  - But now before these walls doth Mars advance,
+  - And brandish slaughter's flaming torch around;
+  - May Thebes ne'er feel the threaten'd wound,
+  - For to a friend his friend's mischance
+  - 'Is grevious as his own: each ill'
+  - That lights upon these sevenfold towers
+  - 'With equal woe Phoenicia''s realm must fall:'
+  - For Thebes I mourn; since of one blood with ours
+  - From Io's loves this nation dates its birth,
+  - Those sorrows I partake which vex my kindred earth.
+  - ''
+  - V
+  - ''
+  - Thick as a wintry cloud that phalanx stands,
+  - Whose gleaming shields portend the bloody fight,
+  - The God of War with stern delight,
+  - Shall to the siege those hostile bands
+  - Lead on, and rouse the Fiends to smite
+  - 'The race of an incestuous bed:'
+  - Much, O Pelasgian Argos, much thy might,
+  - And more the vengeance of the Gods I dread;
+  - For arm'd with justice on his native land
+  - Rushes that banish'd youth, the sceptre to demand.
+  title: Chorus of Phoenician Women
+- _poem: chorus_of_satyrs_driving_their_goats
+  text:
+  - Chorus from The Cyclops
+  - ''
+  - Where has he of race divine
+  - Wandered in the winding rocks?
+  - Here the air is calm and fine
+  - For the father of the flocks;
+  - Here the grass is soft and sweet,
+  - And the river-eddies meet
+  - In the trough beside the cave,
+  - Bright as in their fountain wave.
+  - Neither here, nor on the dew
+  - Of the lawny uplands feeding?
+  - Oh, you come!--a stone at you
+  - Will I throw to mend your breeding;
+  - "Get along, you horn\xE8d thing,"
+  - Wild, seditious, rambling!
+  - An Iacchic melody
+  - To the golden Aphrodite
+  - Will I lift, as erst did I
+  - Seeking her and her delight
+  - "With the M\xE6nads, whose white feet"
+  - To the music glance and fleet.
+  - "Bacchus, O belov\xE8d, where"
+  - Shaking wide thy yellow hair,
+  - Wanderest thou alone, afar?
+  - To the one-eyed Cyclops we,
+  - Who by right thy servants are,
+  - Minister in misery,
+  - In these wretched goat-skins clad,
+  - Far from thy delights and thee.
+  title: Chorus of Satyrs, Driving Their Goats
+- _poem: conquest
+  text:
+  - Chorus from Andromache
+  - ''
+  - Better is conquest, when we gain our right
+  - By no reproachful means, no deeds of shame,
+  - Than if to envy we expose our fame,
+  - And trample on the laws with impious might.
+  - Such laurels which at first too sweetly bloom,
+  - Ere long are wither'd by the frost of time,
+  - And scorn pursues their wearers to the tomb.
+  - I in my household or the state presume
+  - To seek that power alone which rules without a crime.
+  title: Conquest
+- _poem: lifes_perplexing_maze
+  text:
+  - Chorus from Alcestis
+  - ''
+  - A thousand shapes our varying Fates assume,
+  - The Gods perform what we could least expect,
+  - And oft' the things for which we fondly hop'd
+  - 'Come not to pass: but Heaven still finds a clue'
+  - To guide our steps through life's perplexing maze.
+  title: Life's Perplexing Maze
+- _poem: lost_is_the_bliss
+  text:
+  - Chorus from Orestes
+  - ''
+  - I
+  - ''
+  - Lost is the bliss, the rank supreme,
+  - The valour, Atreus' son display'd
+  - Thro' Greece, and on the banks of Simois' stream,
+  - The victor's glittering trophies are decay'd;
+  - Of that ill-fated house the woes revive,
+  - As, for the golden ram, when fate,
+  - Steeling their breasts with ruthless hate,
+  - Ordain'd the seed of Tantalus to strive;
+  - Dire was the feast where royal infants bled;
+  - A series hence ensued of impious deeds,
+  - To slaughter past fresh slaughter still succeeds,
+  - And their forefathers' guilt rests on the childrens' head.
+  - ''
+  - II
+  - ''
+  - The stroke tho' justice might demand,
+  - In thee was it unjust to slay
+  - A parent, and with unrelenting hand
+  - Thy sword high waving in the solar ray,
+  - To glory in the blood which thou hadst spilt.
+  - In thy deliberate crime we find
+  - Impiety with murder join'd,
+  - And the distraction which attends on guilt.
+  - For Tyndarus' wretched daughter did exclaim
+  - Thro' fear of death; "Unholy is the deed
+  - 'Thou would''st commit: if thus thy mother bleed,'
+  - Zeal for thy Sire will brand thee with perpetual shame."
+  - ''
+  - III
+  - ''
+  - Is there a being more forlorn on earth,
+  - To whom are tears and pity due,
+  - Rather than to the youth who drew
+  - His ruthless blade 'gainst her who gave him birth
+  - Since this exploit hath frenzy, direful pest,
+  - Haunted the conscious breast
+  - Of Agamemnon's son; for from the shades
+  - Th' Eumenides, hell's awful maids,
+  - To sting the murderer rise;
+  - Glaring roll his haggard eyes.
+  - Inhuman wretch! who could his mother view
+  - In vain for pity sue,
+  - When she her tissued robe did tear,
+  - And lay her throbbing bosom bare,
+  - Yet aim the wound with unabated ire,
+  - Determin'd to revenge his Sire.
+  title: Lost is the Bliss
+- _poem: love_song
+  text:
+  - Chorus from The Cyclops
+  - ''
+  - One with eyes the fairest
+  - Cometh from his dwelling,
+  - Some one loves thee, rarest,
+  - Bright beyond my telling.
+  - In thy grace thou shinest
+  - Like some nymph divinest,
+  - In her caverns dewy:--
+  - All delights pursue thee,
+  - Soon pied flowers, sweet-breathing,
+  - Shall thy head be wreathing.
+  title: Love Song
+- _poem: monogamy
+  text:
+  - Chorus from Andromache
+  - ''
+  - I
+  - ''
+  - Two rival Consorts ne'er can I approve,
+  - Or Sons, the source of strife, their births who owe
+  - To different Mothers; hence connubial love
+  - Is banish'd, and the mansion teems with woe.
+  - One blooming nymph let cautious Husbands wed,
+  - And share with her alone an unpolluted bed.
+  - ''
+  - II
+  - ''
+  - No prudent city, no well-govern'd state,
+  - More than a single Potentate will own;
+  - Their subjects droop beneath the grievous weight
+  - When two bear rule, and discord shakes the throne;
+  - And if two Bards awake their sounding lyres
+  - E'en the harmonious Muse a cruel strife inspires.
+  - ''
+  - III
+  - ''
+  - To aid the bark, when prosperous gales arise,
+  - 'Two jarring Pilots shall misguide the helm:'
+  - Weak is a multitude when all are wise,
+  - One simpler Monarch could have sav'd the realm.
+  - Let a sole Chief the house or empire sway,
+  - And all who hope for bliss their Lord's behests obey.
+  title: Monogamy
+- _poem: o_for_the_wings_of_a_dove
+  text:
+  - Chorus from Hippolytus
+  - ''
+  - Could I take me to some cavern for mine hiding,
+  - In the hilltops where the Sun scarce hath trod;
+  - Or a cloud make the home of mine abiding,
+  - As a bird among the bird-droves of God.
+  - Could I wing me to my rest amid the roar
+  - Of the deep Adriatic on the shore
+  - Where the water of Eridanus is clear,
+  - And Phaeton's sad sisters by his grave
+  - Weep into the river, and each tear
+  - Gleams a drop of amber, in the wave.
+  - ''
+  - To the strand of the Daughters of the Sunset,
+  - The Apple-tree, the singing and the gold;
+  - Where the mariner must stay him from his onset,
+  - And the red wave is tranquil as of old;
+  - Yea, beyond that pillar of the End
+  - That Atlas guardeth, would I wend;
+  - Where a voice of living waters never ceaseth
+  - In God's quiet garden by the sea,
+  - And Earth, the ancient life-giver, increaseth
+  - Joy among the meadows, like a tree.
+  title: O For the Wings of a Dove
+- _poem: queen_of_love
+  text:
+  - Chorus of Hippolytus
+  - ''
+  - To yours, O Venus, and your Son's control,
+  - Whose glittering pinions speed his flight,
+  - The Gods incline their stubborn soul,
+  - And mortals yielding to resistless might.
+  - For o'er land, and stormy main,
+  - Love, is borne, who can restrain
+  - By more than magic art
+  - 'Each furious impulse of the heart:'
+  - Savage whelps on mountains bred,
+  - Monsters in the ocean fed,
+  - All who on earth behold the solar ray,
+  - And man, his mild behests obay.
+  - For you, O Venus, you alone
+  - Sit on an unrivall'd throne,
+  - By each duteous votary fear'd,
+  - As a mighty Queen rever'd.
+  title: Queen of Love
+- _poem: the_exiles_song
+  text:
+  - Chorus from Medea
+  - ''
+  - I
+  - ''
+  - Th' immoderate Loves in their career,
+  - Nor glory nor esteem attends,
+  - But when the Cyprian Queen descends
+  - Benignant from her starry sphere,
+  - No Goddess can more justly claim
+  - From man the grateful prayer.
+  - Thy wrath, O Venus, still forbear,
+  - Nor at my tender bosom aim
+  - That venom'd arrow, ever won t' inspire,
+  - Wing'd from thy golden bow, the pangs of keen desire.
+  - ''
+  - II
+  - ''
+  - May I in modesty delight,
+  - Best present which the Gods can give,
+  - Nor torn by jarring passions live
+  - A prey to wrath and canker'd spite,
+  - Still envious of a rival's charms,
+  - Nor rouse the endless strife
+  - While on my soul another Wife,
+  - 'Impresses vehement alarms:'
+  - On us, dread Queen, thy mildest influence shed,
+  - Thou who discern'st each crime that stains the nuptial bed.
+  - ''
+  - II
+  - ''
+  - My native land, and dearest home!
+  - May I ne'er know an exil'd state,
+  - Nor be it ever my sad fate,
+  - While from thy well-known bourn I roam,
+  - My hopeless anguish to bemoan.
+  - Rather let death, let death
+  - Take at that hour my forfeit breath,
+  - For surely never was there known
+  - On earth a curse so great, as to exceed
+  - From his lov'd country torn, the wretched exile's need.
+  - ''
+  - III
+  - ''
+  - These eyes attest thy piteous tale,
+  - Which not from fame alone we know;
+  - But, O thou royal Dame, thy woe
+  - No generous city doth bewail,
+  - Nor one among thy former friends.
+  - Abhorr'd by Heaven and Earth,
+  - Perish the wretch devoid of worth,
+  - Engross'd by mean and selfish ends,
+  - Whose heart expands not, those he lov'd, to aid;
+  - Never may I lament attachments thus repaid.
+  title: The Exile's Song
+- _poem: the_precarious_life_of_man
+  text:
+  - Chorus of Hippolytus
+  - ''
+  - When I reflect on Heaven's just sway,
+  - Each anxious thought is driven away;
+  - But, ah! too soon, hope's flattering prospect ends,
+  - And in this harass'd soul despair succeeds;
+  - When I compare with human deeds,
+  - What fate those deeds attends.
+  - At each various period changing,
+  - Form'd upon no settled plan,
+  - In a maze of errors ranging,
+  - Veers the precarious life of man.
+  title: The Precarious Life of Man
+- _poem: the_sphynx
+  text:
+  - Chorus from The Phoenician Women
+  - ''
+  - O winged Fiend, who from the Earth
+  - And an infernal Viper drew'st thy birth,
+  - Thou cam'st, thou cam'st, to bear away,
+  - Amidst incessant groans, thy prey,
+  - And harass Cadmus' race,
+  - Thy frantic pinions did resound,
+  - Thy fangs impress'd the ghastly wound,
+  - 'Thou ruthless monster with a virgin''s face:'
+  - What youths from Dirce's fount were borne aloof,
+  - While thou didst utter thy discordant song,
+  - The furies haunted every roof,
+  - And o'er these walls sat Slaughter brooding long.
+  - Sure from some God whose breast no mercy knew,
+  - Their source impure these horrors drew.
+  - From house to house, the cries
+  - Of matrons did resound,
+  - And wailing maidens rent the skies
+  - With frequent shrieks loud as the thunder's burst,
+  - Oft as the Sphynx accurst,
+  - Some youth, whom in the Theban streets she found,
+  - Bore high in air; all glaz'd in wild affright,
+  - Till she vanished from their sight.
+  title: The Sphynx
+- _poem: the_strength_of_fate
+  text:
+  - Chorus from Alcestis
+  - ''
+  - In heaven-high musings and many,
+  - Far-seeking and deep debate,
+  - Of strong things find I not any
+  - That is as the strength of Fate.
+  - Help nor healing is told
+  - In soothsayings uttered of old,
+  - In the Thracian rines, the verses
+  - Engraven of Orpheus' pen;
+  - No balm of virtue to save
+  - Apollo aforetime gave,
+  - Who stayeth with tender mercies
+  - The plagues of the children of men.
+  - ''
+  - She hath not her habitation
+  - In temples that hands have wrought;
+  - Him that bringeth oblation,
+  - Behold, she heedeth him naught.
+  - Be thou not wroth with us more,
+  - O mistress, than heretofore;
+  - For what God willeth soever,
+  - That thou bringest to be;
+  - Thou breakest in sunder the brand
+  - Far forged in the Iron Land;
+  - Thine heart is cruel, and never
+  - Camp pity anigh unto thee.
+  - ''
+  - Thee, too, O King, hath she taken
+  - And bound in her tenfold chain;
+  - 'Yet faint not, neither complain:'
+  - The dead thou wilt not awaken
+  - For all thy weeping again.
+  - They perish, whom gods begot;
+  - The night releaseth them not.
+  - Beloved was she that died
+  - And dear shall ever abide,
+  - For this was the queen among women, Admetus,
+  - That lay by thy side.
+  - ''
+  - Not as the multitude lowly
+  - Asleep in their sepulchres,
+  - Not as their grave be hers,
+  - But like as the gods held holy,
+  - The worship of wayfarers.
+  - Yea, all that travel the way
+  - Far off shall see it and say,
+  - Lo, erst for her lord she died,
+  - Today she sitteth enskied;
+  - Hail, lady, be gracious to usward;
+  - That alway her honor abide.
+  title: The Strength of Fate
+- _poem: troy
+  text:
+  - Chorus from Hecuba
+  - ''
+  - I
+  - ''
+  - No more, O Troy, thy dreaded name
+  - Conspicuous in the lists of fame,
+  - Midst fortresses impregnable shall stand,
+  - In such thick clouds an armed host
+  - Pours terrors from the Grecian coast,
+  - 'And wastes thy vanquish''d land:'
+  - Shorn from thy rampir'd brow the crown
+  - Of turrets fell; thy palaces o'erspread
+  - With smoke lie waste, no more I tread
+  - Thy wonted streets, my native town.
+  - ''
+  - II
+  - ''
+  - I perish'd at the midnight hour,
+  - When, aided by the banquet's power,
+  - Sleep o'er my eyes his earliest influence shed;
+  - Retiring from the choral song
+  - The sacrifice and festive throng,
+  - Stretched on the downy bed
+  - The bridegroom indolently lay,
+  - His massive spear suspended on the beam,
+  - No more he saw the helmets gleam,
+  - Or nautic troops in dread array.
+  - ''
+  - III
+  - ''
+  - While me the golden mirror's aid,
+  - My flowing tresses taught to braid
+  - In graceful ringlets with a fillet bound,
+  - Just as I cast my robe aside,
+  - And sought the couch; extending wide
+  - Thro' every street this sound
+  - Was heard; "O when, ye sons of Greece,
+  - This nest of robbers levell'd with the plain,
+  - Will ye behold your homes again?
+  - When shall these tedious labours cease?"
+  - ''
+  - IV
+  - ''
+  - Then from my couch up starting, dressed
+  - Like Spartan nymph in zoneless vest,
+  - At Dian's shrine an ineffectual prayer
+  - Did I address; for hither led,
+  - First having view'd my Husband dead,
+  - Full oft I in despair,
+  - As the proud vessel sail'd from land,
+  - Look'd back, and saw my native walls laid low,
+  - Then fainting with excess of woe
+  - At length lost sight of Ilion's strand.
+  - ''
+  - V
+  - ''
+  - Helen, that Sister to the sons of Jove,
+  - And Paris, Ida's swain,
+  - With my curses still pursuing,
+  - For to them I owe my ruin,
+  - Me they from my country drove,
+  - Never to return again,
+  - By that detested spousal rite
+  - On which Hymen never smil'd,
+  - No, 'twas some Demon who with lewd delight
+  - 'Their frantic souls beguil''d:'
+  - Her may ocean's waves no more
+  - Waft to her paternal shore.
+  title: Troy

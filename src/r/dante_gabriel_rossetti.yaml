@@ -1,0 +1,118 @@
+_poet: dante_gabriel_rossetti
+metadata:
+  birth:
+    era: IS_AD
+    known: KNOWN_YEAR
+    num: 1828
+  death:
+    era: IS_AD
+    known: KNOWN_YEAR
+    num: 1882
+  name: Dante Gabriel Rossetti
+poems:
+- _poem: severed_selves
+  text:
+  - Two separate divided silences,
+  - Which, brought together, would find loving voice;
+  - Two glances which together would rejoice
+  - In love, now lost like stars beyond dark trees;
+  - Two hands apart whose touch alone gives ease;
+  - Two bosoms which, heart-shrined with mutual flame,
+  - Would, meeting in one clasp, be made the same;
+  - Two souls, the shores wave mocked of sundering seas:--
+  - ''
+  - Such are we now. Ah! may our hope forecast
+  - Indeed one hour again, when on this stream
+  - Of darkened love once more the light shall gleam?--
+  - An hour how slow to come, how quickly past,--
+  - Which blooms and fades, and only leaves at last,
+  - Faint as shed flowers, the attenuated dream.
+  title: Severed Selves
+- _poem: silent_noon
+  text:
+  - Your hands lie open in the long fresh grass,--
+  - 'The finger-points look through like rosy blooms:'
+  - Your eyes smile peace. The pasture gleams and glooms
+  - '''Neath billowing skies that scatter and amass.'
+  - All round our nest, far as the eye can pass,
+  - Are golden kingcup-fields with silver edge
+  - Where the cow-parsley skirts the hawthorn-hedge.
+  - '''Tis visible silence, still as the hour-glass.'
+  - ''
+  - Deep in the sun-searched growths the dragon-fly
+  - Hangs like a blue thread loosened from the sky:--
+  - So this wing'd hour is dropt to us from above.
+  - Oh! clasp we to our hearts, for deathless dower,
+  - This close-companioned inarticulate hour
+  - When twofold silence was the song of love.
+  title: Silent Noon
+- _poem: sudden_light
+  text:
+  - I have been here before,
+  - 'But when or how I cannot tell:'
+  - I know the grass beyond the door,
+  - The sweet keen smell,
+  - The sighing sound, the lights around the shore.
+  - ''
+  - You have been mine before,
+  - 'How long ago I may not know:'
+  - But just when at that swallow's soar
+  - Your neck turned so,
+  - Some veil did fall--I knew it all of yore.
+  - ''
+  - Has this been thus before?
+  - And shall not thus time's eddying flight
+  - Still with our lives our love restore
+  - In death's despite,
+  - And day and night yield one delight once more?
+  title: Sudden Light
+- _poem: the_orchard_pit
+  text:
+  - Piled deep below the screening apple-branch
+  - 'They lie with bitter apples in their hands:'
+  - And some are only ancient bones that blanch,
+  - And some had ships that last year's wind did launch,
+  - And some were yesterday the lords of lands.
+  - ''
+  - In the soft dell, among the apple-trees,
+  - High up above the hidden pit she stands,
+  - And there for ever sings, who gave to these,
+  - That lie below, her magic hour of ease,
+  - And those her apples holden in their hands.
+  - ''
+  - This in my dreams is shown me; and her hair
+  - Crosses my lips and draws my burning breath;
+  - Her song spreads golden wings upon the air,
+  - Life's eyes are gleaming from her forehead fair,
+  - And from her breasts the ravishing eyes of Death.
+  - ''
+  - Men say to me that sleep hath many dreams,
+  - 'Yet I knew never but this dream alone:'
+  - There, from a dried-up channel, once the stream's,
+  - The glen slopes up; even such in sleep it seems
+  - As to my waking sight the place well known.
+  - ''
+  - 'My love I call her, and she loves me well:'
+  - But I love her as in the maelstrom's cup
+  - The whirled stone loves the leaf inseparable
+  - That clings to it round all the circling swell,
+  - And that the same last eddy swallows up.
+  title: The Orchard-Pit
+- _poem: without_her
+  text:
+  - What of her glass without her? The blank grey
+  - There where the pool is blind of the moon's face.
+  - Her dress without her? The tossed empty space
+  - Of cloud-rank whence the moon has passed away.
+  - Her paths without her? Day's appointed sway
+  - Usurped by desolate night. Her pillowed place
+  - Without her? Tears, ah me! for love's good grace,
+  - And cold forgetfulness of night or day.
+  - ''
+  - What of the heart without her? Nay, poor heart,
+  - Of thee what word remains ere speech be still?
+  - A wayfarer by barren ways and chill,
+  - Steep ways and weary, without her thou art,
+  - Where the long cloud, the long wood's counterpart,
+  - Sheds doubled darkness up the labouring hill.
+  title: Without Her

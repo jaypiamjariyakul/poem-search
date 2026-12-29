@@ -1,0 +1,394 @@
+_poet: alan_seeger
+metadata:
+  birth:
+    era: IS_AD
+    known: KNOWN_YEAR
+    num: 1888
+  death:
+    era: IS_AD
+    known: KNOWN_YEAR
+    num: 1916
+  name: Alan Seeger
+poems:
+- _poem: do_you_remember_once
+  text:
+  - I
+  - ''
+  - Do you remember once, in Paris of glad faces,
+  - The night we wandered off under the third moon's rays
+  - And, leaving far behind bright streets and busy places,
+  - Stood where the Seine flowed down between its quiet quais?
+  - ''
+  - The city's voice was hushed; the placid, lustrous waters
+  - Mirrored the walls across where orange windows burned.
+  - Out of the starry south provoking rumors brought us
+  - Far promise of the spring already northward turned.
+  - ''
+  - And breast drew near to breast, and round its soft desire
+  - My arm uncertain stole and clung there unrepelled.
+  - I thought that nevermore my heart would hover nigher
+  - To the last flower of bliss that Nature's garden held.
+  - ''
+  - There, in your beauty's sweet abandonment to pleasure,
+  - The mute, half-open lips and tender, wondering eyes,
+  - I saw embodied first smile back on me the treasure
+  - Long sought across the seas and back of summer skies.
+  - ''
+  - Dear face, when courted Death shall claim my limbs and find them
+  - Laid in some desert place, alone or where the tides
+  - Of war's tumultuous waves on the wet sands behind them
+  - Leave rifts of gasping life when their red flood subsides,
+  - ''
+  - Out of the past's remote delirious abysses
+  - Shine forth once more as then you shone--beloved head,
+  - Laid back in ecstasy between our blinding kisses,
+  - Transfigured with the bliss of being so coveted.
+  - ''
+  - And my sick arms will part, and though hot fever sear it,
+  - My mouth will curve again with the old, tender flame.
+  - And darkness will come down, still finding in my spirit
+  - The dream of your brief love, and on my lips your name.
+  - ''
+  - II
+  - ''
+  - You loved me on that moonlit night long since.
+  - You were my queen and I the charming prince
+  - Elected from a world of mortal men.
+  - You love me once.... What pity was it, then,
+  - You loved not Love.... Deep in the emerald west,
+  - Like a returning caravel caressed
+  - By breezes that load all the ambient airs
+  - With clinging fragrance of the bales it bears
+  - From harbors where the caravans come down,
+  - I see over the roof-tops of the town
+  - The new moon back again, but shall not see
+  - The joy that once it had in store for me,
+  - Nor know again the voice upon the stair,
+  - The little studio in the candle-glare,
+  - And all that makes in word and touch and glance
+  - The bliss of the first nights of a romance
+  - When will to love and be beloved casts out
+  - The want to question or the will to doubt.
+  - You loved me once.... Under the western seas
+  - The pale moon settles and the Pleiades.
+  - The firelight sinks; outside the night-winds moan--
+  - The hour advances, and I sleep alone.
+  - ''
+  - III
+  - ''
+  - Farewell, dear heart, enough of vain despairing!
+  - If I have erred I plead but one excuse--
+  - The jewel were a lesser joy in wearing
+  - That cost a lesser agony to lose.
+  - ''
+  - I had not bid for beautifuller hours
+  - Had I not found the door so near unsealed,
+  - Nor hoped, had you not filled my arms with flowers,
+  - For that one flower that bloomed too far afield.
+  - ''
+  - If I have wept, it was because, forsaken,
+  - I felt perhaps more poignantly than some
+  - The blank eternity from which we waken
+  - And all the blank eternity to come.
+  - ''
+  - And I betrayed how sweet a thing and tender
+  - (In the regret with which my lip was curled)
+  - Seemed in its tragic, momentary splender
+  - My transit through the beauty of the world.
+  title: Do You Remember Once ...
+- _poem: dusk_comes
+  text:
+  - Down the strait vistas where a city street
+  - Fades in pale dust and vaporous distances,
+  - Stained with far fumes the light grows less and less
+  - And the sky reddens round the day's retreat.
+  - Now out of orient chambers, cool and sweet,
+  - Like Nature's pure lustration, Dusk comes down.
+  - Now the lamps brighten and the quickening town
+  - Rings with the trample of returning feet.
+  - And Pleasure, risen from her own warm mould
+  - Sunk all the drowsy and unloved daylight
+  - In layers of odorous softness, Paphian girls
+  - Cover with gauze, with satin, and with pearls,
+  - Crown, and about her spangly vestments fold
+  - The ermine of the empire of the Night.
+  title: Dusk Comes
+- _poem: i_have_a_rendezvous_with_death
+  text:
+  - I have a rendezvous with Death
+  - At some disputed barricade,
+  - When Spring comes back with rustling shade
+  - And apple-blossoms fill the air--
+  - I have a rendezvous with Death
+  - When Spring brings back blue days and fair.
+  - ''
+  - It may be he shall take my hand
+  - And lead me into his dark land
+  - And close my eyes and quench my breath--
+  - It may be I shall pass him still.
+  - I have a rendezvous with Death
+  - On some scarred slope of battered hill,
+  - When Spring comes round again this year
+  - And the first meadow-flowers appear.
+  - ''
+  - God knows 'twere better to be deep
+  - Pillowed in silk and scented down,
+  - Where Love throbs out in blissful sleep,
+  - Pulse nigh to pulse, and breath to breath,
+  - Where hushed awakenings are dear ...
+  - But I've a rendezvous with Death
+  - At midnight in some flaming town,
+  - When Spring trips north again this year,
+  - And I to my pledged word am true,
+  - I shall not fail that rendezvous.
+  title: I Have a Rendezvous with Death
+- _poem: paris_seeger
+  text:
+  - I
+  - ''
+  - First, London, for its myriads; for its height,
+  - Manhattan heaped in towering stalagmite;
+  - But Paris for the smoothness of the paths
+  - That lead the heart unto the heart's delight....
+  - ''
+  - Fair loiterer on the threshold of those days
+  - When there's no lovelier prize the world displays
+  - Than, having beauty and your twenty years,
+  - You have the means to conquer and the ways,
+  - ''
+  - And coming where the crossroads separate
+  - And down each vista glories and wonders wait,
+  - Crowning each path with pinnacles so fair
+  - You know not which to choose, and hesitate--
+  - ''
+  - Oh, go to Paris.... In the midday gloom
+  - Of some old quarter take a little room
+  - That looks off over Paris and its towers
+  - From Saint Gervais round to the Emperor's Tomb--
+  - ''
+  - So high that you can hear a mating dove
+  - Croon down the chimney from the roof above,
+  - "See N\xF4tre Dame and know how sweet it is"
+  - To wake between Our Lady and our love.
+  - ''
+  - And have a little balcony to bring
+  - Fair plants to fill with verdure and blossoming,
+  - That sparrows seek, to feed from pretty hands,
+  - And swallows circle over in the Spring.
+  - ''
+  - There of an evening you shall sit at ease
+  - In the sweet month of flowering chestnut-trees,
+  - There with your little darling in your arms,
+  - Your pretty dark-eyed Manon or Louise.
+  - ''
+  - And looking out over the domes and towers
+  - That chime the fleeting quarters and the hours,
+  - While the bright clouds banked eastward back of them
+  - Blush in the sunset, pink as hawthorn flowers,
+  - ''
+  - You cannot fail to think, as I have done,
+  - Some of life's ends attained, so you be one
+  - Who measures life's attainment by the hours
+  - That Joy has rescued from Oblivion.
+  - ''
+  - II
+  - ''
+  - Come out into the evening streets. The green light lessens in the west.
+  - The city laughs and liveliest her fervid pulse of pleasure beats.
+  - ''
+  - 'The belfry on Saint Severin strikes eight across the smoking eaves:'
+  - Come out under the lights and leaves to the Reine Blanche on Saint Germain....
+  - ''
+  - Now crowded diners fill the floor of brasserie and restaurant.
+  - '"L''Intransigeant," and corners echo "Paris-Sport."'
+  - ''
+  - Where rows of tables from the street are screened with shoots of box and bay,
+  - The ragged minstrels sing and play and gather sous from those that eat.
+  - ''
+  - And old men stand with menu-cards, inviting passers-by to dine
+  - On the bright terraces that line the Latin Quarter boulevards....
+  - ''
+  - But having drunk and eaten well, 'tis pleasant then to stroll along
+  - And mingle with the merry throng that promenades on Saint Michel.
+  - ''
+  - 'Here saunter types of every sort. The shoddy jostle with the chic:'
+  - Turk and Roumanian and Greek; student and officer and sport;
+  - ''
+  - Slavs with their peasant, Christ-like heads, and courtesans like powdered moths,
+  - And peddlers from Algiers, with cloths bright-hued and stitched with golden threads;
+  - ''
+  - And painters with big, serious eyes go rapt in dreams, fantastic shapes
+  - In corduroys and Spanish capes and locks uncut and flowing ties;
+  - ''
+  - And lovers wander two by two, oblivious among the press,
+  - 'And making one of them no less, all lovers shall be dear to you:'
+  - ''
+  - All laughing lips you move among, all happy hearts that, knowing what
+  - Makes life worthwhile, have wasted not the sweet reprieve of being young.
+  - ''
+  - "\"Comment \xE7a va!\" \"Mon vieux!\" \"Mon cher!\" Friends greet and banter as\
+    \ they pass."
+  - '''Tis sweet to see among the mass comrades and lovers everywhere,'
+  - ''
+  - A law that's sane, a Love that's free, and men of every birth and blood
+  - Allied in one great brotherhood of Art and Joy and Poverty....
+  - ''
+  - "The open caf\xE9-windows frame loungers at their liqueurs and beer,"
+  - "And walking past them one can hear fragments of Tosca and Boh\xE8me."
+  - ''
+  - And in the brilliant-lighted door of cinemas the barker calls,
+  - And lurid posters paint the walls with scenes of Love and crime and war.
+  - ''
+  - But follow past the flaming lights, borne onward with the stream of feet,
+  - Where Bullier's further up the street is marvellous on Thursday nights.
+  - ''
+  - Here all Bohemia flocks apace; you could not often find elsewhere
+  - So many happy heads and fair assembled in one time and place.
+  - ''
+  - Under the glare and noise and heat the galaxy of dancing whirls,
+  - Smokers, with covered heads, and girls dressed in the costume of the street.
+  - ''
+  - From tables packed around the wall the crowds that drink and frolic there
+  - Spin serpentines into the air far out over the reeking hall,
+  - ''
+  - That, settling where the coils unroll, tangle with pink and green and blue
+  - '"Hitchy-koo" and boston to the "Barcarole." ...'
+  - ''
+  - "Here Mimi ventures, at fifteen, to make her d\xE9but in romance,"
+  - And join her sisters in the dance and see the life that they have seen.
+  - ''
+  - Her hair, a tight hat just allows to brush beneath the narrow brim,
+  - "Docked, in the model's present whim, fris\xE9 and banged above the brows."
+  - ''
+  - Uncorseted, her clinging dress with every step and turn betrays,
+  - In pretty and provoking ways her adolescent loveliness,
+  - ''
+  - As guiding Gaby or Lucile she dances, emulating them
+  - In each disturbing stratagem and each lascivious appeal.
+  - ''
+  - Each turn a challenge, every pose an invitation to compete,
+  - Along the maze of whirling feet the grave-eyed little wanton goes,
+  - ''
+  - And, flaunting all the hue that lies in childish cheeks and nubile waist,
+  - She passes, charmingly unchaste, illumining ignoble eyes....
+  - ''
+  - But now the blood from every heart leaps madder through abounding veins
+  - As first the fascinating strains of "El Irresistible" start.
+  - ''
+  - Caught in the spell of pulsing sound, impatient elbows lift and yeild
+  - The scented softnesses they shield to arms that catch and close them round,
+  - ''
+  - Surrender, swift to be possessed, the silken supple forms beneath
+  - To all the bliss the measures breathe and all the madness they suggest.
+  - ''
+  - Crowds congregate and make a ring. Four deep they stand and strain to see
+  - The tango in its ecstasy of glowing lives that clasp and cling.
+  - ''
+  - Lithe limbs relaxed, exalted eyes fastened on vacancy, they seem
+  - To float upon the perfumed stream of some voluptuous Paradise,
+  - ''
+  - Or, rapt in some Arabian Night, to rock there, cradled and subdued,
+  - In a luxurious lassitude of rhythm and sensual delight.
+  - ''
+  - And only when the measures cease and terminate the flowing dance
+  - They waken from their magic trance and join the cries that clamor "Bis!" ...
+  - ''
+  - Midnight adjourns the festival. The couples climb the crowded stair,
+  - And out into the warm night air go singing fragments of the ball.
+  - ''
+  - Close-folded in desire they pass, or stop to drink and talk awhile
+  - "In the caf\xE9s along the mile from Bullier's back to Montparnasse:"
+  - ''
+  - The "Closerie" or "Lar Rotonde," where smoking, under lamplit trees,
+  - Sit Art's enamored devotees, chatting across their brune and blonde....
+  - ''
+  - Make one of them and come to know sweet Paris--not as many do,
+  - Seeing but the folly of the few, the froth, the tinsel, and the show--
+  - ''
+  - But taking some white proffered hand that from Earth's barren every day
+  - Can lead you by the shortest way into Love's florid fairyland.
+  - ''
+  - And that divine enchanted life that lurks under Life's common guise--
+  - That city of romance that lies within the City's toil and strife--
+  - ''
+  - Shall, knocking, open to your hands, for Love is all its golden key,
+  - And one's name murmured tenderly the only magic it demands.
+  - ''
+  - And when all else is gray and void in the vast gulf of memory,
+  - 'Green islands of delight shall be all blessed moments so enjoyed:'
+  - ''
+  - When vaulted with the city skies, on its cathedral floors you stood,
+  - And, priest of a bright brotherhood, performed the mystic sacrifice,
+  - ''
+  - At Love's high altar fit to stand, with fire and incense aureoled,
+  - The celebrant in cloth of gold with Spring and Youth on either hand.
+  - ''
+  - III
+  - ''
+  - Have ye gazed on its grandeur
+  - Or stood where it stands
+  - With opal and amber
+  - Adorning the lands,
+  - And orcharded domes
+  - Of the hue of all flowers?
+  - Sweet melody roams
+  - Through its blossoming bowers,
+  - Sweet bells usher in from its belfries the train of the honey-sweet hour.
+  - ''
+  - A city resplendent,
+  - Fulfilled of good things,
+  - On its ramparts are pendent
+  - The bucklers of kings.
+  - Broad banners unfurled
+  - Are afloat in its air.
+  - The lords of the world
+  - Look for harborage there.
+  - None finds save he comes as a bridegroom, having roses and vine in his hair.
+  - ''
+  - '''Tis the city of Lovers,'
+  - There many paths meet.
+  - Blessed he above others,
+  - With faltering feet,
+  - Who past its proud spires
+  - Intends not nor hears
+  - The noise of its lyres
+  - Grow faint in his ears!
+  - Men reach it through portals of triumph, but leave through a postern of tears.
+  - ''
+  - It was thither, ambitious,
+  - We came for Youth's right,
+  - When our lips yearned for kisses
+  - As moths for the light,
+  - When our souls cried for Love
+  - As for life-giving rain
+  - Wan leaves of the grove,
+  - Withered grass of the plain,
+  - And our flesh ached for Love-flesh beside it with bitter, intolerable pain.
+  - ''
+  - Under arbor and trellis,
+  - Full of flutes, full of flowers,
+  - What mad fortunes befell us,
+  - What glad orgies were ours!
+  - In the days of our youth,
+  - In our festal attire,
+  - When the sweet flesh was smooth,
+  - When the swift blood was fire,
+  - And all Earth paid in orange and purple to pavilion the bed of Desire!
+  title: Paris
+- _poem: vivien
+  text:
+  - Her eyes under their lashes were blue pools
+  - Fringed round with lilies; her bright hair unfurled
+  - Clothed her as sunshine clothes the summer world.
+  - Her robes were gauzes--gold and green and gules,
+  - All furry things flocked round her, from her hand
+  - Nibbling their foods and fawning at her feet.
+  - Two peacocks watched her where she made her seat
+  - Beside a fountain in Broceliande.
+  - Sometimes she sang.... Whoever heard forgot
+  - Errand and aim, and knights at noontide here,
+  - Riding from fabulous gestes beyond the seas,
+  - Would follow, tranced, and seek ... and find her not ...
+  - But wake that night, lost, by some woodland mere,
+  - Powdered with stars and rimmed with silent trees.
+  title: Vivien

@@ -1,0 +1,301 @@
+_poet: arthur_rimbaud
+metadata:
+  birth:
+    era: IS_AD
+    known: KNOWN_YEAR
+    num: 1854
+  death:
+    era: IS_AD
+    known: KNOWN_YEAR
+    num: 1891
+  name: Arthur Rimbaud
+poems:
+- _poem: dawn
+  text:
+  - I kissed the dawn of summer.
+  - ''
+  - Nothing stirred before the palace. Water was motionless. Shadow claimed the woodland
+    road. I walked, lively and with warm breath, noticing precious stones along the
+    way; and wings rose without a sound.
+  - ''
+  - First, I encountered a form full of freshness and light--a flower who told me
+    her name.
+  - ''
+  - 'I laughed at the bright waterfall pounding trees into disarray: at the silver
+    summit, I perceived the goddess.'
+  - ''
+  - I lifted her veils, one by one. My arms trembled with delight. But across the
+    plain, I denounced her to the cock. In the city, she fled among steeples and domes,
+    and I chased after like a beggar on the banks of marble.
+  - ''
+  - On a little road near the forest, I bound her with gathered veils, and gathered
+    my courage to touch her colossal body. At once, both dawn and child fell down
+    at the woodpile.
+  - ''
+  - On waking, I found that it was noon.
+  title: Dawn
+- _poem: departure
+  text:
+  - All is seen...
+  - The vision gleams in the air.
+  - All is had...
+  - The distant sound of cities at night,
+  - In sunlight, always.
+  - All is known...
+  - Chaos! Disorder!
+  - These are the stuff of life.
+  - Departure while love yet lingers,
+  - And bright sounds.
+  title: Departure
+- _poem: eternity
+  text:
+  - It's revealed once more.
+  - What? Eternity.
+  - It's the sea run off
+  - With the sun.
+  - ''
+  - Sentinel soul,
+  - Whisper your confession
+  - Of the empty night
+  - And the burning day.
+  - ''
+  - From human approval,
+  - From common urges
+  - You must free yourself,
+  - And make your own way.
+  - ''
+  - For from you alone,
+  - Satiny embers,
+  - Duty breathes
+  - 'Without anyone saying: finally!'
+  - There's no hope,
+  - No enlightenment.
+  - In the quest for knowledge,
+  - Only pain is certain.
+  - ''
+  - It's revealed once more.
+  - What? Eternity.
+  - It is the sea run off
+  - With the sun.
+  title: Eternity
+- _poem: ophelia
+  text:
+  - I
+  - ''
+  - On the calm black water where the stars are sleeping
+  - White Ophelia floats like a great lily;
+  - Floats very slowly, lying in her long veils...
+  - '- In the far-off woods you can hear them sound the mort.'
+  - ''
+  - For more than a thousand years sad Ophelia
+  - Has passed, a white phantom, down the long black river.
+  - For more than a thousand years her sweet madness
+  - Has murmured its ballad to the evening breeze.
+  - ''
+  - The wind kisses her breasts and unfolds in a wreath
+  - Her great veils rising and falling with the waters;
+  - The shivering willows weep on her shoulder,
+  - The rushes lean over her wide, dreaming brow.
+  - ''
+  - The ruffled water-lilies are sighing around her;
+  - At times she rouses, in a slumbering alder,
+  - Some nest from which escapes a small rustle of wings;
+  - A mysterious anthem falls from the golden stars.
+  - ''
+  - II
+  - ''
+  - O pale Ophelia! beautiful as snow!
+  - Yes child, you died, carried off by a river!
+  - It was the winds descending from the great mountains of Norway
+  - That spoke to you in low voices of better freedom.
+  - ''
+  - It was a breath of wind, that, twisting your great hair,
+  - Brought strange rumors to your dreaming mind;
+  - It was your heart listening to the song of Nature
+  - In the groans of the tree and the sighs of the nights;
+  - ''
+  - It was the voice of mad seas, the great roar,
+  - That shattered your child's heart, too human and too soft;
+  - It was a handsome pale knight, a poor madman
+  - Who one April morning sate mute at your knees!
+  - ''
+  - Heaven! Love! Freedom! What a dream, oh poor crazed Girl!
+  - You melted to him as snow does to a fire;
+  - Your great visions strangled your words
+  - And fearful Infinity terrified your blue eye!
+  - ''
+  - III
+  - ''
+  - And the poet says that by starlight
+  - You come seeking, in the night, the flowers that you picked
+  - And that he has seen on the water, lying in her long veils
+  - White Ophelia floating, like a great lily.
+  title: Ophelia
+- _poem: sensation
+  text:
+  - IN summer evenings blue, pricked by the wheat
+  - On rustic paths the thin grass I shall tread,
+  - And feel its freshness underneath my feet,
+  - And, dreaming, let the wind bathe my bare head.
+  - ''
+  - I shall not speak, nor think, but, walking slow
+  - Through Nature, I shall rove with Love my guide,
+  - As gipsies wander, where, they do not know,
+  - Happy as one walks by a woman's side.
+  title: Sensation
+- _poem: sleep
+  text:
+  - A VERDANT hollow where a brook sings loud,
+  - And madly hangs the grass with silver rags,
+  - Whereon the sun shines, of the mountain proud,
+  - A little frothing coomb that drunken brags.
+  - ''
+  - A soldier, young, with open mouth, bare head,
+  - Bathing his nape in fresh blue cress, remains
+  - Stretched out beneath the skies in grassy bed,
+  - Pale sleeping where the light upon him rains.
+  - ''
+  - His feet are in the rushes. And his smile
+  - Is like a feverish child's. He sleeps awhile.
+  - Cradle him warmly, brook, on thy cold bank.
+  - ''
+  - His nostrils stir not at the scents around.
+  - One hand is on his breast. He sleeps profound.
+  - And there are two red holes in his right flank.
+  title: Sleep
+- _poem: the_first_encounter
+  text:
+  - She was only half-dressed
+  - And equally bare trees tossed
+  - Their few leaves against the window pane
+  - Playfully and with reckless abandon.
+  - ''
+  - Sprawling half naked in my desk chair,
+  - Hands pressed modestly against her pale breasts,
+  - She tapped small, delicate feet on the floor
+  - Betraying sweet anticipation.
+  - ''
+  - Her body was the colour of wax, and I watched
+  - As an eager little ray of light
+  - Fluttered across her laughing lips,
+  - Across her peeking breast, like an insect on the rose-bush.
+  - ''
+  - I knelt and kissed her little ankles.
+  - She laughed softly and produced
+  - A perfect string of clear trills,
+  - A delightful crystal laugh.
+  - ''
+  - Her delicate feet disappeared
+  - 'Underneath her: "Stop! You''re so naughty!"'
+  - Yet the first act of daring permitted,
+  - She pretended to punish me only with a laugh!
+  - ''
+  - I rose and kissed her eyelids softly.
+  - 'They trembled beneath my lips, poor things:'
+  - And she tossed her head back, eyes shining...
+  - '"You''re not trying to take advantage of me ... are you?'
+  - ''
+  - '"If you are, darling, you know I''ll have to--"'
+  - But I silenced the protest, dipping my mouth to her breast,
+  - Which caused an explosion of ringing laughter
+  - And she opened herself willingly...
+  - ''
+  - She was only half-dressed
+  - And equally bare trees tossed
+  - Their few leaves against the window pane
+  - Playfully and with reckless abandon.
+  title: The First Encounter
+- _poem: the_seekers_of_lice
+  text:
+  - WHEN the child's forehead, full of torments red,
+  - Implores the swarm of white dreams hovering dim,
+  - Two elder sisters take him from his bed,
+  - Sisters with silvery nails and fingers slim,
+  - ''
+  - And seat him near a window opened wide,
+  - Where tangled flowers are flooded with blue air;
+  - Their terrible and delicate fingers glide,
+  - Full of enchantment, through his heavy hair.
+  - ''
+  - He hears their timid breath, and, flowering it,
+  - Long vegetal and rosy honies sing,
+  - But broken by a whistling sometimes, spit
+  - Sucked on the lip, kiss of imagining.
+  - ''
+  - He hears their black lids beating; and their mild,
+  - Electric fingers, in the scented breath
+  - Of silence that in greyness folds the child,
+  - On royal nails crack little lice to death.
+  - ''
+  - And in him mounts the wine of idlenesses,
+  - Harmonica that well might rave but sighs;
+  - And in his heart, in tact with caresses,
+  - A ceaseless wish of weeping starts and dies.
+  title: The Seekers of Lice
+- _poem: the_vowels
+  text:
+  - YE vowels, A black, E white, I red, U green, O blue,
+  - I will reveal your latent births one of these days.
+  - A, of big burnished flies the ebon hairy stays
+  - Buzzing o'er cruel stenches, gulfs of shade; E, hue
+  - Of tents and vapours, lance of proud glaciers, rajahs who
+  - In linen glitter, umbel shiverings; I, displays
+  - Of purples, laugh of lovely lips where angers blaze,
+  - Expectorated blood, excesses steeped in rue.
+  - U, the divine vibration of green seas,
+  - "\xC6ons, the peace of cattle-studded leas,"
+  - Lines drawn by alchemy on studious foreheads wise.
+  - O, supreme clarion full of strident noises strange,
+  - Silences where worlds and angels range,
+  - O, the Omega, and the violet ray of His eyes!
+  title: The Vowels
+- _poem: waifs_and_strays
+  text:
+  - BLACK in the fog and in the snow,
+  - Where the great air-hole windows glow,
+  - With rounded rumps,
+  - ''
+  - Upon their knees five urchins squat,
+  - Looking down where the baker, hot,
+  - The thick dough thumps.
+  - ''
+  - They watch his white arms turn the bread,
+  - Ere through an opening flaming red
+  - The loaf he flings.
+  - ''
+  - They hear the good bread baking, while
+  - The chubby baker with a smile
+  - An old tune sings.
+  - ''
+  - Breathing the warmth into their soul,
+  - They squat around the red air-hole,
+  - As a breast warm.
+  - ''
+  - And when, for feasters' midnight bout,
+  - The ready bread is taken out,
+  - In a cake's form;
+  - ''
+  - And while beneath the blackened beams,
+  - Sings every crust of golden gleams,
+  - While the cricket brags,
+  - ''
+  - The hole breathes warmth into the night,
+  - And into them life and delight,
+  - Under their rags,
+  - ''
+  - And the urchins covered with hoar-frost,
+  - On billows of enchantment tossed
+  - Their little souls,
+  - ''
+  - Glue to the grate their little rosy
+  - Noses, singing through the cosy
+  - Glowing holes,
+  - ''
+  - But with low voices like a prayer,
+  - Bending down to the light down there,
+  - Where heaven gleams.
+  - ''
+  - --So eager that they burst their breeches,
+  - And in the winter wind that screeches
+  - Their linen streams.
+  title: Waifs and Strays

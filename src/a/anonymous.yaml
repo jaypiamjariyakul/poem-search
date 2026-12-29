@@ -1,0 +1,880 @@
+_poet: anonymous
+metadata:
+  birth:
+    era: NONE
+    known: UNKNOWN
+    num: null
+  death:
+    era: NONE
+    known: UNKNOWN
+    num: null
+  name: Anonymous
+poems:
+- _poem: a_christmas_song
+  text:
+  - A carol of joy, a carol of joy,
+  - For the glorious Christmas time;
+  - While the heavens rejoice and the earth is glad,
+  - Let the merry bells sweetly chime.
+  - Let us seek the crib where our Saviour lies--
+  - See, the shepherds are kneeling there;
+  - Let us offer, with Mary and Joseph,
+  - Our worship of love and prayer.
+  - ''
+  - A carol of praise, a carol of praise,
+  - With the angels let us sing;
+  - Let us welcome with notes of rapturous joy
+  - Our Saviour, our God and King.
+  - Oh! would we could offer him worthy gifts,
+  - Oh! would that our hearts could love,
+  - With some equal return, the Holy Child,
+  - Who for us left his throne above!
+  - ''
+  - A carol of joy, a carol of joy,
+  - Let the whole earth gladly shout;
+  - She has waited long for this promised day,
+  - Let the glorious song flow out.
+  - A carol of praise, a carol of joy,
+  - Let us sing for the Christmas time,
+  - While the heavens rejoice and the earth is glad,
+  - And the merry bells sweetly chime.
+  title: A Christmas Song
+- _poem: brides_farewell
+  text:
+  - Goodbye each room, each sunny nook
+  - Where I have lived my days.
+  - Goodbye, before I close the door
+  - Upon my girlhood ways.
+  - With eyes made dim by tender tears
+  - That joy and sorrow tell
+  - I look my last upon the past
+  - My dear old home farewell.
+  title: Bride's Farewell
+- _poem: dates
+  text:
+  - From the Thousand and One Nights
+  - ''
+  - We grow to the sound of the wind
+  - Playing his flutes in our hair,
+  - ''
+  - Palm tree daughters,
+  - Brown flesh Bedouin,
+  - Fed with light
+  - By our gold father;
+  - ''
+  - We are loved of the free-tented,
+  - The sons of space, the hall-forgetters,
+  - The wide handed, the bright-sworded
+  - Masters of horses.
+  - ''
+  - Who has rested in the shade of our palms
+  - Shall hear us murmur ever above his sleep.
+  title: Dates
+- _poem: indiana
+  text:
+  - Land of Rivers! Moving down
+  - Slow through forest, farm, and town,
+  - With his tributary streams,
+  - Beautiful in glooms and gleams,
+  - Flows the Wabash! Yonder, see,
+  - Sinking fathoms under ground,
+  - The Lost River, lost and found,
+  - From its grave beneath the plain
+  - Springing into life again.
+  - Land of Rivers! Hail to thee!
+  - ''
+  - Land of Forests! Wide thy vast
+  - Centennial oaks their shadows cast,
+  - In whose gnarled and hollow trunks
+  - Hive the bees, like cloistered monks,
+  - Singing their low litany.
+  - Through the openings far and near
+  - Stalks, as through a park, the deer,
+  - And in autumn fiery red
+  - Glows the foliage overhead.
+  - Land of Forests! Hail to thee!
+  - ''
+  - Land of Meadows! where the flowers
+  - On their dials count the hours,
+  - And the lowland landscape breaks
+  - Into little sylvan lakes,
+  - Garlanded with shrub and tree;
+  - Where the maize for miles and miles
+  - Lifts its green, cathedral aisles,
+  - And the endless fields of wheat
+  - Ripen in the harvest heat.
+  - Land of Meadows! Hail to thee!
+  - ''
+  - Land of Caverns! Who knows not
+  - Thy wondrous Cave of Wyandot?
+  - Leagues of chambers glimmering far,
+  - With their fretted roofs of spar.
+  - What, compared with this, are ye,
+  - Grottos of the Illyrian land?
+  - Nature on a scale more grand
+  - Laid the timbers of these floors,
+  - Arched these halls and corridors.
+  - Land of Caverns! Hail to thee!
+  title: Indiana
+- _poem: psalm_of_battle
+  text:
+  - From the Thousand and One Nights
+  - ''
+  - God is praise and glory;
+  - Therefore glory and praise be unto Him
+  - Who led me by the hand in stony places,
+  - Who gave me a treasure of gold and a throne of gold
+  - And set a sword of victory in my hand!
+  - ''
+  - He covered the earth with the shadow of my kingdom,
+  - And fed me when I was a stranger
+  - Among strange peoples;
+  - When I was lowly He accounted me
+  - And He has bound my brow about with triumph.
+  - ''
+  - His enemies fled before my face like cattle;
+  - The Lord breathed upon them and they were not!
+  - Not with the ferment of a generous wine
+  - But with death's evil grape
+  - He has sent them drunken into the darkness.
+  - ''
+  - We died, we died in the battle,
+  - But He has set us upon happy grass
+  - Beside an eternal river of scented honey.
+  title: Psalm of Battle
+- _poem: robin_hood_and_little_john
+  text:
+  - When Robin Hood was about twenty years old,
+  - With a hey down down and a down
+  - He happend to meet Little John,
+  - A jolly brisk blade, right fit for the trade, For he was a lusty young man.
+  - ''
+  - Though he was calld Little, his limbs they were large,
+  - And his stature was seven foot high;
+  - Where-ever he came, they quak'd at his name,
+  - For soon he would make them to fly.
+  - ''
+  - How they came acquainted, I'll tell you in brief,
+  - If you will but listen a while;
+  - For this very jest, amongst all the rest,
+  - I think it may cause you to smile.
+  - ''
+  - Bold Robin Hood said to his jolly bowmen,
+  - Pray tarry you here in this grove;
+  - And see that you all observe well my call,
+  - While thorough the forest I rove.
+  - ''
+  - We have had no sport for these fourteen long days,
+  - Therefore now abroad will I go;
+  - Now should I be beat, and cannot retreat,
+  - My horn I will presently blow.
+  - ''
+  - Then did he shake hands with his merry men all,
+  - And bid them at present good b'w'ye;
+  - Then, as near a brook his journey he took,
+  - A stranger he chancd to espy.
+  - ''
+  - They happend to meet on a long narrow bridge,
+  - And neither of them would give way;
+  - Quoth bold Robin Hood, and sturdily stood,
+  - I'll show you right Nottingham play.
+  - ''
+  - With that from his quiver an arrow he drew;
+  - 'A broad arrow with a goose-wing:'
+  - The stranger reply'd, I'll liquor thy hide,
+  - If thou offerst to touch the string.
+  - ''
+  - Quoth bold Robin Hood, Thou dost prate like an ass,
+  - For were I to bend but my bow,
+  - I could send a dart quite thro thy proud heart,
+  - Before thou couldst strike me one blow.
+  - ''
+  - '''Thou talkst like a coward,'' the stranger reply''d;'
+  - '''Well armd with a long bow, you stand,'
+  - To shoot at my breast, while I, I protest,
+  - Have nought but a staff in my hand.'
+  - ''
+  - '''The name of a coward,'' quoth Robin, ''I scorn,'
+  - Wherefore my long bow I'll lay by;
+  - And now, for thy sake, a staff I will take,
+  - The truth of thy manhood to try.'
+  - ''
+  - Then Robin Hood stept to a thicket of trees,
+  - And chose him a staff of ground oak;
+  - Now this being done, away he did run
+  - 'To the stranger, and merrily spoke:'
+  - ''
+  - Lo! see my staff, it is lusty and tough,
+  - Now here on the bridge we will play;
+  - Whoever falls in, the other shall win
+  - The battel, and so we'll away.
+  - ''
+  - '''With all my whole heart,'' the stranger reply''d;'
+  - '''I scorn in the least to give out;'''
+  - This said, they fell to't without more dispute,
+  - And their staffs they did flourish about.
+  - ''
+  - And first Robin he gave the stranger a bang,
+  - 'So hard that it made his bones ring:'
+  - The stranger he said, This must be repaid,
+  - I'll give you as good as you bring.
+  - ''
+  - So long as I'm able to handle my staff,
+  - 'To die in your debt, friend, I scorn:'
+  - Then to it each goes, and followd their blows,
+  - As if they had been threshing of corn.
+  - ''
+  - The stranger gave Robin a crack on the crown,
+  - Which caused the blood to appear;
+  - Then Robin, enrag'd, more fiercely engag'd,
+  - And followd his blows more severe.
+  - ''
+  - So thick and fast did he lay it on him,
+  - With a passionate fury and ire,
+  - At every stroke, he made him to smoke,
+  - As if he had been all on fire.
+  - ''
+  - O then into fury the stranger he grew,
+  - And gave him a damnable look,
+  - And with it a blow that laid him full low,
+  - And tumbled him into the brook
+  - ''
+  - '''I prithee, good fellow, a where art thou now?'''
+  - The stranger, in laughter, he cry'd;
+  - Quoth bold Robin Hood, Good faith, in the flood,
+  - And floating along with the tide.
+  - ''
+  - I needs must acknow ledge thou art a brave soul;
+  - With thee I'll no longer contend;
+  - For needs must I say, thou hast got the day,
+  - Our battle shall be at an end.
+  - Then unto the bank he did presently wade,
+  - And pulled himself out by a thorn;
+  - Which done, at the last, he blowed a loud blast
+  - Straitway on his fine bugle-horn.
+  - ''
+  - The eccho of which through the valleys did fly,
+  - At which his stout bowmen appeared,
+  - All clothed in green, most gay to be seen;
+  - So up to their master they steered.
+  - ''
+  - '''0 what''s the matter?'' quoth William Stutely;'
+  - '''Good master, you are wet to the skin:'''
+  - '''No matter,'' quoth he; ''the lad which you see,'
+  - In fighting, hath tumbled me in.'
+  - ''
+  - '''He shall not go scot-free,'' the others reply''d;'
+  - So straight they were seizing him there,
+  - To duck him likewise; but Robin Hood cries,
+  - He is a stout fellow, forbear.
+  - ''
+  - There's no one shall wrong thee, friend, be not afraid;
+  - These bowmen upon me do wait;
+  - There's threescore and nine; if thou wilt be mine,
+  - Thou shalt have my livery straight.
+  - ''
+  - And other accoutrements fit for a man;
+  - Speak up, jolly blade, never fear;
+  - I'll teach you also the use of the bow,
+  - To shoot at the fat fallow-deer.
+  - ''
+  - '''0 here is my hand,'' the stranger reply''d,'
+  - '''I''ll serve you with all my whole heart;'
+  - My name is John Little, a man of good mettle;
+  - Nere doubt me, for I'll play my part;'
+  - ''
+  - His name shall be altered,' quoth William Stutely,
+  - '''And I will his godfather be;'
+  - Prepare then a feast, and none of the least,
+  - For we will be merry,' quoth he.
+  - ''
+  - They presently fetched in a brace of fat does,
+  - With humming strong liquor likewise;
+  - They loved what was good; so, in the green wood,
+  - This pretty sweet babe they baptize.
+  - ''
+  - He was, I must tell you, but seven foot high,
+  - And, may be, an ell in the waste;
+  - A pretty sweet lad; much feasting they had;
+  - Bold Robin the christening grac'd.
+  - ''
+  - With all his bowmen, which stood in a ring,
+  - And were of the Nottingham breed;
+  - Brave Stutely comes then, with seven yeomen,
+  - And did in this manner proceed.
+  - ''
+  - '''This infant was called John Little,'' quoth he,'
+  - '''Which name shall be changed anon;'
+  - The words we'll transpose, so where-ever he goes,
+  - His name shall be calld Little John.'
+  - ''
+  - They all with a shout made the elements ring,
+  - So soon as the office was ore;
+  - To feasting they went, with true merriment,
+  - And tippld strong liquor galore.
+  - ''
+  - Then Robin he took the pretty sweet babe,
+  - And cloathd him from top to the toe
+  - In garments of green, most gay to be seen,
+  - And gave him a curious long bow.
+  - ''
+  - '''Thou shalt be an archer as well as the best,'
+  - And range in the greenwood with us;
+  - Where we'll not want gold nor silver, behold,
+  - While bishops have ought in their purse.
+  - ''
+  - '''We live here like squires, or lords of renown,'
+  - Without ere a foot of free land;
+  - We feast on good cheer, with wine, ale, and beer,
+  - And everything at our command.'
+  - ''
+  - Then music and dancing did finish the day;
+  - At length, when the sun waxed low,
+  - Then all the whole train the grove did refrain,
+  - And unto their caves they did go.
+  - ''
+  - And so ever after, as long as he lived,
+  - Although he was proper and tall,
+  - Yet nevertheless, the truth to express,
+  - Still Little John they did him call.
+  title: Robin Hood and Little John
+- _poem: robin_hood_and_maid_marian
+  text:
+  - A bonny fine maid of a noble degree,
+  - With a hey down down a down down
+  - Maid Marian called by name,
+  - Did live in the North, of excellent worth,
+  - For she was a gallant dame.
+  - For favour and face, and beauty most rare,
+  - Queen Helen she did excel;
+  - For Marian then was praised of all men
+  - That did in the country dwell.
+  - '''Twas neither Rosamond nor Jane Shore,'
+  - Whose beauty was clear and bright,
+  - That could surpass this country lass,
+  - Beloved of lord and knight.
+  - The Earl of Huntington, nobly born,
+  - That came of noble blood,
+  - To Marian went, with a good intent,
+  - By the name of Robin Hood.
+  - With kisses sweet their red lips meet,
+  - For she and the earl did agree;
+  - In every place, they kindly embrace,
+  - With love and sweet unity.
+  - But fortune bearing these lovers a spite,
+  - That soon they were forced to part,
+  - To the merry green wood then went Robin Hood,
+  - With a sad and sorrowfull heart.
+  - And Marian, poor soul, was troubled in mind,
+  - For the absence of her friend;
+  - With finger in eye, she often did cry,
+  - And his person did much commend.
+  - Perplexed and vexed, and troubled in mind,
+  - She dressed herself like a page,
+  - And ranged the wood to find Robin Hood
+  - The bravest of men in that age.
+  - With quiver and bow, sword, buckler and all,
+  - Thus armed was Marian most bold,
+  - Still wandering about to find Robin out,
+  - Whose person was better then gold.
+  - But Robin Hood, he himself had disguised,
+  - And Marian was strangely attir'd,
+  - That they proved foes, and so fell to blows,
+  - Whose valour bold Robin admir'd,
+  - They drew out their swords, and to cutting they
+  - went,
+  - At least an hour or more,
+  - That the blood ran apace from bold Robins face,
+  - And Marian was wounded sore.
+  - '''O hold thy hand, hold thy hand,'' said Robin'
+  - Hood,
+  - '''And thou shalt be one of my string,'
+  - To range in the wood with bold Robin Hood,
+  - To hear the sweet nightingall sing.'
+  - When Marian did hear the voice of her love,
+  - Her self she did quickly discover,
+  - And with kisses sweet she did him greet,
+  - Like to a most loyal lover.
+  - When bold Robin Hood his Marian did see,
+  - Good lord, what clipping was there!
+  - With kind embraces, and jobbing of faces,
+  - Providing of gallant cheer.
+  - For Little John took his bow in his hand,
+  - And wandering in the wood,
+  - To kill the deer, and make good cheer,
+  - For Marian and Robin Hood.
+  - A stately banquet they had full soon,
+  - All in a shaded bower,
+  - Where venison sweet they had to eat,
+  - And were merry that present hour.
+  - Great flagons of wine were set on the board,
+  - And merrily they drunk round
+  - Their boules of sack, to strengthen the back,
+  - Whilst their knees did touch the ground.
+  - First Robin Hood began a health
+  - To Marian his onely dear,
+  - And his yeomen all, both comely and tall,
+  - Did quickly bring up the rear.
+  - For in a brave vein they tossed off their bouls,
+  - Whilst thus they did remain,
+  - And every cup, as they drunk up,
+  - They filled with speed again.
+  - At last they ended their merryment,
+  - And went to walk in the wood,
+  - Where Little John and Maid Marian
+  - Attended on bold Robin Hood.
+  - In solid content together they lived,
+  - With all their yeomen gay;
+  - They lived by their hands, without any lands,
+  - And so they did many a day.
+  - But now to conclude, an end I will make
+  - In time, as I think it good,
+  - For the people that dwell in the North can tell
+  - Of Marian and bold Robin Hood.
+  title: Robin Hood and Maid Marian
+- _poem: robin_hood_and_the_golden_arrow
+  text:
+  - When as the sheriff of Nottingham
+  - Was come, with mickle grief,
+  - He talked no good of Robin Hood,
+  - That strong and sturdy thief.
+  - Fal lal dal de
+  - So unto London-road he passed,
+  - His losses to unfold
+  - To King Richard, who did regard
+  - The tale that he had told.
+  - '''Why,'' quoth the king, ''what shall I do?'
+  - Art thou not sheriff for me?
+  - The law is in force, go take thy course
+  - Of them that injure thee.
+  - '''Go get thee gone, and by thyself'
+  - Devise some tricking game
+  - For to enthral yon rebels all;
+  - Go take thy course with them.'
+  - So away the sheriff he returnd,
+  - And by the way he thought
+  - Of the words of the king, and how the thing
+  - To pass might well be brought.
+  - For within his mind he imagined
+  - That when such matches were,
+  - Those outlaws stout, without all doubt,
+  - Would be the bowmen there.
+  - So an arrow with a golden head
+  - And shaft of silver white,
+  - Who won the day should bear away
+  - For his own proper right.
+  - Tidings came to brave Robin Hood,
+  - 'Under the green-wood tree:'
+  - '''Come prepare you then, my merry men,'
+  - We'll go yon sport to see.'
+  - With that stepped forth a brave young man,
+  - 'David of Doncaster:'
+  - '''Master'', said he, ''be ruled by me,'
+  - From the green-wood we'll not stir.
+  - '''To tell the truth, I''m well informed'
+  - Yon match is a wile;
+  - The sheriff, I wiss, devises this
+  - Us archers to beguile.'
+  - '''O thou smells of a coward,'' said Robin Hood,'
+  - '''Thy words do not please me;'
+  - Come on't what will, I'll try my skill
+  - At yon brave archery.'
+  - 'O then bespoke brave Little John:'
+  - Come, let us thither gang;
+  - Come listen to me, how it shall be
+  - That we need not be kend.
+  - Our mantles, all of Lincoln green,
+  - Behind us we will leave;
+  - We'll dress us all so several
+  - They shall not us perceive.
+  - One shall wear white, another red,
+  - One yellow, another blue;
+  - Thus in disguise, to the exercise
+  - We'll gang, whate'er ensue.
+  - Forth from the green-wood they are gone,
+  - With hearts all firm and stout,
+  - Resolving then with the sheriff's men
+  - To have a hearty bout.
+  - So themselves they mixed with the rest,
+  - To prevent all suspicion;
+  - For if they should together hold
+  - They thought it no discretion.
+  - So the sheriff looking round about,
+  - Amongst eight hundred men,
+  - But could not see the sight that he
+  - Had long expected then.
+  - Some said, if Robin Hood was here,
+  - And all his men to boot,
+  - Sure none of them could pass these men,
+  - So bravely they do shoot.
+  - '''Ay,'' quoth the sheriff, and scratchd his head,'
+  - '''I thought he would have been here;'
+  - I thought he would, but, though he's bold,
+  - He durst not now appear.'
+  - O that word grieved Robin Hood to the heart;
+  - He vexed in his blood;
+  - E'er long, thought he, thou shalt well see
+  - That here was Robin Hood.
+  - Some cried, Blue jacket! another cried, Brown!
+  - And the third cried, Brave Yellow!
+  - But the fourth man said, Yon man in red
+  - In this place has no fellow.
+  - For that was Robin Hood himself,
+  - For he was cloathd in red;
+  - At every shot the prize he got,
+  - For he was both sure and dead.
+  - So the arrow with the golden head
+  - And shaft of silver white
+  - Brave Robin Hood won, and bore with him
+  - For his own proper right.
+  - These outlaws there, that very day,
+  - To shun all kinds of doubt,
+  - By three or four, no less no more,
+  - As they went in came out.
+  - Until they all assembled were
+  - Under the green-wood shade,
+  - Where they report, in pleasant sport,
+  - What brave pastime they made.
+  - Says Robin Hood, All my care is,
+  - How that yon sheriff may
+  - Know certainly that it was I
+  - That bore his arrow away.
+  - Says Little John, My counsel good
+  - Did take effect before,
+  - So therefore now, if you'll allow,
+  - I will advise once more.
+  - '''Speak on, speak on,'' said Robin Hood'
+  - '''Thy wit''s both quick and sound;'
+  - I know no man amongst us can
+  - for wit like thee be found.'
+  - '''This I advise,'' said Little John;'
+  - '''That a letter shall pend,'
+  - And when it is done, to Nottingham
+  - You to the sheriff shall send.'
+  - '''That is well advised,'' said Robin Hood,'
+  - '''But how must it be sent?'''
+  - '''Pugh! when you please, it''s done with ease,'
+  - Master, be you content.
+  - '''I''ll stick it on my arrow''s head,'
+  - And shoot it into the town;
+  - The mark shall show where it must go,
+  - When ever it lights down.'
+  - The project it was full performed;
+  - The sheriff that letter had;
+  - Which when he read, he scratchd his head,
+  - And rav'd like one that's mad.
+  - So we'll leave him chafing in his grease,
+  - Which will do him no good;
+  - Now, my friends, attend, and hear the end
+  - Of honest Robin Hood.
+  title: Robin Hood and the Golden Arrow
+- _poem: robin_hoods_death_and_burial
+  text:
+  - When Robin Hood and Little John
+  - Down a down, a down, a down,
+  - Went oer yon bank of broom,
+  - Said Robin Hood bold to Little John,
+  - '"We have shot for many a pound,'
+  - Hey, down, a down, a down.
+  - ''
+  - '"But I am not able to shoot one shot more,'
+  - My broad arrows will not flee;
+  - But I have a cousin lives down below,
+  - Please God, she will bleed me."
+  - ''
+  - Now Robin he is to fair Kirkly gone,
+  - As fast as he can win;
+  - But before he came there, as we do hear,
+  - He was taken very ill.
+  - ''
+  - And when that he came to fair Kirkly-hall,
+  - He knocked all at the ring,
+  - But none was so ready as his cousin herself
+  - For to let bold Robin in.
+  - ''
+  - '"Will you please to sit down, cousin Robin," she said,'
+  - '"And drink some beer with me?"'
+  - '"No, I will neither eat nor drink,'
+  - Till I am blooded by thee."
+  - ''
+  - '"Well, I have a room, cousin Robin," she said,'
+  - '"Which you did never see,'
+  - And if you please to walk therein,
+  - You blooded by me shall be."
+  - ''
+  - She took him by the lily-white hand,
+  - And led him to a private room,
+  - And there she blooded bold Robin Hood,
+  - While one drop of blood would run down.
+  - ''
+  - She blooded him in a vein of the arm,
+  - And locked him up in the room;
+  - Then he did bleed all the live-long day,
+  - Until the next day at noon.
+  - ''
+  - He then bethought him of a casement there,
+  - Thinking for to get down;
+  - He was so weak he could not leap,
+  - He could not get him down.
+  - ''
+  - He then bethought him of his bugle-horn,
+  - Which hung low down to his knee;
+  - He set his horn unto his mouth,
+  - And blew out weak blasts three.
+  - ''
+  - Then Little John, when hearing him,
+  - As he sat under a tree,
+  - '"I fear my master is now near dead,'
+  - He blows so wearily."
+  - ''
+  - Then Little John to fair Kirkly is gone,
+  - As fast as he can dree;
+  - But when he came to Kirkly-hall,
+  - 'He broke locks two or three:'
+  - ''
+  - Until he came bold Robin to see,
+  - Then he fell on his knee;
+  - '"A boon, a boon," cries Little John,'
+  - '"Master, I beg of thee."'
+  - ''
+  - '"What is that boon," said Robin Hood,'
+  - '"Little John, thou begs of me?"'
+  - '"It is to burn fair Kirkly-hall,'
+  - And all their nunnery."
+  - ''
+  - '"Now nay, now nay," quoth Robin Hood,'
+  - '"That boon I''ll not grant thee;'
+  - I never hurt woman in all my life,
+  - Nor men in woman's company.
+  - ''
+  - '"I never hurt fair maid in all my time,'
+  - Nor at mine end shall it be;
+  - But give me my bent bow in my hand,
+  - And a broad arrow I'll let flee
+  - And where this arrow is taken up,
+  - There shall my grave digged be.
+  - ''
+  - '"Lay me a green sod under my head,'
+  - And another at my feet;
+  - And lay my bent bow by my side,
+  - Which was my music sweet;
+  - And make my grave of gravel and green,
+  - Which is most right and meet.
+  - ''
+  - '"Let me have length and breadth enough,'
+  - With a green sod under my head;
+  - That they may say, when I am dead,
+  - Here lies bold Robin Hood."
+  - ''
+  - These words they readily granted him,
+  - 'Which did bold Robin please:'
+  - And there they buried bold Robin Hood,
+  - Within the fair Kirkleys.
+  title: Robin Hood's Death and Burial
+- _poem: the_battle_of_otterburn
+  text:
+  - It fell about the Lammas tide,
+  - When the muir-men win their hay,
+  - The doughty Douglas bound him to ride
+  - Into England, to drive a prey.
+  - He chose the Gordons and the Graemes,
+  - With them the Lindesays, light and gay;
+  - But the Jardines wald nor with him ride,
+  - And they rue it to this day.
+  - ''
+  - And he has burn'd the dales of Tyne,
+  - 'And part of Bambrough shire:'
+  - And three good towers on Reidswire fells,
+  - He left them all on fire.
+  - ''
+  - And he march'd up to Newcastle,
+  - 'And rode it round about:'
+  - '"O wha''s the lord of this castle?'
+  - Or wha's the lady o't ?"
+  - ''
+  - But up spake proud Lord Percy then,
+  - And O but he spake hie!
+  - '"I am the lord of this castle,'
+  - My wife's the lady gaye."
+  - ''
+  - '"If thou''rt the lord of this castle,'
+  - Sae weel it pleases me!
+  - For, ere I cross the Border fells,
+  - The tane of us sall die."
+  - ''
+  - He took a lang spear in his hand,
+  - Shod with the metal free,
+  - And for to meet the Douglas there,
+  - He rode right furiouslie.
+  - ''
+  - But O how pale his lady look'd,
+  - Frae aff the castle wa',
+  - When down, before the Scottish spear,
+  - She saw proud Percy fa'.
+  - ''
+  - '"Had we twa been upon the green,'
+  - And never an eye to see,
+  - I wad hae had you, flesh and fell;
+  - But your sword sall gae wi' mee."
+  - ''
+  - '"But gae ye up to Otterbourne,'
+  - And wait there dayis three;
+  - And, if I come not ere three day is end,
+  - A fause knight ca' ye me."
+  - ''
+  - '"The Otterbourne''s a bonnie burn;'
+  - '''Tis pleasant there to be;'
+  - But there is nought at Otterbourne,
+  - To feed my men and me.
+  - ''
+  - '"The deer rins wild on hill and dale,'
+  - The birds fly wild from tree to tree;
+  - But there is neither bread nor kale,
+  - To feed my men and me.
+  - ''
+  - '"Yet I will stay it Otterbourne,'
+  - Where you shall welcome be;
+  - And, if ye come not at three day is end,
+  - A fause lord I'll ca' thee."
+  - ''
+  - '"Thither will I come," proud Percy said,'
+  - '"By the might of Our Ladye!" -'
+  - '"There will I bide thee," said the Douglas,'
+  - '"My troth I plight to thee."'
+  - ''
+  - They lighted high on Otterbourne,
+  - Upon the bent sae brown;
+  - They lighted high on Otterbourne,
+  - And threw their pallions down.
+  - ''
+  - And he that had a bonnie boy,
+  - Sent out his horse to grass,
+  - And he that had not a bonnie boy,
+  - His ain servant he was.
+  - ''
+  - But up then spake a little page,
+  - 'Before the peep of dawn:'
+  - '"O waken ye, waken ye, my good lord,'
+  - For Percy's hard at hand."
+  - ''
+  - '"Ye lie, ye lie, ye liar loud!'
+  - Sae loud I hear ye lie;
+  - For Percy had not men yestreen,
+  - To fight my men and me.
+  - ''
+  - '"But I have dream''d a dreary dream,'
+  - Beyond the Isle of Skye;
+  - I saw a dead man win a fight,
+  - And I think that man was I."
+  - ''
+  - He belted on his guid braid sword,
+  - And to the field he ran;
+  - But he forgot the helmet good,
+  - That should have kept his brain.
+  - ''
+  - When Percy wi the Douglas met,
+  - I wat he was fu fain!
+  - They swakked their swords, till sair they swat,
+  - And the blood ran down like rain.
+  - ''
+  - But Percy with his good broad sword,
+  - That could so sharply wound,
+  - Has wounded Douglas on the brow,
+  - Till he fell to the ground.
+  - ''
+  - Then he calld on his little foot-page,
+  - And said - "Run speedilie,
+  - And fetch my ain dear sister's son,
+  - Sir Hugh Montgomery.
+  - ''
+  - '"My nephew good," the Douglas said,'
+  - '"What recks the death of ane!'
+  - Last night I dreamd a dreary dream,
+  - And I ken the day's thy ain.
+  - ''
+  - '"My wound is deep; I fain would sleep;'
+  - Take thou the vanguard of the three,
+  - And hide me by the braken bush,
+  - That grows on yonder lilye lee.
+  - ''
+  - '"O bury me by the braken-bush,'
+  - Beneath the blooming brier;
+  - Let never living mortal ken
+  - That ere a kindly Scot lies here."
+  - ''
+  - He lifted up that noble lord,
+  - Wi the saut tear in his e'e;
+  - He hid him in the braken bush,
+  - That his merrie men might not see.
+  - ''
+  - The moon was clear, the day drew near,
+  - The spears in flinders flew,
+  - But mony a gallant Englishman
+  - Ere day the Scotsmen slew.
+  - ''
+  - The Gordons good, in English blood,
+  - They steepd their hose and shoon;
+  - The Lindesays flew like fire about,
+  - Till all the fray was done.
+  - ''
+  - The Percy and Montgomery met,
+  - That either of other were fain;
+  - They swapped swords, and they twa swat,
+  - And aye the blood ran down between.
+  - ''
+  - '"Yield thee, now yield thee, Percy," he said,'
+  - '"Or else I vow I''ll lay thee low!"'
+  - '"To whom must I yield," quoth Earl Percy,'
+  - '"Now that I see it must be so ?"'
+  - ''
+  - '"Thou shalt not yield to lord nor loun,'
+  - Nor yet shalt thou yield to me;
+  - But yield thee to the braken-bush,
+  - That grows upon yon lilye lee!"
+  - ''
+  - '"I will not yield to a braken-bush,'
+  - Nor yet will I yield to a brier;
+  - But I would yield to Earl Douglas,
+  - Or Sir Hugh the Montgomery, if he were here."
+  - ''
+  - As soon as he knew it was Montgomery,
+  - He stuck his sword's point in the gronde;
+  - The Montgomery was a courteous knight,
+  - And quickly took him by the honde.
+  - This deed was done at Otterbourne,
+  - About the breaking of the day;
+  - Earl Douglas was buried at the braken bush,
+  - And the Percy led captive away.
+  title: The Battle of Otterburn
+- _poem: the_yellow_rose_of_texas
+  text:
+  - There's a yellow rose in Texas
+  - I'm goin' back to see.
+  - No other cowboy loves her
+  - Half as much as me.
+  - ''
+  - She cried so when I left her
+  - It almost broke my heart.
+  - And if we ever meet again
+  - We'll never drift apart.
+  - ''
+  - She's the sweetest rose of color
+  - That Texas ever knew.
+  - Her eyes are like the diamonds
+  - They sparkle like the dew.
+  - ''
+  - You can talk about your Clementine,
+  - And dream of Rosalie,
+  - But the Yellow Rose of Texas
+  - Is the only girl for me.
+  - ''
+  - Oh, now I'm going to find her,
+  - For my heart is full of woe,
+  - And we'll sing the song together,
+  - That we sung long ago;
+  - ''
+  - We'll play the banjo gaily,
+  - And we'll sing the songs of yore,
+  - And the Yellow Rose of Texas
+  - Shall be mine forevermore.
+  title: The Yellow Rose of Texas

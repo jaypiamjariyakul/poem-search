@@ -1,0 +1,398 @@
+_poet: fred_emerson_brooks
+metadata:
+  birth:
+    era: IS_AD
+    known: KNOWN_YEAR
+    num: 1850
+  death:
+    era: IS_AD
+    known: KNOWN_YEAR
+    num: 1923
+  name: Fred Emerson Brooks
+poems:
+- _poem: christ_blessing_little_children
+  text:
+  - Pray, gentle stranger, tell me, if you know,
+  - Is this the spot where Jesus stopped to rest,
+  - Where heaven and earth met centuries ago,
+  - And little children were divinely blest?
+  - ''
+  - I'd like to stand where little ones were brought
+  - To Him who, sitting, sandals in the dust,
+  - 'The sweetest lesson of the Bible taught:'
+  - That hope of heaven is born of childlike trust.
+  - ''
+  - There comes from all that sacred history
+  - No sweeter picture to the human mind
+  - Than when, with little children on his knee,
+  - Deity, set in jewels, crowned mankind.
+  - ''
+  - The trusting mother brought her infant there
+  - What though the wise disciples oft reviled?
+  - Since man's redemption took them in his care,
+  - Divinity doth always hedge a child.
+  - ''
+  - And when the Saviour held them to his breast,
+  - Each babe looked in the face of God and smiled.
+  - 'That blessing gained comes down to all the rest:'
+  - Eternal benediction on the child!
+  - ''
+  - The Saviour loved them, even though he knew
+  - Each one by sin might some time be defiled;
+  - '''Twas nothing more than Heaven ought to do,'
+  - For He was once a helpless, homeless child.
+  - ''
+  - The mother clasps her baby to her heart,
+  - With Heaven's glory on its little face;
+  - Earth cannot furnish her its counterpart,
+  - Not though an angel came to take its place.
+  - ''
+  - The babe comes hither from the great unknown;
+  - Yet no immortal secrets with him come.
+  - In age, with that same muffled monotone,
+  - He journeys back again as sweetly dumb.
+  - ''
+  - When drowsy age sits nodding to the grave,
+  - The deeds of many years together piled,
+  - It claims the blessing which redemption gave
+  - In being once again so like a child.
+  title: Christ Blessing Little Children
+- _poem: dame_natures_crazy_quilt
+  text:
+  - Fair Tombstone sits high on her hills
+  - Midst Arizona's rolling plains,
+  - Where low-ridged mountains stand apart,
+  - Like scattered links of broken chains.
+  - The mountain builder changed his plan,
+  - And left these monstrous boulders out,
+  - As boys play with ungainly blocks
+  - And leave them scattered all about.
+  - ''
+  - Like some great chessboard of the gods,
+  - With castles down and game half-played;
+  - Or mastless ships in Arctic sea,
+  - Locked in eternal ice blockade,
+  - So pure the air that distance doth
+  - The measuring eye ever deceive.
+  - Could Italy behold this sky
+  - She would with sunset-envy grieve.
+  - ''
+  - With summer's midday sun aglow--
+  - Like angels, from no one knows where,
+  - Come softest swan-down cumuli,
+  - Great sunshades lifted in mid-air;
+  - Or plumed battalions, motionless,
+  - Till marshaled on by evening's breeze;
+  - Their dazzling whiteness none describes,
+  - Nor half believes until he sees.
+  - ''
+  - The sun makes battle with the earth,
+  - Two ancient warriors loath to yield;
+  - Achilles' golden speark breaks through
+  - Hector's uplifted silver shield;
+  - Strange figures crowd the gazer's mind,
+  - As gorgeous visions come and go,
+  - Moved slowly by the unseen hand,
+  - In wondrous panoramic show.
+  - ''
+  - The sun, with fiery eye aslant,
+  - Glares through the day's slow-closing door;
+  - The hills grow red, and shadows drop
+  - In canyons unobserved before;
+  - The twilight glory gleams athwart
+  - The azure canvas stretched on high,
+  - While heaven's great artist deftly paints
+  - His sunset fresco on the sky.
+  - ''
+  - Then Nature spreads her patchwork out,
+  - Of purple, crimson, yellow, gilt,
+  - And all the tinted glory blends
+  - To make her evening "Crazy Quilt."
+  - The east reflects the western glow
+  - That blushes up the arching sky,
+  - And nimble fingers lay the work,
+  - While fast the golden needles fly.
+  - ''
+  - White velvet at the north cuts off,
+  - Where yellow satin 'gins to fade;
+  - The orange lying higher up,
+  - Where pink silk blocks the red brocade;
+  - The antique patterns down the east,
+  - With quilted satins mildly blend;
+  - While dark maroon grades softly down
+  - To deepest purple at the end,
+  - ''
+  - Whose rumpled border, tassel frayed,
+  - Hangs o'er the distant mountain edge,
+  - As peacocks drag their ponderous tails,
+  - Or, clumsy, fly the cypress hedge.
+  - The eye sweeps 'round with level gaze;
+  - And every cloud has gay attire;
+  - While all the heavens catch the glare
+  - Of that celestial prairie fire
+  - ''
+  - Along the west. The world's ablaze!
+  - It seems as though the end were near
+  - To see the black smoke in the south,
+  - And Gabriel's thunder-trumpet hear;
+  - A cloud moves up the glowing west,
+  - Dropping its wine in colored rain,
+  - As border-maker for the quilt,
+  - Trailing red fringe along the main.
+  - ''
+  - The patchwork done--lo! from the south,
+  - Scaling the mountain's bold redoubt,
+  - With onslaught of fierce regiments,
+  - The Storm King throws his Black Flag out
+  - As lining dark, while nimble winds
+  - Stretch it beneath. To baste it tight
+  - The lightning darts with zigzag stitch
+  - Adown the velvet of the night.
+  title: Dame Nature's Crazy Quilt
+- _poem: kissing
+  text:
+  - Nay, pretty maiden, be not shy;
+  - Perchance I've come a-wooing thee.
+  - Yon tempting apple does not try
+  - To turn its rosy cheek from me.
+  - ''
+  - All nature has a-wooing gone
+  - Since first the sunbeam kissed the dew,
+  - Or glory blushed on that first dawn
+  - When worlds were made and love was new.
+  - ''
+  - Yon river like a maiden sleeps
+  - Beneath her nightly veil of mist;
+  - Up rosy morning softly creeps,
+  - And lifts her veil and leaves her kissed.
+  - ''
+  - The moon doth kiss the earth, and smile,
+  - Caressing vale and mountain peak;
+  - With much more ardor all the while
+  - Old Sol is kissing t'other cheek.
+  - ''
+  - About the mountain peaks alway
+  - Fair maidens cling in vapor dressed,
+  - And, kissing, blush but once a day--
+  - When Sol goes wooing down the west.
+  - ''
+  - Yon star that glistens like a tear
+  - In lovelorn maiden's soft blue eye,
+  - Enamored of some wayward sphere,
+  - Ever pursues him with a sigh.
+  - ''
+  - The birds up in the trees are cooing
+  - In harmony, no one can doubt it,
+  - 'And seem to have no trouble wooing:'
+  - They kiss, and make no fuss about it.
+  - ''
+  - The ardent breezes kiss your cheek,
+  - And, loverlike, with ardor sigh;
+  - 'To them you no resentment speak:'
+  - While zephyrs kiss you, may not I?
+  - ''
+  - Pray why were lips so tempting made
+  - If not to win devotion rare?
+  - Must not some penalty be paid
+  - For being wrought so wondrous fair?
+  - ''
+  - And can you blame me that I steal?
+  - What though your cheek incensive burn!
+  - I, too, would some slight sorrow feel,
+  - And quick the stolen kiss return.
+  - ''
+  - Those lustrous eyes but tell me this,
+  - 'What modest lips would ne''er impart:'
+  - He does not steal who takes a kiss,
+  - But makes a curtsy to the heart.
+  - ''
+  - Since nature plainly holds it just,
+  - Let nature in you whisper yea!
+  - For are we not all made of dust?
+  - And you, you are such charming clay.
+  - ''
+  - The telltale eye is drooping now,
+  - Till I must bend to gaze therein;
+  - Or gaze on lips that do, somehow,
+  - The sooner tempt me to begin.
+  - ''
+  - If you should grant me only one,
+  - I'd hardly know just where to take it
+  - On face so fair; and, when begun,
+  - How long a bliss I ought to make it.
+  title: Kissing
+- _poem: old_eagle
+  text:
+  - Fear not, grand eagle,
+  - The bay of the beagle!
+  - No hunter his gun will incline!
+  - He's branded with shame
+  - Whoever takes aim
+  - At thy freedom, a right divine!
+  - ''
+  - Great bird, thou art king
+  - Of all that bear wing!
+  - And this was thy country of old!
+  - '''Way back in creation,'
+  - Before 'twas a nation,
+  - Or known to Columbus, the bold.
+  - ''
+  - With the red man, primeval,
+  - Thy birthright's coeval,
+  - By Deity given in feoff!
+  - '''Twas not his war bonnet,'
+  - But thy plumage on it,
+  - Made the crown of the old Indian chief!
+  - ''
+  - As the dove was the guide
+  - To the ark on the tide,
+  - To freedom thou ever hast been--
+  - Flying out on the sea
+  - To greet Liberty,
+  - And pilot the Mayflower in!
+  - ''
+  - The sunset red
+  - On the white clouds shed
+  - Made stripes for our goddess divine--
+  - She stitching the bars,
+  - Thou bringing the stars,
+  - Completing the grand design.
+  - ''
+  - '''Twas thy sweeping wing'
+  - Did the first breath bring
+  - To the sail of the old Constitution;
+  - And from first to last
+  - Thou didst wheel 'round her mast
+  - In the smoke of the great Revolution.
+  - ''
+  - Start not from thy poise
+  - At that rumbling noise
+  - When the lightning and storm disagree;
+  - It is not a battle,
+  - '''Tis only the rattle'
+  - Of heaven's artillery.
+  - ''
+  - From thine eyrie, the crag,
+  - Watch over the flag,
+  - And ne'er let it trail in the dust!
+  - Soaring high in the air
+  - "Eaver this \xE6gis bear:"
+  - '"In Freedom and God is our Trust."'
+  - ''
+  - Fear not, grand eagle,
+  - The bay of the beagle!
+  - No hunter his gun will incline!
+  - He's branded with shame
+  - Whoever takes aim
+  - At thy freedom, a right divine!
+  title: Old Eagle
+- _poem: santa_claus
+  text:
+  - I am that mythical, mystical thing--
+  - The little one's monarch, the children's king!
+  - The mightiest ruler on earth am I;
+  - My subjects outnumber the stars in the sky.
+  - I'm ruler by right of the children's leave,
+  - And visit them all on a Christmas Eve.
+  - My soldiers are goblins and good little elves,
+  - With nothing to conquer but conquer themselves.
+  - I call and invisible myriads come,
+  - At first with a faint indescribable hum,
+  - Then louder and louder; and, chattering fast.
+  - These dear little goblins go scampering past
+  - Till off in the distance the sound dies away.
+  - 'Then back they come tumbling, and this what they say:'
+  - '"''An-a ''Au!'
+  - '''An-ta Cau!'
+  - Santa Claus!
+  - Santa Claus!
+  - Santa Claus!
+  - '''An-ta Cau!'
+  - '''An-a ''Au!"'
+  - ''
+  - I'm king of the Northland, where, locked in the snow,
+  - Are mysteries arctic the world may not know;
+  - White squadrons of icebergs stand guard evermore,
+  - And ships of the nations ne'er come to my door!
+  - My cities are built without labor or cost
+  - By the delicate hand of the architect, Frost;
+  - With turreted castles on mountains of ice,
+  - Like the palaces gleaming in paradise;
+  - Whose windows aglow make the universe bright,
+  - Since Aurora has touched them with fingers of light.
+  - My electrical lamp on the North Pole that gleams,
+  - Is the bright polar star of the mariner's dreams.
+  - I never get old, though my locks may be gray,
+  - For a year unto me is a night and a day.
+  - '"''An-a Au!'
+  - '''An-ta Cau!'
+  - Santa Claus!
+  - Santa Claus!
+  - Santa Claus!
+  - '''An-ta Cau!'
+  - '''An-a ''Au!"'
+  - ''
+  - My workshops are temples more grand to behold
+  - Than diamond peaks in a sunset of gold;
+  - With icicled truss like the rainbow in hue,
+  - Where Hoarfrost paints nightly his fresco anew.
+  - There courtiers are craftsmen and artisans peers,
+  - There lords are mechanics and skilled engineers;
+  - Each deft little goblin his genius employs
+  - Throughout the long year manufacturing toys.
+  - Then off on the wings of the frosty night air,
+  - Each loaded with happiness, all he can bear;
+  - That little ones all through the world may receive
+  - The wealth of my kingdom on Christmas Eve!
+  - On the snow banks of heaven I come in my sleigh,
+  - With elves and the goblins to herald my way--
+  - '"''An-a ''Au!'
+  - '''An-ta Cau!'
+  - Santa Claus!
+  - Santa Claus!
+  - Santa Claus!
+  - '''An-ta Cau!'
+  - '''An-a ''Au!"'
+  - ''
+  - To overgrown children, and those over wise,
+  - I seldom appear in conventional guise;
+  - But send forth the elves and the fairies who leave
+  - 'Some comfort for each on a Christmas Eve:'
+  - Compassion, who knocks at the wealthy man's door,
+  - While leaving a blessing, gets one for the poor.
+  - Philanthropy bows, and the great millionaire
+  - Returns the salute with a courtesy rare.
+  - Sweet Memory comes with her dreams of the past,
+  - And Joy smiles with Sorrow while reveries last!
+  - All these are invisible angels who bring
+  - Peace on earth and goodwill, while the fairies all sing--
+  - '"''An-a ''Au!'
+  - '''An-ta Cau!'
+  - Santa Claus!
+  - Santa Claus!
+  - Santa Claus!
+  - '''An-ta Cau!'
+  - '''An-a ''Au!"'
+  title: Santa Claus
+- _poem: the_grand_canyon_of_the_colorado
+  text:
+  - 'Midway to heaven I stand between two skies:'
+  - The blue above, the purple one below.
+  - Far down the depths the screaming eagle flies,
+  - To solitude the solitary foe.
+  - ''
+  - Clutching a shrub, and leaning o'er the brink
+  - I see a river dwindle to a thread;
+  - So far below parched Nature may not drink;
+  - A vein of life still pulsing through the dead.
+  - ''
+  - The soft white clouds float o'er the canyon brown,
+  - Like troops of angels stealing from the sky;
+  - Thus heaven smiles brightest where earth wears a frown,
+  - While grandeur ever lifts the soul on high.
+  - ''
+  - Heaven finds on earth some quiet dwelling-place,
+  - Where e'en the skeptic must his Maker scan
+  - 'And cry in awe before Him, face to face:'
+  - How infinite is God! How puny, man!
+  title: The Grand Canyon of the Colorado

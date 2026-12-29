@@ -1,0 +1,29 @@
+_poet: frank_wedekind
+metadata:
+  birth:
+    era: IS_AD
+    known: KNOWN_YEAR
+    num: 1864
+  death:
+    era: IS_AD
+    known: KNOWN_YEAR
+    num: 1918
+  name: Frank Wedekind
+poems:
+- _poem: ilse
+  text:
+  - I was a child of fifteen,
+  - A child of pure innocence,
+  - When I first discovered
+  - The sweet delights of love.
+  - ''
+  - She took my body, laughing,
+  - 'And whispered: "What luck!"'
+  - And laid her head back gently,
+  - Gently on the sand.
+  - ''
+  - Since that day, all I do,
+  - Everything in life is beautiful;
+  - And when her memory pleases me no more,
+  - Then I will go happily to the grave.
+  title: Ilse

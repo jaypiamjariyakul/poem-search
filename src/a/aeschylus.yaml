@@ -1,0 +1,224 @@
+_poet: aeschylus
+metadata:
+  birth:
+    era: IS_BC
+    known: KNOWN_YEAR
+    num: 525
+  death:
+    era: IS_BC
+    known: KNOWN_YEAR
+    num: 455
+  name: Aeschylus
+poems:
+- _poem: a_spectral_vision
+  text:
+  - Chorus from The Libation Bearers
+  - ''
+  - A spectral vision clear
+  - Thrills every hair with fear,
+  - In haunted sleep,
+  - Breathing of dire distress,
+  - From innermost recess
+  - Its watch doth keep,
+  - Breaking with cry of fright
+  - 'The still deep hush of night:'
+  - All through the queenly bower
+  - Sharp cry was heard that hour,
+  - And they to whom 'twas given
+  - To read decrees of Heaven,
+  - In dream o'ertrue,
+  - By solemn pledges bound,
+  - Declared that underground
+  - The dead were wrathful found
+  - '''Gainst those that slew.'
+  title: A Spectral Vision
+- _poem: adulterous_murder
+  text:
+  - Chorus from The Libation Bearers
+  - ''
+  - All help from him hath fled
+  - Who with adulterous tread
+  - Defiles another's bed.
+  - Though many streams should pour
+  - Their water o'er and o'er,
+  - Those waters evermore
+  - Are poured in vain;
+  - They cannot cleanse the guilt
+  - Of blood that once is spilt,
+  - Man's hand to stain.
+  title: Adulterous Murder
+- _poem: aethiop_land
+  text:
+  - I by experience know the race full well
+  - That dwells in Aethiop land, where seven-mouthed Nile
+  - Rolls o'er the land with winds that bring the rain,
+  - What time the fiery sun upon the earth
+  - Pours its hot rays, and melts the snow till then
+  - Hard as rocks; and all the fertile soil
+  - Of Egypt, filled with that pure-flowing stream,
+  - Brings forth Demeter's ears that feed our life.
+  title: aethiop Land
+- _poem: agamemnons_fortune
+  text:
+  - Chorus from Agamemnon
+  - ''
+  - Great Fortune is an hungry thing,
+  - And filleth no heart anywhere,
+  - Though men with fingers menacing
+  - Point at the great house, none will dare,
+  - When Fortune knocks, to bar the door
+  - 'Proclaiming: "Come thou here no more!"'
+  - Lo, to this man the Gods have given
+  - Great Ilion in the dust to tread
+  - And home return, emblazed of heaven;
+  - If it is writ, he too shall go
+  - Through blood for blood spilt long ago;
+  - If he too, dying for the dead,
+  - Should crown the deaths of alien years,
+  - What mortal afar off, who hears,
+  - Shall boast him Fortune's Child, and led
+  - Above the eternal tide of tears?
+  title: Agamemnon's Fortune
+- _poem: aphrodite_speaks
+  text:
+  - The pure, bright heaven still yearns to blend with earth,
+  - And earth is filled with love for marriage-rites,
+  - And from the kindly sky the rain-shower falls
+  - And fertilizes earth, and earth for men
+  - Yields grass for sheep, and corn, Demeter's gift;
+  - And from its wedlock with the South the fruit
+  - Is ripened in its season; and of this,
+  - All this, I am the cause accessory.
+  title: Aphrodite Speaks
+- _poem: death_god
+  text:
+  - 'Of all the Gods, Death only craves not gifts:'
+  - Nor sacrifice, nor yet drink-offering poured
+  - Avails; no altars hath he, nor is soothed
+  - By hymns of praise. From him alone of all
+  - The powers of Heaven Persuasion holds aloof.
+  title: Death God
+- _poem: death_the_healer
+  text:
+  - O Death the Healer, scorn thou not, I pray,
+  - To come to me; of cureless ills thou art
+  - The one physician. Pain lays not its touch
+  - Upon a corpse.
+  title: Death the Healer
+- _poem: lament_for_two_brothers
+  text:
+  - Chorus from The Seven Against Thebes
+  - ''
+  - Now do our eyes behold
+  - 'The tidings which were told:'
+  - Twin fallen kings, twin perished hopes to mourn,
+  - The slayer, the slain,
+  - The entangled doom forlorn
+  - And ruinous end of twain.
+  - Say, is not sorrow, is not sorrow's sum
+  - On home and hearthstone come?
+  - Oh, waft with sighs the sail from shore,
+  - Oh, smite the bosom, cadencing the oar
+  - That rows beyond the rueful stream for aye
+  - To the far strand,
+  - The ship of souls, the dark,
+  - The unreturning bark
+  - Whereon light never falls nor foot of Day,
+  - Even to the bourne of all, to the unbeholden land.
+  title: Lament for the Two Brothers Slain by Each Other's Hand
+- _poem: murder
+  text:
+  - Chorus from The Libation Bearers
+  - ''
+  - And for the blood which Earth,
+  - To whom it owed its birth,
+  - Hath drunk, there still doth wait
+  - A stern avenging Fate;
+  - The stain of blood doth stay,
+  - And will not pass away,
+  - And nerves are thrilled with pain
+  - In soul that sets in train
+  - The plague that works amain
+  - Its evil great.
+  title: Murder
+- _poem: o_great_and_sovereign_zeus
+  text:
+  - From Agamemnon
+  - ''
+  - O great and sovereign Zeus, O Night,
+  - Great in glory, great in might,
+  - Who round Troy's towers hast set,
+  - Enclosing all, thy close-meshed net,
+  - So that neither small nor great
+  - Can o'erleap the bond-slave's fate,
+  - Or woe that maketh desolate;
+  - Zeus, the God of host and guest,
+  - Worker of all this confessed,
+  - He by me shall still be blessed.
+  title: O Great and Sovereign Zeus
+- _poem: righteous_vengeance
+  text:
+  - From the Eumenides
+  - ''
+  - Come then, and let us dance in solemn strain;
+  - It is our will to chant our harsh refrain,
+  - And tell how this our band
+  - Works among men the tasks we take in hand.
+  - In righteous vengeance find we full delight;
+  - On him who putteth forth clean hands and pure
+  - No wrath from us doth light;
+  - Unhurt shall he through all his life endure;
+  - But whoso, as this man, hath evil wrought,
+  - And hides hands stained with blood,
+  - On him we come, with power prevailing fraught,
+  - True witnesses and good,
+  - For those whom he has slain, and bent to win
+  - Full forfeit-price for that his deed of sin.
+  title: Righteous Vengeance
+- _poem: the_appointed_time
+  text:
+  - Yet though a man gets many wounds in breast,
+  - He dieth not, unless the appointed time,
+  - The limit of his life's span, coincide;
+  - Nor does the man who by the hearth at home
+  - Sits still, escape the doom that Fate decrees.
+  title: The Appointed Time
+- _poem: the_price_of_war
+  text:
+  - From Agamemnon
+  - ''
+  - Spectral forms in visions of the night
+  - 'Come, bringing sorrow with their vain delight:'
+  - For vain it is when one
+  - Thinks that great joy is near,
+  - And, passing through his hands, the dream is gone
+  - On gliding wings, that bear
+  - The vision far away on paths of sleep.
+  - Such woes were felt at home
+  - Upon the sacred altar of the hearth,
+  - And worse than these remain for those who roam
+  - 'From Hellas'' parent earth:'
+  - In every house, in number measureless,
+  - 'Is seen a sore distress:'
+  - 'Yea, sorrows pierce the heart:'
+  - For those who from his home he saw depart
+  - Each knoweth all too well;
+  - And now, instead of warrior's living frame,
+  - There cometh to the home where each did dwell
+  - The scanty ashes, relics of the flame,
+  - The urn of bronze that keep
+  - The dust of those who sleep.
+  title: The Price of War
+- _poem: zeus
+  text:
+  - Chorus from Agamemnon
+  - ''
+  - O Zeus, whoe'er Thou be,
+  - If that name please thee well,
+  - By that I call on Thee;
+  - For weighing all things else I fail to tell
+  - Of any name but Zeus;
+  - If once for all I seek
+  - Of all my haunting, troubled thoughts a truce,
+  - That name I still must speak.
+  title: Zeus

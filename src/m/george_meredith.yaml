@@ -1,0 +1,50 @@
+_poet: george_meredith
+metadata:
+  birth:
+    era: IS_AD
+    known: KNOWN_YEAR
+    num: 1828
+  death:
+    era: IS_AD
+    known: KNOWN_YEAR
+    num: 1909
+  name: George Meredith
+poems:
+- _poem: by_this_he_knew_she_wept_with_waking_eyes
+  text:
+  - 'By this he knew she wept with waking eyes:'
+  - That, at his hand's light quiver by her head,
+  - The strange low sobs that shook their common bed
+  - Were called into her with a sharp surprise,
+  - And strangled mute, like little gaping snakes,
+  - Dreadfully venomous to him. She lay
+  - Stone-still, and the long darkness flowed away
+  - With muffled pulses. Then, as midnight makes
+  - Her giant heart of Memory and Tears
+  - Drink the pale drug of silence, and so beat
+  - Sleep's heavy measure, they from head to feet
+  - Were moveless, looking through their dead black years
+  - By vain regret scrawled over the blank wall.
+  - Like sculptured effigies they might be seen
+  - Upon their marriage-tomb, the sword between;
+  - Each wishing for the sword that severs all.
+  title: By This He Knew She Wept with Waking Eyes
+- _poem: in_our_old_shipwrecked_days_there_was_an_hour
+  text:
+  - In our old shipwrecked days there was an hour,
+  - When in the firelight steadily aglow,
+  - Joined slackly, we beheld the red chasm grow
+  - Among the clicking coals. Our library-bower
+  - 'That eve was left to us: and hushed we sat'
+  - As lovers to whom Time is whispering.
+  - 'From sudden-opened doors we heard them sing:'
+  - The nodding elders mixed good wine with chat.
+  - Well knew we that Life's greatest treasure lay
+  - With us, and of it was our talk. "Ah, yes!
+  - 'Love dies!" I said: I never thought it less.'
+  - She yearned to me that sentence to unsay.
+  - Then when the fire domed blackening, I found
+  - Her cheek was salt against my kiss, and swift
+  - Up the sharp scale of sobs her breast did lift:--
+  - Now am I haunted by that taste! that sound!
+  title: In Our Old Shipwrecked Days There Was an Hour

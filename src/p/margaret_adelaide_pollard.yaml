@@ -1,0 +1,28 @@
+_poet: margaret_adelaide_pollard
+metadata:
+  birth:
+    era: IS_AD
+    known: KNOWN_YEAR
+    num: 1878
+  death:
+    era: IS_AD
+    known: KNOWN_YEAR
+    num: 1940
+  name: Margaret Adelaide Pollard
+poems:
+- _poem: through_winter_woods
+  text:
+  - Gray mottled beech trunks locked in snow,
+  - And a muffled stillness all around;
+  - A stillness cut with the little smack
+  - Of a tiny twig a-springing back
+  - As a ball of snow with a breathy sound
+  - Drops from the iced green pines bent low.
+  - ''
+  - Pale yellow shafts on a snow blue-white
+  - And a molten sun behind the hill;
+  - And thickening shadows under the trees
+  - And the sharp little sting of a sudden breeze,
+  - As up from the crackled crusted rill
+  - Comes the clean-cut breath of the winter's night.
+  title: Through Winter Woods

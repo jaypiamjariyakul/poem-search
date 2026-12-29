@@ -1,0 +1,363 @@
+_poet: alcaeus
+metadata:
+  birth:
+    era: IS_BC
+    known: KNOWN_YEAR
+    num: 620
+  death:
+    era: IS_BC
+    known: KNOWN_YEAR
+    num: 580
+  name: Alcaeus
+poems:
+- _poem: alcaeus_armory
+  text:
+  - Its whole large hall with bronze is brightly beaming,
+  - Its roof bedecked with flashing helmets gleaming,
+  - Grim tools of war. White crests of horses' hair
+  - Nod at their tops, a treasured pride to wear
+  - For warriors on their heads. Upon each wall
+  - The pegs by flashing greaves are hidden all,
+  - Against swift darts a brazen bulwark strong,
+  - And by new linen corslets, and a throng
+  - "Of curv\xE8d shields and of Chalcidian blades,"
+  - Tunics, and belts, and other warlike aids.
+  - These can we not forget and e'er must heed,
+  - Since once we undertook this martial deed.
+  title: Alcaeus' Armory
+- _poem: autumn
+  text:
+  - Behold! the tender Autumn flower
+  - Is purpling on the hill,
+  - The roses wither on the bower,
+  - And vanished is the dill.
+  - The morning air is keen and bright,
+  - The afternoon is full of light,
+  - And Hesper ushers in the night
+  - With breezes damp and chill.
+  - ''
+  - The purple harvest of the vine
+  - Is bleeding in the press,
+  - And Bacchus comes to taste the wine
+  - And all our labours bless.
+  - Then bring a golden bowl immense,
+  - And mix enough to drown your sense,
+  - And care not if you soon commence
+  - Your secrets to confess.
+  - ''
+  - For wine a mirror is, to show
+  - The image that is fair,
+  - The friend of lightsome mirth, the foe
+  - Of shadow-haunting care.
+  - So fill your Teian goblet up,
+  - And scatter jewels from the cup,
+  - And drink until the last hiccough
+  - Shall drown your latest woe.
+  title: Autumn
+- _poem: cease_drinking_seize_the_rudder
+  text:
+  - Pray, mix no more into the bowl, but know
+  - That I dislike to have thee labor so,
+  - Singing, carousing, gaily drinking,
+  - As though all parched, of naught else thinking.
+  - ''
+  - Why do we let the wintry morning breeze
+  - Sweep ever idly o'er the glistening seas?
+  - Would that a ship we quickly boarded,
+  - Cutting it loose from where we moored it.
+  - ''
+  - Then would we joyously the rudder seize,
+  - And then the sail-yards turn to front the breeze,
+  - Merrily thus forgetting evils--
+  - Far better 'tis than boisterous revels.
+  title: Cease Drinking! Seize the Rudder!
+- _poem: eros
+  text:
+  - He sprang, of gods the mightiest god,
+  - From Zephyr, golden-tressed,
+  - And gentle Iris, neatly-shod,
+  - When Love these lovers blessed.
+  title: Eros
+- _poem: helen_and_thetis
+  text:
+  - To Priam and all his sons a bitter end
+  - Because of evil deeds the gods did send.
+  - O Helen, thou didst cause their ire,
+  - Which sacred Troy laid low with fire.
+  - ''
+  - Not like to thee that beauteous maiden was,
+  - Led homeward by the son of Aeacus
+  - From Nereus' halls to Chiron's home,
+  - Whither all blessed gods had come.
+  - ''
+  - Invited guests, they to the wedding thronged,
+  - For which the noble Peleus' heart had longed,
+  - The blissful union with the maid,
+  - Who was the fairest Nereid.
+  - ''
+  - Within a year the hero of greatest might
+  - Was born, who knew the tawny steeds to guide.
+  - But, battling for Helen in the fray,
+  - Phrygians and city ruined lay.
+  title: Helen and Thetis
+- _poem: in_grief
+  text:
+  - Nay, give not up to grief, it profits nothing,
+  - Nor do we remedy our ills by loathing.
+  - O Bacchus, best our cares to still
+  - It is to drink of wine our fill.
+  title: In Grief
+- _poem: in_summer
+  text:
+  - 'Come, wet thy chest with wine: the dog-star now'
+  - Is rising high, the oppressive sultry glow
+  - Of summertime brings parching thirst to all.
+  - Now from the leaves the locust its loud call,
+  - Its sweet shrill song, pours out from 'neath its wings.
+  - The blazing heat, which withereth all things,
+  - O'er all the earth is spread; the blooming thistle
+  - Holds up its head; now womankind doth bristle
+  - With passion most, and man is haggard worn;
+  - For Sirius his head and limbs doth burn.
+  title: In Summer
+- _poem: in_the_afternoon
+  text:
+  - Let us drink--do not tarry till night.
+  - Why wait for the lamp's pale light?
+  - But a brief span of life is a day.
+  - My dear friend, let us drink while we may.
+  - The large figured cups from above
+  - Take down; for the son of Jove
+  - And of Semele wine gave to man
+  - To release him from misery's hand.
+  - 'Do thou therefore mix two and one:'
+  - O'er the brim so it almost doth run,
+  - For us all one large goblet fill,
+  - And then come with another one still.
+  title: In the Afternoon
+- _poem: no_more_for_lycus
+  text:
+  - No more for Lycus will I sigh,
+  - Or seek his fond caresses,
+  - Or sing his darkly flashing eye,
+  - His wealth of raven tresses.
+  - ''
+  - No joyous paean will I raise
+  - While near to him I linger;
+  - Nor chant again his name, nor praise
+  - The mole upon his finger.
+  - ''
+  - But raise a song for her, O Muse!
+  - "The violet-crown\xE8d maiden,"
+  - And praise her soft throat's changing hues,
+  - Her low voice, laughter-laden.
+  - ''
+  - Sing yet again her thousand charms,
+  - Her eyes entrancing splendour,
+  - Her swarthy cheeks and supple arms
+  - And bosom dark and tender.
+  - ''
+  - Yea, sing forevermore of her,
+  - My mistress soft-beguiling,
+  - Fairest of all who are, or were,
+  - My Sappho, sweetly-smiling.
+  title: No More for Lycus
+- _poem: on_his_escape_from_sigeum
+  text:
+  - Alcaeus hath escaped the hand
+  - Of Ares on the battle-field;
+  - He fled unto his native land,
+  - But left behind his sword and shield.
+  - The Attics held the spoils divine,
+  - And hung them in Athena's shrine.
+  title: On His Escape from Sigeum
+- _poem: on_the_stormy_sea
+  text:
+  - Her cargo all is cast into the waters,
+  - To save the ship perchance; yet now she totters,
+  - Struck by a loudly thundering wave,
+  - Which fills with terror e'en the brave.
+  - ''
+  - No more to struggle against the stormy weather,
+  - The savage tempest, she desires, but rather
+  - To founder on the hidden reefs--
+  - Thus mountain-high the Ocean heaves.
+  - ''
+  - This to forget, my friend, wish I--'tis better
+  - In thy glad company my cares to scatter.
+  - Of love and friendship let us think,
+  - And honeyed wine with Bacchus drink.
+  title: On the Stormy Sea
+- _poem: pittacus_ancestry
+  text:
+  - They boisterously fill each cup
+  - With unmixed wine the whole day long.
+  - At night their blustering crowds turn up
+  - Where often they are wont to throng.
+  - ''
+  - Since first this fellow came on top,
+  - These customs never he forgot;
+  - For every night did he bob up.
+  - Then clanged the bottom of the pot.
+  - ''
+  - From such forefathers did you come,
+  - And yet you have an equal fame
+  - With freemen from a noble home,
+  - Who from the noblest parents came.
+  title: Pittacus' Ancestry
+- _poem: pittacus_in_power
+  text:
+  - At every drinking-bout does he carouse,
+  - And silly triflers feasting fill his house.
+  - Well, let him boast in his exultant pride
+  - That he from Atreus' lineage won his bride.
+  - As he devoured the state with Myrsilus,
+  - So let him now, until success to us
+  - By Ares be restored, and we again
+  - Relax our wrath and soul-consuming pain,
+  - And our intestine strife, stirred up 'mongst us
+  - 'By some Olympian god: to Pittacus'
+  - He gave the glory he to see did lust,
+  - But on our people mournful ruin thrust.
+  title: Pittacus in Power
+- _poem: poverty
+  text:
+  - A grievous weight, too heavy to endure,
+  - Bitter, and full of woe,
+  - Is Poverty, who, with her sister, Want,
+  - Cripples the people so.
+  title: Poverty
+- _poem: rejoice_the_tyrant_is_dead
+  text:
+  - Now shall we drink our fill;
+  - Now in carousal mad
+  - 'Drench ourselves with a will:'
+  - Now is Myrsilus dead.
+  title: Rejoice! The Tyrant is Dead!
+- _poem: resign_thyself_to_peace_melanippus
+  text:
+  - Ah, Melanippus, why dost thou lament to me?
+  - How canst thou think once more the sun's pure light to see,
+  - When over Acheron's whirling stream thou wilt have crossed?
+  - 'Come, seek not after lofty things: recall the boast'
+  - Of Aeolus' son, King Sisyphus, of men most sly,
+  - Who thought to him alone death never would come night.
+  - 'Yet he, for all his cunning, met his fate at last:'
+  - The second time he Acheron's whirling river passed,
+  - The mighty son of Cronos in the world below
+  - Imposed on him a heavy task of grievous woe.
+  title: Resign Thyself to Peace, Melanippus
+- _poem: spring
+  text:
+  - I feel the coming of the flowery Spring,
+  - Wakening tree and vine;
+  - A bowl capacious quickly bring
+  - And mix the honeyed wine.
+  - ''
+  - Weave for my throat a garland of fresh dill,
+  - And crown my head with flowers,
+  - And o'er my breast sweet perfumes spill
+  - In aromatic showers.
+  title: Spring
+- _poem: the_bulwark_of_the_state
+  text:
+  - Not in hewn stones, nor in well-fashioned beams,
+  - Not in the noblest of the builder's dreams,
+  - But in courageous men of purpose great,
+  - There is the fortress, there the living State.
+  title: The Bulwark of the State
+- _poem: the_sea_cockle
+  text:
+  - Child of the aged rocks,
+  - Child of the hoary sea,
+  - Thou fillest with joy
+  - The heart of the boy,
+  - O cockle from the sea.
+  title: The Sea Cockle
+- _poem: the_ship_of_state_under_myrsilus
+  text:
+  - The winds' fierce strife I understand no longer;
+  - The rolling billows e'er are towering stronger,
+  - Now here, now there. We, tempest-tossed,
+  - In the black ship between are lost.
+  - ''
+  - The fury of the storm our limbs is chilling,
+  - The ship with water to the mast-hole filling.
+  - Great rifts in every sail are torn,
+  - To shreds our slackening cables worn.
+  - ''
+  - '* * *'
+  - ''
+  - Now comes a wave o'ertopping those before,
+  - Upon the ship its waters piling o'er,
+  - And we to bail must labor evermore.
+  title: The Ship of State under Myrsilus
+- _poem: the_storm
+  text:
+  - Jove descends in sleet and snow,
+  - Howls the vexed and angry deep;
+  - Every storm forgets to flow,
+  - Bound in winter's icy sleep,
+  - Ocean wave and forest hoar
+  - To the blast responsive roar.
+  - ''
+  - Drive the tempest from your door,
+  - Blaze on blaze your hearthstone piling,
+  - And unmeasured goblets pour
+  - Brimful, high with nectar smiling.
+  - Then, beneath your poet's head
+  - Be a downy pillow spread.
+  title: The Storm
+- _poem: to_antimenides
+  text:
+  - From the end of the world thou hast just returned,
+  - And an ivory-hilted sword hast thou earned,
+  - A sword which is all overlaid with gold,
+  - A magnificent prize for thy labors bold,
+  - Which by Babylon's men was given to thee;
+  - For thou from their troubles thine allies didst free.
+  - Thou slewest a royal warrior, a man
+  - To be five ells tall lacking only a span.
+  title: To Antimenides
+- _poem: to_castor_and_pollux
+  text:
+  - Come hither, ye mighty sons of Zeus
+  - And Leda; Olympus leave behind,
+  - Your flashing home. With gladsome mind,
+  - Castor and Pollux, appear to us.
+  - ''
+  - Ye who traverse the whole expanse
+  - Of the earth and over the spacious seas
+  - On your swift-footed steeds, ye save with ease
+  - All men whom to meet chill Death did chance.
+  - ''
+  - On the tops of the well-benched ships ye leap,
+  - Gleaming afar in the murky night.
+  - As ye land on its cables ye bring a light
+  - To the swift black ship which sails o'er the deep.
+  title: To Castor and Pollux
+- _poem: to_sappho
+  text:
+  - O violet-tressed Sappho chaste,
+  - O maid with honeyed smile!
+  - I fain would tell what is in my breast,
+  - Did shame me not beguile.
+  title: To Sappho
+- _poem: wines_sting
+  text:
+  - He thinks that he is then most blessed
+  - When he at drinking is the best.
+  - Yet though sweet wine his heart delight,
+  - 'Its curse rebounds with twofold might:'
+  - His head weighed down with heaviness,
+  - He chides his soul and does confess
+  - Repentance in his grief. Not then
+  - '"Drink! drink!" is still a pleasing strain.'
+  title: Wine's Sting
+- _poem: wreaths_and_myrrh
+  text:
+  - Around our necks may some one lay
+  - Fresh wreaths of fragrant anise plaited;
+  - And some one down our breasts, I pray,
+  - Pour ointment sweet with perfume sated.
+  title: Wreaths and Myrrh

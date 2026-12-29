@@ -1,0 +1,72 @@
+_poet: paterne_berrichon
+metadata:
+  birth:
+    era: IS_AD
+    known: KNOWN_YEAR
+    num: 1855
+  death:
+    era: IS_AD
+    known: KNOWN_YEAR
+    num: 1922
+  name: Paterne Berrichon
+poems:
+- _poem: loveliness
+  text:
+  - IN the blue jersey which her bosom's wealth
+  - Stretches, a queen of majesty she seems,
+  - Rich, royal fruit of love my morbid dreams
+  - Compress to suck the acid juice of health;
+  - ''
+  - And like a lake of flesh she lies up-curled
+  - Upon her bed, that flowering linen shore
+  - Her milky heaviness billow o'er,
+  - By lust's hot breezes swollen and unfurled!
+  - ''
+  - And when she passes with soft, rhythmic pace,
+  - Cradling her fluctuating charms, my face
+  - Is reddened by a stinging shame intense,
+  - ''
+  - And I am full of a corroding thrill,
+  - And tortured by a sanguine prurience
+  - "Which drowns my delicate, an\xE6mic will."
+  title: Loveliness
+- _poem: the_orchestra
+  text:
+  - WEEP, O thou pride of fingers deft that slip
+  - Their shameless caprice in that narrow sheath,
+  - Whence die this hollow's lilies underneath
+  - Eros's unrelenting, crackling whip,
+  - ''
+  - While in the centre golden groins vibrate,
+  - And in a womb a noise of silver throbs,
+  - And, sucking back his breath that stifles, sobs
+  - The ichoglan on whom young Sultans wait;
+  - ''
+  - With violins of the psychopomp to guide,
+  - Through Lesbian skies your fleeting sorrows glide
+  - In grey flakes unto Sodom's yellow blaze,
+  - ''
+  - To rumble through the prolix radiance lit,
+  - Hark! by the red trombone Antinous plays,
+  - Hidden, and roaring laughter fit by fit.
+  title: The Orchestra
+- _poem: to_stephane_mallarme
+  text:
+  - IDEAL monument of cordial dreams,
+  - The Poem, to its mystery's supreme singer,
+  - Is a miraculous pool where spirits linger
+  - To quench their fiery thirst with diamond gleams.
+  - ''
+  - Sounds, colours, perfumes, forms fuse in a mesh,
+  - And soar above the hour's bitter base,
+  - Projecting through the music thrilling space
+  - Processional altars for the song grown flesh.
+  - ''
+  - God, who the man created, he conceives;
+  - And like a flower his architecture heaves
+  - O'er strophic walls illumed with stained-glass words;
+  - ''
+  - And, with his visions brightening the block,
+  - With more assiduous sculpturing he girds
+  - The style with marble Time shall never shock.
+  title: "To St\xE9phane Mallarm\xE9"

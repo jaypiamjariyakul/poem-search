@@ -1,0 +1,24 @@
+_poet: william_morris
+metadata:
+  birth:
+    era: IS_AD
+    known: KNOWN_YEAR
+    num: 1834
+  death:
+    era: IS_AD
+    known: KNOWN_YEAR
+    num: 1896
+  name: William Morris
+poems:
+- _poem: love_is_enough
+  text:
+  - 'Love is enough: though the World be a-waning,'
+  - And the woods have no voice but the voice of complaining,
+  - Though the sky be too dark for dim eyes to discover
+  - The gold-cups and daisies fair blooming thereunder,
+  - Though the hills be held shadows, and the sea a dark wonder
+  - And this day draw a veil over all deeds pass'd over,
+  - Yet their hands shall not tremble, their feet shall not falter;
+  - The void shall not weary, the fear shall not alter
+  - These lips and these eyes of the loved and the lover.
+  title: Love Is Enough

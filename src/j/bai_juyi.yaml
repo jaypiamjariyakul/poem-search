@@ -1,0 +1,584 @@
+_poet: bai_juyi
+metadata:
+  birth:
+    era: IS_AD
+    known: KNOWN_YEAR
+    num: 772
+  death:
+    era: IS_AD
+    known: KNOWN_YEAR
+    num: 846
+  name: Bai Juyi
+poems:
+- _poem: after_collecting_the_autumn_taxes
+  text:
+  - From my high castle I look at the town below
+  - Where the natives of Pa cluster like a swarm of flies.
+  - How can I govern these people and lead them aright?
+  - I cannot even understand what they say.
+  - But at least I am glad, now that the taxes are in,
+  - To learn that in my province there is no discontent.
+  - I fear its prosperity is not due to me
+  - And was only caused by the year's abundant crops,
+  - The papers that lie on my desk are simple and few;
+  - My house by the moat is leisurely and still.
+  - In the autumn rain the berries fall from the eaves;
+  - At the evening bell the birds return to the wood.
+  - A broken sunlight quavers over the southern porch
+  - Where I lie on my couch abandoned of idleness.
+  title: After Collecting the Autumn Taxes
+- _poem: after_passing_the_examination
+  text:
+  - For ten years I never left my books;
+  - I went up ... and won unmerited praise.
+  - My high place I do not much prize;
+  - The joy of my parents will first make me proud.
+  - Fellow students, six or seven men,
+  - See me off as I leave the City gate.
+  - My covered couch is ready to drive away;
+  - Flutes and strings blend their parting tune.
+  - Hopes achieved dull the pains of parting;
+  - Fumes of wine shorten the long road ...
+  - Shod with wings is the horse of him who rides
+  - On a Spring day the road that leads to home.
+  title: After Passing the Examination
+- _poem: at_the_end_of_spring
+  text:
+  - To Yuan Chen [A.D. 810]
+  - ''
+  - The flower of the pear-tree gathers and turns to fruit;
+  - The swallows' eggs have hatched into young birds.
+  - When the Seasons' changes thus confront the mind
+  - What comfort can the Doctrine of Tao give?
+  - It will teach me to watch the days and months fly
+  - Without grieving that Youth slips away;
+  - If the Fleeting World is but a long dream,
+  - It does not matter whether one is young or old.
+  - But ever since the day that my friend left my side
+  - And has lived in exile in the City of Chiang-ling,
+  - 'There is one wish I cannot quite destroy:'
+  - That from time to time we may chance to meet again.
+  title: At the End of Spring
+- _poem: escorting_candidates_to_the_examination_hall
+  text:
+  - At dawn I rode to escort the Doctors of Art;
+  - In the eastern quarter the sky was still grey.
+  - I said to myself, "You have started far too soon,"
+  - But horses and coaches already thronged the road.
+  - High and low the riders' torches bobbed;
+  - Muffled or loud, the watchman's drum beat.
+  - Riders, when I see you prick
+  - To your early levee, pity fills my heart.
+  - When the sun rises and the hot dust flies
+  - And the creatures of earth resume their great strife,
+  - You, with your striving, what shall you each seek?
+  - Profit and fame, for that is all your care.
+  - But I, you courtiers, rise from my bed at noon
+  - And live idly in the city of Ch'ang-an.
+  - Spring is deep and my term of office spent;
+  - Day by day my thoughts go back to the hills.
+  title: Escorting Candidates to the Examination Hall
+- _poem: fishing_in_the_wei_river
+  text:
+  - A.D. 811
+  - ''
+  - In waters still as a burnished mirror's face,
+  - In the depths of Wei, carp and grayling swim.
+  - Idly I come with my bamboo fishing-rod
+  - And hang my hook by the banks of Wei stream.
+  - A gentle wind blows on my fishing-gear
+  - Softly shaking my ten feet of line.
+  - Though my body sits waiting for fish to come,
+  - My heart has wandered to the Land of Nothingness.
+  - Long ago a white-headed man
+  - Also fished at the same river's side;
+  - A hooker of men, not a hooker of fish,
+  - At seventy years, he caught Wen Wang.
+  - But I, when I come to cast my hook in the stream,
+  - Have no thought either of fish or men.
+  - Lacking the skill to capture either prey,
+  - I can only bask in the autumn water's light.
+  - When I tire of this, my fishing also stops;
+  - I go to my home and drink my cup of wine.
+  title: Fishing in the Wei River
+- _poem: going_alone_to_spend_a_night
+  text:
+  - A.D. 806
+  - ''
+  - The crane from the shore standing at the top of the steps;
+  - The moon on the pool seen at the open door;
+  - Where these are, I made my lodging-place
+  - And for two nights could not turn away.
+  - I am glad I chanced on a place so lonely and still
+  - With no companion to drag me early home.
+  - Now that I have tasted the joy of being alone
+  - I will never again come with a friend at my side.
+  title: Going Alone to Spend a Night at the Hsien-Yu Temple
+- _poem: hearing_the_early_oriole
+  text:
+  - When the sun rose I was still lying in bed;
+  - An early oriole sang on the roof of my house.
+  - For a moment I thought of the Royal Park at dawn
+  - When the Birds of Spring greeted their Lord from his trees.
+  - I remember the days when I served before the Throne
+  - Pencil in hand, on duty at the Ch'eng-ming;
+  - At the height of spring, when I paused an instant from work,
+  - Morning and evening, was this the voice I heard?
+  - Now in my exile the oriole sings again
+  - "In the dreary stillness of Hs\xFCn-yang town ..."
+  - The bird's note cannot really have changed;
+  - All the difference lies in the listener's heart.
+  - If he could but forget that he lives at the World's end,
+  - The bird would sing as it sang in the Palace of old.
+  title: Hearing the Early Oriole
+- _poem: illness_and_idleness
+  text:
+  - Illness and idleness give me much leisure.
+  - What do I do with my leisure, when it comes?
+  - I cannot bring myself to discard inkstone and brush;
+  - Now and then I make a new poem.
+  - When the poem is made, it is slight and flavourless,
+  - A thing of derision to almost every one.
+  - Superior people will be pained by the flatness of the metre;
+  - Common people will hate the plainness of the words.
+  - I sing it to myself, then stop and think about it ...
+  - ''
+  - '* * * * *'
+  - ''
+  - The Prefects of Soochow and Peng-tse
+  - Would perhaps have praised it, but they died long ago.
+  - Who else would care to hear it?
+  - No one today except Yuan Chen,
+  - And he is banished to the City of Chiang-ling,
+  - For three years an usher in the Penal Court.
+  - Parted from me by three thousand leagues
+  - He will never know even that the poem was made.
+  title: Illness and Idleness
+- _poem: in_early_summer
+  text:
+  - A.D. 805
+  - ''
+  - In early summer, with two or three more
+  - That were seeking fame in the city of Ch'ang-an,
+  - Whose low employ gave them less business
+  - Than ever they had since first they left their homes--
+  - With these I wandered deep into the shrine of Tao,
+  - For the joy we sought was promised in this place.
+  - When we reached the gate, we sent our coaches back;
+  - We entered the yard with only cap and stick.
+  - Still and clear, the first weeks of May,
+  - When trees are green and bushes soft and wet;
+  - When the wind has stolen the shadows of new leaves
+  - And birds linger on the last boughs that bloom.
+  - Towards evening when the sky grew clearer yet
+  - And the South-east was still clothed in red,
+  - To the western cloister we carried our jar of wine;
+  - While we waited for the moon, our cups moved slow.
+  - Soon, how soon her golden ghost was born,
+  - Swiftly, as though she had waited for us to come.
+  - The beams of her light shone in every place,
+  - On towers and halls dancing to and fro.
+  - Till day broke we sat in her clear light
+  - Laughing and singing, and yet never grew tired.
+  - In Ch'ang-an, the place of profit and fame,
+  - Such moods as this, how many men know?
+  title: In Early Summer Lodging in a Temple to Enjoy the Moonlight
+- _poem: lazy_mans_song
+  text:
+  - A.D. 811
+  - ''
+  - I have got patronage, but am too lazy to use it;
+  - I have got land, but am too lazy to farm it.
+  - My house leaks; I am too lazy to mend it.
+  - My clothes are torn; I am too lazy to darn them.
+  - I have got wine, but am too lazy to drink;
+  - So it's just the same as if my cellar were empty.
+  - I have got a harp, but am too lazy to play;
+  - So it's just the same as if it had no strings.
+  - My wife tells me there is no more bread in the house;
+  - I want to bake, but am too lazy to grind.
+  - My friends and relatives write me long letters;
+  - I should like to read them, but they're such a bother to open.
+  - I have always been told that Chi Shu-yeh
+  - Passed his whole life in absolute idleness.
+  - But he played the harp and sometimes transmuted metals,
+  - So even he was not so lazy as I.
+  title: Lazy Man's Song
+- _poem: lodging_with_the_old_man_of_the_stream
+  text:
+  - Men's hearts love gold and jade;
+  - Men's mouths covet wine and flesh.
+  - Not so the old man of the stream;
+  - He drinks from his gourd and asks nothing more.
+  - South of the stream he cuts firewood and grass;
+  - North of the stream he has built wall and roof.
+  - Yearly he sows a single acre of land;
+  - In spring he drives two yellow calves.
+  - In these things he finds great repose;
+  - Beyond these he has no wish or care.
+  - By chance I meet him walking by the water-side;
+  - He took me home and lodged me in his thatched hut.
+  - When I parted from him, to seek market and Court,
+  - This old man asked my rank and pay.
+  - 'Doubting my tale, he laughed loud and long:'
+  - '"Privy Councillors do not sleep in barns."'
+  title: Lodging with the Old Man of the Stream
+- _poem: losing_a_slave_girl
+  text:
+  - Around my garden the little wall is low;
+  - In the bailiff's lodge the lists are seldom checked.
+  - I am ashamed to think we were not always kind;
+  - I regret your labours, that will never be repaid.
+  - The caged bird owes no allegiance;
+  - The wind-tossed flower does not cling to the tree.
+  - ''
+  - '* * * * *'
+  - ''
+  - Where tonight she lies none can give us news;
+  - Nor any knows, save the bright watching moon.
+  title: Losing a Slave Girl
+- _poem: night_snow
+  text:
+  - Startled at the cold stiffness of my pillow,
+  - I see that the window is a sheet of pure white.
+  - Deep in the night, the weight of snow increases
+  - Until I hear bamboo snapping in the darkness.
+  title: Night Snow
+- _poem: on_his_baldness
+  text:
+  - A.D. 832
+  - ''
+  - At dawn I sighed to see my hairs fall;
+  - At dusk I sighed to see my hairs fall.
+  - For I dreaded the time when the last lock should go ...
+  - They are all gone and I do not mind at all!
+  - I have done with that cumbrous washing and getting dry;
+  - My tiresome comb for ever is laid aside.
+  - Best of all, when the weather is hot and wet,
+  - To have no top-knot weighing down on one's head!
+  - I put aside my dustiy conical cap;
+  - And loose my collar-fringe.
+  - In a silver jar I have stored a cold stream;
+  - On my bald pate I trickle a ladle-full.
+  - Like one baptized with the Water of Buddha's Law,
+  - I sit and receive this cool, cleansing joy.
+  - Now I know why the priest who seeks Repose
+  - Frees his heart by first shaving his head.
+  title: On His Baldness
+- _poem: planting_bamboos
+  text:
+  - A.D. 806
+  - ''
+  - Unrewarded, my will to serve the State;
+  - At my closed door autumn grasses grow.
+  - What could I do to ease a rustic heart?
+  - I planted bamboo, more than a hundred shoots.
+  - When I see their beauty, as they grow by the stream-side,
+  - I feel again as though I lived in the hills,
+  - And many a time on public holidays
+  - Round their railing I walk till night comes.
+  - Do not say that their roots are still weak,
+  - Do not say that their shade is still small;
+  - Already I feel that both in garden and house
+  - Day by day a fresher air moves.
+  - But most I love, lying near the window-side,
+  - to hear in their branches the sound of the autumn-wind.
+  title: Planting Bamboos
+- _poem: poems_in_depression_at_wei_village
+  text:
+  - I
+  - ''
+  - I hug my pillow and do not speak a word;
+  - In my empty room no sound stirs.
+  - Who knows that, all day a-bed,
+  - I am not ill and am not even asleep?
+  - ''
+  - II
+  - ''
+  - Turned to jade are the boy's rosy cheeks;
+  - To his sick temples the frost of winter clings....
+  - Do not wonder that my body sinks to decay;
+  - Though my limbs are old, my heart is older yet.
+  title: Poems in Depression, at Wei Village
+- _poem: rain
+  text:
+  - A.D. 815
+  - ''
+  - "Since I lived a stranger in the City of Hs\xFCn-yang"
+  - Hour by hour bitter rain has poured.
+  - On few days has the dark sky cleared;
+  - In listless sleep I have spent much time.
+  - The lake has widened till it almost joins the sky;
+  - The clouds sink till they touch the water's face.
+  - Beyond my hedge I hear the boatmen's talk;
+  - At the street-end I hear the fisher's song.
+  - Misty birds are lost in yellow air;
+  - Windy sails kick the white waves.
+  - In front of my gate the horse and carriage-way
+  - In a single night has turned into a river-bed.
+  title: Rain
+- _poem: regret_for_red_peonies
+  text:
+  - A melancholy walk among red peonies;
+  - When evening comes, only two flowers remain.
+  - They will not survive the morning wind;
+  - I regret their passing by the campfire's light.
+  title: Regret for Red Peonies
+- _poem: remembering_golden_bells
+  text:
+  - Ruined and ill--a man of two score;
+  - Pretty and guileless--a girl of three.
+  - 'Not a boy--but still better than nothing:'
+  - To soothe one's feeling--from time to time a kiss!
+  - There came a day--they suddenly took her from me;
+  - Her soul's shadow wandered I know not where.
+  - And when I remembered how just at the time she died
+  - She lisped strange sounds, beginning to learn to talk,
+  - Then I know that the ties of flesh and blood
+  - Only bind us to a load of grief and sorrow.
+  - At last, by thinking of the time before she was born,
+  - By thought and reason I drove the pain away.
+  - Since my heart forgot her, many days have passed
+  - And three times winter has changed to spring.
+  - This morning, for a little, the old grief came back,
+  - Because, in the road, I met her foster-nurse.
+  title: Remembering Golden Bells
+- _poem: resignation
+  text:
+  - Don't think of the past;
+  - It only awakens painful regrets.
+  - Don't think of the future;
+  - It paralyzes with uncertain longings.
+  - Better by day to sit like a sack in your chair;
+  - Better by night to lie like a stone in your bed.
+  - When food comes--open your mouth.
+  - When sleep comes--shut your eyes.
+  title: Resignation
+- _poem: sleeping_on_horseback
+  text:
+  - A.D. 822
+  - ''
+  - We had rode long and were still far from the inn;
+  - My eyes grew dim; for a moment I fell asleep.
+  - Under my right arm the whip still dangled;
+  - In my left hand the reins for an instant slackened.
+  - 'Suddenly I woke and turned to question my groom:'
+  - '"We have gone a hundred paces since you fell asleep."'
+  - Body and spirit for a while had exchanged place;
+  - Swift and slow had turned to their contraries.
+  - For these few steps that my horse had carried me
+  - Had taken in my dream countless aeons of time!
+  - True indeed is that saying of Wise Men
+  - '"A hundred years are but a moment of sleep."'
+  title: Sleeping on Horseback
+- _poem: the_beginning_of_summer
+  text:
+  - A.D. 815
+  - ''
+  - At the rise of summer a hundred beasts and trees
+  - Join in gladness that the season bids them thrive.
+  - Stags and does frolic in the deep woods;
+  - Snakes and insects are pleased by the rank grass.
+  - "Wing\xE8d birds love the thick leaves;"
+  - Scaly fish enjoy the fresh weeds.
+  - But to one place Summer forgot to come;
+  - I alone am left like a withered straw ...
+  - Banished to the world's end;
+  - Flesh and bone all in distant ways.
+  - From my native-place no tidings come;
+  - Rebel troops flood the land with war.
+  - Sullen grief, in the end, what will it bring?
+  - I am only wearing my own heart away.
+  - Better far to let both body and mind
+  - Blindly yield to the fate that Heaven made.
+  - "Hs\xFCn-yang abounds in good wine;"
+  - I will fill my cup and never let it be dry.
+  - On Pen River fish are cheap as mud;
+  - Early and late I will eat them, boiled and fried.
+  - With morning rice at the temple near the hill,
+  - And evening wine at the island on the lake ...
+  - Why should my thoughts turn to my native land?
+  - For in this place one could well end one's age.
+  title: The Beginning of Summer
+- _poem: the_chrysanthemums_in_the_eastern_garden
+  text:
+  - A.D. 812
+  - ''
+  - The days of my youth left me long ago;
+  - And now in their turn dwindle my years of prime.
+  - With what thoughts of sadness and loneliness
+  - I walk again in this cold, deserted place!
+  - In the midst of the garden long I stand alone;
+  - The sunshine, faint; the wind and dew chill.
+  - The autumn lettuce is tangled and turned to seed;
+  - The fair trees are blighted and withered away.
+  - All that is left are a few chrysanthemum-flowers
+  - That have newly opened beneath the wattled fence.
+  - I had brought wine and meant to fill my cup,
+  - When the sight of these made me stay my hand.
+  - I remember, when I was young,
+  - How easily my mood changed from sad to gay.
+  - If I saw wine, no matter what season,
+  - Before I drank it, my heart was already glad.
+  - But now that age comes,
+  - A moment of joy is harder and harder to get.
+  - And always I fear that when I am quite old
+  - The strongest liquor will leave me comfortless.
+  - Therefore I ask you, late chrysanthemum-flower
+  - At this sad season why do you bloom alone?
+  - Though well I know that it was not for my sake,
+  - Taught by you, for a while I will open my face.
+  title: The Chrysanthemums in the Eastern Garden
+- _poem: the_cranes
+  text:
+  - The western wind has blown but a few days;
+  - Yet the first leaf already flies from the bough.
+  - On the drying paths I walk in my thin shoes;
+  - In the first cold I have donned my quilted coat.
+  - Through shallow ditches the floods are clearing away;
+  - Through sparse bamboo trickles a slanting light.
+  - In the early dusk, down an alley of green moss,
+  - The garden-boy is leading the cranes home.
+  title: The Cranes
+- _poem: the_grand_houses_at_lo_yang
+  text:
+  - By woods and water, whose houses are these
+  - With high gates and wide-stretching lands?
+  - From their blue gables gilded fishes hang;
+  - By their red pillars carven coursers run.
+  - Their spring arbours, warm with caged mist;
+  - Their autumn yards with locked moonlight cold.
+  - To the stem of the pine-tree amber beads cling;
+  - The bamboo-branches ooze ruby-drops.
+  - Of lake and terrace who may the masters be?
+  - Staff-officers, Councillors-of-State.
+  - All their lives they have never come to see,
+  - But know their houses only from the bailiff's map.
+  title: The Grand Houses at Lo-yang
+- _poem: the_poem_on_the_wall
+  text:
+  - My clumsy poem on the inn-wall none cared to see.
+  - With bird-droppings and moss's growth the letters were blotched away.
+  - There came a guest with heart so full, that though a page to the Throne,
+  - He did not grudge with his broidered coat to wipe off the dust, and read.
+  title: The Poem on the Wall
+- _poem: the_spring_river
+  text:
+  - A.D. 820
+  - ''
+  - Heat and cold, dusk and dawn have crowded one upon the other;
+  - Suddenly I find it is two years since I came to Chung-chou.
+  - Through my closed doors I hear nothing but the morning and evening drum;
+  - From my upper windows all I see is the ships that come and go.
+  - In vain the orioles tempt me with their song to stray beneath the flowering trees;
+  - In vain the grasses lure me by their colour to sit beside the pond.
+  - There is one thing and one alone I never tire of watching--
+  - The spring river as it trickles over the stones and babbles past the rocks.
+  title: The Spring River
+- _poem: thinking_of_the_past
+  text:
+  - A.D. 833
+  - ''
+  - In an idle hour I thought of former days;
+  - And former friends seemed to be standing in the room.
+  - And then I wondered "Where are they now?"
+  - Like fallen leaves they have tumbled to the Nether Springs.
+  - Han Yu swallowed his sulphur pills,
+  - Yet a single illness carried him straight to the grave.
+  - "Y\xFCan Chen smelled autumn stone"
+  - But before he was old, his strength crumbled away.
+  - 'Master Tu possessed the "Secret of Health":'
+  - All day long he fasted from meat and spice.
+  - The Lord Ts'ui, trusting a strong drug,
+  - Through the whole winter wore his summer coat.
+  - Yet some by illness and some by sudden death ...
+  - All vanished ere their middle years were passed.
+  - ''
+  - Only I, who have never dieted myself
+  - Have thus protracted a tedious span of age,
+  - I who in young days
+  - Yielded lightly to every lust and greed;
+  - Whose palate craved only for the richest meat
+  - And knew nothing of bismuth or calomel.
+  - When hunger came, I gulped steaming food;
+  - When thirst came, I drank from the frozen stream.
+  - With verse I served the spirits of my Five Guts;
+  - With wine I watered the three Vital Spots.
+  - ''
+  - Day by day joining the broken clod
+  - I have lived till now almost sound and whole.
+  - There is no gap in my two rows of teeth;
+  - Limbs and body still serve me well.
+  - Already I have opened the seventh book of years;
+  - Yet I eat my fill and sleep quietly;
+  - I drink, while I may, the wine that lies in my cup,
+  - And all else commit to Heaven's care.
+  title: Thinking of the Past
+- _poem: visiting_the_hsi_lin_temple
+  text:
+  - I dismount from my horse at the Hsi-lin Temple;
+  - I throw the porter my slender riding-whip.
+  - In the morning I work at a Government office-desk;
+  - In the evening I become a dweller in the Sacred Hills.
+  - In the second month to the north of Kuang-lu
+  - The ice breaks and the snow begins to melt.
+  - On the southern plantation the tea-plant thrusts its sprouts;
+  - Through the northern sluice the veins of the spring ooze.
+  - ''
+  - '* * * * *'
+  - ''
+  - This year there is war in An-hui,
+  - In every place soldiers are rushing to arms.
+  - Men of learning have been summoned to the Council Board;
+  - Men of action are marching to the battle-line.
+  - Only I, who have no talents at all,
+  - Am left in the mountains to play with the pebbles of the stream.
+  title: Visiting the Hsi-lin Temple
+- _poem: watching_the_reapers
+  text:
+  - A.D. 806
+  - ''
+  - Tillers of the soil have few idle months;
+  - In the fifth month their toil is double-fold.
+  - 'A south-wind visits the fields at night:'
+  - Suddenly the hill is covered with yellow corn.
+  - Wives and daughters shoulder baskets of rice;
+  - Youths and boys carry the flasks of wine.
+  - Following after they bring a wage of meat
+  - To the strong reapers toiling on the southern hill,
+  - Whose feet are burned by the hot earth they tread,
+  - Whose backs are scorched by flames of the shining sky.
+  - Tired they toil, caring nothing for the heat,
+  - Grudging the shortness of the long summer day.
+  - A poor woman follows at the reapers' side
+  - With an infant child carried close to her breast.
+  - With her right hand she gleans the fallen grain;
+  - On her left arm a broken basket hangs.
+  - And I today ... by virtue of what right
+  - Have I never once tended field or tree?
+  - My government-pay is three hundred tons;
+  - At the year's end I have still grain in hand.
+  - Thinking of this, secretly I grew ashamed;
+  - And all day the thought lingered in my head.
+  title: Watching the Reapers
+- _poem: winter_night
+  text:
+  - A.D. 812
+  - ''
+  - My house is poor; those that I love have left me;
+  - My body is sick; I cannot join the feast.
+  - There is not a living soul before my eyes
+  - As I lie alone locked in my cottage room.
+  - My broken lamp burns with a feeble flame;
+  - My tattered curtains are crooked and do not meet.
+  - '"Tsek, tsek" on the door-step and window-sill'
+  - Again I hear the new snow fall.
+  - As I grow older, gradually I sleep less;
+  - I wake at midnight and sit up straight in bed.
+  - If I had not learned the "art of sitting and forgetting,"
+  - How could I bear this utter loneliness?
+  - Stiff and stark my body cleaves to the earth;
+  - Unimpeded my soul yields to Change.
+  - So has it been for four hateful years,
+  - Through one thousand and three hundred nights!
+  title: Winter Night

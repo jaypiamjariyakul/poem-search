@@ -1,0 +1,202 @@
+_poet: albert_pike
+metadata:
+  birth:
+    era: IS_AD
+    known: KNOWN_YEAR
+    num: 1809
+  death:
+    era: IS_AD
+    known: KNOWN_YEAR
+    num: 1891
+  name: Albert Pike
+poems:
+- _poem: home
+  text:
+  - Though the heart hath been sunken in folly and guilt--
+  - Though its hopes and its joys on earth have been split--
+  - Though its course hath become like the cataract's foam--
+  - Still, still it is holy, when thinking on Home.
+  - ''
+  - Though its tears have been shed like the rains of the spring--
+  - Though it may have grown loath to existence to cling--
+  - Oh, still a sweet thought like a shadow will come,
+  - When the eye of the mind turns again to its Home.
+  - ''
+  - Though the fire of the heart may have withered its core
+  - Unto ashes and dust--though the head have turned hoar
+  - Ere its time, as the surfs o'er the breakers that foam--
+  - Still, a tear will arise when we think upon Home.
+  title: Home
+- _poem: night_on_the_arkansas
+  text:
+  - Night comes upon the Arkansas, with long stride.
+  - Its dark and turbid waters roll along,
+  - Bearing wrecked trees and drift, deep, red, and wide;
+  - The heavy forest sleeps on either side,
+  - To the water's edge low-stooping; and among
+  - The patient stars the moon her lamp has hung,
+  - Fed with the spirit of the buried sun.
+  - No blue waves dance the stream's dark mass upon,
+  - Glittering like Beauty's sparkling, starry tears;
+  - No crest of foam, crowning the river dun,
+  - Its misty ridge of frozen light uprears;
+  - 'One sole relief in the great void appears:'
+  - A dark blue ridge, set sharp against the sky,
+  - Beyond the forest's utmost boundary.
+  title: Night on the Arkansas
+- _poem: sunset_in_arkansas
+  text:
+  - Sunset again! Behind the massy green
+  - Of the continuous oaks the sun hath fallen,
+  - And his last rays have struggled through, between
+  - The leaf-robed branches, as hopes intervene
+  - Amid grave cares. The western sky is wallen
+  - With shadowy mountains, built upon the marge
+  - Of the horizon, from eve's purple sheen,
+  - And thin, gray clouds, that insolently lean
+  - Their silver cones upon the crimson verge
+  - Of the high zenith, while their unseen base
+  - Is rocked by lightning. It will show its eye
+  - When dusky Night comes. Eastward, you can trace
+  - No stain, no spot of cloud upon a sky,
+  - Pure as an angel's brow.
+  - The winds have folded up their swift wings now,
+  - And, all asleep, high up in their cloud-cradle lie.
+  - ''
+  - Beneath the trees, the dusky, purple glooms
+  - Are growing deeper, more material,
+  - In windless solitude. The young flower-blooms
+  - Richly exhale their thin, invisible plumes
+  - Of odor, which they yield not at the call
+  - Of the hot sun. The birds all sleep within
+  - Unshaken nests; save the gray owl, that booms
+  - His plaintive cry, like one that mourns strange dooms;
+  - And the sad whippoorwill, with lonely din.
+  - There is a deep, calm beauty all around,
+  - A heavy, massive, melancholy look,
+  - A unison of lonely sight and sound,
+  - Which touch us, till the soul can hardly brook
+  - Its own sad feelings here.
+  - They do not wring from the full heart a tear,
+  - But give us heavy thoughts, like reading a sad book.
+  title: Sunset in Arkansas
+- _poem: tennessee
+  text:
+  - WRITTEN FOR MRS. W. BARROW.
+  - ''
+  - The sunset flings upon the sea
+  - Its golden gush of life and light;
+  - The waves with pleasant melody
+  - On the white sands are sparkling bright;
+  - Old Ocean, round his many isles,
+  - 'Like a fair infant sleeping, smiles:'
+  - So would I sleep, and dream of thee,
+  - My own, my native land, my Tennessee!
+  - ''
+  - Tall mountains with their snowy cones,
+  - Far inland, bathed in sunshine, blaze;
+  - Like gray-haired giants on their thrones,
+  - Crowned with the young dawn's golden rays.
+  - Toward them I lean, and fain would lie
+  - At the feet of those that pierce thy sky,
+  - Thou dearest land on earth to me,
+  - My own, my native land, my Tennessee!
+  - ''
+  - Landward and swift the sea-bird flies,
+  - Dipping his strong and nervous wings
+  - In the blue wave, as home he hies,
+  - A truant, from his wanderings.
+  - He goes to seek his gentle mate,
+  - 'His young, with longing eyes that wait:'
+  - So would I fain haste home to thee,
+  - My own, my native land, my Tennessee!
+  - ''
+  - Existence! 'tis but toil and strife--
+  - Yet I'll not murmur or repine,
+  - So that the sunset of my life,
+  - Sweet day, be clear and calm as thine;
+  - So that I take my last, long rest,
+  - 'Dear native land, in thy loved breast:'
+  - Land of the gallant and the free!
+  - My native, native land, my Tennessee!
+  title: Tennessee
+- _poem: to_the_moon
+  text:
+  - Oh quickly rise,
+  - Thou lovely and surpassing moon!
+  - And look into my eyes,
+  - Ere sober night too swiftly hies;
+  - Grant me this boon.
+  - ''
+  - Here I have kept,
+  - Watching for thy delaying light,
+  - (While others lay and slept,)
+  - As I at other times have wept,
+  - And called daylight.
+  - ''
+  - Yea, I have lain,
+  - And eastward turned my anxious gaze--
+  - But all thus far in vain;
+  - Not yet thy brilliant silver rain
+  - Hath shot its rays.
+  - ''
+  - The evening star
+  - Chid me to go unto my bed--
+  - Saying, 'He's yet afar,
+  - And hours will pass, or ere her car
+  - Be upward sped.'
+  - ''
+  - And she hath set
+  - Behind the western hills; and thou
+  - Hast not uprisen as yet,
+  - And trampled with thy silver feet
+  - The anarch brow,
+  - ''
+  - That doth uplift
+  - Upon the far and eastern marge
+  - Its high and snowy drift,
+  - The elements' eternal gift--
+  - The constant targe
+  - ''
+  - At which are sped
+  - And shivered all thine arrow-gleams--
+  - By which, likewise, are fed,
+  - And sent along their rocky bed,
+  - The mountain streams.
+  - ''
+  - Ah! here she comes!
+  - The stars, her ministers, grow pale,
+  - As upward from gray glooms,
+  - The queen of majesty illumes
+  - Rock, hill, and dale.
+  - ''
+  - Thy light is pure
+  - As love of children, gentle moon!
+  - Sorrow, it well can cure,
+  - And from its winter sadness lure
+  - The heart most lone.
+  - ''
+  - Now I can sleep,
+  - If thou wilt but vouchsafe to shine
+  - From thy untrodden deep,
+  - And pleasantly mine eye-lids steep
+  - In light divine.
+  - ''
+  - The stars that peer
+  - Behind their dimness at thine eye,
+  - And humbly sit and steer
+  - Their orbal boats around thy sphere,
+  - Love not as I.
+  - ''
+  - Adieu, adieu!
+  - For now my lids begin to droop,
+  - And from thy kingdom blue,
+  - Sleep's gentle and bewitching dew
+  - Doth kindly stoop.
+  - ''
+  - So now, good even!
+  - My worthless hymn of praise is sung;
+  - In truth my heart is given,
+  - O silver nautilus of heaven!
+  - Upon my tongue.
+  title: To the Moon

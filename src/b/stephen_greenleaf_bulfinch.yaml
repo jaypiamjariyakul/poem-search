@@ -1,0 +1,350 @@
+_poet: stephen_greenleaf_bulfinch
+metadata:
+  birth:
+    era: IS_AD
+    known: KNOWN_YEAR
+    num: 1809
+  death:
+    era: IS_AD
+    known: KNOWN_YEAR
+    num: 1870
+  name: Stephen Greenleaf Bulfinch
+poems:
+- _poem: jesus_before_pilate
+  text:
+  - I
+  - ''
+  - In Pilate's hall, by scornful Pharisees
+  - Surrounded, and by dark-browed Roman bands,
+  - Before the Procurator's footstool stands
+  - The Son of God, the glorious Prince of Peace.
+  - Alone he stands, his followers all have fled;
+  - In mockery o'er his limbs a robe is thrown
+  - Of regal purple; and a thorny crown
+  - Appears in scorn upon his sacred head.
+  - 'But calm he spake: From God my power proceeds,'
+  - Without his will thou canst not harm a hair
+  - Upon my brow; then patient will I bear
+  - The unrighteous punishment of holy deeds.
+  - I am a king, but not with mortal state.
+  - He said, and humbly died, the greatest of the great.
+  - ''
+  - II
+  - ''
+  - And oh, what beams of dignity and love
+  - Flowed o'er his sacred features, as he stood
+  - Calmly amid the foes who sought his blood,
+  - His eyes upturning to his home above!
+  - The haughty Judge with admiration gazed,
+  - And spoke him guiltless; but the frantic crowd
+  - Demand their victim's death with clamours loud
+  - As the fierce Scribes their stormy passions raised.
+  - Follower of Jesus! learn of him to bear
+  - Unmoved the fury of victorious foes;
+  - Though shame environ thee, and anguish close
+  - Thy dying eyes, yet shrink not; thou dost share
+  - Thy Master's sufferings; thou shalt share his rest;
+  - Oh learn of him to live, to die, and to be blest.
+  title: Jesus Before Pilate
+- _poem: jesus_walking_on_the_sea
+  text:
+  - Lord, in whose might the Saviour trod
+  - The dark and stormy wave;
+  - And trusted in his Father's arm,
+  - Omnipotent to save!
+  - ''
+  - When darkly round our footsteps rise
+  - The floods and storms of life,
+  - Send thou thy Spirit down, to still
+  - The elemental strife.
+  - ''
+  - Strong in our trust on thee reposed,
+  - The ocean-path we'll dare;
+  - Though waves around us rage and foam,
+  - Since thou art present there.
+  title: Jesus Walking on the Sea
+- _poem: morning
+  text:
+  - Now comes forth the glorious day
+  - Like a bridegroom richly dight,
+  - And before his flashing ray
+  - Flies the sullen vanquished night.
+  - Mountains, rills, with every voice
+  - In the universe, rejoice!
+  - Songs of grateful homage pay
+  - To the God who made the day.
+  - Mortal! wake; the task be thine,
+  - Nature's song of praise to join.
+  - ''
+  - Now the insect tribe awake,
+  - Moving on the busy wing,
+  - From the stream, the wood, the brake,
+  - Forth they wheel in many a ring;
+  - And the early birds their song
+  - Pour, each wood and vale along.
+  - Creatures all of God's right hand,
+  - Tribes of air, and sea and land,
+  - To their sport and labour rise
+  - When the morning tints the skies.
+  - ''
+  - They to common tasks go forth;--
+  - Man, to thee, the loved of heaven,
+  - Is a work of noble worth,
+  - Boundless toil, and glory given.
+  - Rise, to meet Temptation's power;
+  - Stand, in Passion's wildest hour;
+  - Fast as danger round thee grows,
+  - Gather strength from conquered foes;
+  - Tread the path thy Leader trod,
+  - Pressing on to Peace, to God.
+  - ''
+  - Wake thee, mortal! Ere the Sun
+  - Sink beneath the golden West,
+  - Must a toilsome course be run;
+  - Think not, child of earth, to rest.
+  - Rough the path, and steep, and hard;
+  - Bright, though distant, thy reward;
+  - Fear not, pause not, yield not now,
+  - Soon that wreath shall twine thy brow.
+  - Child of Heaven! there fix thine eyes;
+  - Onward, onward to the prize!
+  title: Morning
+- _poem: new_england
+  text:
+  - Oh who upon his lips could lay
+  - The seal of caution strong,
+  - And calmly give the slander way
+  - That does his country wrong?
+  - Who can restrain the burning word,
+  - The fearless glance of youth,
+  - When each indignant thought is stirred
+  - To witness to the truth?
+  - ''
+  - New England! glorious native land!
+  - When false to thee I prove,
+  - Then palsied be my faithless hand,
+  - My lips forget to move!
+  - When thou art challenged, shall my voice
+  - In thy good cause forbear?
+  - No! be a nobler part my choice,
+  - Here--ever--everywhere.
+  - ''
+  - Home of the good, the brave, the wise,
+  - Bold youth and beauty bright,
+  - The Sun, as on his course he hies
+  - Beholds no lovelier sight.
+  - Italia's vales with perfume glow
+  - From every flowery tree,
+  - But ne'er those lovely valleys know
+  - The breath of Liberty.
+  - ''
+  - Bright beams the sun on Syria's plains,
+  - Where ancient prophets trod,
+  - And held, in Nature's forest fanes,
+  - High converse with their God.
+  - But holier are the hills that bind
+  - Thy stormy ocean shore,
+  - For there the sacred human mind
+  - Knows its own strength once more.
+  - ''
+  - There, in the cottage and the hall,
+  - As bursts the morning ray,
+  - The hymn of praise ascends from all
+  - To him who gives the day.
+  - There, as the evening sun declines
+  - They join in harmless glee;
+  - On all the beam of pleasure shines,
+  - For all alike are free.
+  - ''
+  - Yet if I love thee, native land!
+  - Is the bright South less dear?
+  - Can I not prize the lofty band
+  - Of generous spirits here?
+  - Souls warm with honour's sacred fire!
+  - Hearts true in friendship known!
+  - Fearless I strike the patriot lyre--
+  - Its spirit is your own.
+  title: New England
+- _poem: the_aurora_borealis
+  text:
+  - Amid the majesty of night,
+  - What splendid vision strikes my eyes,
+  - In glory bursting on the sight,
+  - Forth from the northern skies?
+  - ''
+  - Is it the cloud of shadowy mist
+  - That folded Loda's spirit form,
+  - The warrior from his toil dismissed,
+  - "Or d\xE6mon of the storm?"
+  - ''
+  - No! not to Superstition's sprites,
+  - Wild offspring of the human brain,
+  - Be these ascribed, the loftiest rites
+  - In Nature's holiest fane!
+  - ''
+  - Nor let unmeaning wonder eye
+  - This glorious child of light and air;
+  - The majesty of Deity
+  - Is manifested there!
+  - ''
+  - O'er all the widespread northern skies,
+  - How glows and waves that heavenly light,
+  - Where dome, and arch, and column rise
+  - Magnificently bright!
+  - ''
+  - Magnificent, yet mild, it seems;
+  - Not dazzling as the orb of day,
+  - More like the soft moon's silvery beams,
+  - Its calm, ethereal ray.
+  - ''
+  - And every thing is calm around;
+  - '''Tis Nature''s stillest, holiest hour!'
+  - The cloudless sky, with bright stars crowned,
+  - Tells of its Maker's power.
+  - ''
+  - E'en thus the light of Christian truth
+  - Shines o'er our path, in mercy given,
+  - To guide the erring steps of youth
+  - From earth's vain joys, to Heaven.
+  - ''
+  - And thus, O Father! may the light
+  - Of virtuous deeds and pious love
+  - Beam on our course, through trouble's night,
+  - And point our path above!
+  title: The Aurora Borealis
+- _poem: the_dying_year
+  text:
+  - The sunny Summer days have fled,
+  - And passed is Autumn's changeful cheer,
+  - And Winter's blasts around us shed
+  - The tokens of the Dying Year.
+  - ''
+  - '"The Dying Year!" Oh many a spell'
+  - In those brief words hath memory laid;
+  - Of joy those simple accents tell--
+  - But joy o'ercast by sorrow's shade.
+  - ''
+  - For oh, how many a hope that smiled
+  - Bright in the year's first opening ray,
+  - Has left the heart it then beguiled
+  - To darkness and to grief a prey.
+  - ''
+  - As the swift months their course have trod,
+  - How many a youth, in life's gay bloom,
+  - Has heard the mandate of his God,
+  - The summons to an early tomb.
+  - ''
+  - The infant, when the year was new,
+  - In bright and sinless beauty shone.
+  - Like some frail drop of glittering dew,
+  - That infant smiled;--like that, 'tis gone.
+  - ''
+  - And manhood's stately head hath bowed,
+  - And female grace in slumber lies;
+  - Yet through bereavement's darkest cloud
+  - Faith sees the light of heaven arise.
+  - ''
+  - Thus passes life; but not alone
+  - Does sorrow claim the parting year;
+  - Full many a joy its hours have known,
+  - The earnest of a brighter sphere.
+  - ''
+  - Such joy has thrilled the lover's breast,
+  - At the dear word, half said, half sighed,
+  - When to a faithful heart he pressed
+  - His own betrothed, his blushing bride.
+  - ''
+  - And such the father's hour of bliss
+  - When first he owned a father's name,
+  - With fond affection's hallowed kiss
+  - Answering his infant's tender claim.
+  - ''
+  - Such hours have been; nor these alone,
+  - Thou passing year, thy course have filled;
+  - For themes of rapture all thine own
+  - The patriot's grateful breast have thrilled.
+  - ''
+  - Who can forget, how darkly rose,
+  - In doubt and fear, thy earlier day?
+  - Who fail to bless the power that throws
+  - On thy decline a peaceful ray?
+  - ''
+  - High swelled dissension's maddening cry;
+  - And listening with prophetic fear,
+  - In every breeze that wandered by
+  - We seemed the clash of steel to hear.
+  - ''
+  - We saw, in fancy's visions wild,
+  - Our land's best blood in slaughter poured;
+  - The mother clasp her orphan child,
+  - And curse a brother's guilty sword.
+  - ''
+  - Then rung each rival battle cry,
+  - The dirge of peace, and law, and right;
+  - And rival standards lit the sky,
+  - The beacons of the stormy fight.
+  - ''
+  - The vision passed. The hill, the vale,
+  - In peace and freedom joyful lie;
+  - And gently floats upon the gale
+  - The hum of tranquil industry.
+  - ''
+  - And still, bright flag! our fathers' pride!
+  - Thy old heroic place is thine.
+  - On castled height, and foaming tide,
+  - Still dost thou freely, proudly shine.
+  - ''
+  - My Country! lives the son of shame
+  - Who would not give his life for thee?
+  - My Country! dearest, holiest name!
+  - Still art thou great, united, free.
+  - ''
+  - My Country! By the children's love,
+  - Whose blood for thee flowed forth like wine,
+  - By Him, thy guardian power above.
+  - Still by that glorious Union thine!
+  - ''
+  - And ye, who with the opening year,
+  - Careless peruse this humble lay;
+  - If to your hearts that land be dear,
+  - Where first ye hailed the joyous day;--
+  - ''
+  - For that fair heritage ye claim
+  - Seek the best gift that Heaven bestows,
+  - More glorious than the Conqueror's name,
+  - The honour that from virtue flows.
+  - ''
+  - May health and joy around you smile,
+  - As glides away the dawning year;
+  - And not a thought of grief beguile
+  - Your eyes of one bright, transient tear.
+  - ''
+  - The minstrel's wish is breathed; the lyre
+  - He rudely woke may sleep once more.
+  - Quenched is his momentary fire,
+  - The chords are hushed, the song is o'er.
+  - ''
+  - December 31, 1833.
+  title: The Dying Year
+- _poem: thoughts_on_the_saviour
+  text:
+  - O suffering friend of human kind!
+  - How, as the fatal hour drew near,
+  - Came thronging on thy holy mind
+  - The images of grief and fear!
+  - ''
+  - Gethsemane's sad midnight scene,
+  - The faithless friends, the exulting foes,
+  - The thorny crown, the insult keen,
+  - The scourge, the cross, before thee rose.
+  - ''
+  - Did not thy spirit sink dismayed,
+  - As the dark vision o'er it came;
+  - And though in sinless strength arrayed,
+  - Turn shuddering from the death of shame?
+  - ''
+  - But onward still, through scorn and dread,
+  - Didst thou thy Father's call obey,
+  - Steadfast thy path of duty tread,
+  - And rise, through death, to endless day.
+  title: Thoughts on the Saviour

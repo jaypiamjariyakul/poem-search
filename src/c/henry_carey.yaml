@@ -1,0 +1,77 @@
+_poet: henry_carey
+metadata:
+  birth:
+    era: IS_AD
+    known: KNOWN_YEAR
+    num: 1687
+  death:
+    era: IS_AD
+    known: KNOWN_YEAR
+    num: 1743
+  name: Henry Carey
+poems:
+- _poem: sally_in_our_alley
+  text:
+  - Of all the Girls that are so smart
+  - There's none like pretty Sally,
+  - She is the Darling of my Heart,
+  - And she lives in our Alley.
+  - There is no Lady in the Land
+  - Is half so sweet as Sally,
+  - She is the Darling of my Heart,
+  - And she lives in our Alley.
+  - ''
+  - Her Father he makes Cabbage-nets,
+  - And through the Streets does cry 'em;
+  - Her Mother she sells Laces long,
+  - 'To such as please to buy ''em:'
+  - But sure such Folks could ne'er beget
+  - So sweet a Girl as Sally!
+  - She is the Darling of my Heart,
+  - And she lives in our Alley.
+  - ''
+  - When she is by I leave my Work,
+  - (I love her so sincerely)
+  - My Master comes like any Turk,
+  - And bangs me most severely; But,
+  - let him bang his Belly full,
+  - I'll bear it all for Sally;
+  - She is the Darling of my Heart,
+  - And she lives in our Alley.
+  - ''
+  - Of all the Days that's in the Week,
+  - I dearly love but one Day--
+  - And that's the Day that comes betwixt
+  - A Saturday and Monday;
+  - For then I'm drest, all in my best,
+  - To walk abroad with Sally;
+  - She is the Darling of my Heart,
+  - And she lives in our Alley.
+  - ''
+  - My Master carries me to Church,
+  - And often am I blamed,
+  - Because I leave him in the lurch,
+  - 'As soon as Text is named:'
+  - I leave the Church in Sermon time,
+  - And slink away to Sally;
+  - She is the Darling of my Heart,
+  - And she lives in our Alley.
+  - ''
+  - When Christmas comes about again,
+  - O then I shall have Money;
+  - I'll hoard it up, and Box and all
+  - 'I''ll give it to my Honey:'
+  - And, would it were ten thousand Pounds;
+  - I'd give it all to Sally;
+  - She is the Darling of my Heart,
+  - And she lives in our Alley.
+  - ''
+  - My Master and the Neighbours all,
+  - Make game of me and Sally;
+  - And (but for her) I'd better be
+  - 'A Slave and row a Galley:'
+  - But when my seven long Years are out,
+  - O then I'll marry Sally!
+  - O then we'll wed and then we'll bed--
+  - But not in our Alley.
+  title: Sally in Our Alley

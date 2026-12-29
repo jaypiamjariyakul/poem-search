@@ -1,0 +1,125 @@
+_poet: andrew_marvell
+metadata:
+  birth:
+    era: IS_AD
+    known: KNOWN_YEAR
+    num: 1621
+  death:
+    era: IS_AD
+    known: KNOWN_YEAR
+    num: 1678
+  name: Andrew Marvell
+poems:
+- _poem: the_definition_of_love
+  text:
+  - MY Love is of a birth as rare
+  - As 'tis, for object, strange and high;
+  - It was begotten by Despair,
+  - Upon Impossibility.
+  - ''
+  - Magnanimous Despair alone
+  - Could show me so divine a thing,
+  - Where feeble hope could ne'er have flown,
+  - But vainly flapped its tinsel wing.
+  - ''
+  - And yet I quickly might arrive
+  - Where my extended soul is fixed;
+  - But Fate does iron wedges drive,
+  - And always crowds itself betwixt.
+  - ''
+  - For Fate with jealous eye does see
+  - Two perfect loves, nor lets them close;
+  - Their union would her ruin be,
+  - And her tyrannic power depose.
+  - ''
+  - And therefore her decrees of steel
+  - Us as the distant poles have placed,
+  - (Though Love's whole world on us doth wheel),
+  - Not by themselves to be embraced,
+  - ''
+  - Unless the giddy heaven fall,
+  - And earth some new convulsion tear.
+  - And, us to join, the world should all
+  - Be cramp'd into a planisphere.
+  - ''
+  - As lines, so love's oblique, may well
+  - 'Themselves in every angle greet :'
+  - But ours, so truly parallel,
+  - Though infinite, can never meet.
+  - ''
+  - Therefore the love which us doth bind,
+  - But Fate so enviously debars,
+  - Is the conjunction of the mind,
+  - And opposition of the stars.
+  title: The Definition of Love
+- _poem: the_mower_to_the_glo_worms
+  text:
+  - Ye living Lamps, by whose dear light
+  - The Nightingale does sit so late,
+  - And studying all the Summer-night,
+  - Her matchless Songs does meditate;
+  - ''
+  - Ye Country Comets, that portend
+  - No War, nor Princes funeral,
+  - Shining unto no higher end
+  - Then to presage the Grasses fall;
+  - ''
+  - Ye Glo-worms, whose officious Flame
+  - To wandring Mowers shows the way,
+  - That in the Night have lost their aim,
+  - And after foolish Fires do stray;
+  - ''
+  - Your courteous Lights in vain you wast,
+  - Since Juliana here is come,
+  - For She my Mind hath so displac'd
+  - That I shall never find my home.
+  title: The Mower to the Glo-Worms
+- _poem: to_his_coy_mistress
+  text:
+  - Had we but world enough, and time,
+  - This coyness, Lady, were no crime.
+  - We would sit down and think which way
+  - To walk and pass our long love's day.
+  - Thou by the Indian Ganges' side
+  - 'Shouldst rubies find: I by the tide'
+  - Of Humber would complain. I would
+  - Love you ten years before the Flood,
+  - And you should, if you please, refuse
+  - Till the conversion of the Jews.
+  - My vegetable love should grow
+  - Vaster than empires, and more slow;
+  - An hundred years should go to praise
+  - Thine eyes and on thy forehead gaze;
+  - Two hundred to adore each breast;
+  - But thirty thousand to the rest;
+  - An age at least to every part,
+  - And the last age should show your heart;
+  - For, Lady, you deserve this state,
+  - Nor would I love at lower rate.
+  - But at my back I always hear
+  - Time's winged chariot hurrying near;
+  - And yonder all before us lie
+  - Deserts of vast eternity.
+  - Thy beauty shall no more be found,
+  - Nor, in thy marble vault, shall sound
+  - 'My echoing song: then worms shall try'
+  - That long preserved virginity,
+  - And your quaint honour turn to dust,
+  - 'And into ashes all my lust:'
+  - The grave's a fine and private place,
+  - But none, I think, do there embrace.
+  - Now therefore, while the youthful hue
+  - Sits on thy skin like morning dew,
+  - And while thy willing soul transpires
+  - At every pore with instant fires,
+  - Now let us sport us while we may,
+  - And now, like amorous birds of prey,
+  - Rather at once our time devour
+  - Than languish in his slow-chapt power.
+  - Let us roll all our strength and all
+  - Our sweetness up into one ball,
+  - And tear our pleasures with rough strife
+  - 'Thorough the iron gates of life:'
+  - Thus, though we cannot make our sun
+  - Stand still, yet we will make him run.
+  title: To His Coy Mistress

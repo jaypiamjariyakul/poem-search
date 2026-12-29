@@ -1,0 +1,226 @@
+_poet: nellie_seelye_evans
+metadata:
+  birth:
+    era: IS_AD
+    known: KNOWN_YEAR
+    num: 1859
+  death:
+    era: IS_AD
+    known: KNOWN_YEAR
+    num: 1929
+  name: Nellie Seelye Evans
+poems:
+- _poem: a_sunset
+  text:
+  - Across a sea of splendor
+  - An emerald ship sailed fast,
+  - Upon her deck an elfin crew,
+  - A star tipped every mast.
+  - ''
+  - Beside her were five golden swan
+  - Whose wings outsped the breeze,
+  - And deep beneath that magic sea,
+  - Red grew the coral trees.
+  - ''
+  - Rare finny creatures of strange hues,
+  - And shapes of awesome mien,
+  - Disported in the purple depths
+  - Of ocean's sunless stream.
+  - ''
+  - Lo! in a breath all passed away,
+  - And on the ashy sky
+  - A shield of burnished copper hung,
+  - Embossed with heraldry.
+  - ''
+  - A city like fair Troy there seemed,
+  - Guarded by warriors bold,
+  - And tall Achilles in his tent
+  - With Agamemnon old.
+  - ''
+  - Blood-red the shield became, as if
+  - The thought of that old strife
+  - Had crimsoned all the heavens in scorn
+  - Of this tame modern life.
+  - ''
+  - Dusk came, the scarlet faded out
+  - Behind the Autumn trees,
+  - And life seemed larger that the soul
+  - Had glimpse of scenes like these.
+  title: A Sunset
+- _poem: arizona_cactus
+  text:
+  - Where pale mirages shift and fade,
+  - Across the desert's shadeless waste,
+  - Doomed like prisoners they stand,
+  - Rank on rank in shape grotesque.
+  - ''
+  - Here a twisted club uplifted
+  - Fitted for a Titan's hand,
+  - There a dial finger marking
+  - The burning hours on the sand.
+  - ''
+  - Through the torrid days in silence
+  - Pulses white the quivering air,
+  - Dream they not of streams that rush
+  - Through the dewy meadows greenly fair?
+  - ''
+  - Creatures of some fell enchantment
+  - Such as haunt a goblin tale,
+  - Spectral when the moon is furling
+  - Overhead her crescent sail.
+  - ''
+  - Nature's outcast children these,
+  - Naked, fled to desert land,
+  - Ishmaelites, and thus forever
+  - Springs a sword within their hand.
+  title: Arizona Cactus
+- _poem: aurora_borealis
+  text:
+  - There is a flower of climate rare,
+  - That never bloomed for me,
+  - I searched the wood, I searched the moor,
+  - I robbed the emerald sea.
+  - ''
+  - Alone upon an icy coast,
+  - By Arctic's hem it grows,
+  - Its beauty is intoxicant
+  - To those who brave the snows.
+  - ''
+  - But when the Bear shines clear and high
+  - I dream of Polar night.
+  - Wherein this wondrous flower blooms
+  - In sheaves of rainbow light.
+  title: Aurora Borealis
+- _poem: christ_the_consoler
+  text:
+  - The Christ I know no priesthood has,
+  - No altar and no alms,
+  - He has no hour for liturgies,
+  - Or incense breathing psalms.
+  - There are so many broken hearts,
+  - So much despair and sin,
+  - So many weary little ones
+  - That He must gather in,
+  - And dry their tears, and on his breast
+  - Hush them at length to sleep.
+  - The Christ I know a brother is
+  - To those who work and weep.
+  title: Christ the Consoler
+- _poem: life
+  text:
+  - How came? How fled?
+  - Viewless, unseen,
+  - As squadrons of ether
+  - That convoy a dream.
+  - Soft came, soft fled,
+  - The chrysalis swings,
+  - Wrecked is its satin whorl
+  - Empty of wings.
+  title: Life
+- _poem: love_in_winter
+  text:
+  - December is not bleak to me,
+  - There's bud and bloom on every tree;
+  - And lo! beyond these wintry skies
+  - The dearer April of her eyes!
+  title: Love in Winter
+- _poem: my_lady_hyacinth
+  text:
+  - Jars of purple, pearl, and blue,
+  - Quick she fills with nectared dew;
+  - All the odors Summer knows
+  - On cold April she bestows.
+  - ''
+  - Lifeless though the garden be,
+  - Here she holds a quaint levee;
+  - Lords and ladies, courtiers gay,
+  - Nodding plumes in rich array.
+  - ''
+  - Now within my quiet room,
+  - Two in royal colors bloom,
+  - Sent by neighbor kind and wise,
+  - Prophecy of Paradise!
+  title: My Lady Hyacinth
+- _poem: spring
+  text:
+  - The lawn's green silk is softly drawn
+  - About the garden beds,
+  - Pinned here and there with daisy disks,
+  - And dandelion's heads.
+  - O! I would be a thing with wings
+  - Forgotten or despised!
+  - If only I might fly an hour
+  - Under these warm Spring skies!
+  title: Spring
+- _poem: summer
+  text:
+  - The pollen on a bee's wing,
+  - His hum against the pane,
+  - Are hints that Summer thinks of us,
+  - Would woo us back again
+  - To old beliefs we had in dawns,
+  - In sunsets, and in dew--
+  - Before this hurry blotted out
+  - The primal me and you.
+  title: Summer
+- _poem: sunrise_on_mt_rainier
+  text:
+  - I saw a new Apocalypse!
+  - The Seraphim, the Sea
+  - Of pearl and fire mingled,
+  - The gates of God--while He
+  - In awful splendor waited
+  - For morning to unfold.
+  - Be lifted, O my trembling soul!
+  - Be wise, be pure, be bold!
+  title: Sunrise on Mt. Rainier
+- _poem: to_a_child_two_years_old
+  text:
+  - Thy soul's a fountain, crystal clear,
+  - With lilies set about,
+  - Where rainbow bubbles, like thy mirth,
+  - Go dancing in and out.
+  - ''
+  - The shadows that thy spirit knows,
+  - Are cast by seraph's wings,
+  - Thou seemest in this sunny air,
+  - The soul of happy things.
+  - ''
+  - Hid in the azure robe of June,
+  - We found thee, darling one,
+  - The last, the best, most perfect rose,
+  - She left beneath the sun.
+  title: To a Child, Two Years Old
+- _poem: to_mother
+  text:
+  - As some still saint in cloistered niche
+  - Had walked the world again,
+  - Bearing the incense of sweet deeds
+  - Among the haunts of men;
+  - So does she bless, and, canonized
+  - In calender of home--
+  - Finds each day holy, and low roof
+  - Fair as cathedral dome.
+  title: To Mother
+- _poem: under_oregon_pines
+  text:
+  - The soul of the trees is mine,
+  - I feel each leaf and stem
+  - Stir with the pulse earth-mother gives
+  - To oak and elm.
+  - ''
+  - But best loved thou, O Pine,
+  - Whose quickening breath
+  - Pungent and wild is to my sense,
+  - And sweet in death!
+  - ''
+  - Here in thy shade--
+  - I ask no holier place--
+  - To lie with folded hands,
+  - And peaceful face.
+  - ''
+  - No stone or marble cold
+  - To shadow me,
+  - Hushed, guarded, sentried,
+  - And by thee!
+  title: Under Oregon Pines

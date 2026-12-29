@@ -1,0 +1,86 @@
+_poet: elinor_wylie
+metadata:
+  birth:
+    era: IS_AD
+    known: KNOWN_YEAR
+    num: 1885
+  death:
+    era: IS_AD
+    known: KNOWN_YEAR
+    num: 1928
+  name: Elinor Wylie
+poems:
+- _poem: beauty
+  text:
+  - Say not of Beauty she is good,
+  - Or aught but beautiful,
+  - Or sleek to doves' wings of the wood
+  - Her wild wings of a gull.
+  - ''
+  - Call her not wicked; that word's touch
+  - Consumes her like a curse;
+  - But love her not too much, too much,
+  - For that is even worse.
+  - ''
+  - O, she is neither good nor bad,
+  - But innocent and wild!
+  - Enshrine her and she dies, who had
+  - The hard heart of a child.
+  title: Beauty
+- _poem: the_tortoise_in_eternity
+  text:
+  - Within my house of patterned horn
+  - I sleep in such a bed
+  - As men may keep before they're born
+  - And after they are dead.
+  - ''
+  - Sticks and stones may break their bones,
+  - And words may make them bleed;
+  - There is not one of them who owns
+  - An armor to his need.
+  - ''
+  - Tougher than hide or lozenged bark,
+  - Snow-storm and thunder proof,
+  - And quick with sun, and thick with dark,
+  - Is this my darling roof.
+  - ''
+  - Men's troubled dreams of death and birth
+  - Pulse mother-o'-pearl to black;
+  - I bear the rainbow bubble Earth
+  - Square on my scornful back.
+  title: The Tortoise in Eternity
+- _poem: winter_sleep
+  text:
+  - When against earth a wooden heel
+  - Clicks as loud as stone and steel,
+  - When snow turns flour instead of flakes,
+  - And frost bakes clay as fire bakes,
+  - When the hard-bitten fields at last
+  - Crack like iron flawed in the cast,
+  - When the world is wicked and cross and old,
+  - I long to be quit of the cruel cold.
+  - ''
+  - Little birds like bubbles of glass
+  - Fly to other Americas,
+  - Birds as bright as sparkles of wine
+  - Fly in the night to the Argentine,
+  - Birds of azure and flame-birds go
+  - 'To the tropical Gulf of Mexico:'
+  - They chase the sun, they follow the heat,
+  - It is sweet in their bones, O sweet, sweet, sweet!
+  - It's not with them that I'd love to be,
+  - But under the roots of the balsam tree.
+  - ''
+  - Just as the spiniest chestnut-burr
+  - Is lined within with the finest fur,
+  - So the stony-walled, snow-roofed house
+  - Of every squirrel and mole and mouse
+  - Is lined with thistledown, sea-gull's feather,
+  - Velvet mullein-leaf, heaped together
+  - With balsam and juniper, dry and curled,
+  - Sweeter than anything else in the world.
+  - O what a warm and darksome nest
+  - Where the wildest things are hidden to rest;
+  - It's there that I'd love to lie and sleep,
+  - Soft, soft, soft, and deep, deep, deep!
+  title: Winter Sleep

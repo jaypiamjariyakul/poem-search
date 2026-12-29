@@ -1,0 +1,405 @@
+_poet: herman_melville
+metadata:
+  birth:
+    era: IS_AD
+    known: KNOWN_YEAR
+    num: 1819
+  death:
+    era: IS_AD
+    known: KNOWN_YEAR
+    num: 1891
+  name: Herman Melville
+poems:
+- _poem: america
+  text:
+  - I
+  - ''
+  - Where the wings of a sunny Dome expand
+  - I saw a Banner in gladsome air--
+  - Starry, like Berenice's Hair--
+  - Afloat in broadened bravery there;
+  - With undulating long-drawn flow,
+  - As tolled Brazilian billows go
+  - Voluminously o'er the Line.
+  - The Land reposed in peace below;
+  - The children in their glee
+  - Were folded to the exulting heart
+  - Of young Maternity.
+  - ''
+  - II
+  - ''
+  - Later, and it streamed in fight
+  - When tempest mingled with the fray,
+  - And over the spear-point of the shaft
+  - I saw the ambiguous lightning play.
+  - 'Valor with Valor strove, and died:'
+  - Fierce was Despair, and cruel was Pride;
+  - And the lorn Mother speechless stood,
+  - Pale at the fury of her brood.
+  - ''
+  - III
+  - ''
+  - Yet later, and the silk did wind
+  - Her fair cold form;
+  - Little availed the shining shroud,
+  - Though ruddy in hue, to cheer or warm.
+  - A watcher looked upon her low, and said--
+  - She sleeps, but sleeps, she is not dead.
+  - But in that sleeps contortion showed
+  - The terror of the vision there--
+  - A silent vision unavowed,
+  - Revealing earth's foundation bare,
+  - And Gorgon in her hidden place.
+  - It was a thing of fear to see
+  - So foul a dream upon so fair a face,
+  - And the dreamer lying in that starry shroud.
+  - ''
+  - IV
+  - ''
+  - But from the trance she sudden broke--
+  - The trance, or death into promoted life;
+  - At her feet a shivered yoke,
+  - And in her aspect turned to heaven
+  - No trace of passion or of strife--
+  - A clear calm look. It spake of pain,
+  - But such as purifies from stain--
+  - Sharp pangs that never come again--
+  - And triumph repressed by knowledge meet,
+  - Power dedicate, and hope grown wise,
+  - And youth matured for age's seat--
+  - Law on her brow and empire in her eyes.
+  - So she, with graver air and lifted flag;
+  - While the shadow, chased by light,
+  - Fled along the far-drawn height,
+  - And left her on the crag.
+  title: America
+- _poem: art
+  text:
+  - In placid hours well-pleased we dream
+  - Of many a brave unbodied scheme.
+  - But form to lend, pulsed life create,
+  - 'What unlike things must meet and mate:'
+  - A flame to melt--a wind to freeze;
+  - Sad patience--joyous energies;
+  - Humility--yet pride and scorn;
+  - Instinct and study; love and hate;
+  - Audacity--reverence. These must mate,
+  - And fuse with Jacob's mystic heart,
+  - To wrestle with the angel--Art.
+  title: Art
+- _poem: aurora_borealis
+  text:
+  - Commemorative of the Dissolution of Armies at the Peace
+  - ''
+  - --May, 1865
+  - ''
+  - What power disbands the Northern Lights
+  - After their steely play?
+  - The lonely watcher feels an awe
+  - Of Nature's sway,
+  - As when appearing,
+  - He marked their flashed uprearing
+  - In the cold gloom--
+  - Retreatings and advancings,
+  - (Like dallyings of doom),
+  - Transitions and enhancings,
+  - And bloody ray.
+  - ''
+  - The phantom-host has faded quite,
+  - Splendor and Terror gone--
+  - Portent or promise--and gives way
+  - To pale, meek Dawn;
+  - The coming, going,
+  - Alike in wonder showing--
+  - Alike the God,
+  - Decreeing and commanding
+  - The million blades that glowed,
+  - The muster and disbanding--
+  - Midnight and Morn.
+  title: Aurora Borealis
+- _poem: balls_bluff
+  text:
+  - A Reverie
+  - ''
+  - --October, 1861
+  - ''
+  - One noonday, at my window in the town,
+  - I saw a sight--saddest that eyes can see--
+  - Young soldiers marching lustily
+  - Unto the wars,
+  - With fifes, and flags in mottoed pageantry;
+  - While all the porches, walks, and doors
+  - Were rich with ladies cheering royally.
+  - ''
+  - They moved like Juny morning on the wave,
+  - Their hearts were fresh as clover in its prime
+  - (It was the breezy summer time),
+  - Life throbbed so strong,
+  - How should they dream that Death in a rosy clime
+  - Would come to thin their shining throng?
+  - Youth feels immortal, like the gods sublime.
+  - ''
+  - Weeks passed; and at my window, leaving bed,
+  - By night I mused, of easeful sleep bereft,
+  - On those brave boys (Ah War! thy theft);
+  - Some marching feet
+  - Found pause at last by cliffs Potomac cleft;
+  - Wakeful I mused, while in the street
+  - Far footfalls died away till none were left.
+  title: Ball's Bluff
+- _poem: chattanooga
+  text:
+  - November, 1863
+  - ''
+  - A kindling impulse seized the host
+  - Inspired by heaven's elastic air;
+  - Their hearts outran their General's plan,
+  - Though Grant commanded there--
+  - Grant, who without reserve can dare;
+  - And "Well, go on and do your will,"
+  - 'He said, and measured the mountain then:'
+  - So master-riders fling the rein--
+  - But you must know your men.
+  - ''
+  - On yester-morn in grayish mist,
+  - Armies like ghosts on hills had fought,
+  - And rolled from the cloud their thunders loud
+  - 'The Cumberlands far had caught:'
+  - Today the sunlit steeps are sought.
+  - Grant stood on cliffs whence all was plain,
+  - And smoked as one who feels no cares;
+  - But mastered nervousness intense
+  - Alone such calmness wears.
+  - ''
+  - The summit-cannon plunge their flame
+  - Sheer down the primal wall,
+  - But up and up each linking troop
+  - In stretching festoons crawl--
+  - Nor fire a shot. Such men appall
+  - The foe, though brave. He, from the brink,
+  - Looks far along the breadth of slope,
+  - And sees two miles of dark dots creep,
+  - And knows they mean the cope.
+  - ''
+  - He sees them creep. Yet here and there
+  - Half hid 'mid leafless groves they go;
+  - As men who ply through traceries high
+  - Of turreted marbles show--
+  - So dwindle these to eyes below.
+  - But fronting shot and flanking shell
+  - Sliver and rive the inwoven ways;
+  - High tops of oaks and high hearts fall,
+  - But never the climbing stays.
+  - ''
+  - From right to left, from left to right
+  - They roll the rallying cheer--
+  - Vie with each other, brother with brother,
+  - Who shall the first appear--
+  - What color-bearer with colors clear
+  - In sharp relief, like sky-drawn Grant,
+  - Whose cigar must now be near the stump--
+  - While in solicitude his back
+  - Heaps slowly to a hump.
+  - ''
+  - Near and more near; till now the flags
+  - Run like a catching flame;
+  - And one flares highest, to peril nighest--
+  - 'He means to make a name:'
+  - Salvos! they give him his fame.
+  - The staff is caught, and next the rush,
+  - And then the leap where death has led;
+  - Flag answered flag along the crest,
+  - And swarms of rebels fled.
+  - ''
+  - But some who gained the envied Alp,
+  - And--eager, ardent, earnest there--
+  - Dropped into Death's wide-open arms,
+  - Quelled on the wing like eagles struck in air--
+  - Forever they slumber young and fair,
+  - The smile upon them as they died;
+  - 'Their end attained, that end a height:'
+  - Life was to these a dream fulfilled,
+  - And death a starry night.
+  title: Chattanooga
+- _poem: formerly_a_slave
+  text:
+  - An idealized portrait by E. Vedder in the Spring Exhibition of the National Academy,
+    1865
+  - ''
+  - The sufferance of her race is shown,
+  - And retrospect of life,
+  - Which now too late deliverance dawns upon;
+  - Yet is she not at strife.
+  - ''
+  - Her children's children they shall know
+  - The good withheld from her;
+  - And so her reverie takes prophetic cheer--
+  - In spirit she sees the stir
+  - ''
+  - Far down the depth of thousand years,
+  - And marks the revel shine;
+  - Her dusky face is lit with sober light,
+  - Sibylline, yet benign.
+  title: Formerly a Slave
+- _poem: stonewall_jackson
+  text:
+  - Mortally wounded at Chancellorsville
+  - --May, 1863
+  - ''
+  - The Man who fiercest charged in fight,
+  - Whose sword and prayer were long--
+  - Stonewall!
+  - Even him who stoutly stood for Wrong,
+  - How can we praise? Yet coming days
+  - Shall not forget him with this song.
+  - ''
+  - Dead is the Man whose Cause is dead,
+  - Vainly he died and set his seal--
+  - Stonewall!
+  - Earnest in error, as we feel;
+  - True to the thing he deemed was due
+  - True as John Brown or steel.
+  - ''
+  - Relentlessly he routed us;
+  - But we relent, for he is low--
+  - Stonewall!
+  - Justly his fame we outlaw; so
+  - We drop a tear on the bold Virginian's bier,
+  - Because no wreath we owe.
+  title: Stonewall Jackson
+- _poem: the_maldive_shark
+  text:
+  - About the Shark, phlegmatical one,
+  - Pale sot of the Maldive sea,
+  - The sleek little pilot-fish, azure and slim,
+  - How alert in attendance be.
+  - From his saw-pit of mouth, from his charnel of maw
+  - They have nothing of harm to dread,
+  - But liquidly glide on his ghastly flank
+  - 'Or before his Gorgonian head:'
+  - Or lurk in the port of serrated teeth
+  - IN white triple tiers of glittering gates,
+  - And there find a haven when peril's abroad,
+  - An asylum in jaws of the Fates!
+  - They are friends; and friendly they guide him to prey,
+  - Yet never partake of the treat--
+  - Eyes and brains to the dotard lethargic and dull,
+  - Pale ravener of horrible meat.
+  title: The Maldive Shark
+- _poem: the_march_into_virginia
+  text:
+  - Ending in the First Manassas
+  - --July, 1861
+  - ''
+  - Did all the lets and bars appear
+  - To every just or larger end,
+  - Whence should come the trust and cheer?
+  - Youth must its ignorant impulse lend--
+  - Age finds place in the rear.
+  - All wars are boyish, and are fought by boys,
+  - 'The champions and enthusiasts of the state:'
+  - Turbid ardors and vain joys
+  - Not barrenly abate--
+  - Stimulants to the power mature,
+  - Preparatives of fate.
+  - ''
+  - Who here forecasteth the event?
+  - What heart but spurns at precedent
+  - And warnings of the wise,
+  - Contemned foreclosures of surprise?
+  - The banners play, the bugles call,
+  - The air is blue and prodigal.
+  - No berrying party, pleasure-wooed,
+  - No picnic party in the May,
+  - Ever went less loth than they
+  - Into that leafy neighborhood.
+  - In Bacchic glee they file toward Fate,
+  - Moloch's uninitiate;
+  - Expectancy, and glad surmise
+  - Of battle's unknown mysteries.
+  - 'All they feel is this: ''tis glory,'
+  - A rapture sharp, though transitory,
+  - Yet lasting in belaureled story.
+  - So they gayly go to fight,
+  - Chatting left and laughing right.
+  - ''
+  - But some who this blithe mood present,
+  - As on in lightsome files they fare,
+  - Shall die experienced ere three days are spent--
+  - Perish, enlightened by the vollied glare;
+  - Or shame survive, and, like to adamant,
+  - The throe of Second Manassas share.
+  title: The March Into Virginia
+- _poem: the_temeraire
+  text:
+  - Supposed to have been suggested to an Englishman of the old order by the fight
+    of the Monitor and Merrimac
+  - ''
+  - The gloomy hulls in armor grim,
+  - Like clouds o'er moors have met,
+  - And prove that oak, and iron, and man
+  - Are tough in fibre yet.
+  - ''
+  - But Splendors wane. The sea-fight yields
+  - No front of old display;
+  - The garniture, emblazonment,
+  - And heraldry all decay.
+  - ''
+  - Towering afar in parting light,
+  - The fleets like Albion's forelands shine--
+  - The full-sailed fleets, the shrouded show
+  - Of Ships-of-the-Line.
+  - ''
+  - The fighting Temeraire,
+  - Built of a thousand trees,
+  - Lunging out of her lightnings,
+  - And beetling o'er the seas--
+  - O Ship, how brave and fair,
+  - That fought so oft and well,
+  - On open decks you manned the gun Armorial.
+  - What cheerings did you share,
+  - Impulsive in the van,
+  - When down upon leagued France and Spain
+  - We English ran--
+  - The freshet at your bowsprit
+  - Like the foam upon the can.
+  - Bickering, your colors
+  - Licked up the Spanish air,
+  - You flapped with flames of battle-flags--
+  - Your challenge, _Temeraire!_
+  - The rear ones of your fleet
+  - They yearned to share your place,
+  - Still vying with the Victory
+  - Throughout that earnest race--
+  - The Victory, whose Admiral,
+  - With orders nobly won,
+  - Shone in the globe of the battle glow--
+  - The angel in that sun.
+  - Parallel in story,
+  - Lo, the stately pair,
+  - As late in grapple ranging,
+  - The foe between them there--
+  - When four great hulls lay tiered,
+  - And the fiery tempest cleared,
+  - And your prizes twain appeared,
+  - Temeraire!
+  - ''
+  - But Trafalgar is over now,
+  - The quarter-deck undone;
+  - The carved and castled navies fire
+  - Their evening-gun.
+  - O, Titan Temeraire,
+  - Your stern-lights fade away;
+  - Your bulwarks to the years must yield,
+  - And heart-of-oak decay.
+  - A pigmy steam-tug tows you,
+  - Gigantic, to the shore--
+  - Dismantled of your guns and spars,
+  - And sweeping wings of war.
+  - The rivets clinch the iron clads,
+  - Men learn a deadlier lore;
+  - But Fame has nailed your battle-flags--
+  - 'Your ghost it sails before:'
+  - O, the navies old and oaken,
+  - O, the Temeraire no more!
+  title: The Temeraire

@@ -1,0 +1,26 @@
+_poet: robert_de_souza
+metadata:
+  birth:
+    era: IS_AD
+    known: KNOWN_YEAR
+    num: 1865
+  death:
+    era: IS_AD
+    known: KNOWN_YEAR
+    num: 1946
+  name: Robert de Souza
+poems:
+- _poem: plains_after_far_plains_sweep
+  text:
+  - PLAINS after far plains sweep,
+  - The sky is of velvet above;
+  - The soul of the limes which is balm
+  - Leads in a soul semi-sleep
+  - The wafting of hours calm,
+  - Warm, and sated with love.
+  - ''
+  - The sky of velvet above,
+  - The soul of the limes is balm;
+  - Plains after far plains sweep,
+  - The languorous hours are cradling the calm earth to sleep.
+  title: Plains After Far Plains Sweep

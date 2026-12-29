@@ -1,0 +1,61 @@
+_poet: thomas_moore
+metadata:
+  birth:
+    era: IS_AD
+    known: KNOWN_YEAR
+    num: 1779
+  death:
+    era: IS_AD
+    known: KNOWN_YEAR
+    num: 1852
+  name: Thomas Moore
+poems:
+- _poem: an_argument
+  text:
+  - I've oft been told by learned friars,
+  - That wishing and the crime are one,
+  - And Heaven punishes desires
+  - As much as if the deed were done.
+  - ''
+  - If wishing damns us, you and I
+  - Are damned to all our heart's content;
+  - Come, then, at least we may enjoy
+  - Some pleasure for our punishment!
+  title: An Argument
+- _poem: at_the_mid_hour_of_night
+  text:
+  - At the mid hour of night, when stars are weeping, I fly
+  - To the lone vale we loved, when life shone warm in thine eye;
+  - And I think oft, if spirits can steal from the regions of air
+  - To revisit past scenes of delight, thou wilt come to me there,
+  - And tell me our love is remember'd even in the sky.
+  - ''
+  - Then I sing the wild song it once was rapture to hear,
+  - When our voices commingling breathed like one on the ear;
+  - And as Echo far off through the vale my sad orison rolls,
+  - I think, O my love! 'tis thy voice from the Kingdom of Souls
+  - Faintly answering still the notes that once were so dear.
+  title: At the Mid Hour of Night
+- _poem: did_not
+  text:
+  - '''Twas a new feeling--something more'
+  - Than we had dared to own before,
+  - Which then we hid not;
+  - We saw it in each other's eye,
+  - And wished, in every half-breathed sigh,
+  - To speak, but did not.
+  - ''
+  - She felt my lips' impassioned touch--
+  - '''Twas the first time I dared so much,'
+  - And yet she chid not;
+  - But whispered o'er my burning brow,
+  - '''Oh, do you doubt I love you now?'''
+  - Sweet soul! I did not.
+  - ''
+  - Warmly I felt her bosom thrill,
+  - I pressed it closer, closer still,
+  - Though gently bid not;
+  - Till-oh! the world hath seldom heard
+  - Of lovers, who so nearly erred,
+  - And yet, who did not.
+  title: Did Not

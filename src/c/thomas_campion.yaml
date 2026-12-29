@@ -1,0 +1,67 @@
+_poet: thomas_campion
+metadata:
+  birth:
+    era: IS_AD
+    known: KNOWN_YEAR
+    num: 1567
+  death:
+    era: IS_AD
+    known: KNOWN_YEAR
+    num: 1620
+  name: Thomas Campion
+poems:
+- _poem: cherry_ripe
+  text:
+  - There is a garden in her face
+  - Where roses and white lilies blow;
+  - A heavenly paradise is that place,
+  - Wherein all pleasant fruits to flow;
+  - There cherries grow which none may buy
+  - Till 'Cherry-ripe' themselves do cry.
+  - ''
+  - Those cherries fairly do enclose
+  - Or orient pearls a double row,
+  - Which when her lovely laughter shows,
+  - They look like rose-buds fill'd with snow;
+  - Yet them not peer nor prince can buy
+  - Till 'Cherry-ripe' themselves do cry.
+  - ''
+  - Her eyes like angels watch them still;
+  - Her brows like bended bows do stand,
+  - Threat'ning with piercing frowns to kill
+  - All that attempt with eye or hand
+  - Those sacred cherries to come nigh,
+  - Till 'Cherry-ripe' themselves do cry.
+  title: Cherry-Ripe
+- _poem: thou_art_not_fair
+  text:
+  - Thou art not fair, for all thy red and white,
+  - For all those rosy ornaments in thee;
+  - Thou art not sweet, though made of mere delight,
+  - Not fair nor sweet, unless thou pity me.
+  - 'I will not soothe thy fancies: thou shalt prove'
+  - That beauty is no beauty without love.
+  - ''
+  - Yet love not me, nor seek thou to allure
+  - 'My thoughts with beauty, were it more divine:'
+  - Thy smiles and kisses I cannot endure,
+  - 'I''ll not be wrapt up in those arms of thine:'
+  - Now shot it, if thou be a woman right,--
+  - Embrace, and kiss, and love me, in despite!
+  title: Thou Art Not Fair, for All Thy Red and White
+- _poem: vobiscum_est_iope
+  text:
+  - When thou must home to shades of underground,
+  - And there arrived, a new admired guest,
+  - The beauteous spirits do engirt thee round,
+  - White Iope, blithe Helen, and the rest,
+  - To hear the stories of thy finish'd love
+  - From that smooth tongue whose music hell can move;
+  - ''
+  - Then wilt thou speak of banqueting delights,
+  - Of masques and revels which sweet youth did make,
+  - Of tourneys and great challenges of knights,
+  - 'And all these triumphs for thy beauty''s sake:'
+  - When thou hast told these honours done to thee,
+  - Then tell, O tell, how thou didst murder me!
+  title: Vobiscum est Iope

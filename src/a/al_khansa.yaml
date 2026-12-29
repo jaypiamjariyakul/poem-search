@@ -1,0 +1,19 @@
+_poet: al_khansa
+metadata:
+  birth:
+    era: IS_AD
+    known: KNOWN_YEAR
+    num: 575
+  death:
+    era: IS_AD
+    known: KNOWN_YEAR
+    num: 645
+  name: Al Khansa
+poems:
+- _poem: tears
+  text:
+  - Tears, ere thy death, for many a one I shed,
+  - But thine are all my tears since thou art dead.
+  - To comforters I lend my ear apart,
+  - While pain sits ever closer to my heart.
+  title: Tears

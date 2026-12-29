@@ -1,0 +1,34 @@
+_poet: abd_ar_rahman_i
+metadata:
+  birth:
+    era: IS_AD
+    known: KNOWN_YEAR
+    num: 731
+  death:
+    era: IS_AD
+    known: KNOWN_YEAR
+    num: 788
+  name: Abd ar-Rahman I
+poems:
+- _poem: the_palm_tree
+  text:
+  - In the midst of my garden
+  - Grows a palm-tree;
+  - Born in the West,
+  - Away from the country of palm-trees.
+  - ''
+  - 'I cried: You are like me,'
+  - For you resemble me
+  - In wandering and peregrination,
+  - And the long separation from kith and kin.
+  - ''
+  - You also
+  - Grew up on a foreign soil;
+  - Like me,
+  - You are far from the country of your birth.
+  - ''
+  - May the fertilizing clouds of morning
+  - Water you in exile,
+  - May the beneficent rains besought by the poor
+  - Never forsake you.
+  title: The Palm Tree

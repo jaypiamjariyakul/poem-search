@@ -1,0 +1,395 @@
+_poet: lew_sarett
+metadata:
+  birth:
+    era: IS_AD
+    known: KNOWN_YEAR
+    num: 1888
+  death:
+    era: IS_AD
+    known: KNOWN_YEAR
+    num: 1954
+  name: Lew Sarett
+poems:
+- _poem: fisher_of_stars
+  text:
+  - My wild blood leaped as I watched the falling stars
+  - Flash through the night and gleam,
+  - Like spawning trout that hurtle the riffled bars
+  - Of a dusky mountain stream.
+  - ''
+  - Like quivering rainbow-trout that run in spring,
+  - Arching the water-slides--
+  - Out of the limpid sky, in a wild wet fling,
+  - They shook their crimson sides.
+  - ''
+  - My sportsman's heart flamed up, as the fishes dashed
+  - In school on shimmering school,
+  - Through high cascades and waterfalls, and splashed
+  - In the deep of a cloudy pool.
+  - ''
+  - I fished that pond; I chose my longest line,
+  - And cast with my supplest rod--
+  - The one was a thing of dreams, oh, gossamer-fine;
+  - The other a gift from God.
+  - ''
+  - I flicked the Milky Way from edge to edge
+  - With an iridescent fly;
+  - I whipped the polar rapids, and every ledge
+  - And cut-bank in the sky.
+  - ''
+  - To the Pleiades I cast with my willowy pole;
+  - And I let my line run out
+  - To the farthest foamy cove and skyey hole--
+  - And I raised a dozen trout.
+  - ''
+  - And every time one struck my slender hook,
+  - He shattered the trembling sea,
+  - With a sweep of his shivering silver fin, and he shook
+  - A silver rain on me;
+  - ''
+  - My line spun out, my fly-rod bent in twain,
+  - As over the sky he fought;
+  - My fingers bled, my elbows throbbed with pain--
+  - But my fishing went for naught.
+  - ''
+  - I landed never a one; my line and hackle
+  - Were none too subtle and fine;
+  - For angling stars one wants more delicate tackle--
+  - A more cunning hand than mine.
+  title: Fisher of Stars
+- _poem: god_is_at_the_anvil
+  text:
+  - God is at the anvil, beating out the sun;
+  - Where the molten metal spills,
+  - At His forge among the hills
+  - He has hammered out the glory of a day that's done.
+  - ''
+  - God is at the anvil, welding golden bars;
+  - In the scarlet-streaming flame
+  - He is fashioning a frame
+  - For the shimmering silver beauty of the evening stars.
+  title: God Is at the Anvil
+- _poem: marching_pines
+  text:
+  - Up the drifted foothills,
+  - Like phantoms in a row,
+  - The ragged lines of somber pines
+  - Filed across the snow.
+  - ''
+  - Down the gloomy coulees
+  - The burdened troopers went,
+  - Snowy packs upon their backs--
+  - Bowed of head and bent.
+  - ''
+  - Up the cloudy mountains,
+  - A mournful singing band,
+  - Marching aimless to some nameless
+  - Undiscovered land.
+  title: Marching Pines
+- _poem: october_snow
+  text:
+  - Swiftly the blizzard stretched a frozen arm
+  - From out the hollow night--
+  - Stripping the world of all her scarlet pomp,
+  - And muffling her in white.
+  - ''
+  - Dead white the hills; dead white the soundless plain;
+  - Dead white the blizzard's breath--
+  - Heavy with hoar that touched each woodland thing
+  - With a white and silent death.
+  - ''
+  - In inky stupor, along the drifted snow,
+  - The sluggish river rolled--
+  - A numb black snake caught lingering in the sun
+  - By autumn's sudden cold.
+  title: October Snow
+- _poem: old_oak
+  text:
+  - Oh, you and I, old oak, beneath the leaden skies
+  - Of waning autumn, shall hold our ways together;
+  - For the hermit-thrush departs, and our fickle summer flies
+  - Before the hoary breath of sterner weather.
+  - ''
+  - Old oak forlorn and mournful, together we shall know
+  - A calm white death--the cold moon riding by,
+  - The silent winter-sleep beneath the soundless snow,
+  - The still companionship of starry sky.
+  - ''
+  - O mournful tree, why yearn with suppliant arms to hold
+  - The migrant bird? Why weep with windy grief?
+  - Why cling with great gaunt hands to the hollow charms, the cold
+  - And faded love of the last palsied leaf?
+  - ''
+  - Mourn not; for we shall know again the summer sun,
+  - New greener leaves, the vagrant bird, and the gleams
+  - Of bees that nuzzle the buds when the rains of April run.
+  - Grieve not; for now is the time for quiet dreams.
+  title: Old Oak
+- _poem: swamp_owl
+  text:
+  - A brooding pond in the hush of dusk,
+  - As black as the pools of night;
+  - Rimmed round with spires of somber spruce--
+  - Gaunt ghosts in the phantom light.
+  - ''
+  - A beating of heavy wings in the dark;
+  - A rush from the dismal glen;
+  - A sudden swoop, and the leaden wings
+  - Went beating back again.
+  - ''
+  - In the utter gloom of that sunken land,
+  - Never a creature stirred,
+  - As night beat into the sullen swamp
+  - With the wings of that ghostly bird.
+  title: Swamp-Owl
+- _poem: teton_mountain
+  text:
+  - She walks alone against the dusky sky,
+  - With something of the manner of a queen--
+  - Her gesturing peaks, imperious and high;
+  - Her snowy brow, serene.
+  - ''
+  - Under her feet, a tapestry of pine;
+  - Veiling her marble figure, purple haze,
+  - Draped with a scarf of clouds at timber-line,
+  - In a billowy silken maze.
+  - ''
+  - And in the moonlight a spangled necklace shakes
+  - And shimmers silver-blue upon her shoulders--
+  - A fragile thread of crinkling brooks and lakes
+  - In the glimmering ice and boulders.
+  - ''
+  - Among her eagle-winged and starry host
+  - Of lovers, like an austere virgin nun,
+  - She broods--yielding a moment at the most,
+  - To the lips of the amorous sun.
+  title: Teton Mountain
+- _poem: the_fog_bell
+  text:
+  - All the long night, all the long day,
+  - When the thick gray fogs of the sea were rolling,
+  - Where combers boom in the leaden gloom,
+  - I heard the lugubrious fog-bell tolling.
+  - ''
+  - All the long night, all the long day,
+  - With a sullen song and a voice grown weary,
+  - The slow-tongued bell at each long low swell,
+  - Complained of a life abysmally dreary.
+  - ''
+  - All the long night, all the long day,
+  - Rest from the tides! was the theme of her moaning;
+  - But the thin-lipped surge, a pitiless urge,
+  - Cracked his white lash and jeered at her groaning.
+  title: The Fog-Bell
+- _poem: the_granite_mountain
+  text:
+  - I know a mountain, lone it lies
+  - Under wide blue Arctic skies.
+  - ''
+  - Gray against the crimson rags
+  - Of sunset loom its granite crags.
+  - ''
+  - Gray granite are the peaks that sunder
+  - The clouds, and gray the shadows under.
+  - ''
+  - Down the weathered gullies flow
+  - Waters from its crannied snow;
+  - ''
+  - Tumbling cataracts that roar
+  - Cannonading down the shore;
+  - ''
+  - And rivulets that hurry after
+  - With a sound of silver laughter.
+  - ''
+  - Up its ramparts winds a trail
+  - To a clover-meadowed vale,
+  - ''
+  - High among the hills and woods
+  - Locked in lonely solitudes.
+  - ''
+  - Only wild feet can essay
+  - The perils of that cragged way.
+  - ''
+  - And here beneath the rugged shoulders
+  - Of the granite cliffs and boulders,
+  - ''
+  - In the valley of the sky
+  - Where tranquil twilight shadows lie,
+  - ''
+  - Hunted creatures in their flight
+  - Find a refuge for the night.
+  title: The Granite Mountain
+- _poem: the_loon
+  text:
+  - A lonely lake, a lonely shore,
+  - A lone pine leaning on the moon;
+  - All night the water-beating wings
+  - Of a solitary loon.
+  - ''
+  - With mournful wail from dusk to dawn
+  - He gibbered at the taunting stars--
+  - A hermit-soul gone raving mad,
+  - And beating at his bars.
+  title: The Loon
+- _poem: the_wolf_cry
+  text:
+  - The Arctic moon hangs overhead;
+  - The wide white silence lies below.
+  - A starveling pine stands lone and gaunt,
+  - Black-penciled on the snow.
+  - ''
+  - Weird as the moan of sobbing winds,
+  - A lone long call floats up from the trail;
+  - And the naked soul of the frozen North
+  - Trembles in that wail.
+  title: The Wolf Cry
+- _poem: thunderdrums
+  text:
+  - An Indian War-medicine Dance
+  - ''
+  - I. THE DRUMMERS SING
+  - ''
+  - Beat on the buckskin, beat on the drums,
+  - Hi! Hi! Hi! for the Thunderbird comes;
+  - His eyes burn red with the blood of battle;
+  - His wild wings roar in the medicine rattle.
+  - Thunderbird-god, while our spirits dance,
+  - Tip with your lightning the warrior's lance;
+  - On shafts of wind, with heads of flame,
+  - Build for us arrows that torture and maim;
+  - Ho! may our ironwood war-clubs crash
+  - With a thunderbolt head and a lightning flash.
+  - Hi! Hi! Hi! hear the Cut-throat's doom
+  - As our wild bells ring and out thunderdrums boom.
+  - ''
+  - II. DOUBLE-BEAR DANCES
+  - ''
+  - Hi! Hi! Hi!
+  - My wild feet fly,
+  - For I follow the track
+  - Of a cowardly pack;
+  - Footprints here,
+  - Footprints there--
+  - Enemies near!
+  - Taint in the air!
+  - Signs in the sod!
+  - Ho! the Thunderbird-god
+  - Gives me the eye
+  - Of a hawk in the sky!
+  - Beat, beat on the drums,
+  - For the Thunderbird comes.
+  - Ho! Ho!
+  - Ho! Ho!
+  - ''
+  - III. JUMPING-RIVER DANCES
+  - ''
+  - Ho! hear me shout--
+  - A Pucker-skin scout
+  - With a nose that is keen
+  - For winds unclean.
+  - Look! Look! Look!
+  - At the distant nook,
+  - Where the hill-winds drift
+  - 'As the night-fogs lift:'
+  - Ten smokes I see
+  - Of the Cut-throat Sioux--
+  - Ten ghosts there will be--
+  - Ten plumes on my coup;
+  - For my arms grow strong
+  - With my medicine-song,
+  - And a Pucker-skin scout
+  - Has a heart that is stout.
+  - Beat, beat on the drums,
+  - For the Thunderbird comes.
+  - "H\xE1h-yah-ah-h\xE1y!"
+  - "H\xE1h-yah-ah-h\xE1y!"
+  - ''
+  - IV. GHOST-WOLF DANCES
+  - ''
+  - Ho! Ho! Ho!
+  - In the winds that blow
+  - From yonder hill,
+  - When the night is still,
+  - What do I hear
+  - With my Thunderbird ear?
+  - Down from the river
+  - A gray wolf's wail?
+  - Coyotes that quiver
+  - And slink the tail?--
+  - Ugh! enemies dying--
+  - And women crying!
+  - For Cut-throat men--
+  - One, two ... nine, ten.
+  - Ho! Ho! Ho!
+  - The Spirit-winds blow--
+  - Beat, beat on the drums
+  - For the Thunderbird comes.
+  - "Ah-hah-h\xE1y!"
+  - "Ah-hah-h\xE1y!"
+  - ''
+  - V. IRON-WIND DANCES
+  - ''
+  - Over and under
+  - The shaking sky,
+  - The war-drums thunder
+  - When I dance by!
+  - Ho! a warrior proud,
+  - I dance on a cloud,
+  - For my ax shall feel
+  - The enemy reel;
+  - My heart shall thrill
+  - To a bloody kill--
+  - Ten Sioux dead
+  - Split open of head!
+  - Look! to the West!
+  - The sky-line drips,
+  - Blood from the breast!
+  - Blood from the lips!
+  - Ho! when I dance by,
+  - The war-drums thunder
+  - Over and under
+  - The shaking sky.
+  - Beat, Beat on the drums,
+  - For the Thunderbird comes.
+  - Wuh!
+  - Wuh!
+  - ''
+  - VI. THE DRUMMERS SING
+  - ''
+  - Beat on the buckskin, beat on the drums,
+  - Hi! Hi! Hi! for the Thunderbird comes;
+  - His eyes glow red with the lust for battle,
+  - And his big wings roar in the medicine-rattle.
+  - Thunderbird-god, while our spirits dance,
+  - Tip with your lightning the warrior's lance;
+  - On shafts of wind, with heads of flame,
+  - Build for us arrows that torture and maim;
+  - Ho! may our ironwood war-clubs crash
+  - With a thunderbolt head and a lightning flash.
+  - Hi! Hi! Hi! hear the Cut-throat's doom,
+  - As our wild bells ring and our thunderdrums boom.
+  title: Thunderdrums
+- _poem: yellow_moon
+  text:
+  - O yellow moon,
+  - Drifting across the night
+  - As a rakish pirate brig,
+  - Tattered of rig
+  - And ghostly white,
+  - Goes floating down the black lagoon
+  - Of a dead sea--
+  - O pirate moon,
+  - Out of your hatch and hold
+  - Pour down your buccaneering beams,
+  - Your pirates, swaggering and bold,
+  - And bid them capture me;
+  - O ghostly moon,
+  - Carry me out to the farthest sweep
+  - Of the slow tides of sleep;
+  - Abandon me upon the gold
+  - Of some enchanted strand,
+  - Where the blue-flame comber gleams
+  - And breaks upon the sand;
+  - Oh, sail with me to a far land
+  - Of unremembered dreams.
+  title: Yellow Moon

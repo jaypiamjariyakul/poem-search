@@ -1,0 +1,276 @@
+_poet: paul_verlaine
+metadata:
+  birth:
+    era: IS_AD
+    known: KNOWN_YEAR
+    num: 1844
+  death:
+    era: IS_AD
+    known: KNOWN_YEAR
+    num: 1896
+  name: Paul Verlaine
+poems:
+- _poem: after_three_years
+  text:
+  - When I had pushed the narrow garden-door,
+  - Once more I stood within the green retreat;
+  - Softly the morning sunshine lighted it,
+  - And every flow'r a humid spangle wore.
+  - ''
+  - 'Nothing is changed. I see it all once more:'
+  - The vine-clad arbor with its rustic seat....
+  - The waterjet still plashes silver sweet,
+  - The ancient aspen rustles as of yore.
+  - ''
+  - The roses throb as in a bygone day,
+  - As they were wont, the tall proud lilies sway.
+  - Each bird that lights and twitters is a friend.
+  - ''
+  - I even found the Flora standing yet,
+  - Whose plaster crumbles at the alley's end,
+  - --Slim, 'mid the foolish scent of mignonette.
+  title: After Three Years
+- _poem: green
+  text:
+  - See, blossoms, branches, fruit, leaves I have brought,
+  - And then my heart that for you only sighs;
+  - With those white hands of yours, oh, tear it not,
+  - But let the poor gift prosper in your eyes.
+  - ''
+  - The dew upon my hair is still undried--
+  - The morning wind strikes chilly where it fell.
+  - Suffer my weariness here at your side
+  - To dream the hour that shall it quite dispel.
+  - ''
+  - Allow my head, that rings and echoes still
+  - With your last kiss, to lie upon your breast,
+  - Till it recover from the stormy thrill--
+  - And let me sleep a little, since you rest.
+  title: Green
+- _poem: i_see_you_still
+  text:
+  - I see you still! Dressed in a summer dress,
+  - Yellow and white, bestrewn with curtain-flowers;
+  - But you had lost the glistening laughingness
+  - Of our delirious former loving hours.
+  - ''
+  - The eldest daughter and the little wife
+  - Spoke plainly in your bearing's least detail--
+  - Already 'twas, alas! our altered life
+  - That stared me from behind your dotted veil.
+  - ''
+  - Forgiven be! And with no little pride
+  - I treasure up--and you, no doubt, see why--
+  - Remembrance of the lightning to one side
+  - That used to flash from your indignant eye!
+  title: I See You Still
+- _poem: il_bacio
+  text:
+  - Kiss! Hollyhock in Love's luxuriant close!
+  - Brisk music played on pearly little keys,
+  - In tempo with the witching melodies
+  - Love in the ardent heart repeating goes.
+  - ''
+  - Sonorous, graceful Kiss, hail! Kiss divine!
+  - Unequalled boon, unutterable bliss!
+  - Man, bent o'er thine enthralling chalice, Kiss,
+  - Grows drunken with a rapture only thine!
+  - ''
+  - Thou comfortest as music does, and wine,
+  - And grief dies smothered in thy purple fold.
+  - Let one greater than I, Kiss, and more bold,
+  - Rear thee a classic, monumental line.
+  - ''
+  - Humble Parisian bard, this infantile
+  - Bouquet of rhymes I tender half in fear....
+  - Be gracious, and in guerdon, on the dear
+  - Red lips of One I know, alight and smile!
+  title: Il Bacio
+- _poem: in_autumn
+  text:
+  - Violins of Autumn sobbing
+  - Deep and lone,
+  - Pierced my heart is with their throbbing
+  - Monotone.
+  - Fierce and quick the breath, and choking,
+  - When at last
+  - Sounds the hour, and I recall
+  - The happy past.
+  - With the truant wind that brought me
+  - I must go,
+  - Hither, thither, as this dead leaf
+  - Whirls below.
+  title: In Autumn
+- _poem: it_shall_be_then_upon_a_summers_day
+  text:
+  - 'It shall be, then, upon a summer''s day:'
+  - The sun, my joy's accomplice, bright shall shine,
+  - And add, amid your silk and satin fine,
+  - To your dear radiance still another ray;
+  - ''
+  - The heavens, like a sumptuous canopy,
+  - Shall shake out their blue folds to droop and trail
+  - About our happy brows, that shall be pale
+  - With so much gladness, such expectancy;
+  - ''
+  - And when day closes, soft shall be the air
+  - That in your snowy veils, caressing, plays,
+  - And with soft-smelling eyes the stars shall gaze
+  - Benignantly upon the wedded pair.
+  title: It Shall Be, Then, Upon a Summer's Day
+- _poem: languor
+  text:
+  - I am the Empire in the last of its decline,
+  - That sees the tall, fair-haired Barbarians pass--the while
+  - Composing indolent acrostics, in a style
+  - Of gold, with languid sunshine dancing in each line.
+  - ''
+  - The solitary soul is heart-sick with a vile
+  - Ennui. Down yon, they say, War's torches bloody shine.
+  - Alas, to be so faint of will, one must resign
+  - The chance of brave adventure in the splendid file--
+  - ''
+  - Of death, perchance! Alas, so lagging in desire!
+  - Ah, all is drunk! Bathyllus, hast done laughing, pray?
+  - Ah, all is drunk--all eaten! Nothing more to say!
+  - ''
+  - Alone, a vapid verse one tosses in the fire;
+  - Alone, a somewhat thievish slave neglecting one;
+  - Alone, a vague disgust of all beneath the sun!
+  title: Languor
+- _poem: nevermore
+  text:
+  - Remembrance, what wilt thou with me? The year
+  - Declined; in the still air the thrush piped clear,
+  - The languid sunshine did incurious peer
+  - Among the thinned leaves of the forest sere.
+  - ''
+  - We were alone, and pensively we strolled,
+  - With straying locks and fancies, when, behold
+  - Her turn to let her thrilling gaze enfold,
+  - And ask me in her voice of living gold,
+  - ''
+  - Her fresh young voice, "What was thy happiest day?"
+  - I smiled discreetly for all answer, and
+  - Devotedly I kissed her fair white hand.
+  - ''
+  - --Ay, me! The earliest flowers, how sweet are they!
+  - And in how exquisite a whisper slips
+  - The earliest "Yes" from well-beloved lips!
+  title: Nevermore
+- _poem: oer_the_woods_brow
+  text:
+  - O'er the wood's brow,
+  - Pale, the moon stares;
+  - In every bough
+  - Wandering airs
+  - Faintly suspire....
+  - ''
+  - O heart's desire!
+  - ''
+  - Two willow trees
+  - Waver and weep,
+  - One in the breeze,
+  - One in the deep
+  - Glass of the stream....
+  - ''
+  - Dream we our dream!
+  - ''
+  - An infinite
+  - Resignedness
+  - Rains where the white
+  - Mists opalesce
+  - In the moon-shower....
+  - ''
+  - Stay, perfect hour!
+  title: O'er the Wood's Brow
+- _poem: puppet
+  text:
+  - Scaramouche and Pulcinella
+  - Gesticulate wildly, black against the moon,
+  - As the good doctor Bolognese admires his freshly mown lawn.
+  - ''
+  - He cries out in distress
+  - As his angel-faced daughter emerges, half-naked, from the hedge,
+  - Stealthily seeking her beautiful Spanish pirate.
+  title: Puppet
+- _poem: sentimental_dialogue
+  text:
+  - In the old park, lonely and bound by frost
+  - Two forms just passed and were in darkness lost.
+  - ''
+  - Their lips are pale and moist, their eyes are dead,
+  - Almost inaudible the words they said.
+  - ''
+  - In the old park, lonely and bound by frost,
+  - Two ghosts recalled the perished days they lost.
+  - ''
+  - '"Do you remember our old, mad delight?"'
+  - '"Why would you have me think of it tonight?"'
+  - ''
+  - '"Still at my name does your heart throb and glow?'
+  - And in your dreams your soul still sees me?"--"No."
+  - ''
+  - '"O goodly days of joy that we have seen'
+  - When our lips clung ..." "It may have been!"
+  - ''
+  - '"How blue was heaven and how our hope outspread!"'
+  - '"To a black sky those perished hopes have fled!"'
+  - ''
+  - They walk recalling a wild, graceless day,
+  - And only night can hear the words they say.
+  title: Sentimental Dialogue
+- _poem: the_keyboard
+  text:
+  - The keyboard, over which two slim hands float,
+  - Shines vaguely in the twilight pink and gray,
+  - Whilst with a sound like wings, note after note
+  - Takes flight to form a pensive little lay
+  - That strays, discreet and charming, faint, remote,
+  - About the room where perfumes of Her stray.
+  - ''
+  - What is this sudden quiet cradling me
+  - To that dim ditty's dreamy rise and fall?
+  - What do you want with me, pale melody?
+  - What is it that you want, ghost musical
+  - That fade toward the window waveringly
+  - A little open on the garden small?
+  title: The Keyboard
+- _poem: to_dahlia
+  text:
+  - Lovely whore
+  - With your hard black eyes
+  - And your soft budding breasts
+  - ''
+  - Shameless flower of the damned
+  - Your aroma overwhelms my senses
+  - ''
+  - I am driven to possess you
+  - But you scarcely feel my flesh
+  - I make no impression
+  - ''
+  - Bland on your bewitching tongue, I have no taste
+  - ''
+  - You exhale my desire like smoke
+  - Incense sacrificed to your unyielding beauty
+  title: To Dahlia
+- _poem: too_red_too_red_the_roses_were
+  text:
+  - Too red, too red the roses were,
+  - Too black the ivy on the tree--
+  - ''
+  - Dear, at the trembling of your hair
+  - All my despair comes back to me.
+  - ''
+  - Too blue and tender was the sky,
+  - The sea too green, the air too sweet--
+  - ''
+  - I always fear--why should not I?--
+  - The cruel fleeing of your feet.
+  - ''
+  - I am weary of leaves bright and dim,
+  - Of shining box and sombre yew,
+  - ''
+  - Of the horizon's endless rim,
+  - And of all things but you ... but you ...
+  title: Too Red, Too Red the Roses Were

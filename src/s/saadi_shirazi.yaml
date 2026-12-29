@@ -1,0 +1,273 @@
+_poet: saadi_shirazi
+metadata:
+  birth:
+    era: IS_AD
+    known: KNOWN_YEAR
+    num: 1209
+  death:
+    era: IS_AD
+    known: KNOWN_YEAR
+    num: 1292
+  name: Saadi Shirazi
+poems:
+- _poem: inscription_on_the_fountain_of_jemshid
+  text:
+  - From the Bustan
+  - ''
+  - 'I have heard that Jemshid, of happy disposition, inscribed on a tablet at the
+    head of a fountain:'
+  - ''
+  - '"Many, like ourselves, have breathed at this fountain, and departed, and closed
+    their eyes upon it.'
+  - ''
+  - '"They captured the world by courage, or violence, but carried away with them
+    nothing to the grave.'
+  - ''
+  - '"They departed each one, and of that which they had tilled nothing remained to
+    them, save a good or an evil name.'
+  - ''
+  - '"When thine enemy hath fallen into thy hands, grieve him not further; he hath
+    already tasted enough of sorrow.'
+  - ''
+  - '"Better hold in thy keeping a discomfited enemy alive, than to have on thy neck
+    the stain of his blood."'
+  title: Inscription on the Fountain of Jemshid
+- _poem: kingly_duties
+  text:
+  - From the Bustan
+  - ''
+  - It is no crime to drink water without the command of the law; but if thou sheddest
+    blood, it must not be done without a decree.
+  - ''
+  - If the law pronounce its decree, then thou mayest slay the criminal without any
+    dread;
+  - ''
+  - But if thou hast those who belong to his family, them forgive, and extend to them
+    thy mercy.
+  - ''
+  - 'The iniquitous man it was who committed the crime: what was the offence of his
+    helpless wife and children?'
+  - ''
+  - Is thy person powerful and thine army great, make not on that account an inroad
+    upon the lands of thine enemy.
+  - ''
+  - He will flee away to his lofty castle, and thou wilt ruin only his unoffending
+    country.
+  - ''
+  - Look well into the circumstances of thy prisoners, for possibly there may be amongst
+    them those who are innocent.
+  - ''
+  - If a merchant die in thy dominions, it is unjust to lay thy hand upon his property;
+  - ''
+  - 'For afterwards, when they raise over him the cry of lamentation, they will unite
+    in exclamations:'
+  - ''
+  - '"The unhappy man died a stranger in thy country, and a tyrant robbed him of what
+    remained of his goods."'
+  - ''
+  - Think of that little fatherless child, and dread the sigh of his miserable heart.
+  - ''
+  - Oft-times the fair name of fity years a single ugly deed has ruined for ever.
+  - ''
+  - Though a man be King from one end of the earth to the other, when he taketh away
+    the wealth of the prosperous, he is but a beggar.
+  - ''
+  - Rather will the generous man die with an empty hand than fill his stomach from
+    the pittance of the poor.
+  title: Kingly Duties
+- _poem: on_friends_and_enemies
+  text:
+  - I am displeased with the company of friends
+  - To whom my bad qualities appear to be good;
+  - They fancy my faults are virtues and perfection;
+  - My thorns they believe to be rose and jessamine.
+  - Say! where is the bold and quick enemy
+  - To make me aware of my defects?
+  title: On Friends and Enemies
+- _poem: saadi_at_the_grave_of_his_child
+  text:
+  - From the Bustan
+  - ''
+  - Whilst I was at Sanaa I lost a child--why talk of the blow which then fell upon
+    my head?
+  - ''
+  - In this garden (the world) no cypress ever reached its full stature that the blast
+    of Destiny did not tear its trunk from the root.
+  - ''
+  - It is not wonderful that roses should spring out of the earth when so many rose-like
+    forms sleep within its clay.
+  - ''
+  - In my melancholy and distraction, whilst dwelling on his image, I erected a stone
+    over the spot where he reposeth.
+  - ''
+  - 'In terror of that place, so dark and narrow, my color paled, and my senses failed
+    me:'
+  - ''
+  - When from that disturbance my understanding came back to me, a voice from my darling
+    child struck mine ear--
+  - ''
+  - '"If that dark spot make thee feel thy desolation, recall thy reason, and come
+    out into the light.'
+  - ''
+  - '"Wouldst thou make the night of the tomb as bright as day, light it up with the
+    lamp of good works."'
+  title: Saadi at the Grave of His Child
+- _poem: sage_advice
+  text:
+  - A trained orator, old, aged,
+  - First meditates and then speaks;
+  - 'Do not speak without consideration:'
+  - Speak well, and if slow--what matters it?
+  - Deliberate--and then begin to talk.
+  - Sy thyself enough, before others say enough.
+  - By speech a man is better than a brute,
+  - But a beast is better unless thou speakest properly.
+  - How can a man fabricate a good sword of bad iron?
+  - Oh sage! Who is nobody becomes not somebody by education.
+  - The rain, in the beneficence of whose nature is no flaw,
+  - Will cause tulips to grow in a garden, and weeds in bad soil.
+  - 'Saline earth will not produce hyacinths:'
+  - Throw not away thy seeds or work thereon.
+  - To do good to wicked persons is like
+  - Doing evil to good men.
+  - ''
+  - Straightness is the means of acceptance to God;
+  - I saw no one lost on the straight road.
+  - ''
+  - If people injure thee, grieve not;
+  - Because neither rest nor grief come from the people.
+  - Be aware that the contrasts of friend and foe are from God,
+  - Because the hearts of both are in His keeping.
+  - Although the arrow is shot from the bow,
+  - Wise men look at the archer!
+  - ''
+  - Oh thou! who showest virtues on the palms of the hand,
+  - But concealest thy errors under the armpit,
+  - What wilt thou purchase, oh vainglorious fool,
+  - On the day of distress with counterfeit silver?
+  title: Sage Advice
+- _poem: silence
+  text:
+  - From the Gulistan
+  - ''
+  - To the ignorant man nothing is better than silence,
+  - And were he aware of this he would no longer be ignorant.
+  - When you are not possessed of perfection or excellence,
+  - It is better that you keep your tongue within your mouth.
+  - The tongue bringeth disgrace upon men.
+  - The nut without a kernel is light in weight.
+  - The beast will not learn of thee how to speak;
+  - Learn thou of the beast how to be silent.
+  - Whoever reflecteth not before he answereth,
+  - Will probably utter inappropriate words.
+  - Either adorn thy speech with the intelligence of a man,
+  - Or sit in silence like a dumb animal.
+  title: Silence
+- _poem: the_dancer
+  text:
+  - From the Bustan
+  - ''
+  - I heard how, to the beat of some quick tune,
+  - There rose and danced a Damsel like the moon,
+  - "Flower-mouthed and P\xE2ri-faced; and all around her"
+  - Neck-stretching Lovers gathered close; but, soon
+  - ''
+  - A flickering lamp-flame caught her skirt, and set
+  - Fire to the flying gauze. Fear did beget
+  - Trouble in that light heart! She cried amain.
+  - Quoth one among her worshipers, "Why fret,
+  - ''
+  - Tulip of Love? Th' extinguished fire hath burned
+  - Only one leaf of thee; but I am turned
+  - To ashes--leaf and stalk, and flower and root--
+  - By lamp-flash of thine eyes!"--"Ah, Soul concerned
+  - ''
+  - '"Solely with self!"--she answered, laughing low,'
+  - '"If thou wert Lover thou hadst not said so.'
+  - Who speaks of the Belov'd's woe is not his
+  - Speaks infidelity, true Lovers know!"
+  title: The Dancer
+- _poem: the_grass_of_gods_garden
+  text:
+  - I saw bouquets of fresh roses
+  - Tied upon a cupola of grass.
+  - 'I asked: "What is despicable grass'
+  - To sit also in the line of the roses?"
+  - ''
+  - 'The grass wept and said: "Hush!'
+  - Companionship does not obliterate nobility.
+  - Although I have no beauty, color, and perfume,
+  - Am I not after all the grass of God's garden?"
+  title: The Grass of God's Garden
+- _poem: the_last_words_of_nushirvan
+  text:
+  - From the Bustan
+  - ''
+  - 'I have heard that at the moment when the soul was departing, thus spake Nushirvan
+    to his son Hormuz:'
+  - ''
+  - '"Be thou in heart the guardian of the poor; be not in bondage to thine own ease.'
+  - ''
+  - '"No one will live in comfort in thy kingdom, if thou desirest only thine own
+    comfort, and sayest: ''That is enough!'''
+  - ''
+  - '"He will receive no praise from the wise who passeth his nights in sleep whilst
+    the wolf is amidst the flock.'
+  - ''
+  - '"Keep watch over the nedessitous poor, for the peasant it is from whom the King
+    deriveth his throne.'
+  - ''
+  - '"The King is the tree, the peasant is the root; the tree, O my son, deriveth
+    its strength from the root."'
+  title: The Last Words of Nushirvan
+- _poem: the_pearl_and_the_ocean
+  text:
+  - From the Bustan
+  - ''
+  - 'A drop of rain trickled from a cloud into the ocean. When it beheld the breadth
+    of its waters it was utterly confounded:'
+  - ''
+  - '"What a place is this Sea, and what am I? If it is existent, verily I am non-existent."'
+  - ''
+  - Whilst it was thus regarding itself with the eye of contempt, an oyster received
+    and cherished it in its bosom.
+  - ''
+  - Fortune preferred it to a place of honor; for it became a renowned royal Pearl.
+  - ''
+  - 'Because it was humble, it found exaltation: it knocked at the door of Nonentity
+    that it might arise into Being.'
+  title: The Pearl and the Ocean
+- _poem: the_pious_slave
+  text:
+  - From the Gulistan
+  - ''
+  - Be not over much angry with thy slave;
+  - Treat him not unjustly, and pain not his feelings.
+  - True, thou mayst have bought him for ten direms;
+  - But 'twas not by thy power that he was created.
+  - ''
+  - There is a tradition of the Prophet--peace be upon him!--that on the day of the
+    resurrection the greatest grief will be when the pious slave is carried to Paradise,
+    and his worthless master is borne away to Hell.
+  title: The Pious Slave
+- _poem: wealth
+  text:
+  - From the Gulistan
+  - ''
+  - Of what utility are the rich,
+  - If they are clouds of August,
+  - And do not rain upon any one;
+  - Or the foundation os the sun,
+  - And do not give light to anyone;
+  - Or are mounted on the steed of power,
+  - And never make a charge;
+  - Advance not on foot in the service of God;
+  - Bestow not a direm without weighing it and distressing you;
+  - Watch over their wealth drudgingly,
+  - And leave it grudgingly?
+  - ''
+  - And the sages have said, that the silver of the miser comes up from the ground
+    at the same moment that he himself goes down into the ground. One brings his money
+    within his grasp anxiously and laboriously, and another comes and carries it away
+    quietly and painlessly.
+  title: Wealth

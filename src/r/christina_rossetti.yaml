@@ -1,0 +1,106 @@
+_poet: christina_rossetti
+metadata:
+  birth:
+    era: IS_AD
+    known: KNOWN_YEAR
+    num: 1830
+  death:
+    era: IS_AD
+    known: KNOWN_YEAR
+    num: 1894
+  name: Christina Rossetti
+poems:
+- _poem: a_birthday
+  text:
+  - My heart is like a singing bird
+  - Whose nest is in a water'd shoot;
+  - My heart is like an apple-tree
+  - Whose boughs are bent with thick-set fruit;
+  - My heart is like a rainbow shell
+  - That paddles in a halcyon sea;
+  - My heart is gladder than all these,
+  - Because my love is come to me.
+  - ''
+  - "Raise me a da\xEFs of silk and down;"
+  - Hang it with vair and purple dyes;
+  - Carve it in doves and pomegranates,
+  - And peacocks with a hundred eyes;
+  - Work it in gold and silver grapes,
+  - In leaves and silver fleurs-de-lys;
+  - Because the birthday of my life
+  - Is come, my love is come to me.
+  title: A Birthday
+- _poem: echo
+  text:
+  - Come to me in the silence of the night;
+  - Come in the speaking silence of a dream;
+  - Come with soft rounded cheeks and eyes as bright
+  - As sunlight on a stream;
+  - Come back in tears,
+  - O memory, hope, love of finished years.
+  - ''
+  - O dream how sweet, too sweet, too bitter sweet,
+  - Whose wakening should have been in Paradise,
+  - Where souls brimful of love abide and meet;
+  - Where thirsting longing eyes
+  - Watch the slow door
+  - That opening, letting in, lets out no more.
+  - ''
+  - Yet come to me in dreams, that I may live
+  - 'My very life again though cold in death:'
+  - Come back to me in dreams, that I may give
+  - 'Pulse for pulse, breath for breath:'
+  - Speak low, lean low,
+  - As long ago, my love, how long ago.
+  title: Echo
+- _poem: may
+  text:
+  - I cannot tell you how it was;
+  - 'But this I know: it came to pass--'
+  - Upon a bright and breezy day
+  - When May was young, ah pleasant May!
+  - As yet the poppies were not born
+  - Between the blades of tender corn;
+  - The last eggs had not hatched as yet,
+  - Nor any bird forgone its mate.
+  - ''
+  - I cannot tell you what it was;
+  - 'But this I know: it did but pass.'
+  - It passed away with sunny May,
+  - With all sweet things it passed away,
+  - And left me old, and cold, and grey.
+  title: May
+- _poem: remember
+  text:
+  - Remember me when I am gone away,
+  - gone far away into the silent land;
+  - When you can no more hold me by the hand,
+  - nor I half turn to go, yet turning stay.
+  - Remember me when no more day by day
+  - you tell me of the future that you planned;
+  - Only remember me; you understand
+  - it will be late to counsel then or pray.
+  - Yet, if you should forget me for a while
+  - 'and afterwards, remember, do not grieve:'
+  - For if the darkness and corruption leave
+  - a vestige of the thoughts that once I had,
+  - better by far you should forget and smile
+  - than that you should remember and be sad.
+  title: Remember
+- _poem: the_first_day
+  text:
+  - I wish I could remember the first day,
+  - First hour, first moment of your meeting me;
+  - If bright or dim the season, it might be
+  - Summer or winter for aught I can say.
+  - So unrecorded did it slip away,
+  - So blind was I to see and to foresee,
+  - So dull to mark the budding of my tree
+  - That would not blossom yet for many a May.
+  - If only I could recollect it! Such
+  - A day of days! I let it come and go
+  - As traceless as a thaw of bygone snow.
+  - It seemed to mean so little, meant so much!
+  - If only now I could recall that touch,
+  - First touch of hand in hand!--Did one but know!
+  title: The First Day

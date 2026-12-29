@@ -1,0 +1,26 @@
+_poet: marceline_desbordes_valmore
+metadata:
+  birth:
+    era: IS_AD
+    known: KNOWN_YEAR
+    num: 1786
+  death:
+    era: IS_AD
+    known: KNOWN_YEAR
+    num: 1859
+  name: "Marc\xE9line Desbordes-Valmore"
+poems:
+- _poem: the_roses_of_saadi
+  text:
+  - This morning I had roses for thee found,
+  - But I did hold them in my girdle bound
+  - So tightly that they tumbled to the ground.
+  - ''
+  - The bonds were broken, and the swift wind bore
+  - Thy gathered roses to the sea-brimmed shore
+  - Over the water to return no more.
+  - ''
+  - The waves seemed red and flaming where they went.
+  - 'This eve my raiment is still redolent:'
+  - Breathe on my bosom, love, their odours blent.
+  title: The Roses of Saadi

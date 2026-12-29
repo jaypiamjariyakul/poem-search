@@ -1,0 +1,300 @@
+_poet: rainer_maria_rilke
+metadata:
+  birth:
+    era: IS_AD
+    known: KNOWN_YEAR
+    num: 1875
+  death:
+    era: IS_AD
+    known: KNOWN_YEAR
+    num: 1926
+  name: Rainer Maria Rilke
+poems:
+- _poem: archaic_torso_of_apollo
+  text:
+  - We never knew his incorrigible head
+  - where the apple eyes ripened.
+  - But his torso still glows like a lamp turned low,
+  - preserving his radiant look.
+  - ''
+  - Otherwise the curve of the breast
+  - would not dazzle you, nor would a smile
+  - rise from the soft turn of the loins
+  - to that center, that fount of procreation.
+  - ''
+  - Otherwise this stone would stand disfigured
+  - beneath the naked plunge of the shoulders
+  - "and wouldn\u2019t shimmer like a predator\u2019s fur;"
+  - ''
+  - nor burst out on all sides
+  - 'like a star:  for there is no place'
+  - for you to hide.  You must change your life.
+  title: Archaic Torso of Apollo
+- _poem: at_the_brink_of_night
+  text:
+  - My room and this distance,
+  - awake upon the darkening land,
+  - are one.  I am a string
+  - stretched across deep
+  - surging resonance.
+  - ''
+  - Things are violin bodies
+  - full of murmuring darkness,
+  - "where women\u2019s weeping dreams,"
+  - where the rancor of whole generations
+  - stirs in its sleep . . .
+  - I should release
+  - 'my silver vibrations:  then'
+  - everything below me will live,
+  - and whatever strays into things
+  - will seek the light
+  - that falls without end from my dancing tone
+  - into the old abysses
+  - around which heaven swells
+  - through narrow
+  - imploring
+  - rifts.
+  title: At the Brink of Night
+- _poem: autumn
+  text:
+  - 'Oh the sight of a tall shedding tree:'
+  - to us it has grown to the limit of the sky
+  - that breaks through its branches.
+  - ''
+  - Filled with summer, almost thoughtful,
+  - its faithful head seemed deep and thick.
+  - But now its bones cross the sky like streets.
+  - "And the sky doesn\u2019t know us."
+  - ''
+  - At best, if we tried to warp
+  - like birds through new openings,
+  - we would be denied by the right of space
+  - to consort only with worlds.
+  - ''
+  - Like flags, the waves we feel in our seams
+  - "seek the connection and comfort of open spaces\u2014"
+  - .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+  - ''
+  - But the crown of the tree appears like homesickness.
+  title: Autumn
+- _poem: autumn_day
+  text:
+  - Lord, it is time.  Summer was very grand.
+  - Now cast your shadow on the sundials,
+  - and loose the winds on the open fields.
+  - ''
+  - Command the last fruits to be full;
+  - give them two more southerly days.
+  - Force them into perfection and chase
+  - the last sweetness into heavy wine.
+  - ''
+  - Who has no house will not build one now.
+  - Who is now alone will stay alone,
+  - will wake and read and write long letters
+  - and wander up and down the streets
+  - restlessly, driven like leaves.
+  title: Autumn Day
+- _poem: behind_the_blameless_trees
+  text:
+  - Behind the blameless trees
+  - old fate slowly builds
+  - her mute countenance.
+  - Wrinkles grow there . . .
+  - What a bird shrieks here
+  - springs there like a gasp of warning
+  - "from a soothsayer\u2019s hard mouth."
+  - ''
+  - And the soon-to-be lovers
+  - smile on each other, not yet knowing farewell,
+  - and round about them, like a constellation,
+  - their destiny casts
+  - its nightly spell.
+  - Still to come, it does not reach out to them,
+  - it remains
+  - a phantom
+  - floating in its heavenly course.
+  title: Behind the Blameless Trees
+- _poem: breathing_you_invisible_poem
+  text:
+  - Breathing, you invisible poem!
+  - The pure continuous interface
+  - of my own being with space,
+  - the counterpoint to my own rhythm,
+  - ''
+  - a single wave by which
+  - I gradually become the sea,
+  - the most efficient of all possible seas,
+  - encompassing all space.
+  - ''
+  - How much of the universe has already been
+  - within me?  Sometimes the wind
+  - seems like my son.
+  - ''
+  - Do you know me, air, so full of scenes once mine?
+  - You, once the smooth rind,
+  - margin and leaf of my words.
+  title: Breathing, You Invisible Poem!
+- _poem: buddha_in_glory
+  text:
+  - Center of all centers, seed of seeds,
+  - "self-enclosed almond growing sweeter\u2014"
+  - all of this, to the very last star,
+  - 'is the fruit of your flesh:  be praised!'
+  - ''
+  - You feel how things no longer cling to you,
+  - so infinite is your shell;
+  - and within it flows your heavy sap
+  - impelled by distant rays,
+  - ''
+  - for your giant glowing galaxies
+  - twist in every direction.
+  - And what survives the stars
+  - is already begun in you.
+  title: Buddha in Glory
+- _poem: evening
+  text:
+  - Evening slowly changes into garments
+  - held for it like a silhouette of old trees;
+  - 'you watch:  and the land breaks away from you,'
+  - one part rising toward heaven, the other one falling;
+  - ''
+  - and they leave you not really belonging anywhere,
+  - not really as dark as that silent house,
+  - and surely not really as sworn to eternity
+  - "as that which becomes a star each night and rises\u2014"
+  - ''
+  - and they leave you wordlessly to untangle
+  - your life, yearning and vast and ripe,
+  - so that, now earthbound and now all-embracing,
+  - there alternates in you stone and star.
+  title: Evening
+- _poem: from_a_springtime
+  text:
+  - O all these April dead,
+  - whose cartloads of blackness are made to pass
+  - 'through blinding glare:'
+  - as if, once again, their heaviness
+  - opposed our taking grimmer things
+  - too lightly . . . .  But over there,
+  - those who yesterday still wore pinafores
+  - are amazed to have reached Confirmation;
+  - "and their whiteness, as brilliant as God\u2019s throne,"
+  - softens in the shade of the first elm.
+  title: From a Springtime
+- _poem: i_live_my_life_in_spreading_rings
+  text:
+  - I live my life in spreading rings
+  - that encompass all things.
+  - I might never reach the last one,
+  - but I will try.
+  - ''
+  - I circle around God, around the ancient tower,
+  - as I have circled for a thousand years;
+  - "and I still don\u2019t know if I am a falcon, a storm,"
+  - or an endless song.
+  title: I Live My Life in Spreading Rings
+- _poem: just_as_on_the_last_day
+  text:
+  - Just as on the last day the dead will tear themselves
+  - "from the earth\u2019s embrace, and the unburdened ball"
+  - "soaring behind them drifts into space\u2014:"
+  - so now these, the living, plunge into the earth,
+  - and the burdened soil sinks to the floor of the world,
+  - "into millennial seaweed, where destinies continue\u2014"
+  - "with the mute dull gaze of fishes\u2014"
+  - "their cold encounters.\_  Where from tubes,"
+  - as from sea anemones,
+  - wounds bloom profusely, and the current
+  - tries to attach itself to the dreadful pulp
+  - "of a groping arm.\_  There, from the pale coral,"
+  - lime skeletons of solid living horror
+  - branch in silence.
+  title: Just As On the Last Day
+- _poem: lady_on_a_balcony
+  text:
+  - She steps out suddenly, wrapped in the wind,
+  - in plain sight, as if in relief,
+  - while now the living room, like a cut-out
+  - behind her, fills the doorway
+  - ''
+  - darkly, like the ground of a cameo
+  - shimmering around the edges;
+  - "and you realize it wasn\u2019t evening"
+  - before she stepped out
+  - ''
+  - "to lay her hands on the railing\u2014"
+  - almost weightless, as if
+  - to reach from the terrace to the sky,
+  - and drift away from all things.
+  title: Lady on a Balcony
+- _poem: last_evening
+  text:
+  - Night and the sound of distant transport
+  - ''
+  - as troop trains pulled out from the rail yard.
+  - He looked up from the harpsichord,
+  - still playing, and glanced at her
+  - ''
+  - almost as if he were peering into a mirror
+  - filled with his own youthful features,
+  - knowing how they conveyed his sadness
+  - more beautifully and seductively with every note.
+  - ''
+  - Then suddenly everything blurred.
+  - She stood wearily at the bay window
+  - and felt only the pounding of her heart.
+  - ''
+  - His phrase resolved.  The wind outside blew cold.
+  - And strange and alien on the mirrored table
+  - "stood the death\u2019s-head on his black-plumed helmet."
+  title: Last Evening
+- _poem: silent_friend_of_the_many_distances
+  text:
+  - Silent friend of the many distances,
+  - feel how space expands as you breathe.
+  - Let yourself ring from the beams
+  - of dark belfries.  Whatever consumes you
+  - ''
+  - becomes stronger from the nourishment.
+  - Be transformed, going and coming.
+  - What experience hurts the most?
+  - If drinking is bitter, become the wine.
+  - ''
+  - Be on this night of nights the magic power
+  - at the crossroad of your senses,
+  - the consciousness of their strange encounter.
+  - ''
+  - And when the world has forgotten you,
+  - 'say to the silent earth:  I flow.'
+  - 'To the rushing water speak:  I am.'
+  title: Silent Friend of the Many Distances
+- _poem: the_panther
+  text:
+  - His gaze has grown so weary from passing the bars,
+  - that it can hold nothing else.
+  - "For him it\u2019s as if he has a thousand bars,"
+  - and beyond his thousand bars no world.
+  - ''
+  - His tireless pacing, soft and supple,
+  - turning in the smallest possible circle,
+  - is like a dance to seize the center
+  - on which stands a great unconscious will.
+  - ''
+  - But sometimes his eye-curtains part without a sound.
+  - It is then that an image rises up
+  - through the taut silence of his limbs,
+  - and comes to rest in his heart.
+  title: The Panther
+- _poem: whoever_reconciles_the_nonsense_of_his_life
+  text:
+  - Whoever reconciles the nonsense of his life
+  - and gratefully reduces it to metaphor,
+  - whoever drives the rabble from the palace,
+  - celebrates differently, with you the lone guest
+  - welcomed in the softness of evening.
+  - ''
+  - You are the cause of his loneliness,
+  - the quiet center of his monologues;
+  - and every circle drawn around you
+  - expands before him beyond time.
+  title: Whoever Reconciles the Nonsense of His Life

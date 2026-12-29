@@ -1,0 +1,94 @@
+_poet: henry_bataille
+metadata:
+  birth:
+    era: IS_AD
+    known: KNOWN_YEAR
+    num: 1872
+  death:
+    era: IS_AD
+    known: KNOWN_YEAR
+    num: 1922
+  name: Henry Bataille
+poems:
+- _poem: the_fountain_of_pity
+  text:
+  - WE have our tears. This is grief's anodyne,
+  - To know that tears a-many are in store.
+  - And hearts did know them faithful, even before
+  - All dreams had faded. To the first of mine
+  - 'My wistful mother said: "How many more?"'
+  - ''
+  - We have our tears, a mystery that is past
+  - Our fathoming. Child, how I pity thee
+  - To see thee waste them foolishly and fast,
+  - And with no fear of drying up the last!
+  - Yet this is worth being guarded zealously!
+  - ''
+  - No, not the flowers, no, not the summer will
+  - So tenderly console us, only they.
+  - They soothed us young, and they console us still,
+  - Faithful and vigilant so many a day;
+  - And inward weep when eyes no more will fill.
+  title: The Fountain of Pity
+- _poem: the_month_of_damp
+  text:
+  - I HAVE been watching through grey window panes
+  - This evening falling ... Someone is astray
+  - Along the ditches filled with autumn rains ...
+  - O wearied wanderer upon thy way
+  - At the dusk hour when shepherds leave the hill,
+  - Hasten! The doors are closed, no fires burn
+  - In lands where thou returnest sick and chill.
+  - Empty the highroad is, and the lucerne
+  - Sounds far away faint with discouragement ...
+  - 'O hasten: the old lumbering carts have blown'
+  - Their lanterns out ... It is the autumn, bent
+  - And gone to sleep over the cold hearth-stone ...
+  - Autumn is singing in the dead vine-shoots ...
+  - It is the hour when corpses on the flood,
+  - Dreamily floating, feel in their white blood
+  - The first cold risen from the river's roots,
+  - And go down to the deep and sheltering mud.
+  title: The Month of Damp
+- _poem: trains
+  text:
+  - THE trains dream in the dew for hours outside
+  - The stations, then unmoor, and grate, and glide ...
+  - I love the wet trains passing through the fields,
+  - Long caravans of all the country yields;
+  - Those that sleep in the shunting; and the train
+  - Clad with tarpaulin cloak against the rain ...
+  - And trains of bullocks bellowing as they pass
+  - The farm where they were born, and sniff its grass ...
+  - And all grey carriages close shut and warm,
+  - Whose silence glitters through the pelting storm,
+  - With their inscriptions faded, and their cold,
+  - Pale windows ... the surrendered rest they hold ...
+  - Their flickering lanterns when the morning comes ...
+  - And how the sleepy engine puffs and hums!...
+  - A hand runs up the blind, and pulls it back ...
+  - The hamlet where the grass grows by the track ...
+  - The suburbs ... carriages where nothing stirs,
+  - Where you can hear the breath of passengers ...
+  - The blue-veiled lamps that palpitate ... the train
+  - That crosses us and tells us of its pain,
+  - While we in corners brood, and wonder why
+  - We hear it still when it has echoed by ...
+  - And the green halt where you can hear the quails,
+  - With their sad, solitary note ... and rails
+  - Blocked, while a whistle sounds and buffers clash,
+  - And regular signals through the darkness flash ...
+  - Mysterious calls we cannot comprehend ...
+  - And, after being cradled without end
+  - In jolts the listless soul is broken in,
+  - The snorting entrance, with a brazen din,
+  - Of the train bounding onwards as to joys
+  - In the great cities full of buzzing noise!...
+  - And here refracted is the chaste, white beam,
+  - Which led me through the world from dream to dream,
+  - O infinite rails under the moonlight cold,
+  - To whom my heart its bitterness has told
+  - In all the partings unto which it yields ...
+  - ''
+  - I love the wet trains passing through the fields.
+  title: Trains

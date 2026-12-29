@@ -1,0 +1,69 @@
+_poet: charlotte_holmes_crawford
+metadata:
+  birth:
+    era: IS_AD
+    known: KNOWN_YEAR
+    num: 1822
+  death:
+    era: IS_AD
+    known: KNOWN_YEAR
+    num: 1886
+  name: Charlotte Holmes Crawford
+poems:
+- _poem: vive_la_france
+  text:
+  - Franceline rose in the dawning gray,
+  - And her heart would dance though she knelt to pray,
+  - For her man Michel had holiday,
+  - Fighting for France.
+  - ''
+  - She offered her prayer by the cradle-side,
+  - 'And with baby palms folded in hers she cried:'
+  - '"If I have but one prayer, dear crucified'
+  - Christ--save France!
+  - ''
+  - '"But if I have two, then, by Mary''s grace,'
+  - Carry me safe to the meeting-place,
+  - Let me look once again on my dear love's face,
+  - Save him for France!"
+  - ''
+  - 'She crooned to her boy: "Oh, how glad he''ll be,'
+  - Little three-months old, to set eyes on thee!
+  - For, 'Rather than gold, would I give,' wrote he,
+  - '''A son to France.'''
+  - ''
+  - '"Come, now, be good, little stray sauterelle,'
+  - For we're going by-by to thy papa Michel,
+  - But I'll not say where for fear thou wilt tell,
+  - Little pigeon of France!
+  - ''
+  - '"Six days'' leave and a year between!'
+  - But what would you have? In six days clean,
+  - Heaven was made," said Franceline,
+  - '"Heaven and France."'
+  - ''
+  - She came to the town of the nameless name,
+  - To the marching troops in the street she came,
+  - And she held high her boy like a taper flame
+  - Burning for France.
+  - ''
+  - Fresh from the trenches and gray with grime,
+  - Silent they marched like a pantomime;
+  - '"But what need of music? My heart beats time--'
+  - Vive la France!"
+  - ''
+  - His regiment comes. Oh, then where is he?
+  - '"There is dust in my eyes, for I cannot see,--'
+  - Is that my Michel to the right of thee,
+  - Soldier of France?"
+  - ''
+  - Then out of the ranks a comrade fell--
+  - '"Yesterday--''twas a splinter of shell--'
+  - And he whispered thy name, did thy poor Michel,
+  - Dying for France."
+  - ''
+  - The tread of the troops on the pavement throbbed
+  - Like a woman's heart of its last joy robbed,
+  - 'As she lifted her boy to the flag, and sobbed:'
+  - '"Vive la France!"'
+  title: Vive la France!

@@ -1,0 +1,194 @@
+_poet: paulus_silentiarius
+metadata:
+  birth:
+    era: NONE
+    known: UNKNOWN
+    num: null
+  death:
+    era: IS_AD
+    known: KNOWN_YEAR
+    num: 580
+  name: Paulus Silentiarius
+poems:
+- _poem: a_late_convert
+  text:
+  - A that in youth had never been
+  - The servant of the Paphian Queen,
+  - I that in youth had never felt
+  - The shafts of Eros pierce and melt,
+  - Cypris! in later age, half grey,
+  - I bow the neck to thee today.
+  - Pallas, that was my lady, thou
+  - Dost more triumphant vanquish now,
+  - Than when thou gainedst, over seas,
+  - The apple of Hesperides.
+  title: A Late Convert
+- _poem: a_lovely_lie
+  text:
+  - A witching smile my Eumenis endears,
+  - But mightier is the magic of her tears.
+  - But yesterday, from some unthought-of cloud,
+  - Came sudden gusts of sobs, her head was bowed
+  - Low on my neck, and from her eyes' eclipse
+  - Tears mingled with the meeting of our lips.
+  - Why dost thou weep? Lest thou shouldst leave me, dear.
+  - It was a lie, but one I loved to hear.
+  title: A Lovely Lie
+- _poem: daphnis_the_piper
+  text:
+  - Daphnis the piper, trembling 'neath the load
+  - Of years, this crook, his feeble hand no more
+  - Had force to wield, to Pan, the shepherd's god,
+  - Here offers up; his shepherd labours o'er.
+  - His pipe he still can sweetly sound; and still
+  - Strong his voice, although his body's weak;
+  - But look ye, swains, yon wolves upon the hill
+  - Ne'er of my feebleness o'erhear ye speak.
+  title: Daphnis the Piper
+- _poem: galatea
+  text:
+  - Galatea slammed her door
+  - In my face, and furthermore
+  - Added scorn thereto.
+  - How is it that people say
+  - Scornful words drive love away?
+  - Mine but greater grew.
+  - ''
+  - At first, in wrath, I did but swear
+  - I would not see her for a year;
+  - Alas! that was last night.
+  - The folly of my oath I learned,
+  - When as a suppliant I returned
+  - To her at morning light.
+  title: Galatea
+- _poem: how_long
+  text:
+  - How long, how long do ye still mean, mine eyes,
+  - To drain the nectarous draught of Love divine?
+  - Have not ye learned at last to be more wise
+  - Than thus to drink of beauty's unmixed wine?
+  - ''
+  - As far, far off as me my strength may bring,
+  - Let me escape, and there in calm and ease,
+  - I will pour out a sober offering
+  - And seek a milder Cypris to appease.
+  - ''
+  - But if ev'n there the cruel sting pursue,
+  - Oh, then, mine eyes, chill tears forever rain!
+  - "Eternal toil be your deserv\xE8d due;"
+  - Through you I fell upon this fiery pain.
+  title: How Long?
+- _poem: no_matter
+  text:
+  - My name, my country, what are they to thee?
+  - What, whether proud or base my pedigree?
+  - Perhaps I far surpassed all other men;
+  - Perhaps I fell below them all. What then?
+  - Suffice it, stranger, that thou seest a tomb.
+  - Thou knowst its use. It hides--no matter whom.
+  title: No Matter
+- _poem: on_a_painting_of_cynaegirus
+  text:
+  - The hands that dealt death to the Medes
+  - Were hewn off by axes as they rested
+  - On the curved stern of the ship
+  - Which was hastening away,
+  - ''
+  - Then, Cynaegirus,
+  - When that flying vessel was held
+  - ''
+  - By thy hand
+  - As if by a cable.
+  - ''
+  - But even so,
+  - Gripping tight the ship's timber,
+  - They accompanied the Persians,
+  - A lifeless terror to them.
+  - Some barbarian took the hands,
+  - But their victory remained
+  - With the inhabitants of Mopsopia.
+  title: On a Painting of Cynaegirus
+- _poem: on_a_picture_of_a_female_lyrist_in_constantinople
+  text:
+  - The painting does not justly show thy beauty,
+  - And would it had had the power to portray
+  - The sweet tones of thy melodious mouth,
+  - So that our eyes and ears might have been equally entranced
+  - By thy face and thy lyre-playing.
+  title: On a Picture of a Female Lyrist in Constantinople
+- _poem: potent_charms
+  text:
+  - Who hangs a garland on the rose?
+  - How idle then the 'broidered vest,
+  - And studded fillet on thy brows,
+  - And pearls that fade upon thy breast;
+  - Twine not with gold thy glossy hair,
+  - That floats, uncheck'd, in lovelier swell;
+  - And scorn the gorgeous gem to bear,
+  - Whose beam thy sparkling eyes excel.
+  - Those dewy lips, that matchless grace,
+  - No borrow'd lustre can enhance;
+  - Trembling, thy potent charms I trace--
+  - But sweet hope lingers in thy glance.
+  title: Potent Charms
+- _poem: sirens_tongue
+  text:
+  - I meant to bid thee, sweet, farewell,
+  - But it was not to be;
+  - I check the words I would have said,
+  - And stay, my love, with thee.
+  - ''
+  - I cannot live from thee apart;
+  - From banishment I shrink,
+  - As from the black and bitter night
+  - Of Acheron's dark brink.
+  - ''
+  - Thy light is as the light of day,
+  - And yet the day is dumb;
+  - But thy soft murmuring voice I hear
+  - When thou again art come.
+  - ''
+  - That voice to me is sweeter far
+  - Than any Siren's tongue;
+  - And all my hopes and all my joys
+  - Are on those accents hung.
+  title: Siren's Tongue
+- _poem: the_offering_to_lais
+  text:
+  - These withered rendings of brow-wreathing rose;
+  - These shattered cups, where no more foams and flows
+  - Wine's strength; this tress of myrrh-anointed hair;
+  - Lais, from Anaxagoras' despair
+  - Take, laid in dust before thee, emblems fit
+  - Of his desire, and what he had from it.
+  - For, at thy gate with friends much revelling,
+  - No word, no look, no promise could he wring
+  - From thee, and with a curse doth now depart,
+  - Leaving these spoils of broken health and heart.
+  title: The Offering to Lais
+- _poem: the_third_lamp
+  text:
+  - The third lamp of the lonely night
+  - Wastes silently away;
+  - It casts a feeble flickering light.
+  - Oh! why doth she delay?
+  - ''
+  - But would that also, in my breast,
+  - Were quenched the fatal fire
+  - That tortures me with long unrest,
+  - And wakeful wild desire.
+  - ''
+  - And yet how many times she swore
+  - At dusk to meet me here!
+  - For men she hath no pity more,
+  - And of the gods no fear.
+  title: The Third Lamp
+- _poem: theodora
+  text:
+  - Scarcely has the pencil
+  - Portrayed the girl's eyes,
+  - But not at all of her hair nor
+  - The supreme lustre of her skin.
+  - If any can paint the sheen of the sun,
+  - He will paint the sheen of Theodora.
+  title: Theodora

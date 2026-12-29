@@ -1,0 +1,785 @@
+_poet: li_bai
+metadata:
+  birth:
+    era: IS_AD
+    known: KNOWN_YEAR
+    num: 701
+  death:
+    era: IS_AD
+    known: KNOWN_YEAR
+    num: 762
+  name: Li Bai
+poems:
+- _poem: a_farewell_song_of_white_clouds
+  text:
+  - The white clouds float over the mountains of Chu--
+  - As over the mountains of Chin.
+  - Everywhere the white clouds will follow you on.
+  - ''
+  - They will follow you on everywhere--
+  - With you they will enter the Chu mountains,
+  - And cross the waters of the Hsiang.
+  - ''
+  - Yonder across the waters of the Hsiang,
+  - There is a cloak of ivy to wear,
+  - And you may lie in a bed of white clouds.
+  - ''
+  - Go swiftly home, O my friend!
+  title: A Farewell Song of White Clouds
+- _poem: a_summer_day
+  text:
+  - Naked I lie in the green forest of summer....
+  - Too lazy to wave my white feathered fan.
+  - I hang my cap on a crag,
+  - And bare my head to the wind that comes
+  - Blowing through the pine trees.
+  title: A Summer Day
+- _poem: an_encounter_in_the_field
+  text:
+  - Came an amorous rider,
+  - Trampling the fallen flowers of the road.
+  - The dangling end of his crop
+  - Brushes a passing carriage of five-colored clouds.
+  - The jeweled curtain is raised,
+  - A beautiful woman smiles within--
+  - '"That is my house," she whispers,'
+  - Pointing to a pink house beyond.
+  title: An Encounter in the Field
+- _poem: an_exhortation
+  text:
+  - Do you not see the waters of the Yellow River
+  - Come flowing from the sky?
+  - The swift stream pours into the sea and returns nevermore.
+  - Do you not see high on yonder tower
+  - A white-haired one sorrowing before his bright mirror?
+  - In the morning those locks were like black silk,
+  - In the evening they are all snow.
+  - Let us, while we may, taste the old delights,
+  - And leave not the gold cask of wine
+  - To stand alone in the moonlight!
+  - ''
+  - Gods have bestowed our genius on us;
+  - They will also find its use some day.
+  - Be not loath, therefore, to spend
+  - Even a thousand gold pieces! Your money will come back.
+  - Kill the sheep, slay the ox, and carouse!
+  - Truly you should drink three hundred cups in a round!
+  - ''
+  - Come, Chin, my friend!
+  - Dear Tan-chiu, too.
+  - To you I offer wine, you must not refuse it.
+  - Now I will sing a snatch of song. Lend ear and hearken!
+  - Little I prize gongs and drums and sweet-meats,
+  - I desire only the long ecstasy of wine,
+  - And desire not to awaken.
+  - ''
+  - Since the days of old, the wise and the good
+  - Have been left alone in their solitude,
+  - While merry drinkers have achieved enviable fame.
+  - The king of Chen would feast in ancient days
+  - At his Palace of Peace and Pleasure;
+  - Ten thousand measures of wine there were,
+  - And reckless revelry forever.
+  - ''
+  - Now let you and me buy wine today!
+  - Why say we have not the price?
+  - My horse spotted with five flowers,
+  - My fur-coat worth a thousand pieces of gold,
+  - These I will take out, and call my boy
+  - To barter them for sweet wine.
+  - And with you twain, let me forget
+  - The sorrow of ten thousand ages!
+  title: An Exhortation
+- _poem: awakening_from_sleep_on_a_spring_day
+  text:
+  - Life is an immense dream. Why toil?
+  - All day long I drowse with wine,
+  - And lie by the post at the front door.
+  - Awakening, I gaze upon the garden trees,
+  - And, hark, a bird is singing among the flowers.
+  - Pray, what season may this be?
+  - Ah, the songster's a mango-bird,
+  - Singing to the passing wind of spring.
+  - I muse and muse myself to sadness,
+  - Once more I pour my wine, and singing aloud,
+  - Await the bright moonrise.
+  - My song is ended--
+  - What troubled my soul?--I remember not.
+  title: Awakening from Sleep on a Spring Day
+- _poem: by_the_great_wall
+  text:
+  - I
+  - ''
+  - Came the barbarian horde with the autumn;
+  - Out went the imperial army from the House of Han.
+  - The general has divided the tiger tallies,
+  - And the dunes of White Dragon are now
+  - The camping ground of the brave.
+  - The moon in the wilderness
+  - Follows the movement of his bow,
+  - And upon his sword the desert frost blossoms.
+  - He has not even entered this side of the Jewel Gate Pass.
+  - But do not heave a long sigh, O little wife!
+  - ''
+  - II
+  - ''
+  - He rides his white charger by the Fortalice of Gold,
+  - She wanders in dreams amid the desert cloud and sand.
+  - It is a season of sorrow that she scarce can endure,
+  - Thinking of her soldier lover at the border fort.
+  - The fireflies, flitting about, swarm at her window,
+  - While the moon slowly passes over her solitary bower.
+  - The leaves of the green paulonia are tattered;
+  - And the branches of the sha-tung blasted and sere.
+  - There is not an hour but she, alone, unseen,
+  - Weeps--only to learn how futile all her tears are.
+  title: By the Great Wall
+- _poem: chuang_chou_and_the_butterfly
+  text:
+  - Chuang Chou in dream became a butterfly,
+  - And the butterfly became Chuang Chou at waking.
+  - Which was the real--the butterfly or the man?
+  - Who can tell the end of the endless change of things?
+  - The water that flows into the depth of the distant sea
+  - Returns anon to the shallows of a transparent stream.
+  - The man, raising melons outside the green gate of the city,
+  - Was once the Prince of the East Hill.
+  - So must rank and riches vanish.
+  - You know it, still you toil and toil--what for?
+  title: Chuang Chou and the Butterfly
+- _poem: clearing_at_dawn
+  text:
+  - The fields are chill; the sparse rain has stopped;
+  - The colors of Spring teem on every side.
+  - With leaping fish the blue pond is full;
+  - With singing thrushes the green boughs droop.
+  - The flowers of the field have dabbled their powdered cheeks;
+  - The mountain grasses are bent level at the waist.
+  - By the bamboo stream the last fragment of cloud
+  - Blown by the wind slowly scatters away.
+  title: Clearing at Dawn
+- _poem: his_dream_of_the_sky_land
+  text:
+  - The sea-farers tell of the Eastern Isle of Bliss,
+  - It is lost in a wilderness of misty sea waves.
+  - ''
+  - But the Sky-Land of the south, the Yueh-landers say,
+  - May be seen through the cracks of the glimmering cloud.
+  - ''
+  - This land of the sky stretches across the leagues of heaven;
+  - It rises above the Five Mountains and towers over the Scarlet Castle,
+  - While, as if staggering before it, the Tien-tai Peak
+  - Of forty-eight thousand feet leans toward the southeast.
+  - ''
+  - So, longing to dream of the southlands of Wu and Yueh,
+  - I flew across the Mirror Lake one night under the moon.
+  - ''
+  - The moon in the lake followed my flight,
+  - Followed me to the town of Yen-chi.
+  - Here still stands the mansion of Prince Hsieh.
+  - I saw the green waters curl and heard the monkeys' shrill cries.
+  - I climbed, putting on the clogs of the prince,
+  - Skyward on a ladder of clouds,
+  - And half-way up from the sky-wall I saw the morning sun,
+  - And heard the heaven's cock crowing in the mid-air.
+  - ''
+  - Now among a thousand precipices my way wound round and round;
+  - Flowers choked the path; I leaned against a rock; I swooned.
+  - ''
+  - Roaring bears and howling dragons roused me--Oh, the clamorous waters of the rapids!
+  - I trembled in the deep forest, and shuddered at the over-hanging crags, one heaped
+    upon another.
+  - Clouds on clouds gathered above, threatening rain;
+  - The waters gushed below, breaking into mist.
+  - ''
+  - A peal of blasting thunder!
+  - The mountains crumbled.
+  - The stone gate of the hollow heaven
+  - Opened wide, revealing
+  - A vasty realm of azure without bottom,
+  - Sun and moon shining together on gold and silver palaces.
+  - ''
+  - Clad in rainbow and riding on the wind,
+  - The ladies of the air descended like flower-flakes;
+  - The faery lords trooping in, they were thick as hemp-stalks in the fields.
+  - ''
+  - Phoenix birds circled their cars, and panthers played upon harps.
+  - Bewilderment filled me, and terror seized on my heart.
+  - I lifted myself in amazement, and alas!
+  - I woke and found my bed and pillow--
+  - Gone was the radiant world of gossamer.
+  - ''
+  - So with all pleasures of life.
+  - All things pass with the east-flowing water.
+  - ''
+  - I leave you and go--when shall I return?
+  - Let the white roe feed at will among the green crags,
+  - Let me ride and visit the lovely mountains!
+  - How can I stoop obsequiously and serve the mighty ones!
+  - It stifles my soul.
+  title: His Dream of the Sky-Land
+- _poem: i_am_a_peach_tree
+  text:
+  - I am a peach tree blossoming in a deep pit.
+  - Who is there I may turn to and smile?
+  - You are the moon up in the far sky;
+  - Passing, you looked down on me an hour; then went on forever.
+  - ''
+  - A sword with the keenest edge,
+  - Could not cut the stream of water in twain
+  - So that it would cease to flow.
+  - My thought is like the stream; and flows and follows you on forever.
+  title: I am a Peach Tree
+- _poem: in_the_mountains
+  text:
+  - Why do I live among the green mountains?
+  - 'I laugh and answer not, my soul is serene:'
+  - It dwells in another heaven and earth belonging to no man.
+  - The peach trees are in flower, and the water flows on....
+  title: In the Mountains
+- _poem: lady_yang_kuei_fei
+  text:
+  - The glory of trailing clouds is in her garments,
+  - And the radiance of a flower on her face.
+  - O heavenly apparition, found only far above
+  - On the top of the Mountain of Many Jewels,
+  - Or in the fairy Palace of Crystal when the moon is up!
+  - Yet I see her here in the earth's garden--
+  - The spring wind softly sweeps the balustrade,
+  - And the dew-drops glisten thickly....
+  title: Lady Yang Kuei-Fei at the Imperial Feast of the Peony
+- _poem: lady_yang_kuei_fei_ii
+  text:
+  - She is the flowering branch of the peony,
+  - Richly-laden with honey-dew.
+  - Hers is the charm of the vanished fairy,
+  - That broke the heart of the dreamer king
+  - In the old legend of the Cloud and Rain.
+  - Pray, who in the palace of Han
+  - Could be likened unto her,
+  - Save the lady, Flying Swallow, newly-dressed
+  - In all her loveliness?
+  title: Lady Yang Kuei-Fei at the Imperial Feast of the Peony (II)
+- _poem: lady_yang_kuei_fei_iii
+  text:
+  - She stands, leaning against the balustrade
+  - Of Chen-hsiang Ting, the Pavilion of Aloes.
+  - Vanquished are the endless longings of Love
+  - Borne into the heart on the wind of spring.
+  - The radiant flower and the flowery queen rejoice together,
+  - For the emperor deigns to watch them ever with a smile.
+  title: Lady Yang Kuei-Fei at the Imperial Feast of the Peony (III)
+- _poem: maid_of_wu
+  text:
+  - Wine of the grapes,
+  - Goblets of gold--
+  - And a pretty maid of Wu--
+  - 'She comes on pony-back: she is fifteen.'
+  - Blue-painted eyebrows--
+  - Shoes of pink brocade--
+  - Inarticulate speech--
+  - But she sings bewitchingly well.
+  - So feasting at the table
+  - Inlaid with tortoise shell,
+  - She gets drunk in my lap.
+  - Ah, child, what caresses
+  - Behind lily-broidered curtains!
+  title: Maid of Wu
+- _poem: nocturne
+  text:
+  - Blue water ... a clear moon ...
+  - In the moonlight the white herons are flying.
+  - Listen! Do you hear the girls who gather water-chestnuts?
+  - They are going home in the night, singing.
+  title: Nocturne
+- _poem: on_a_picture_screen
+  text:
+  - Whence these twelve peaks of Wu-shan!
+  - Have they flown into the gorgeous screen
+  - From heaven's one corner?
+  - ''
+  - Ah, those lonely pines murmuring in the wind!
+  - Those palaces of Yang-tai, hovering yonder--
+  - Oh, the melancholy of it!--
+  - Where the jeweled couch of the king
+  - With brocade covers is desolate,--
+  - His elfin maid voluptuously fair
+  - Still haunting them in vain!
+  - ''
+  - Here a few feet
+  - Seem a thousand miles.
+  - The craggy walls glisten blue and red,
+  - A piece of dazzling embroidery.
+  - How green those distant trees are
+  - Round the river strait of Ching-men!
+  - And those ships--they go on,
+  - Floating on the waters of Pa.
+  - The water sings over the rocks
+  - Between countless hills
+  - Of shining mist and lustrous grass.
+  - ''
+  - How many years since these valley flowers bloomed
+  - To smile in the sun?
+  - And that man traveling on the river,
+  - Hears he not for ages the monkeys screaming?
+  - ''
+  - Whoever looks on this,
+  - Loses himself in eternity;
+  - And entering the sacred mountains of Sung,
+  - He will dream among the resplendent clouds.
+  title: On a Picture Screen
+- _poem: on_ascending_the_north_tower_one_autumn_day
+  text:
+  - The waterside city stands as in a picture scroll.
+  - The sky is lucid above the mountain shrouded in evening gloom,
+  - While the waters on either hand shine like mirrors;
+  - Two painted bridges span them like rainbows dropped from the sky.
+  - The smoke from the cottages curls up around the citron trees,
+  - And the hues of late autumn are on the green paulownias.
+  - Who ever dreamed of my coming hither to the North Tower
+  - To brood over the memory of Prince Hsieh, while the wind blows in my face?
+  title: On Ascending the North Tower one Autumn Day
+- _poem: on_the_death_of_the_good_brewer_of_hsuan_cheng
+  text:
+  - So, old man, you're down where the yellow waters flow.
+  - Well, I imagine you are still brewing the "Old Springtime."
+  - But since there's no Li Po on the Terrace of Night,
+  - To what sort of people do you sell your wine?
+  title: On the Death of the Good Brewer of Hsuan-Cheng
+- _poem: on_the_ship_of_spice_wood
+  text:
+  - My ship is built of spice-wood and has a rudder of mulan;
+  - Musicians sit at the two ends with jeweled Bamboo flutes and pipes of gold.
+  - What a pleasure it is, with a cask of sweet wine
+  - And singing girls beside me,
+  - To drift on the water hither and thither with the waves!
+  - I am happier than the fairy of the air, who rode on his yellow crane.
+  - And free as the merman who followed the sea-gulls aimlessly.
+  - Now with the strokes of my inspired pen I shake the Five Mountains.
+  - My poem is done, I laugh and my delight is vaster than the sea.
+  - Oh, deathless poetry! The songs of Chu-ping are ever glorious as the sun and moon,
+  - While the palace and towers of the Chu kings have vanished from the hills.
+  - Yea, if worldly fame and riches were things to last forever,
+  - The waters of the River Han would flow north-westward, too.
+  title: On the Ship of Spice-Wood
+- _poem: sorrow_of_the_long_gate_palace
+  text:
+  - I
+  - ''
+  - The Northern Dipper has turned round in the sky,
+  - And now hangs over the west tower.
+  - In the Golden House there are none
+  - Save the fireflies sailing the gloom,
+  - While the moonlight falls
+  - Into the Palace of Long Gate,
+  - And deepens still more the sorrow of one in the secret bower.
+  - ''
+  - II
+  - ''
+  - The glad spring goes unattended
+  - At the laurel bower where sorrow is long;
+  - But on the four walls of gold
+  - The autumn dust clings like grief;
+  - And night holds the bright mirror up in the emerald sky
+  - For the lonely one in the Palace of Long Gate.
+  title: Sorrow of the Long Gate Palace
+- _poem: the_ching_ting_mountain
+  text:
+  - Flocks of birds have flown high and away;
+  - A solitary drift of cloud, too, has gone, wandering on.
+  - And I sit alone with the Ching-ting Peak, towering beyond.
+  - We never grow tired of each other, the mountain and I.
+  title: The Ching-Ting Mountain
+- _poem: the_crows_at_nightfall
+  text:
+  - In the twilight of yellow clouds
+  - The crows seek their nests by the city wall.
+  - The crows are flying home, cawing--
+  - Cawing to one another in the tree-tops.
+  - Lo, the maid of Chin-chuan at her loom
+  - Weaving brocade,--for whom, I wonder?
+  - She murmurs softly to herself
+  - Behind the blue mist of gauze curtain.
+  - She stops her shuttle, and broods sadly,
+  - Remembering him who is far away--
+  - She must lie alone in her bower at night,
+  - And her tears fall like rain.
+  title: The Crows at Nightfall
+- _poem: the_fair_queen_of_wu
+  text:
+  - The breeze passes through the lotus flowers--
+  - All fragrance is the waterside pavilion.
+  - The king of Wu is feasting on the Ku-su Tower.
+  - Hsi-shih, the queen, flushed with wine, dances--
+  - She is fair and unresisting.
+  - Now, smiling, she leans near the east window
+  - Against a couch of white jade.
+  title: The Fair Queen of Wu
+- _poem: the_girl_of_pa_speaks
+  text:
+  - The water of the River Pa is swift like an arrow;
+  - The boat on the River Pa slips away
+  - As if it had wings.
+  - It will travel in ten days three thousand _li_.
+  - And you are going, my dear--
+  - Ah, how many years before you return?
+  title: The Girl of Pa Speaks
+- _poem: the_imperial_concubine
+  text:
+  - When a little child,
+  - She was reared in a golden house,
+  - Now ripe and lovely, she dwells
+  - In the imperial palace of purple.
+  - She will come forth from the innermost chamber,
+  - A mountain flower in her glossy hair,
+  - Robed in pink embroidered silk;
+  - And always return at evening,
+  - Accompanying the imperial palanquin.
+  - Only, alas!--the hours of dance and song
+  - Swiftly vanish into the sky
+  - To tint, perhaps, the flying clouds in happy colors!
+  title: The Imperial Concubine
+- _poem: the_long_departed_lover
+  text:
+  - Fair one, when you were here, I filled the house with flowers.
+  - Fair one, now you are gone--only an empty couch is left.
+  - On the couch the embroidered quilt is rolled up; I cannot sleep.
+  - It is three years since you went. The perfume you left behind haunts me still.
+  - ''
+  - The perfume strays about me forever, but where are you, Beloved?
+  - I sigh--the yellow leaves fall from the branch,
+  - I weep--the dew twinkles white on the green mosses.
+  title: The Long-Departed Lover
+- _poem: the_lotus
+  text:
+  - In the deep sequestered stream the lotus grows,
+  - Blooming fresh and fair in the morning sun.
+  - Its glowing petals hide the clear autumn water,
+  - And its thick leaves spread like blue smoke.
+  - Alas! in vain its beauty excels the world.
+  - Who knows? Who will speak of its rare perfume?
+  - Lo, the frost will come, chilling the air,
+  - And its crimson must wither, its fragrance fade.
+  - Ill it has chosen the place to plant its root.
+  - Would it could move to the margin of a flower pond!
+  title: The Lotus
+- _poem: the_night_of_sorrow
+  text:
+  - A lovely woman rolls up
+  - The delicate bamboo blind.
+  - She sits deep within,
+  - Twitching her moth eyebrows.
+  - Who may it be
+  - That grieves her heart?
+  - On her face one sees
+  - Only the wet traces of tears.
+  title: The Night of Sorrow
+- _poem: the_old_dust
+  text:
+  - The living is a passing traveler;
+  - The dead, a man come home.
+  - One brief journey betwixt heaven and earth,
+  - Then, alas! we are the same old dust of ten thousand ages.
+  - The rabbit in the moon pounds the medicine in vain;
+  - Fu-sang, the tree or immortality, has crumbled to kindling wood.
+  - Man dies, his white bones are dumb without a word
+  - When the green pines feel the coming of the spring.
+  - Looking back, I sigh; looking before, I sigh again.
+  - What is there to prize in the life's vaporous glory?
+  title: The Old Dust
+- _poem: the_phoenix_bird_tower
+  text:
+  - The Phoenix Bird Tower was situated to the north of Nanking, once the capital
+    of Wu, Chin, and many other states. A legend has it that three birds of five-colored
+    wings, resembling the peacock, nestled here once, and they sang so melodiously
+    that all other birds of the vicinity were attracted to the tower. Those three
+    birds were the Phoenix.
+  - ''
+  - Here once on the Phoenix Bird Tower the phoenix birds came to nest.
+  - Now the birds are gone, and the tower empty; only the river flows aimlessly on.
+  - Here where the garden of Wu palace bloomed, the deep grass hides the paths;
+  - Where the kings of Chin vaunted their regalia, is only an old hill.
+  - I see the three peaks hang aloft as though half-dropped from the sky,
+  - And the river divide in two streams, holding the White Heron Island between.
+  - But the floating clouds cover the sun,
+  - And the city of Chang-an is lost in distance and gloom.
+  title: The Phoenix Bird Tower
+- _poem: the_poet_thinks_of_his_old_home
+  text:
+  - I have not turned my steps toward the East Mountain for so long.
+  - I wonder how many times the roses have bloomed there....
+  - The white clouds gather and scatter again like friends.
+  - Who has a house there now to view the setting of the bright moon?
+  title: The Poet Thinks of His Old Home
+- _poem: the_river_journey_from_white_king_city
+  text:
+  - At dawn I left the walled city of White King,
+  - Towering among the many colored clouds;
+  - And came down stream in a day
+  - One thousand li to Chiang-ling.
+  - The screams of monkeys on either bank
+  - Had scarcely ceased echoing in my ear
+  - When my skiff had left behind it
+  - Ten thousand ranges of hills.
+  title: The River Journey from White King City
+- _poem: the_river_merchants_wife
+  text:
+  - While my hair was still cut straight across my forehead
+  - I played about the front gate, pulling flowers.
+  - You came by on bamboo stilts, playing horse,
+  - You walked about my seat, playing with blue plums.
+  - 'And we went on living in the village of Chokan:'
+  - Two small people, without dislike or suspicion.
+  - ''
+  - At fourteen I married My Lord you.
+  - I never laughed, being bashful.
+  - Lowering my head, I looked at the wall.
+  - Called to, a thousand times, I never looked back.
+  - At fifteen I stopped scowling,
+  - I desired my dust to be mingled with yours
+  - Forever and forever and forever.
+  - Why should I climb the lookout?
+  - ''
+  - At sixteen you departed,
+  - You went into far Ku-to-yen, by the river of swirling eddies,
+  - And you have been gone five months.
+  - The monkeys make sorrowful noise overhead.
+  - You dragged your feet when you went out.
+  - By the gate now, the moss is grown, the different mosses,
+  - Too deep to clear them away!
+  - The leaves fall early this autumn, in wind.
+  - The paired butterflies are already yellow with August
+  - Over the grass in the West garden;
+  - They hurt me. I grow older.
+  - If you are coming down through the narrows of the river Kiang,
+  - Please let me know beforehand,
+  - And I will come out to meet you
+  - As far as Cho-fu-Sa.
+  title: 'The River-Merchant''s Wife: A Letter'
+- _poem: the_ruin_of_the_capital_of_yueh
+  text:
+  - Hither returned Kou Chien, the King of Yueh, in triumph;
+  - He had destroyed the kingdom of Wu.
+  - His loyal men came home in brilliance of brocade,
+  - And the women of the court thronged the palace
+  - Like flowers that fill the spring--
+  - Now only a flock of partridges are flying in the twilight.
+  title: The Ruin of the Capital of Yueh
+- _poem: the_ruin_of_the_ku_su_palace
+  text:
+  - In the deserted garden among the crumbling walls
+  - The willows show green again,
+  - While the sweet notes of the water-nut song
+  - Seem to lament the spring.
+  - Nothing remains but the moon above the river--
+  - The moon that once shone on the fair faces
+  - That smiled in the king's palace of Wu.
+  title: The Ruin of the Ku-Su Palace
+- _poem: the_steep_road_to_shuh
+  text:
+  - Alas! how precipitous! Alas! how high!
+  - The road to Shuh is more difficult to climb than to climb the steep blue heaven.
+  - In the remotest time of Tsang-tsung and Yu-fu--
+  - Yes, forty milleniums ago--that land was founded.
+  - Yet from the wall of the Middle Kingdom runs no highway thither, no highway linking
+    human dwellings;
+  - Only a lone precipitous path--the bird way--was built,
+  - Leading westward toward the evening star,
+  - And trailing across the forehead of the Yo-mei mountain.
+  - And how those strong men died, traveling over!
+  - The earth sunk and the mountains crumbled.
+  - At last there is now a road of many ladders and bridges hooked together in the
+    air.
+  - Lo, the road-mark high above, where the six dragons circle the sun!
+  - Lo, the stream far below, winding forth and winding back, breaks into foam!
+  - The yellow crane could not fly over these mountain-tops;
+  - And the monkeys wail, unable to leap over these gorges.
+  - How the Green Mud path turns round and round!--
+  - There are nine turns to each hundred steps.
+  - The traveler must climb into the very realm of stars, and gasp for breath;
+  - Then draw a long sigh, his hands on his breast.
+  - ''
+  - Oh, why go you west, I pray? And when will you return?
+  - I fear for you. You cannot clamber over these jutting rocks.
+  - You shall see nothing by day but the birds plaining bitterly on the aged trees,
+    the female following in the desolate mountains.
+  - The road to Shuh is more difficult to climb than to climb the steep blue heaven.
+  - A mere story of it makes the youth's red face grow pale.
+  - The lofty peaks shoot up cloudward in rows. If one foot higher, they would touch
+    the heaven.
+  - The dead pine trees cling to the cliff, hanging headmost over the abyss.
+  - ''
+  - The sparkling cascades and the spurting torrents vie with one another to make
+    the bellowing din.
+  - Anon, a giant boulder tumbles from the crag-head; a thousand mountain walls resound
+    like thunder.
+  - ''
+  - O you wayfarers from afar, why do you come hither on this direful road?
+  - The gate of the Sword Parapet stands firm on its frightful height.
+  - One man defending it, a thousand men could not break it open.
+  - And the keepers of the gate are not of your kin,
+  - They may turn, I fear, to wolves and leopards.
+  - ''
+  - Fleeing at morn before the savage tigers,
+  - Fleeing at eve before the huge serpents,
+  - Men are killed and cut up like hemp,
+  - While the beasts whet their fangs and lick the blood.
+  - Though many pleasures there may be in the brocade city of Shuh,
+  - It were better to return to your house quickly.
+  - The road to Shuh is more difficult to climb than to climb the steep blue heaven.
+  - I shrug my shoulders and heave a long sigh--gazing into the west.
+  title: The Steep Road to Shuh
+- _poem: the_summit_temple
+  text:
+  - Tonight I stay at the Summit Temple.
+  - Here I could pluck the stars with my hand,
+  - I dare not speak aloud in the silence,
+  - For fear of disturbing the dwellers of heaven.
+  title: The Summit Temple
+- _poem: the_women_of_yueh
+  text:
+  - I
+  - ''
+  - She is a southern girl of Chang-kan Town;
+  - Her face is prettier than star or moon,
+  - And white like frost her feet in sandals--
+  - She does not wear the crow-head covers.
+  - ''
+  - II
+  - ''
+  - Many a girl of south is white and lucent.
+  - Often she will steer her shallop and play.
+  - In her coquettish eyes
+  - Lurks the lure of the spring-time.
+  - She will pluck the flowers of the water
+  - For amorous wayfarers.
+  - ''
+  - III
+  - ''
+  - She is gathering lotus in the river of Yeh.
+  - She spies a passer-by, and turns round,
+  - Singing her boat song.
+  - She laughs, and hides away among the lilies;
+  - And seeming shy, she will not show her face again.
+  - ''
+  - IV
+  - ''
+  - She, a Tung-yang girl, stands barefoot on the bank,
+  - He, a boatman of Kuei-chi, is in his boat.
+  - The moon has not set.
+  - They look at each other--broken-hearted.
+  - ''
+  - V
+  - ''
+  - The water of the Mirror Lake
+  - Is clear like the moon.
+  - The girl of Yeh-chi
+  - Has a face white as snow.
+  - Her silvery image
+  - Trembles in the silvery ripple....
+  title: The Women of Yueh
+- _poem: the_yo_mei_mountain_moon
+  text:
+  - The autumn moon is half round above the Yo-mei Mountain;
+  - Its pale light falls in and flows with the water of the Ping-chiang River.
+  - Tonight I leave Ching-chi of the limpid stream for the Three Canyons,
+  - And glide down past Yu-chow, thinking of you whom I cannot see.
+  title: The Yo-Mei Mountain Moon
+- _poem: three_with_the_moon_and_his_shadow
+  text:
+  - With a jar of wine I sit by the flowering trees.
+  - I drink alone, and where are my friends?
+  - Ah, the moon above looks down on me;
+  - I call and lift my cup to his brightness.
+  - And see, there goes my shadow before me.
+  - Hoo! We're a party of three, I say,--
+  - Though the poor moon can't drink,
+  - And my shadow but dances around me,
+  - We're all friends tonight,
+  - The drinker, the moon and the shadow.
+  - Let our revelry be meet for the spring time!
+  - ''
+  - I sing, the wild moon wanders the sky.
+  - I dance, my shadow goes tumbling about.
+  - While we're awake, let us join in carousal;
+  - Only sweet drunkeness shall ever part us.
+  - Let us pledge a friendship no mortals know,
+  - And often hail each other at evening
+  - Far across the vast and vaporous space!
+  title: Three with the Moon and His Shadow
+- _poem: to_his_friend_departing_for_shuh
+  text:
+  - I hear the Tsang-tsung road
+  - Is rough and rugged, and hard to travel.
+  - It is so steep that the mountains rise
+  - In front of the rider's face,
+  - And the clouds gather about the horse's head.
+  - But there you will find the plank-highway of Chin
+  - Canopied in fragrant foliage,
+  - And the sweet water of springtime
+  - Flowing around the city wall of Shuh.
+  - Go, my friend! Our destiny's decided....
+  - You need not bother to ask Chuan-ping, the fortune-teller.
+  title: To His Friend Departing for Shuh
+- _poem: to_his_three_friends
+  text:
+  - When the hunter sets traps only for rabbits,
+  - Tigers and dragons are left uncaught.
+  - Even so, men of blue-cloud ambition remain unsought,
+  - Singing aloud at the door of their rocky den.
+  - ''
+  - My friend, Han, you are rare and profound;
+  - Pei, you possess a true clean breast;
+  - And Kung, you, too, are an excellent man;
+  - And all you three are lovers of cloud and mist.
+  - Your stout and straight souls
+  - Are loftier than the loftiest pine.
+  - A flat boulder for a bed, you sleep together under one cover;
+  - You hack the ice and sip water from the winter stream;
+  - You own two pairs of shoes to wear among you three.
+  - ''
+  - Once wandering as you please
+  - Like the vagrant clouds,
+  - You came out of the mountains to greet the governor.
+  - Indifferently you wore cap and mantle a while,
+  - Whistling long.
+  - ''
+  - Last night you dreamed of returning to your old haunt,
+  - And enjoying, you say, the moon of the Bamboo Valley.
+  - This morning outside the east gate of Luh
+  - We spread the tent and drink the farewell cup.
+  - ''
+  - Be careful as you go!
+  - The cliffs are snowy, and your horses may slip;
+  - And the road of tangled vines may perplex you.
+  - Pray remember,
+  - My thoughts of longing are like the smoke grass,
+  - That grows always in profusion, winter or spring!
+  title: To His Three Friends
+- _poem: to_his_two_children
+  text:
+  - In the land of Wu the mulberry leaves are green,
+  - And thrice the silkworms have gone to sleep.
+  - In East Luh where my family stay,
+  - I wonder who is sowing those fields of ours.
+  - I cannot be back in time for the spring doings,
+  - Yet I can help nothing, traveling on the river.
+  - The south wind blowing wafts my homesick spirit
+  - And carries it up to the front of our familiar tavern.
+  - There I see a peach tree on the east side of the house
+  - With thick leaves and branches waving in the blue mist.
+  - It is the tree I planted before my parting three years ago.
+  - The peach tree has grown now as tall as the tavern roof,
+  - While I have wandered about without returning.
+  - Ping-yang, my pretty daughter, I see you stand
+  - by the peach tree and pluck a flowering branch.
+  - You pluck the flowers, but I am not there--
+  - How your tears flow like a stream of water!
+  - My little son, Po-chin, grown up to your sister's shoulders,
+  - You come out with her under the peach tree,
+  - But who is there to pat you on the back?
+  - When I think of these things, my senses fail,
+  - And a sharp pain cuts my heart every day.
+  - Now I tear off a piece of white silk to write this letter,
+  - And send it to you with my love a long way up the river.
+  title: To His Two Children

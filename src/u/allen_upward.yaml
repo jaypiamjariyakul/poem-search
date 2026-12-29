@@ -1,0 +1,35 @@
+_poet: allen_upward
+metadata:
+  birth:
+    era: IS_AD
+    known: KNOWN_YEAR
+    num: 1863
+  death:
+    era: IS_AD
+    known: KNOWN_YEAR
+    num: 1926
+  name: Allen Upward
+poems:
+- _poem: the_gold_fish
+  text:
+  - Like a breath from hoarded musk,
+  - Like the golden fins that move
+  - Where the tank's green shadows part--
+  - Living flames out of the dusk--
+  - Are the lightning throbs of love
+  - In the passionate lover's heart.
+  title: The Gold Fish
+- _poem: the_pear_tree
+  text:
+  - This shade-bestowing pear-tree, thou
+  - Hurt not, nor lay its leafage low;
+  - Beneath it slept the Duke of Shaou.
+  - ''
+  - This shade-bestowing pear-tree, thou
+  - Hurt not, nor break one leafy bough;
+  - Beneath it stayed the Duke of Shaou.
+  - ''
+  - This shade-bestowing pear-tree, thou
+  - Hurt not, nor bend one leafy bough,
+  - Beneath it paused the Duke of Shaou.
+  title: The Pear-Tree

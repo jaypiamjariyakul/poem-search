@@ -1,0 +1,2421 @@
+_poet: frederick_tennyson
+metadata:
+  birth:
+    era: IS_AD
+    known: KNOWN_YEAR
+    num: 1807
+  death:
+    era: IS_AD
+    known: KNOWN_YEAR
+    num: 1898
+  name: Frederick Tennyson
+poems:
+- _poem: atlantis_part_i
+  text:
+  - I
+  - ''
+  - '"We sail''d beyond the great gates of the World,'
+  - That shut in all we know,--into the Deep
+  - Unknown; and on and on, by day and night,
+  - We fled along the unruffled Ocean-floor,
+  - Borne by light, happy winds, till hope began
+  - To freeze to fear; for there was ne'er a change,
+  - Nor rock, nor isle, to speak the azure vast,
+  - That with the blue heaven made a single orb
+  - Unfathomable, above us and below.
+  - Our men cried, 'Wither wend we?' and began
+  - To whisper, and to mutter, and to snarl.
+  - Methought they yearn'd to fling me to the sharks
+  - And krakens; but I said, 'Have patience yet
+  - A single day, and bear with me, for I
+  - Have mystic warrant for the things I do.
+  - I saw in dream a land that none have seen.
+  - A voice said, 'Seven days' sail shall bring thee there';
+  - And this is but the sixth.' They scowl'd on me;
+  - And 'If another morn,' said one, 'shall break
+  - Without thy dream's fulfilment'--as he spake,
+  - The wind blew fresher, and the ship sped on.
+  - I rose, and pointed with my trembling hand
+  - To where at intervals a mountain-peak
+  - Clave the far-rolling purple, and shone out
+  - Brighter with every moment, as we glanced
+  - 'Along the seas: and then a shout arose,'
+  - And all hands to their travail turn'd again
+  - With an obedient awe, and better will.
+  - The seventh day all the day we sail'd, till eve
+  - Flush'd the grey main, and, at the set of sun,
+  - Over the waves that roll'd into the flame
+  - Of the wide West, I saw an island lone
+  - Far off grow dark against the flood and fire,
+  - Like some great battle tower. There lay a cloud
+  - Upon its topmost summit, burning red,
+  - That seem'd a giant with uplifted arms;
+  - He seem'd to blow a trumpet from on high,
+  - And wave a banner. On the morrow morn,
+  - The morning of the eighth day, at the dawn,
+  - Were we spellbound, or did a choral strain,
+  - Solemn and sweet, float to us o'er the sea,
+  - As tho' the guardian spirits of the place
+  - Had bad us welcome to it? On we fared
+  - 'Nearer and nearer to that nameless isle:'
+  - And now we saw its beauty waken up
+  - With every moment, and our gladness rose.
+  - On either hand seashore, with gardens back'd,
+  - And high with plumed forests, higher still
+  - With silver mountain thrones that turn'd to gold
+  - At the first sunburst; and, midway between
+  - The shores and woods, a piled city ranged,
+  - Terrace on terrace, citadel and tower,
+  - And dome and pinnacle; soft shadows fell
+  - From summer clouds upon that happy realm,
+  - Kissing the lights with coolness, and anon
+  - Between them great shafts of translucent gold
+  - Made the deep valleys and tall cliffs to burn
+  - With gem-like clearness.
+  - ''
+  - As we near'd the strand,
+  - We saw the ramparts and the city-wall
+  - Throng'd with the multitudes; but not a voice
+  - Clave the clear air; and, when the anchor fell,
+  - Two or three pass'd down to us with grave mien,
+  - And eyes of wonder, and some words were spoken
+  - In a strange speech; and then they sign'd to one
+  - Who stood apart, a man of stately build
+  - And many years; and with a peaceful smile
+  - He bad us welcome, uttering friendly words
+  - In the same tongue. I thought it strange at first;
+  - But, listening eagerly, it seem'd I heard
+  - Some old old utterance of the golden notes
+  - Of Hellas; and, in hearing more and more,
+  - I shaped the speaker's thought in antique words,
+  - As one by gazing on a mother's face
+  - Long lost may trace the semblance of his own.
+  - And clearly and more clear, as he discoursed,
+  - Rose the full stature of the archaic tongue,
+  - Majestical, as are the massive girth,
+  - And gnarled boughs, of some ancestral oak,
+  - That far above the valley's leaves and streams
+  - Murmurs apart, and whispers of the Past.
+  - '''Approach and fear not, whosoe''er thou art,'
+  - And whencesoe'er,' he said, 'and wonder not,
+  - Tho' we must wonder; for behold thou standest
+  - On the last remnant of the ancient world,
+  - That was the nurse of nations, ere the deep,
+  - Like Death itself, in one night swallow'd it,
+  - Hungrier than Death who leaves our bones entire,
+  - It left no fragment but this lonely isle.
+  - This dreadful doom I will relate to thee
+  - Some time when I have shown thee other things.
+  - I bid thee welcome; 'tis a day foretold
+  - By the old oracles whose voice I am,
+  - Ministering in the temple night and day.
+  - Thou art the man to whom the Gods have made
+  - A way to us across the dreadful deep,
+  - The first of all for many thousand years.
+  - And, were it not that I am heir to them
+  - From whom the nations flow'd, thou hadst not breathed
+  - The spirit of my speech, nor I of thine;
+  - And thou hadst been, on these remotest shores,
+  - As one who wanders down among the dead,
+  - The silent shades; but in the early time
+  - Flocking from east and west, and north and south,
+  - The sons and daughters of far hills and isles
+  - Sought this world's paradise, Atlantis fair,
+  - That lay where now the ruthless ocean rolls.
+  - But since that day, when, looking towards the West,
+  - We saw but the wild waters, toward the East,
+  - And saw but the wild waters, none have dared
+  - The angry deep to visit us, save one,
+  - Like thee, a Greek, who, generations past,
+  - Was cast by evil winds upon these shores,
+  - And never parted more, but lived and died
+  - Among us, and forgot his fatherland,
+  - For love of the sweet refuge he had found;
+  - And sons and daughters were born to him here.
+  - One of his kindred among us still;
+  - Though ages are roll'd by, he hath not yet
+  - Forgot their tongue and thine, and he may well
+  - Serve as interpreter 'twixt thee and us.
+  - No islander of ours hath found his way
+  - To other shores; ah me! we know not aught
+  - Who once knew all things; we who had all powers
+  - And blisses of the earth are smitten down;
+  - Nor know we if the whole world, like our own,
+  - Hath perish'd in the waters. In old time
+  - Our fleets went outward, freighted with our wealth,
+  - Our sons and daughters with them, and all lands
+  - Owe life to ours. I know not whence thou art;
+  - But this I know, that thy melodious tongue
+  - Sure is the tender offspring of our own.'
+  - ''
+  - II
+  - ''
+  - '"While yet he spoke a herald cross''d the way,'
+  - And bad us to the regal banquet-chamber.
+  - And soon we mounted by a marble stair
+  - Up to the palace of the living King,
+  - The last of the Atlantes, heritor
+  - Of that one island, the fair jewel left
+  - To witness to past riches, heritor
+  - Of silent memories, whose dim twilights cast
+  - All actual into darkness. He rose up
+  - To bid us welcome, and the guests came in,
+  - And took their places; to the foremost seats
+  - We were led up by silent seneschals.
+  - From unseen alcoves rose the sound of harps
+  - And voices in low-breathed harmonies,
+  - That, from the shadows, reach'd us, sad and sweet,
+  - And seem'd to swoon as tenderly away,
+  - As summer seas that fall along the shore
+  - Thro' silvery whispers into silences;
+  - As memories dying back thro' sumless years.
+  - The carven vessels on the banquet-table
+  - Were wrought in weird, sweet fashions; and the shapes,
+  - Crusting the gold and silver, show'd us things
+  - We fondly dreamt of as Hellenic lore,
+  - Hellenic poesy, Hellenic art;
+  - And yet were older than our race entire,
+  - "Dating from dimmest \xE6ons of the dawn"
+  - Of very Time itself. All I beheld
+  - Showed me the might and magistery of men,
+  - The vanished ancestors of those I saw.
+  - The sculptures set in niche or pedestal;
+  - The pictured phantasies along the walls;
+  - The wreathen scroll-work on the roof, afire
+  - With rainbow colours, and the writhen gold
+  - Of the tall urns and jewell'd chalices;
+  - The musical sweet voices of the singers,
+  - Who sang the songs of ages that had reap'd
+  - The harvest of all good things long ago;
+  - The unknown instruments, of gracious mould,
+  - For wind or string; all round me made me feel
+  - Like some hoar patriarch of an hundred years,
+  - Whose soul is dark to all beyond the day,
+  - When for a moment memory glances forth,
+  - Like a last glory from the setting sun
+  - Firing the peaks of snow, and shows him deeds
+  - Done in the warlike prowess of his youth;
+  - He starts, and weeps, and wonders at himself,
+  - And sighs that all is fled for ever by,
+  - All but his weary frame and vain regrets.
+  - And when the cupbearers with silent grace
+  - Bore round in graven ewers the bright blood
+  - Of island vintages, long hid away
+  - In sunless grots, until the prison'd fires,
+  - As 'twere rejoicing in their freedom, leapt
+  - Out of long years of darkness into day,
+  - And gave the sun back all its stolen gold,
+  - Methought the fragrance of the amber drops,
+  - And purple, rose up in my sense, like steam
+  - Of orient mists shot thro' with sparks of dawn
+  - Innumerable, and thro' my heart and brain
+  - Wander'd sweet phantoms, born of the delight
+  - Of that old wine breathing of paradises,
+  - And the first world of loving hearts and free.
+  - ''
+  - III
+  - ''
+  - '"And when the feast was ended, and the hearts'
+  - Of men wax'd jocund with the golden wine,
+  - The heir of the Atlantes, with a smile
+  - 'Bending toward my grandsire: ''Stranger, speak;'
+  - All other tongues will hush; I pray thee speak
+  - of that thou knowest, and hast seen; for we
+  - Are lost to space and time since that great day.
+  - And if a winged messenger came down
+  - From the Immortals, he were not more rare
+  - Than thou art fresh from the great outer world.'
+  - '''O King,'' he answer''d, ''it would fill the days,'
+  - And months, and years of yet another life
+  - As long as mine lived back into the past,
+  - If I should tell thee all the marvelous things
+  - That I have mark'd since boyhood. Then I spake,'
+  - My grandsire said, 'of all my busy life,
+  - My many wanderings by land and sea,
+  - Thro' Persia, Egypt, Araby, and Ind;
+  - Of Scythian ruins, seeming old as time,
+  - Of many tongues whose diverse utterance raised
+  - Barriers 'twixt race and race, and man and man.
+  - And then he show'd me how the differing forms
+  - Of this diversity were but the strands
+  - Of the one cable anchor'd in the deeps
+  - Of fathomless antiquity; once more
+  - He show'd me how to wind the scatter'd threads
+  - Into the primal unity. And once,
+  - Spurr'd on by busy cares of life, I said,
+  - I went down into Egypt, and I saw
+  - Mysterious, imperishable stones
+  - Of structures, older than all memories
+  - Of generations of the living race
+  - Of mortal men, whereof no record lived
+  - In scroll or legend.' With astonished eyes
+  - King Atlas said, ''Tis ev'n as I had dreamt.
+  - Thy memory pictures to me the old land
+  - In its first beauty; all that thou hast seen
+  - Of regal structure, pillar'd temple, tomb
+  - Pyramidal, is but the shadow cast
+  - From the old world, how fair soe'er they seem.
+  - And if the spirit of thine Hellas wrought
+  - The thoughts, inherited thro' countless years,
+  - Into all lovely fashions, 'twas no more
+  - Than the first instincts breath'd from sire to son,
+  - Of the first generations; nay far less,
+  - And ever dimmer, as the interval
+  - '''Twixt past and present widen''d thro'' the years;'
+  - And only then to be reborn in full
+  - Perfection of their beauty, when the days
+  - Of these sad years of lamentation cease;
+  - When the great manhood of the world shall come,
+  - Crown'd with that glory, which the Gods shall give,
+  - Unknown to all the ages that have been.
+  - In thy discourse, methinks, I meet again
+  - Mine ancestry, whose noble land was lost
+  - These many thousand years, the self-same race,
+  - Whose mighty deeds are chanted by us yet
+  - In this lone isle, the only remnant left
+  - To witness for the truth of the great days.
+  - Oh! when I hear thy voice, I feel as they
+  - Who pass thro' some far city they have dreamt
+  - Long years before, and now remember nought,
+  - But know they look on a familiar thing.'
+  - 'Again my grandsire spake before the King:'
+  - '''And when I saw the proud Egyptian Lords,'
+  - And the high chief of armies, and the first
+  - In council, and the women wise and fair,
+  - I spoke to them of Athens, Corinth, Thebes,
+  - Bright eyes of Hellas, and of our renown.
+  - They said, 'A greater Athens stood where now
+  - She stands, a people wiser than ye are,
+  - Who boast yourselves supreme; and, where the proud
+  - Acropolis looks over the blue sea,
+  - A fairer city shone, whose noble sons
+  - Seem'd very Gods on earth--so moulded they,
+  - So dower'd with mind--each brotherhood in arts
+  - Or arms wrought earnestly, and with that love
+  - That grows perfection; their heroic men
+  - Subdued the nations, and their wisdom ruled;
+  - Their priests of holy things, their ministers
+  - Of justice, and their lawgivers were fill'd
+  - With the pure spirit of truth.' 'I wonder not,'
+  - King Atlas said, 'for when the land, that sank
+  - Beneath the waters, was the chief on earth,
+  - Great hosts went out from it, and fill'd the earth
+  - Eastward; thine ancestors were sons of ours.'
+  - My grandsire said, 'The Egyptians told me this,--
+  - Alas! 'tis sad, yet vain, to think of it--
+  - That foremost race, the cities of that time,
+  - The primal Athens with its glory fell
+  - The selfsame hour when earthquake, storm, and sea
+  - Bore down the great Atlantis.' He replied,
+  - '''Oh thou art from the remnant that escaped'
+  - When desolations at the fated time
+  - Wasted these regions, and thy fatherland.'
+  - '''They told me also this,'' my grandsire said,'
+  - "'Of old, where now the long Pir\xE6us runs"
+  - Down to the waters, only fishers' huts
+  - Stood on the shore beside their little barks;
+  - Upon the heights the shepherd's tent, and flock.'
+  - King Atlas said, 'We knew not if thy land
+  - Were desolate, or still inhabited;
+  - For, since the doom that swallow'd up our world,
+  - The sons of the first race, whom thou hast found
+  - Dwelling in this far isle, are drown'd in night,
+  - As their forefathers in the flood; since then
+  - All things are hid from us, the world is lost;
+  - No voice from it hath reach'd us o'er the seas;
+  - No living sign hath pass'd from us to them.
+  - But now I know thou art a brother, saved
+  - From the great wreck, as we are; and thy tongue,
+  - Tho' varied, claims a kinship unto ours.'
+  - ''
+  - IV
+  - ''
+  - '"He ended, and tumultuous voices rose.'
+  - And, when they ceased, the monarch raised his hand,
+  - And call'd upon his chief of bards, a man
+  - Who seem'd to press beneath his breast and brows
+  - Secrets of the old cycles, ere the lights
+  - Of other lands were kindled, that are now
+  - The world's great capitals; and he began
+  - In tones not low nor loud, that struck the ear,
+  - As twilight strikes the eye when the full moon
+  - Rises at sunset, and the air is still
+  - And shadowless, a tender, tuneful voice,
+  - Wherein were mingled solemn things and sweet,
+  - That won as with a charm the sense and soul.
+  - '''Of old, when the great Gods who rule the Earth'
+  - Shared it between them without strife, the King
+  - Of Waters, Poseidon, throned himself
+  - Upon the blest Atlantis, now no more,
+  - All but this little remnant, this lone isle,
+  - And took unto himself a bride, among
+  - The fairest of men's daughters. On a mount,
+  - That dropt with gentle slope toward the plain,
+  - Like which no garden out of all the earth
+  - Was ever seen for beauty, Evenor dwelt,
+  - And Leucippe his wife, and their one child
+  - Fair Clito, fairest among women. He,
+  - The monarch of the waters, look'd on her,
+  - And loved her, and he took her for his bride,
+  - Her parents dying; and he fenced the mount,
+  - And circled it with zones of land and sea,
+  - Three zones of water, and two zones of land
+  - Alternately, each separate from each
+  - By equal spaces, that this realm might be
+  - For ever unassailable by man;
+  - For in that day no ship with sail or oar
+  - Breasted the seas. He by his godlike power
+  - Made all things round about him beautiful.
+  - He bad, and lo! twin fountains sprang to life
+  - Out of the centre of the pleasant land,
+  - Tepid, and cold, and breathed fertility
+  - On hill and valley; all fair fruits, that serve
+  - For uses and delights, boon Nature shower'd
+  - From lavish horn. Four sons the Monarch had,
+  - And by division of the realm entire
+  - Into ten portions, he bestow'd on him,
+  - Who was the firstborn, all his mother own'd,
+  - The largest and the best, and made him king
+  - Over the others who were also chiefs,
+  - Each o'er a noble race and godly realm.
+  - He gave them names; the eldest, Atlas, gave
+  - His to the whole Atlantis; to the rest,
+  - Who were born after, for their shares he gave
+  - The regions lying eastward, toward the gates
+  - And pillars of Alcides; this lone isle,
+  - Last fragment of a world-wide continent,
+  - Which thou hast reach'd, lies midway 'twixt the East
+  - And further West; and here, it seems, was raised
+  - The central city of the sunken world;
+  - For the vast ruins and the scatter'd piles
+  - Of the old temples tell of its renown.
+  - "All these, for \xE6ons kings of land and sea,"
+  - Thro' many generations spread their rule
+  - Far ev'n as Egypt and Tyrrhenia;
+  - But he named Atlas was the king of kings,
+  - The Atlantis race the foremost. Each king left
+  - His sceptre to his firstborn, as at first.
+  - Each piled up such wealth as in other lands
+  - Was heretofore unknown, perchance henceforth
+  - Shall never be again. All goods of life,
+  - Such as great cities boast of, or elsewhere
+  - Are gather'd, were brought to them, and their power
+  - Served them to reach the riches of far shores.
+  - But most their pleasant birthplace minister'd,
+  - Ores of all metals cavern'd in the earth,
+  - And orichalcum precious next to gold;
+  - All woods that serve for house-work; food of beasts
+  - Both tame and wild, for those that dwelt by pools
+  - And lakes, on hill and plain, and lord of all
+  - The surging elephant; all fragrant plants,
+  - Which the earth bears today, or roots, or herbs,
+  - Rare barks, or weeping odorous gums; all fruits,
+  - And flowers; and such rare sweets as are the charm
+  - Of banquet-tables; syrups for the sick;
+  - All these grew up beneath the blissful breath
+  - Of that one clime; lovely, and wonderful,
+  - And inexhaustible! They saw the wealth
+  - Of that great country, and began to build
+  - Cities with ports, temples, and palaces,
+  - Throughout the land; the imperial capital
+  - Shone on this island's western side, not here
+  - Where this poor shadow-city, yearly less,
+  - Dies of old age; while the great vanish'd one,
+  - After its countless ages, wax'd in strength
+  - And beauty; thither thou shalt go with me,
+  - And I will show thee where, in ancient time,
+  - Bridges had spann'd the water-zones, and link'd
+  - The sea and land together, till the heights
+  - Of the Acropolis and palace courts
+  - Had seaward issues. The imperial house
+  - Grew out of the first temple of the God;
+  - Each king received it from his ancestor,
+  - And, piling it with riches, and with arts,
+  - Each left the structure nobler than he found.
+  - Out of the sea they led a watercourse
+  - A hundred feet in depth, three furlongs wide,
+  - That, from the inmost city, reach'd unto
+  - The utmost zone of waters, which became
+  - A haven opening seaward, space enough
+  - To harbour lordliest vessels. All about
+  - The city ran a wall of rock-hewn stones,
+  - With towers and gates at intervals; along
+  - The bridges curving o'er the water-zones.
+  - '''Twas a strange sight to see the city then,'
+  - With its tall fanes of mingled marbles wrought;
+  - Its zones, and its imperial palace heights;
+  - Its gates, and towers, and temples; and to see
+  - Its bridges raying seaward, and its walls
+  - Dazzling with plates of brass towards the main,
+  - And, toward the land, with fair white metal arm'd;
+  - And all the walls of the Acropolis
+  - Blazing with orichalcum in the sun!
+  - Upon a central summit, high above
+  - The circling capital, the palace stood,
+  - Still from the western heights it may be seen
+  - Midsea, a solitary witness left
+  - To the first God-built city; its tall crest
+  - Rugged, and shatter'd by the hand of Time,
+  - Once lifted up its pinnacles of gold.
+  - Right in the midst a temple, dedicate
+  - To Clito and Poseidon, stood inwall'd
+  - Within a golden circle; here were born
+  - The first ten kings; here were the offerings brought,
+  - Gather'd from the ten fair provinces,
+  - And sacrificed to them. Three furlongs deep
+  - The temple stood, three plethra broad, in height
+  - Proportional, and shadow'd all the place
+  - With its vast spaces and barbaric state.
+  - All the outer faces of the fane
+  - Were laid with silver, but the pinnacles
+  - Were golden; and, within, the domed roof
+  - Was wrought with ivory carved work, inlaid
+  - With gold and orichalcum; all the parts,
+  - Walls, pillars, pavements, glisten'd with the same.
+  - Within were golden statues; first the God
+  - Himself, aloft in wondrous chariot drawn
+  - By six wing'd horses, held the reins, and reach'd
+  - With his great stature to the roof itself;
+  - And round him sea-nymphs on their dolphins rode,
+  - A hundred Nereids; other sculptures shone
+  - Raised to the memory of heroic men.
+  - Outside the temple golden images
+  - Of all the race descended from the king,
+  - Both male and female; famous citizens,
+  - And names of honour out of other lands.
+  - Then the great altar, wrought with precious art,
+  - Equal in size and beauty to the rest.
+  - So the vast palace, with its temple, seem'd
+  - A symbol of the glory and the power
+  - Of that old empire God-inherited!'
+  - ''
+  - V
+  - ''
+  - '"He ceased; and then the monarch Atlas turn''d'
+  - To the grave priest, his guide, 'O father, speak,
+  - And let this stranger hear what thou hast heard,
+  - Hear things, of this, and yet beyond, this world;
+  - Such rare realities, if they be real,
+  - As seem like dream.' 'O King,' the priest replied,
+  - '''Thou bid''st me tell again of that drear night.'
+  - I sorrow to relate, yet will obey.
+  - Once, as I mused upon that dreadful time,
+  - When all the glory of a godlike race,
+  - The treasures of a nation, first of men,
+  - With all its crested cities, hills, and vales,
+  - Forests, and fields, and gardens, sank beneath
+  - Deep waters, all that Time had built with care
+  - For ever vanish'd in one single night,
+  - I marvell'd and I said unto myself,
+  - '''Can such things be, and the great God of Gods'
+  - Look on, and say 'tis well?' Who, think ye, first
+  - Made answer to my musings? He alone,
+  - The King of Kings, who was the last to part,
+  - Came back the first, and told me of these things.
+  - The ancient spirit from the other world
+  - Spoke thro' the voice of an entranced maid,
+  - As I served in the temple on that day.
+  - For know, my son, the wise, from eldest time,
+  - From unrecorded years of the world's prime,
+  - Inherit magic arts, and power to charm,
+  - Thro' might of fixed will, and waved arms,
+  - The trembling framework of the delicate life
+  - Of the pure-minded maid, or guileless boy,
+  - To seeming death--for, if we will, the life
+  - Comes as it went--and when the body lies,
+  - As tho' the spirit had departed thence,
+  - That spirit rises into godlike strength,
+  - And space and time fly from it, or the Gods
+  - Utter their voices thro' the mortal tongue;
+  - I know not which; and then oracular speech
+  - Lays bare the past and future. On that day,
+  - Methinks, no power had wrought the wondrous thing,
+  - But the soul's self. I call'd to me a maid,
+  - And laid her in that supernatural swoon,
+  - Sleep likest death, that sets the spirits free,
+  - With power to compass all things, and to range
+  - From end to end of all this World, and leap
+  - The walls of Time. I bad her call up one
+  - Of the first Atlanteans--the great race
+  - That pass'd away for ever--and he came.
+  - Lo! in a moment, the enchanted one
+  - Lapsed into deep oblivion of this life,
+  - Herself, and all around her, as one blind;
+  - And through the unconscious utterance spoke the King.
+  - '''Listen, O man: I am of those who saw'
+  - That night of desolations, and of doom,
+  - When darkness in its folds wrapt up despairs,
+  - And frantic fears, pierced by lamenting cries,
+  - And cursings vain. On our primeval land
+  - Its many peoples,--like the crowd that stand
+  - Upon the deck of a becalmed bark,
+  - And call unto the winds, tho' not a breath
+  - Makes answer, and the helpless sails are still,
+  - Till in a moment swoops the hurricane,
+  - And the wild waters, and the end is come--
+  - Its many peoples on that fatal night
+  - Made merry, heedless of the morrow-morn.
+  - The nation held its holiest festival;
+  - I was among the revellers, and with me
+  - Were many guests. On high enthroned I sat,
+  - I, of the stem of Atlas, king of kings,
+  - Proud of my state, proud of my guests, myself,
+  - And the high festival that gather'd us.
+  - I call'd to the musicians, young and old,
+  - The company of harpers with their harps,
+  - The singing men, and singing maids; and all
+  - Timbrels, and flutes, and viols made a sound
+  - Of gladness, and gave forth the hymned praise
+  - Of our great country, foremost on the earth
+  - For honour and for riches; and I sat
+  - High on my throne above the banquet-table,
+  - The King of all that land. And, while I heard
+  - The banded harmonies and voices roll
+  - Delight, like sunlit waters, and the priest
+  - Stood by the alter, and the flames went up,
+  - And all the guests arose, and with a shout
+  - Peal'd into the still darkness the vain words
+  - '''Long live the King of Kings,'' and in my hands'
+  - I held the golden chalice wreathed with flowers,
+  - Just as the triumph and the music ceased,
+  - It seem'd an answer came from far below
+  - Thro' the black night. Whether it was the sound
+  - Of echoes doubling and redoubling still
+  - From cliff and tower, or from the city cries
+  - Of revelry, we knew not for a while.
+  - But nearer, and still nearer rose the sound.
+  - And now it was not music, or delight,
+  - But horror mingled with astonishment,
+  - And hopeless desolation. As I rose
+  - In fear and in confusion, lo! a tongue
+  - Of fire leapt from the altar suddenly,
+  - And cast a glare into the outer dark;
+  - And what was that we saw? O holy Gods,
+  - Though I be now crown'd with Elysian peace,
+  - Immortal calm, and gladness undisturb'd,
+  - Still does the memory of that night of fears
+  - come back to me, and shake me as at first,
+  - For a brief moment, till the blessed sight
+  - Of happy faces, that will change no more,
+  - If not to added beauty, on whom death
+  - No more can fall, and happy songs remove
+  - The frightful shadows. What was it we saw
+  - From our high palace on the central mount?
+  - Great Gods! the flame-light show'd us but the last,
+  - As 'twere the last uplifted, piteous arms
+  - Of that great city, in its few tall towers
+  - Still toppling o'er the flood, its terraces
+  - Crowded with fearful, supplicating hosts,
+  - Whose utter woe went up in one great cry
+  - And then was silent; for where they had been
+  - The waters drawn in by the whirling gulph
+  - Roll'd as a cataract, nearer to us, nearer.
+  - The mountain summits far along the West,
+  - Whereon the stars of old were wont to stay
+  - In crowns of light, were sunk beyond our sight;
+  - And now the surging mountain waters took
+  - The place of their old thrones. With mazed eyes
+  - And moveless limbs we look'd upon the wreck
+  - Of that great realm--as from a topmast looks
+  - The captain of a ship, the last man left
+  - Upon the sinking vessel with its freight,
+  - And gasping crew, knowing that he must be
+  - With them a moment after--and the sound
+  - Of the near waters show'd me I too, I
+  - Was call'd to death. Into the royal halls
+  - The stormy deluge burst at length, and quench'd
+  - The golden lamps, and altar fires; a noise
+  - Roll'd like a circling thunder in mine ears,
+  - Then dark, dark, dark! I saw, I heard no more!
+  - Next morn the dwellers in the farthest east,
+  - The remnant isle that we inhabit now,
+  - Look'd toward the west where they were wont to feast
+  - Their eyes with this world's beauty to the full,
+  - Bathe in deep shade of mountain purples, range
+  - O'er rivers, widening from them, and behold
+  - The far-off woodlands, bending silently
+  - To the first airs, and trembling gold of dawn;
+  - And see the lordly city in the sun,
+  - With all its sheeny towers, and arched zones,
+  - And crested with its tall Acropolis,
+  - Palace, and temple. And, as a man who lays
+  - His trembling hand upon his open eyes,
+  - Suddenly blinded--as though aught again
+  - Could quicken the dead sense to living things--
+  - So stared they, as tho' living eyes once more
+  - Could quicken the dead sense to living things--
+  - So stared they, as tho' living eyes once more
+  - Could quicken into being that dead world;
+  - Then shouted with dismay. And a great host,
+  - Thousands of thousands, stood along the steeps,
+  - Whence the old land was sever'd, looking down
+  - Into the boiling gulphs far underneath,
+  - That flung themselves against the marble walls,
+  - As tho' to bid them follow; and, across
+  - The dreadful deeps, thenceforward nevermore
+  - Rose pinnacle or tower above the sea.
+  - Only, on summer days, when the blue plain
+  - Is smooth as mountain tarn, and the clear below,
+  - As the blue air above or sapphire gem,
+  - Some say the tall peaks of high mountains gleam,
+  - Whereon once throned temples and palaces;
+  - Great hosts appear and vanish, and a sound
+  - Of voices fainting through the dread abyss
+  - Heard far and farther down, till all is still.'
+  - ''
+  - VI
+  - ''
+  - '"The Highpriest paused awhile, then spoke again,'
+  - His solemn utterance deepen'd into awe.
+  - '''But, when I thought how wondrous was the work'
+  - Wrought in the spirit of a simple maid,
+  - How straightway she became an oracle
+  - Uttering unearthly voices, 'Sure,' I cried,
+  - '''If he who spake the awful words I heard'
+  - Be the last King of Kings, he lives, he lives!
+  - Nothing is lost, though all things may be changed,
+  - The mortal to immortal, dust to ash
+  - Wherein we are imprison'd, and held down,
+  - To light and liberty, the wings of life.
+  - And, if they live, who perish'd in that night,
+  - Will he not tell me of their present home,
+  - And if they wander, as the poets say,
+  - Starving on vain regrets, and tasting nought
+  - But sapless memories, while they strive to mock
+  - Their mortal triumphs, as a shadow does
+  - The palm-tree that rejoices in the sun?
+  - So that the hapless poet faintly sings
+  - To ghostly chords, that mimic his lost lyre
+  - And tuneful voice, as a last echo gives
+  - A trumpet sound; the captain that led on
+  - His thousands, runs on airy walls and towers
+  - Thin as the vapours of a dream, and strikes
+  - Upon phantasmal armour with a sword
+  - Frail as an infant's fighting with a reed;
+  - The judge sets free his prisoner, or condemns,
+  - Tho' nothing be arraign'd but empty air;
+  - The captive trembles, and the monarch nods,
+  - Though each to each be nothing more than mist,
+  - Or moonlight shaping shadows unto life.'
+  - I was resolved; again I call'd the maid.
+  - I laid her in the supernatural swoon;
+  - I bad her call up him who came before;
+  - I bad her follow wheresoe'er he went.
+  - Pale as the dead, and speechless for a while,
+  - At length she utter'd with a fearful voice;
+  - '''Oh! what is this? See! I am rapt away,'
+  - I know not wither, on a boundless sea.
+  - My little bark leaps o'er the snow-white crests
+  - Of the great waves, as tho' the Gods themselves
+  - Were wafting me far off from sight of shore
+  - 'To show me a new world: how swift my flight!'
+  - My bark is drifted underneath the shade
+  - Of old-world ruins, that, methinks, have been
+  - Sometime a kingly palace. I see an arch
+  - O'ershadowing, that opens far within
+  - Thro' twilight into night; the granite base
+  - Of the tall pine, the very lowest towers
+  - Above the highest watermark, and all
+  - The fury of the stormwind and the sea
+  - Roars underneath the giant walls above,
+  - And scarce the spray spills on its marble floors,
+  - For the stern buttress of the moveless rock
+  - Flings the torn waters from it. Now I lie
+  - On calmest azure, and the winds are still.
+  - And, as I marvel musing on my state,
+  - Right where the rocky platform slopes away
+  - Toward the ocean, on the edge itself,
+  - I see a shape, as of a crowned King,
+  - Taller than mortal men. He makes a sign
+  - That I should moor my shallop to the rock,
+  - And mount to meet him--nay, I must obey--
+  - For unimagined forces compass me,
+  - And I am drawn against my strength and will
+  - To stand before him, as a strengthless child.
+  - The crowned giant turns to me, and smiles,
+  - Fastening his eyes upon me; and those eyes
+  - Have such a potent magic that their glance
+  - Informs me with his knowledge; so I know
+  - This is the skeleton of the great house
+  - Of the Atlantean kings, whereof he was.
+  - And now he shows me what to outward eyes
+  - Was never seen; for the old walls and floors
+  - Are broken up; the mountain, that sank down
+  - With the first city, leaving only this,
+  - Huge fragments of its once magnificence
+  - Surmounting it down to this very day,
+  - Is open'd to my view, becomes a stair
+  - Descending to the earth beneath the sea.
+  - He signs to me to follow him; we pass
+  - Under an archway, and his steps are swift,
+  - Downward, it seems, for ever; for the slope,
+  - Methinks, sinks underneath the deep still seas,
+  - Into such darkness as we dreamt not of,
+  - Were it not that a light around him flows,
+  - And shoots up from the starpoints of his crown.
+  - And now my feet descend no more; on, on,
+  - I follow him thro' silent galleries
+  - Hewn by the countless years and unseen powers
+  - Out of the sunken mountain; and we pass,
+  - Thro' light like moonshine, o'er millenial floors,
+  - As of an endless temple. And at first
+  - I see not aught around me; by and by
+  - Behold gigantic circling halls, dim roofs
+  - Fretted thro' cunning skill of hermit gnomes,
+  - And set with precious gems of every hue,
+  - That for a moment flash above my head
+  - Like stars and fiery meteors; and the breath
+  - Of the seawaters, and the fairy touch
+  - Of the light-finger'd sea-nymphs have inwrought
+  - In the great walls--that seem as treasures piled,
+  - Until they vanish in the gulphy glooms--
+  - Things never seen upon the sunlit earth.
+  - And our swift motion and the wavering light
+  - Breed dismal shadows round me, that appear
+  - Instinct with silent passions, anger, fear,
+  - And sorrow; and, methinks, they show me things
+  - That once befell the ancient drowned race,
+  - Phantoms that signal to me in dumb show.
+  - I seem to see the earthborn giants loom,
+  - Shaking their angry locks against the Gods.
+  - Born between light and darkness suddenly
+  - They vanish as a cloud. Far up I hear
+  - Imprison'd winds, like sighs of weary ghosts,
+  - "Wandering for sunless \xE6ons thro' the night;"
+  - Or was it the great deep that moans above
+  - Heard in the silence? Sometimes a sad form,
+  - As of a mother weeping for her sons
+  - Slain in her presence; or a drowning child
+  - Stretching its arms in vain; but, as I gaze,
+  - Ev'n in the act of vision they are lost,
+  - And other shadows rise, and live, and die.
+  - Onward we move, and though it be throu' gloom
+  - Of utter night, I see the radiant sheen,
+  - As of a lamp, from him who goes before,
+  - The crowned one; but lo! the end is come.
+  - I only see immeasurable height,
+  - And breadth, a barrier of eternal rock,
+  - Blackness of darkness; but he lifts his hand;
+  - That wall is penetrable as the air.
+  - He takes me by the hand, and we swim through
+  - The shapeless mass, as though it were a cloud.
+  - And now a change! oh! what a wondrous change!
+  - It is another world beneath the sea.
+  - My sight is dazed, as when the sun of morn
+  - Bursts on a night of visions of despair.
+  - We hear no more the thunder of the main
+  - That rolls above, nor raving of the winds;
+  - The ocean is translucent as a gem,
+  - Or drop of its own waters held in light,
+  - Or so 'twould seem. I see the vanish'd land
+  - That once stood on the waters, and went down
+  - With all its hills and valleys. Hark! he speaks,'
+  - She said, 'the crowned one'; and for a space
+  - Her tongue was silent, then again she spake.
+  - '''It is King Atlas who is now my guide,'
+  - And he hath told me all things'; 'Here,' he said,
+  - '''We dwell in the old land that we had lost,'
+  - How strange soe'er it seem to thee, 'tis true.
+  - The cities are rebuilt, the mountains stand
+  - In sunshine, and the vintage on the slopes,
+  - the harvest in the valleys. This far realm
+  - To which thy natural senses would be blind,
+  - Ev'n couldst thou breathe and live beneath the sea,
+  - Thy spirit looks on with its inner eyes.
+  - The vast abysses, silent and unsunn'd,
+  - Drew down into them all the ancient world.
+  - But when we knew that death was only life
+  - Stript of its mortal vesture, soon we saw
+  - All things without your sunlight, and the deeps
+  - Grew breathable, as the supernal air.
+  - A cloudless, golden ether rain'd itself
+  - On hill and plain, illumining the land
+  - We loved before to look on with a light
+  - Purer and sweeter. And we met again,
+  - Not only all who went down on that night
+  - A mighty people, but a host of those
+  - Of earlier generations, kings, and chiefs,
+  - High men of honour, who had sought us here,
+  - Leaving awhile their own more blissful homes,
+  - To give us comfort. I have brought thee here;
+  - For I have will'd that thou shouldst see the sights
+  - That I behold, and they who live with me,
+  - Whose memories, fill'd with the old time, create
+  - An earth, like that which vanish'd, throwing out
+  - The ideal beauty and unfailing love,
+  - That lived in memory, into outward form
+  - Imperishable. The thing is not more strange
+  - Than what I bid thee now recall to mind,
+  - That thou may'st know. Hast thou not seen full oft,
+  - In dreams and visions of the night, such wonders
+  - As make imaginations pale and cold?
+  - And with what senses didst thou look on them,
+  - For eye and ear were blind and deaf, and all
+  - Thy natural windows dark as death itself?
+  - And hast thou not at noonday ofttimes stood
+  - Musing, until the sights and sounds without
+  - Were all unseen, unheard, while lovely shapes
+  - Swept o'er thy mind's clear mirror suddenly?
+  - Dream'st thou that in the world which thou hast left
+  - Such pleasant pictures in the day or night
+  - Come of thy selfhood? Trust me, they are breath'd
+  - Into thy being by immortal ones,
+  - As I breathe now; and so thine ears and eyes
+  - Do hear and see around thee ev'n as mine.
+  - And what thou seest now, because I see,
+  - Is spirit-substance, everlasting, strong,
+  - Because the spirit itself can never fail.'
+  - Thus spoke King Atlas. Now I seem to stand
+  - Upon a mountain summit, and I see
+  - Beneath the drowned city, as of old
+  - Its earthly denizens so oft had seen,
+  - On sunny daybreaks when the air was still,
+  - And all the tumult and the motion rose
+  - Soften'd into a murmur; and I count
+  - Its every dome and spire, as once they flash'd
+  - In the gay morn and morning of the world;
+  - For we look on the circumambient earth
+  - Of kindred substance. Lo! though all is changed
+  - From matter into spirit, yet all abides
+  - Seeming the same; and thou may'st see full well
+  - That spirit, by spiritual substance bound,
+  - Looks out, as once mortality, inwall'd
+  - By space and time; the vision that thou seest
+  - Hath not an atom of the dust of earth.
+  - And, if we see the old Atlantis still,
+  - '''Tis that our own imperishable thought'
+  - Sets every hill and valley in its place,
+  - As once it was; and, tho' the mountains sink,
+  - And valleys rise on the old earth of time,
+  - And bastion'd capitals are burnt with fire,
+  - And regions waste with ages and are lost,
+  - And sea and land change places, and the race
+  - That is today, tomorrow is no more;
+  - Oh! while the spirit of man immortal is,
+  - The world around him, wheresoe'er he is,
+  - Endureth with him deathless, and all change
+  - Is but a nobler shape of things that are,
+  - For ever perfecting, and not the end
+  - Of good that was and nevermore shall be.'
+  - Then she awoke, and wonder'd at herself,--
+  - Ev'n as an infant whose undreaming soul
+  - Deems the long night as but a moment past,
+  - When her eyes open to the morning sun--
+  - Remembering nought. I wonder'd more than she.
+  - And when I show'd her written her own words,
+  - She paled with doubt and fear, and fled away.'
+  - He ended; and again he raised his head,
+  - As one awakening from a troubled sleep
+  - Suddenly, and his mournful majesty
+  - Of look and tone gave place to a sweet smile,
+  - Gracious, as might have been the smile of them,
+  - Firstborn of Time and Nature, whom he praised;
+  - Who through his fancy seem'd to live again,
+  - As though he held the memory of those days
+  - Lock'd in his heart and brain.
+  - ''
+  - VII
+  - ''
+  - '"The King arose,'
+  - The guests dispersed, the doors were open thrown.
+  - '''Come,'' said my venerable guide and friend,'
+  - '''Let us go forth into the City, raised'
+  - After the pattern of that elder one,
+  - So fair, the paragon of kingly thrones,
+  - Discrowned heir of old regalities,
+  - Bereaved infant suckled at the breast
+  - Of a more regal mother. O my friend!
+  - The goodly city that thou seest now,
+  - Although it be immemorably old,
+  - Owns but few stones of that great capital
+  - That lies beneath us; it hath waned to this
+  - Thro' many ages, till it seems in truth
+  - To be the risen spectre of the drown'd.
+  - This realm, how fair soe'er it seems to thee,
+  - Was but the last gem, loosen'd from the chain,
+  - That link'd the rising to the setting sun
+  - Across the gulphy seas, that humbly then
+  - Kiss'd the bright feet of its imperial hills,
+  - And ever-vernal plains.' He pass'd before
+  - Out of the portal, and I follow'd him
+  - Into the crowded city, through the marts,
+  - By palaces and crumbling theatres,
+  - Up to the central citadel, and thence
+  - He show'd me all the face of land and sea.
+  - I wonder'd, as I mark'd the gracious forms
+  - And aspects of those islanders. I felt
+  - That some great sorrow, remnant of the past,
+  - Heirloom in every heart, transfigured them,
+  - And, like a shadow of eclipse, bedimm'd
+  - Their natural mirth, best gift of heaven to men,
+  - And made their motions stealthy, as the steps
+  - Of those who waken while a monarch sleeps;
+  - And the best radiance of their happiest thoughts
+  - Was but a mournful glimmer of a smile,
+  - Like moonshine after a long summerday.
+  - The midday tumult of the life of men,
+  - The concourse, and the chariots, and the cries,
+  - That stir the cities of the travell'd world,
+  - Hellas, or Iran, Egypt, Babylon,
+  - Were muffled to a murmur; and I saw
+  - Fishers, and fowlers, merchants, marketmen,
+  - Damsels that hung their panniers on their arms,
+  - Or bore their water-urns upon their heads,
+  - Go by me softly, as a silent scene
+  - Shown in a picture; or a troop of ghosts
+  - Vision'd in a dream, whose voices sound
+  - Thin as a far-off multitude's, that call
+  - From a high mountain. 'Wonder not,' he said,
+  - '''That sadness is the seal upon the brow'
+  - Of this doom'd race, erewhile so glad and strong.
+  - For, as the fashion of the form comes down
+  - Thro' countless generations, so within
+  - The ruling passions, that possess'd the sires,
+  - Rule o'er the sons; and so, from age to age,
+  - This orphan isle hath mourned its mother's fate
+  - So constantly, that on our faces dwell
+  - The memories of our sorrows. Wonder not,
+  - Tho' that dread day be far behind us now,
+  - The shadow of it lingers on our souls,
+  - As though it were a storm of yesereven.
+  - Yearly with lamentation and with tears
+  - And beaten breasts, and dust upon our heads,
+  - And sad procession as a funeral pomp,
+  - We go out from the city to the shore
+  - Of the great sea, those waters without end,
+  - That swallow'd up that race of godlike men
+  - With all their realm, save only this lone isle
+  - Whereon we stand. And when we reach the heights,
+  - Wherefrom the last fair fragment of that land
+  - Was sever'd, there is weeping, with the sound
+  - Of sympathetic music. Ere we part,
+  - We lift our arms over the threatful deep,
+  - Whose dreadful voices call us, and we plead
+  - to the Immortals who have charge of us,
+  - To spare the little remnant; and we fling
+  - Garlands upon the waters; and we burn
+  - A fragrant offering to the Almighty One
+  - Who fashion'd Space and Time; and all together
+  - We sing a hymn that dies into a dirge,
+  - Then into doleful silence. So we turn
+  - Back to the city, and we hold the day
+  - Sacred to sorrow, for the ancient time
+  - Whose glory was, and nevermore may be.'
+  - 'He spoke no more: and now the sun went down'
+  - Beyond the western heights, and all the land
+  - Grew dark between the city and the hills.
+  - ''
+  - 'Read Atlantis: Part II'
+  title: 'Atlantis: Part I'
+- _poem: atlantis_part_ii
+  text:
+  - I
+  - ''
+  - '"One day we wander''d to the western side'
+  - O' the island, passing through a matchless realm,
+  - A bowered champaign, rich in corn and wine,
+  - And all fair growths of Hellas, with a wealth
+  - Of native fruitage I had never seen,
+  - Gleaming amid their thickets of dark leaf
+  - And deepest shade. Oh what a fairyland!
+  - I mark'd how tall flowers tassell'd the tall trees,
+  - Filling the clime with odours and with light.
+  - I listen'd the rare songbirds never heard
+  - In other lands; I glimpsed the nimble play
+  - Of happy fearless creatures, in green shade
+  - Of interlinked branch and leaf, or down
+  - The wandering woodwalks. Many a bloomy dale,
+  - Made musical with fountain-waters, curved
+  - '''Twixt slopes, that teem''d with the perennial pomps'
+  - Of mingled Spring and Autumn; from the heights,
+  - Tufted with gardens, rose white pleasure-house,
+  - And sacred dome. At last we reach'd the sea,
+  - And, looking down upon the purple vast,
+  - Heard only the low winds and mourning waves
+  - Instead of all the voices of the Past.
+  - Sighing he said, 'Behold, my friend,' and sign'd
+  - Toward the western side, and the great deep,
+  - That lay as tranquil, as thou' never Time
+  - Had ruffled its dark purples, mix'd with green
+  - And rose, and all soft colours, as the shells
+  - Upon its shores. 'There was a time,' he said,
+  - '''When he, who look''d down from these island heights,'
+  - Which then lay midway 'twixt the lovely lands
+  - Far West, and the extremest Orient,
+  - Saw but the valleys, and the folded hills,
+  - Azure, and green, and golden, where the light
+  - Drown'd itself in unfathomable glooms
+  - Of forest shades; or struck the cataract
+  - In its full swing; or lit the tawny slopes
+  - Of the full harvest; or, in later days,
+  - The orchards piled up to the mountain crests;
+  - Or paths of pleasure-gardens fringed with rose;
+  - Or fountains, flinging up from precious cups
+  - Of agate, or of porphyry, diamond dews,
+  - And charming drops of silver into gold.
+  - And, when the eye fell on the soft blue peaks
+  - And throned clouds, he knew that underneath
+  - There wander'd green ways into other worlds
+  - Beyond. So tell the legends of that race,
+  - Whose primal habitation of delights
+  - And loveliness went down beneath the sea.
+  - hark! how it whispers when the gusty wind
+  - Blows hitherward, as though it would reveal
+  - Things only known unto it and that wind,
+  - Its messenger; for only thou, O Sea,
+  - Canst look down on the ruins thou hast made.
+  - Do not the giants of those godlike days
+  - Sleep there, their brows upon their folded arms,
+  - Above their wasted treasures, some great day
+  - To be awaken'd, and to rise again
+  - With a great shout, and shake this fallen world?
+  - But this is idle phantasy; my thoughts
+  - Could wander thus, before I heard the voice
+  - Of the great king speak thro' the unconscious child.
+  - They will not come, but we shall go to them.
+  - See yon great rock, yon tower'd and steepled pile,
+  - That throws along the deep its shadows lone,
+  - As tho' Death's self should cast his image down
+  - Upon a sepulchre; so old it is,
+  - That hoary palace-temple of our kings!
+  - '''Twas there the tranced maiden, in her sleep'
+  - Of living death, pass'd underneath the earth
+  - Into the sunken mountain, on whose crest
+  - The palace rose, as far above the plain,
+  - As now the city lies beneath the waves.'
+  - And, as we stood upon the utmost verge
+  - Of the steep cliff, rent from a drowned world,
+  - And saw the sea between the castle rock
+  - And the isle, he show'd me, laid along the strait,
+  - A rocky mole, built of unmortar'd stone,
+  - And a broad way atop, that bridged the gulf
+  - To that primeval monumental height,
+  - Vast skeleton of the departed kings.
+  - '''See,'' said my guide, ''right onward from the base'
+  - Of this storm-beaten precipice, the sea
+  - Is shallow, till beyond the ruin'd pile;
+  - And then into unfathomable depths
+  - It falls at once, but all between is dense
+  - With fragments of the ancient capital,
+  - Cumber'd with shatter'd marbles, thick with rocks,
+  - Which the long lapse of ages hath engrain'd
+  - With sea-born atoms, shifting sands, and shells.
+  - And, when the waters are serene and still,
+  - Sometimes we have a sight of things, that lay
+  - Unseen, unshaken since the awful day;
+  - And divers fetch up from their secret glooms
+  - Relics of gold, and gems of antigue mould,
+  - Beyond our art and skill, more precious now,
+  - As tokens of their world, than for their worth
+  - In cunning work, or substance. So it was,
+  - That our forefathers, hallowing that wreck
+  - Of the first empire, laid across the strait,
+  - Betwixt it and the island, that remain'd
+  - Upon the ruin'd fragments as a base,
+  - The massive mole below, that, on a high
+  - And holy day, the people might repair
+  - To the old temple of the ancient Gods,
+  - And house of kings, to offer as of old
+  - Incense and sacrifice, and light again
+  - The sacred ruins, with the altar fires
+  - That flamed of old, and strike the silent halls
+  - With harp and voice.' And then, a little space
+  - Further, he show'd me, sunken in the cliff,
+  - A granite stair that led us face to face
+  - With the old rock-way; and we follow'd it,
+  - Until we stood beneath the sacred pile,
+  - Whose time-worn marbles for a moment shone
+  - In a gay sun-burst, as tho' life once more
+  - Would break forth from within it, and call up
+  - The buried city to our sight again.
+  - We mounted from the rock-way by a stair
+  - Up to the palace-temple's shatter'd gates,
+  - And marble floors; and from the topmost step
+  - We look'd down seaward; and he show'd me then,
+  - Limn'd on an ancient open scroll he held,
+  - All he had vaguely pictured in his words
+  - At the king's table; how Poseidon,
+  - The monarch of the waters, fenced the mount--
+  - The solitary wreck where now we stood--
+  - And circled it with zones of land and sea,
+  - Three zones of water, and two zones of land,
+  - Alternately, each separate from each
+  - By equal spaces, that his realm might be
+  - For ever unassalable by man;
+  - And made me see the city that had been.
+  - We dwell in, lavish though it be of wealth
+  - And beauty, is but as the face of Age,
+  - Wherein the glorious youth it once possess'd
+  - Is but a pale-eyed phantom. This fair land,
+  - Round which the ocean murmurs, is the all
+  - Left of the Great Atlantis which was whelm'd,
+  - Whereof the memory lingers, like the shafts
+  - Of splendour soaring from behind the clouds,
+  - Or that illumined shore, that lies beyond
+  - The twilight of eclipse. There was a land,
+  - Vast as the surface of thy seven days' sea,
+  - On either hand. The ocean thou hast plough'd,
+  - Sailing from the far East, was once dry land,
+  - Like the vast waters which we look on now
+  - To farthest West; midway this island mourn'd,
+  - Forgotten of the world, if world there was
+  - Beyond the waves; where now the waters moan
+  - The wind play'd with green paradises; where
+  - The threatening waters, like earthquaking hills,
+  - Rock in the wintry hurricanes, there rose
+  - Soft slopes of corn and wine; where the sharp crags
+  - Shoot from the dark abysses, cities rose
+  - Tower'd and bulwark'd; and once there was heard,
+  - Instead of the hoarse wind, and wailing wave,
+  - And shrilling of the seabirds, many a swell
+  - Of festal melody, when there were kings
+  - And chiefs, and mighty men of old, who sleep
+  - In deep unfathomable silence now,
+  - And darkness evermore. Think of the days
+  - When thou wert but a child, and this old world
+  - Seem'd to thee fresh and new, and the free sense,
+  - Thirsty as spring-buds for the streams of life,
+  - And all things wondrous, drank in light and air,
+  - Colours, and odours, and delightsome forms.
+  - Think of those days, and of their memories now;
+  - And, as those rise again thro' years between
+  - With supernatural glory, to us comes,
+  - Thro' song and legend and wild fable, a sense
+  - As of a nobler and a happier world;
+  - A world where Art and Science, since forgot,
+  - Went hand in hand with Health, and eager Hope,
+  - And earnest Love; and centenary age
+  - Was the full moonlight after summerday;
+  - And Death was but a deeper sleep that pass'd,
+  - As on the eyelids of a weary child,
+  - Leading the parted soul into new life,
+  - As the young child into his blissful dreams.
+  - Yet the wise world will cry, I hear it cry,
+  - As though its utterance flew on all the winds,
+  - '''Where are the tokens now of your renown?'
+  - The star of your primeval power, that was,
+  - And is no more, and is for ever sunken?
+  - Oh! all the glory of that ancient time
+  - Is but a phantasy! we are the men,
+  - For arts, for arms, for knowledge, wealth and pow'r,
+  - Forests spring from a seedling, and the race
+  - With each new generation puts forth strength
+  - And virtues unreveal'd till then. Its birth
+  - Is as the babe's, the feeblest thing on earth,
+  - Tho' cradled in the wisdom of the Gods,
+  - Its youth is as a giant's!' So they cry.
+  - But they have not well said; for the babe's dreams,
+  - Breathed in his heart by guardian spirits pure,
+  - Are symbols of the young thoughts of the world,
+  - When innocence and instincts, caught from heaven,
+  - Are link'd together, and great knowledge comes
+  - Swiftly, like daybreak. They have not well said,
+  - To name themselves the full-grown Youth of Time,
+  - When they but hold the interval between
+  - The charmed infant and the noble man
+  - A clime of world-wide tumults, wrath, and wrongs.
+  - Stranger, if we may gather from the bones
+  - Of a dead giant what his living strength,
+  - The very dust and ashes of those days,
+  - Which we hold fast in sanctuaries, tell
+  - More of the Past than any fancies can.
+  - For I can show thee fragments, shatter'd off
+  - From that old world, that silent answers make
+  - To all proud words.' And then he led the way
+  - Thro' many chambers, hush'd as sepulchres,
+  - Grey as the twilight, where the ocean's voice
+  - Came faintly from behind the ancient walls,
+  - Hung with the bones of empire and old Time,
+  - As some far wilderness along the sea,
+  - Spread o'er with wrecks of sunken armaments,
+  - Heard of no more on earth. For these I saw
+  - In graven image, or in pictured form,
+  - Or folded scroll, inscribed with mystic rhythms,
+  - With sign, and symbol half inscrutable,
+  - Of that departed land; a manifold voice
+  - That told of nations of the days of prime,
+  - Unnumber'd years before! while some live here,
+  - Dreaming the years of men upon the earth
+  - Stretch not beyond the memories of old men
+  - Of some few generations! As I look'd,
+  - I knew how noble and majestic arts,
+  - And sciences, beyond all modern lore,
+  - Were born, and wax'd from morn to perfect noon;
+  - While we are proud, as little children are,
+  - To pick up some fair sea-shell, and then lay
+  - Their ears to listen to its inner song
+  - Oceanic, thunder of a sunken tide,
+  - Glories that wail in far oblivion,
+  - Faint sighs, yet breathing from the infinite,
+  - That seem to say, 'We shall be heard again.'
+  - I saw there, moulded after living men
+  - Of those far times, sculptures more beautiful
+  - Than aught we dream of! Such were the first men;
+  - While we are happy, if we can behold
+  - One in a thousand out of living men
+  - Fair as those statues, while the thousand then
+  - Were as this one!' And, while I stood amazed,
+  - The old man raised his head, and clasp'd his hands,
+  - As in deep grief, 'Oh we are fallen, fallen,
+  - My son,' he said, 'but that that is must be.
+  - Spring, Summer, Autumn, Winter, on each other
+  - Follow, throughout the many-pictured year,
+  - As Childhood, Boyhood, Manhood, and Old Age
+  - Tread on each other thro' the days of Man.
+  - What if it be that the great Sun in heaven
+  - Images in its course this life of ours?
+  - And each man in his own particular form,
+  - From Infancy to Manhood, shadows forth
+  - The onward steps of the whole Life of Time?
+  - What if the first-born cycles of the world
+  - Are as the infant's sweet simplicity?
+  - What if the days of the Atlantis fair
+  - Were as the beauty, and the innocence,
+  - The health and joyance, of the playful boy?
+  - What if the troubled years in which we live
+  - Are as the stripling's, neither boy nor man,
+  - A struggle 'twixt the past and the to come?
+  - What if the unborn future be the Man,
+  - For ever clothed with strength and bloom; for Time
+  - Once perfected can never see old age?
+  - Old age with Him is ever-added Youth!
+  - But there are other things to see within.
+  - Follow me, I will show thee sights to make
+  - They memory wealthy, and the dreaming soul
+  - Fertile for all the remnant of thy days,
+  - And wise men wiser in the days to come.
+  - ''
+  - II
+  - ''
+  - '"''A little while, ere the dread doom befell,'
+  - This realm of ours--so do our records say--
+  - While yet the great Atlantis rode the waves,
+  - Came from the East a wizard, who had skill
+  - To give an outward life to inner moods
+  - By colours, and by shadows, and by forms.
+  - We thought at first he was no mortal man,
+  - But of the Demigods, heroic chiefs,
+  - Who by great deeds, and self-devoting lives,
+  - Win themselves thrones in heaven. All day he wrought
+  - His precious art, attended by the best
+  - Of the land's cunning workers. They brought gems,
+  - Silver, and gold, marbles of many hues,
+  - And sheeny pebbles from the upland streams,
+  - That glitter'd, like imperishable flowers,
+  - With clearest colours. Nought that Time could mar
+  - Shared in the glowing spaces; so thou seest
+  - The precious pictures ev'n as at the first;
+  - The dust of ruin, and the soundless teeth
+  - Of ages have not marr'd them. Here they stand,
+  - Pointing to the four ages of the world,
+  - As 'twere four giants throned in the four winds!
+  - Vast were his memories, and he spoke the tongues
+  - Of many peoples with our own; he sigh'd,
+  - Oft as he mingled bitter thoughts and sweet,
+  - Speaking of things that first began to gloom,
+  - And threaten, many thousand years before
+  - This age of time. 'I wander from a land,
+  - Where Evil swallows up the light of Good,
+  - As shadows lengthen from the setting sun.
+  - I wander from a land where all things great
+  - Have grown and blossom'd, ev'n as they do here;
+  - But the clear spirits of that noble race
+  - Are clouding yearly; the heroic form
+  - Begins to bow beneath the waste of life.
+  - Thriftless of time they revel, and the man,
+  - That look'd up to things godlike, seeks no more
+  - Than to enthrone himself above his peers,
+  - Till festal triumphs hallow cursed things;
+  - Till banquets end in blood, and songs in sighs;
+  - Till holy men, whose eyes were love and truth,
+  - Whose hearts were sunny summers, now are they
+  - Who only weep; till fruitful realms are changed
+  - Into a wilderness. So I have fled,
+  - And seek to die far from the land I loved,
+  - Rather than look upon its utter end.
+  - But I have purposed, ere I die, to leave
+  - An image of my thoughts to aftertimes;
+  - To make a speechless shadow speak of me;
+  - So that such silent records shall discourse
+  - More movingly than any breathed words;
+  - A colour'd dream to be interpreted
+  - By the wise men of ages that shall be.
+  - The jocund years of the sweet birth of Time,
+  - The dewy dawn and sunrise are no more.
+  - I see the tempest coming up, with clouds
+  - And darkness; and I weep to think that none
+  - Shall ever see the morn of years again,
+  - Nor any living race look on this world
+  - As once it was before. But, when I mused
+  - Of my own self, the marvels I infold
+  - Within this mystic personality,
+  - That wraps up in itself the outer world,
+  - And inward; all one little will can do;
+  - The secret rivers and uncounted rills
+  - That run within me; secret fires that burn
+  - Ev'n till a hundred years; and all the stars
+  - Of thought, that lighten from our heaven of mind
+  - Above this body of matter; hopes, and loves,
+  - And phantasies that make a God of me,
+  - A God on earth, able to rule and rise
+  - From throne to throne of empire over Time;
+  - I dreamt, and still I dream that every age,
+  - From infancy to manhood, shadows forth
+  - A separate cycle of the onward life
+  - 'Of the whole race of Man, from first to last:'
+  - And all together show its life entire,
+  - Ev'n as one spark of light the glorious sun;
+  - 'Ev''n as one waterdrop the sumless seas:'
+  - Ev'n as one grain of dust the spanless world.
+  - ''
+  - III
+  - ''
+  - '"''Therefore they show''d him--so the record runs--'
+  - Vast halls of the old palace of the kings,
+  - Where now we stand, where silence reigns alone;
+  - Which once were throng'd with the primeval men,
+  - Men of renown, bards, minstrels, lords of mind,
+  - Who hallow'd not things evil, but the good;
+  - And triumph'd o'er the hearts and loving eyes
+  - Of their enraptured fellows, by such arts,
+  - As have not left to these faint days of ours
+  - Aught but the last and feeblest echo, drawn
+  - From other echoes; who bore down with them,
+  - That fatal night, down into the dark sea,
+  - Wonders of wisdom, not to be unveil'd
+  - Till the good days are come again, and Time
+  - Shall bring about the manhood of the earth;
+  - And all the beauty of the Past shall spring
+  - To life again, like a strange harvest reap'd
+  - From seed sown after many thousand years;
+  - And, blending with the firstfruits of that day,
+  - The everlasting Age that is to be,
+  - Round off the wondrous circle of the world!
+  - And here he limn'd those vast symbolic forms,
+  - Half shadow of the Past, half prophecy,
+  - Whose secret, hadst thou never reach'd this shore,
+  - The nations of the world had never known,
+  - Whose dread fulfilment thou hast seen in part--
+  - This moonlight interval 'twixt day and day--
+  - Whose perfect morn of Life, henceforth to be,
+  - The sevenfold light of that unrisen sun,
+  - Alas! no living race may hope to see!'
+  - ''
+  - IV
+  - ''
+  - '"We enter''d now a chamber cold, and vast,'
+  - And silent; and he said, 'Look on the walls.'
+  - And I beheld four pictured mysteries;
+  - Each picture twofold in its imagery;
+  - And, subdivided into many parts,
+  - Show'd in one half the glory of the time,
+  - And in the other its earth-shaking fall.
+  - Before each picture was a sculptured shape.
+  - I saw before the first an innocent babe;
+  - Before the second stood a merry boy;
+  - Before the third a stripling sad and pale;
+  - Before the fourth a mighty full-grown man;
+  - Each limned on its own particular wall,
+  - In colours still undimm'd as at the first,
+  - To make known that the painter had portray'd
+  - Some age of living progress; after it
+  - Some day of desolations which befell,
+  - And fill'd the earth with ruins, and the hearts
+  - Of its inhabitants with fears, as great
+  - As if the Immortal Gods, full-arm'd and wing'd
+  - With fire and thunder, had come down to craze
+  - The sons of men. Again my guide began;
+  - '''Behold these silent phantasms on the walls;'
+  - For they are all that tell us in this age
+  - Of greater ages, better life; the first
+  - And second are gone by for evermore,
+  - And scarce a twilight lingers; but the third
+  - Symbols the age, whereof he saw the dawn,
+  - Sunless and cold, and prophesied its day,
+  - Wherein we live till now, if all thou say'st
+  - Of the great woeful outer world be true.
+  - The fourth, I doubt not, images a time,
+  - Glad as a sunrise after dismal days
+  - And nights of wintry darkness; it shall be!
+  - For he who pictured them, it seems, design'd
+  - To show us that the individual man,
+  - In his own person, is the type of all
+  - The stages in the great life of the race,
+  - From infancy, thro' boyhood, and that frail
+  - And vexed interval 'twixt boy and man,
+  - Up to the perfect lustihood of Youth;
+  - Whereof two stages only have we run,
+  - And even now are struggling in the third,
+  - With only this faint hope that, after lapse
+  - Of untold generations, the sick world
+  - Should clothe it in the majesty of Man,
+  - "And move through endless \xE6ons, calm and strong."
+  - In these behold the changes of all Time
+  - From the beginning; for the remnant, left
+  - After each world-wide havoc, whisper'd of it
+  - To the next generation, and they bore
+  - The legend to their children, till the time
+  - When the next day of doom o'ershadowed them,
+  - Leaving a few to keep the knowledge of it
+  - For their descendants. As I tell to thee
+  - The sorrows of our fall, inheriting
+  - The lamentable story from the few,
+  - Who lived beyond the deluge, that o'erwhelm'd
+  - The ancient lovely land, so they before
+  - Wafted the terrors down thro' countless years
+  - Up to the days when the great realm--whereof
+  - This island fragment only lives to tell--
+  - Was fresh and new; and on these silent walls
+  - Thou may'st behold the secrets of the Past,
+  - As they came down thro' thousand thousand years,
+  - Ev'n to this very hour. The hand that shaped
+  - These lights and shadows of primeval years,
+  - More cunning in the skill of later days,
+  - Gave form and colour to the solemn chants
+  - Of ages upon ages, ere the art
+  - Of poet, or of painter, had come forth
+  - To make them heard and seen. I hear thee say
+  - That legendary marvels, like a flood,
+  - Or rolling fire, get strength as they come on,
+  - Feeding upon the fears of them who tell
+  - The fears they have been told again, to those
+  - Who darken them with other fears. But doom,
+  - My friend, and death, that striketh suddenly
+  - '''Mid flames, and falling mountains, and the roar'
+  - Of torrent waters, scarce can be outdone,
+  - Or even imaged fitly; for the soul,
+  - Dealing with such incomparable woes,
+  - Can hardly fashion in its wildest trance
+  - That which it never suffer'd; so, may be,
+  - All that thou seest falls short of half the true,
+  - How sad soe'er it seem. Those only who burn
+  - Can tell us what is fire, and drowning men
+  - How dire is the unbreathable abyss;
+  - And only such, as die in fear and pain
+  - Suddenly, can know all the dread of Death!
+  - ''
+  - V
+  - ''
+  - '"''Stranger, look up,'' he said, ''what dost thou see'
+  - On the great wall before thee?' As he spoke,
+  - I turn'd to scan more clearly what at first
+  - Seem'd dim confusion; but intenter gaze
+  - Unravell'd the far mystery of that time,--
+  - First cycle of the first-born men who lived
+  - Their measured date, and perish'd--and I saw
+  - In the first picture, by the sculptured babe,
+  - A pastoral realm with slopes of green; a vale
+  - Of many waters; and I seem'd to hear
+  - The whispers of the woodlands, in the flow
+  - Of the sweet winds that herald a new dawn;
+  - The songs of shepherds, mingling with the bleat
+  - Of flocks that wander'd freely; and the wings
+  - Of fearless songbirds rustling in the leaves,
+  - By the clear runnels, whose unsullied springs
+  - No breath of burning summers ever quench'd,
+  - No frosts of winter chain'd. They, lightly clad,
+  - Were free to roam the boundless world, as yet
+  - Unscarr'd of evil, and to reach their hands
+  - To gather the wild vintage all the year,
+  - Lavish'd by the boon Mother, and to reap
+  - Spontaneous harvests. 'See,' he said, 'the days
+  - When-so the tongues of countless ages ran,--
+  - There was no fear, no pain, nor any smear
+  - Of bloodshed on the dewy green and flowers,
+  - The Age of Infancy, the Age of Gold.
+  - And as the infant full of faith will sleep,
+  - His head upon his mother's breast, so Man,
+  - Guiltless and guileless, fear'd no monstrous thing
+  - In his woodwalks, and grottoes cool. God's hand
+  - Prepared a safe home for the innocent;
+  - No lion roar'd, no serpent hiss'd; no storm
+  - Lash'd the fair champaign, or the mountainside;
+  - No earthquake shook, no torrent overwhelm'd;
+  - And naked Winter had not wander'd down
+  - From his far kingdom on the peaks of snow.
+  - The outward aspect of the lovely earth
+  - Answer'd unto the lovable kind heart
+  - Of its first habitants; and, if they knew
+  - No marvels, such as later ages vaunt,
+  - No starry secrets, no earth-hidden wealth,
+  - No rapturous outbreathings, such as shape
+  - The Arts that lift up others to behold
+  - Unearthly paradises, they were blithe
+  - As the free birds whose toil is bliss to them;
+  - And their untutor'd gay simplicity
+  - Lived in the life of Nature. Their pure sense
+  - Drank of her stainless bounties, as their thirst
+  - Of the wild rockborn waters for all wine.
+  - Such was the Age of Innocence; and there
+  - Thou may'st behold the symbol of the whole,
+  - A laughing infant cradled in spring-flowers.'
+  - ''
+  - VI
+  - ''
+  - '"Then on the other half the artist strove'
+  - To tell us unimaginable things.
+  - '''Thou wouldst not dream that it could ever be,'''
+  - The old man said in accents sad and low,
+  - '''But that primeval, fair, and guileless race'
+  - Lapsed into Evil, and, when Love and Truth
+  - Are darken'd, then upon the Outer World
+  - The shadow falls, for Man and Nature meet
+  - As Body and Soul; as fleshly Ill is born
+  - Of Spiritual Evil, so the Outer World
+  - Entire reflects the Inner in its Whole.
+  - Behold thou seest the first of fallen worlds.'
+  - And while he spoke I look'd on it, and lo!
+  - Mountains were shaking, and unprison'd flames
+  - Swathed every valley and green hill with death.
+  - The mist of waters and commingling fires
+  - Rose, as the smoke of furnaces; and all
+  - The distances were dark as coming night
+  - When thunders roll up, drowning moon and star.
+  - I saw whole armies of affrighted souls
+  - Flee into gloomy caverns underground,
+  - From the death-breathing blasts, and burning hail.
+  - '''Herein,'' the old man said, ''is seen portray''d'
+  - The doom of the most ancient world by fire.
+  - ''
+  - VII
+  - ''
+  - '"''Look,'' said my guide, ''upon the second wall.'''
+  - Before the picture stood its symbol form,
+  - A merry-hearted boy, twelve years of age.
+  - The babe is grown into the fearless boy.
+  - The first simplicity, that loved to lean
+  - On others' strength, hath put on its own will;
+  - A daring heart is lifted on the wings
+  - Of boundless exultation, and the hope
+  - That sees not possibilities of ill;
+  - Danger is nought, and life itself is nought,
+  - If each new day bring not its own delight,
+  - And new emprise; the thriftless joy, and strength,
+  - That measures not itself, nor counts mischance,
+  - Bear him, like blown waves over hidden shoals
+  - And perilous rocks. His is the time of day
+  - When the sun flies above the mountain-tops,
+  - Casting its glory on the western side,
+  - And showing all things in the sudden light
+  - That were in shadow; so his instincts soar
+  - Up thro' the realms of knowledge eagle-wise,
+  - Springing toward the light, seen thro' the cloud.
+  - And what he sees with wonderment he loves,
+  - And wills to master and possess. The throbs
+  - Of panting toil are hush'd, amid the glow
+  - Of unrelaxing ardour, as the pains
+  - Of wounded men are lull'd amid the dust
+  - And shouts of onset; with the love of life
+  - The life he lives is quicken'd, and becomes
+  - Twofold itself; so that, tho' young and frail,
+  - Strong men themselves will marvel at his might,
+  - And promise of great prowess. 'Stranger, these
+  - Were the old days of our departed bliss,
+  - What time the great Atlantis rode the waves,
+  - And all the land was full of mirth and songs,
+  - And no proud passions jarr'd the clime of peace
+  - With struggles for dominion; no man strove
+  - Against his fellow, in that love of self,
+  - Which changes honest impulse into guile,
+  - And unforgotten failure to revenge,
+  - More than the merry boy, who strikes, and laughs,
+  - And, whether vanquish'd or the victor, sleeps
+  - Without a thought of evil; for the blaze
+  - Of wrath aroused sank with the setting sun.
+  - Oh happy morning of delighted hearts,
+  - And newborn hopes, and winged thoughts, that sprang,
+  - Like larks that fill the sunlight with their songs!
+  - Why art thou fled, and whither? Shall we see
+  - Any more the glad mountains, clothed with light,
+  - Like kings with festal garments? that sweet light
+  - Of everlasting Spring that kiss'd the earth
+  - Each morn? The blossoming green woodland, bright
+  - And quivering with the tender nightly shower?
+  - The teeming valleys, laughing to the brim
+  - With harvest and with vintage? For the earth
+  - Fail'd not of old, no more than the pure heart
+  - Of man and maid lack'd joyaunce; than their limbs,
+  - Complete in beauty, wanted for one day
+  - The even flow of life. So all the land,
+  - From east to west, was one great garland, wrought
+  - Of all the spring-flowers of prosperity;
+  - And hurricane and earthquake roll'd not then
+  - Over our pleasant gardens; and the dawn
+  - Was as the gate of Heaven, the evening sweet
+  - And clear and calm, as the last hour of man
+  - Who swoon'd into oblivion without pain.'
+  - ''
+  - VIII
+  - ''
+  - '"I look''d upon the second wall, and lo!'
+  - The glory of a sunrise, when the tide
+  - Of dawn hath flooded o'er the purple peaks,
+  - And bears down like a cataract on the world.
+  - The shepherds and their flocks are fled away
+  - Far up into the mountain solitudes;
+  - And the dark forest shows its turf-walks smooth,
+  - And breezy aisles, as tho' the wild were wrought
+  - Into a natural temple; now the brier
+  - Tangles not, nor the wildgrape by the way
+  - Hangs out its amber clusters, but the trim,
+  - Full-fruited vinerows tent their alleys green,
+  - And yellow cornslopes waver in the wind.
+  - For man hath flatter'd so the bounteous heart
+  - Of the great Mother, that she rises up
+  - And clothes herself anew; she bids the nymphs,
+  - Her drowsy handmaids, wake to a new morn,
+  - Deck them in festal robes, and minister
+  - To all best uses. Order, like a bride,
+  - With measured step seeks ever secret place
+  - Of the old house, and she will garnish it
+  - Till all seems new. Where wildings, fruits or flowers,
+  - Sprang unregarded in the tangled brake,
+  - Or shiver'd in the sunless glen, or pined
+  - In thirsty sands, she leads forth, as a spouse
+  - Her simple children; and the burnish'd earth
+  - Grows a fit habitation for the heart
+  - And mind; and goodly tabernacles rise
+  - For Gods and men; and nature and the soul,
+  - Illumining each other, make a world
+  - Of daily wonders, hope emblazoning
+  - The coming hours as the morning sun
+  - Long avenues of roses; morrow's dawn
+  - Lighted at memories of sweet yesterday;
+  - And, with the will to do, great things are done,
+  - Faith working miracles. For the heart unscathed
+  - By woes remember'd--barbed points of ill--
+  - Weighs not the venture which its love achieves,
+  - And, if it fails, strives on till all is done.
+  - As the sun rose, I saw a troop of girls
+  - Ascending by a mountain-walk, that shelved
+  - Into a fragrant valley, thick with trees,
+  - Almond, and orange, nut, and fig, and pear;
+  - Dark evergreens, pierced with the spiry stems
+  - Of cypress and of poplar. All the wood,
+  - Flowing before a low wind from the east,
+  - Lay softly rippling in the morning gold.
+  - The slant beams struck upon their happy eyes,
+  - And flash'd from clasped zone, and scarlet vest,
+  - And sandals fleckt with dew, as they came up
+  - With merriment and songs; then lost their way
+  - In emerald deeps of green, and shadows cool;
+  - And down green alleys carpeted with mint,
+  - Wild strawberries, and purple Autumn flowers,
+  - All curtain'd o'er with network of broad leaves,
+  - That on the sward their chequer'd image threw,
+  - With golden lights between, that here and there
+  - Flamed on some fallen bunch of purple fruit,
+  - Struck down in haste, and trodden under foot,
+  - And crush'd 'mid scatter'd leaves, and pearly dews,
+  - And bleeding precious drops. Onward they came--
+  - Methought I heard their songs--and, poised aloft
+  - By native art, and with a single touch
+  - Of their light fingers, on their jocund heads,
+  - Baskets of unpeel'd osier, trick'd with leaves,
+  - And bellied with the grape, whose lavish blood
+  - Stain'd all the green, and rain'd upon the moss.
+  - Tall were they as young Oreads; on their necks,
+  - Warm ivory, roll'd down their ebon locks,
+  - Like the curl'd cloud, that hides the light of morn,
+  - Taking and giving beauty; their sunn'd brows
+  - Shaded with large and dewy pampinus;
+  - And in their hands some twisted stems they bore
+  - Clasp'd with vine tendrils; they came up with songs!
+  - It is the symbol of the growing life
+  - Of the world's youth and beauty; 'tis the first
+  - Full vintage of the world brought in with songs,
+  - The first ingathering of the grapes of joy!
+  - ''
+  - IX
+  - ''
+  - '"Then, on the other half, the artist strove'
+  - To tell us unimaginable things;
+  - '''Thou wouldst not dream that it could ever be,'''
+  - The old man said in accents sad and low,
+  - '''But ev''n that second, hopeful, happy race'
+  - 'Lapsed into Evil, and its fatal doom:'
+  - Behold another, and a sadder change;'
+  - I look'd upon the picture, and behold
+  - The day had darkened, and the mountain-towers
+  - Were wrapt in thunders. One fair girl apart,
+  - Upon a sere knoll in the foreground, stood.
+  - A pannier, piled with the last Autumn gifts,
+  - Had fallen from her head, and cast its fruits
+  - Amid the dry leaves and the dying flowers.
+  - She look'd across the land toward the hills,
+  - With such a gaze as the first terror brings
+  - To a fair child, whose heart could hold no fear,
+  - Because of love given, and return'd; a tear
+  - Shone in the last light of the parting sun.
+  - With one foot forward as about to fly
+  - She stood; ah! whither? swiftly from the heights
+  - The winged death, swathed in a ghastly mist,
+  - Came flying; and, from under the pale storm,
+  - Roll'd down the torrents with a might, that shook
+  - The marble walls; methought I heard them roll.
+  - And from before the torrent and the cloud
+  - The fearful country-folk, with stormblown hair
+  - And outstretch'd arms, fled wailing; 'twas the last.
+  - Again I see her on the wither'd knoll,
+  - That maid forlorn; but round about the base
+  - Of the lone hillock rush the torrent streams,
+  - And make an isle of it; she cries in vain;
+  - For none can hear her weeping in the storm,
+  - And none could help her in her utmost need.
+  - And now I saw a fearful remnant crowd
+  - The mountain steeps, far over roaring floods,
+  - That gather momently, as they would sweep
+  - Their very crests beneath them; some are there
+  - On lower heights, and nearer to the seas,
+  - Who stretch their arms to their beloved ones,
+  - To lift them up from crazy barks, and boughs,
+  - And rafters of their dwellings overwhelm'd.
+  - '''So once again,'' he said, ''a world was lost'
+  - By waters; but we are a remnant saved!'
+  - Sad sunset of the blissful age of gold,
+  - The summer morn of Time; before it stood
+  - The marble symbol of that blissful day,
+  - The merry-hearted boy twelve years of age.
+  - ''
+  - X
+  - ''
+  - '"Again my guide turn''d toward me, and said,'
+  - '''Stranger, what seest thou on the third wall? say.'''
+  - I see a traveller in a mountainland.
+  - Under dark-frowning, wintry clouds he stands
+  - Above the purple of the lower hills,
+  - Just on the edge of a high plain of snow,
+  - Whence, in sight of higher frozen heights,
+  - And sunless valleys, lo! far up, beyond,
+  - And underneath, he sees a pale new world.
+  - It is the realm of mighty Death himself,
+  - Ghastly, and grim, whereon dim moonlight pours
+  - Askance, thro' clefts in the great roof of cloud,
+  - Revealing dim titanities, and shows
+  - The piled city of the bloodless King
+  - Shuddering with icy splendours, and alone
+  - Amid the stars of night; where he unseen,
+  - The giant old, lord of the silence vast,
+  - Forges from his exhaustless treasuries
+  - Armour for endless winters; chains and bars
+  - To prison the free elements, and bolt,
+  - Under crystalline rocks, for countless years,
+  - Until the world be ended; linked atoms
+  - To bind all winged things, that love to live,
+  - 'With the loud winds and streams: or thence unlocks'
+  - His sweeping desolations, hurricane,
+  - Whirlwind, and hail; and rolls down the great wheels
+  - That shake the world. And underneath he sees,
+  - Along the moonlit valleys strown, what seem
+  - The monstrous ruins of a fallen world,
+  - Sheer emptied into this; he seems to hear
+  - Above, below, and far and near, along
+  - That ghostly region, dismal groans, and sighs,
+  - As of weird armies driven 'twixt icy walls;
+  - Clangours of rending adamant, flung back
+  - From cliffs and caverns far remote, with sound,
+  - Like rushing on of brazen wheels of war.
+  - He flies in fear from that abhorred hold,
+  - He knows not whither. Again he looks upon
+  - Another sight, a boundless plain below
+  - The frozen mountains. Still above him soar,
+  - Above the earth, above the sable clouds,
+  - The towers and bulwarks of that City of Death,
+  - Whose wakeful warders ever looked abroad,
+  - Ev'n to the utmost bounds; and from its walls
+  - Glance unseen arrows, charged with doom, that smite
+  - The hearts of men with faintness, smite with pain,
+  - 'Fear, and despair: and round about him lies'
+  - A battlefield, lit by a blood-red moon,
+  - That show'd it scatter'd with the helms, and arms,
+  - And corselets of the slain. Foe, laid by foe,
+  - Felt with his cold hand for his broken sword,
+  - To plunge it in the dead cold heart beside him,
+  - And smiled a wan smile, dreaming he would slay
+  - Afresh the slain man by him. Then I saw
+  - The muffled robber, like a nightbird, steal
+  - Between the fallen, to strip off their last
+  - Torn garments from them; and one, who had found
+  - Another robber, stealthier than himself,
+  - Possess'd of that he sought, fell on him there,
+  - And slew him; and a stronger than himself
+  - Crouching hard by in shadow of a rock,
+  - Shall slay him in his turn; strife follows strife,
+  - War begets war. It seem'd the weary battle
+  - Had welter'd thro' long ages, one long night,
+  - Lit by a moon whose setting was not yet;
+  - For never sun had shone upon that world.
+  - Amid the armed warriors that strove on,
+  - Amid the dead and dying, I could see
+  - The bleaching bones of others who had fallen
+  - Ages agone; and there were cairns, and caves,
+  - And mounds, that hid the dead men of the Past;
+  - And arches graven with the fearful deeds
+  - They had accomplish'd. Others, from high towers
+  - With barred gates, blew trumpets to defy
+  - Their hated brothers, and were answer'd quick
+  - From other towers. Beneath, in shadow, lay
+  - Lean beggars, with lean dogs and crawling things,
+  - Suppliants for the poor dole that came anon
+  - From iron hands above them; but no peace;
+  - Only the bloodshed under the red moon.
+  - And I could see the portals of tall fanes
+  - Throng'd with the proud and pitiless, mingled with
+  - The prouder priests, who blest their bloody hopes,
+  - When they went forth to kill men, or received them,
+  - After the bloodshed, with a hymn of praise!
+  - But, in the distance, two or three I mark'd
+  - Ascending a grey slope towards the East,
+  - With slow step, yet with upward-gazing eyes;
+  - For, far behind the dusky field of death,
+  - A glimmer of a coming dawn was seen.
+  - They seem'd a solitary remnant, fled
+  - From dread and darkness, and they seem'd to tread
+  - A weary way to some new world, a world
+  - Lit by a sun, not by that blood-red moon,
+  - That show'd all faces ghastly and deform.
+  - '''This shows us, O my friend,'' the old man said,'
+  - '''The world we live in now; for, if this isle,'
+  - The lovely remnant of a peaceful prime,
+  - Be spared the havoc of the world without,
+  - What thou hast told me of the ways of men,
+  - Their feuds, their fears, their perils, and their cares,
+  - Their plagues, and famines, their faint hopes of good
+  - From any change, may show thee how the wise,
+  - Prophetic soul, who drew these shadowy shapes,
+  - Truly foresaw that future of our race,
+  - Which is the present, symboll'd in that stage
+  - Of his own life between the boy and man.
+  - Therefore thou seest the carven stripling stands
+  - Before the picture; one hand tears his hair,
+  - One hand is raised to threaten; yet he weeps!'
+  - ''
+  - XI
+  - ''
+  - '"Then, on the other half, the artist strove'
+  - To tell us unimaginable things.
+  - While they are struggling on that battlefield,
+  - O'ershadow'd by the citadel of Death,
+  - The first ray from the reascending sun
+  - Smiles on the brazen legions, and the tongues
+  - Of terror and of anguish cease at once.
+  - They cannot look upon that light and live.
+  - And there is world-wide silence; nothing breathes,
+  - Save the few wanderers wending toward the East.
+  - It is the end of the long night of Time.
+  - As wanderers gasp in the high mountain air;
+  - As prison'd eyes grow blind in sudden light;
+  - Evil hath perish'd, smitten down by Good.
+  - ''
+  - XII
+  - ''
+  - '"''These two or three shall build a better world.'''
+  - Sighing the old man said, 'My son, our time,
+  - Methinks. All these wild years of woes and wrongs,
+  - Of tumults, and of discords, and of hates--
+  - When Nature's self draws with her mighty hand
+  - On the great spaces of the outer world,
+  - In hurricanes, in earthquakes, flood and fire;
+  - When nation wars with nation, man with man,
+  - And each deems this world made for him alone,
+  - Or to be won from others--seems that age
+  - '''Twixt infancy and youth, when first the boy'
+  - Scorns at himself, the late untutor'd child;
+  - Scorns at himself, the yet imperfect man;
+  - Sickens to look back at his merry days,
+  - When phantasy clothed every little thing
+  - With wonder, every childish act was done
+  - With earnest love, and quicken'd into life
+  - With joy like that of gods; and yet repines,
+  - Although he would not lock the wheels of Time,
+  - To muse on the sweet memories of those hours,
+  - Thus wasted in infantine glee, yet more
+  - Than aught he knows of since, those sunbright hours
+  - That nevermore can be. A mightier soul
+  - Gets wings with him now; far off he sees
+  - Glory, and power, and marvels; but his heart
+  - Faints at the future, though it spurns the past.
+  - Stronger than little children, he is weak,
+  - And but a child before the armed man.
+  - Thus the pure peace of infancy is lost,
+  - The stature of proud manhood is not gain'd.
+  - Thus stands he, wavering idly 'twixt the two,
+  - Shaken by changeful storms of fear and pride,
+  - Weeping vain tears, or kindling vain desires,
+  - Blazing with angers, mad with baffled hopes,
+  - Drown'd in love-swoons, and dreaming heavenly joys;
+  - Rending in rage his simple handiwork,
+  - To be rebuilt with nicer art again.
+  - His soul is tossing in so many moods
+  - That none can hold him; and inconstancy
+  - Within him leads him on to doubt the truth
+  - Of all without him--'Are there powers above,'
+  - He cries, 'who see and suffer this ill world
+  - Of chance and tumult; such a thing as I?'--
+  - Until the time when he begins to feel
+  - The strength of Youth, and straight forgets the days
+  - Of his first simple innocence, and all
+  - The lights and shadows of the years between,
+  - And looks right onward. In another scene
+  - Of the same picture, see, the artist draws
+  - Time passing onward, as a traveller swift,
+  - Treading a stormy frontier 'twixt two realms,
+  - Where lions prowl, and serpents hiss; who sees
+  - Caverns, and cliffs by lightning-light, and hears
+  - The winds and waters howling; and behind
+  - Sees the dear land he shall not seek again;
+  - And far before him other regions vast,
+  - With towered heights, and cities dimly shown.
+  - So, after the delighted lovely Prime
+  - Of ages, other ages dawn'd; and days
+  - Of clouds, and darkness, and unruly fires.
+  - And we, O stranger, wheresoe'er the world
+  - Is habitable, are the dwellers now
+  - Of the wild frontier wilderness, beneath
+  - A whirling sky, upon a quaking earth.
+  - The sweet infantine sense of earlier life,
+  - The kind instincts of nature, the pure joy
+  - Of Nature's beauty, are a fable now.
+  - The simple mirth, and the unruffled peace;
+  - The temperate yet full-hearted pleasure, quaff'd
+  - With the keen sense and uncorrupted soul;
+  - The hand that needed not draw back, or fear,
+  - To gather all sweet flowers and fruits; the will,
+  - That needed no repentance of its pure,
+  - And lawful purposes; all this, my friend,
+  - Is as far music floating down the wind,
+  - Listen'd to with sad-hearted eagerness,
+  - For it may nevermore be heard; or then
+  - Only, when the bright stars we look on now
+  - Come back to the same spaces, after flight
+  - Through all heaven, and immeasurable years!
+  - ''
+  - XIII
+  - ''
+  - '"''Turn,'' said my guide, ''to the fourth wall and see.'''
+  - Before the picture, shapen wondrously,
+  - There stood the symbol of a perfect one,
+  - Boon and majestic, beautiful and strong;
+  - The stripling grown into the perfect man;
+  - Nobility throned on expanded brows
+  - Radiant; and eyes kindling with love and light;
+  - An age of promise of all mighty things,
+  - Henceforth to crown this being without end.
+  - '''Lo!'' said my guide, ''the fourth age of the world,'
+  - To follow after these forlornest years
+  - Of struggling races, and distracted souls,
+  - When earth rebels against the Gods in Heaven,
+  - When nation strives with nation, house with house,
+  - Brother with brother, and the very thoughts
+  - Of one sad heart are warring with themselves.
+  - Far off that day may be; yet it shall come
+  - With fair new hopes, and other loves, as he,
+  - The carven image, with illumined gaze
+  - Turns upward, and right onward; with his hand
+  - Waving his full locks in the summer air,
+  - And stepping forward, as a warrior sprung
+  - From sleep, to win great conquests, not of blood,
+  - Of burning cities, of disbanded hosts;
+  - But such as, from the ruins of the Past,
+  - Over the fallen towers and pyramids
+  - Of pride, shall lay the great foundation-stones
+  - Of endless progress into brighter day;
+  - Of empire over Evil, and that rule,
+  - That shall bind all the sons of man together
+  - In bonds of love and knowledge. Look, his eyes
+  - Raised heavenward, and his firm foot on the earth,
+  - Symbol the long-lost harmony of Gods,
+  - And men, and Nature, brought beneath his sway,
+  - From end to end of the wide wondrous world,
+  - By help of the Immortal ones themselves!'
+  - ''
+  - XIV
+  - ''
+  - '"I look''d on the fourth wall, and saw thereon'
+  - The selfsame traveller on the mountain-land.
+  - But now he stands in wonder; hath he dreamt
+  - Of that grim region, and that city pale,
+  - That dismal battlefield, and blood-red moon?
+  - Now he sees nothing--nothing--for at first
+  - The glory of another sunrise blinds
+  - His eyes. He cannot see the eastern clime,
+  - For its own amber smoke of radiance floods,
+  - And brims the happy vales, as tho' the seas,
+  - Changed into sunbright fiery ethers, whelm'd
+  - The world, erewhile lock'd under doleful chains
+  - Of icy darkness. Soon his dazzled eyes
+  - Grew stronger in the light; and now he sees
+  - That ghastly city with its icy towers--
+  - Death's armoury, whence universal ill
+  - Ray'd round about, as from a central sun
+  - Beauty and life--by some great countercharm
+  - Wrought into solid gold, wherethrough ascends
+  - The splendour from the East, and makes those walls
+  - Diaphanous, as when a summer rose,
+  - Beauty itself, becomes more beautiful
+  - In rosy ways transfused; and, with the light,
+  - Roll down swift winds, and sweep the illumin'd plain.
+  - That battlefield! and all the ruin there,
+  - Deep in the dust of ages, or piled up
+  - In funeral pyramids, is blown away;
+  - As when a fire, that runs along the ground,
+  - Licks up the dry weeds of a wilderness.
+  - He stands upon the very plot of ground
+  - Where once he crush'd the frozen snows; but, see,
+  - His feet are hidden amid purple flowers;
+  - He breathes the sweetness of their mingled souls.
+  - And where the silent midnight round him slept,
+  - Or started to appalling sounds, he hears
+  - The still, small voices of unnumber'd streams
+  - In whisper'd converse, as of captives' tongues,
+  - Who fly in fear from the abhorred hold,
+  - And gladden with the dawn of this new day.
+  - Again he hearkens, gazing eagerly
+  - Thro' the orient fire, as though he heard
+  - From far an onward motion of great wings,
+  - Kindling the air with deep vibrations, like
+  - The endless shudder of a mighty chord,
+  - Or thunder league on league away, and heard
+  - At midnight faint and low. It seems as though
+  - A secret, sudden instinct shadow'd him,
+  - And warn'd him of a God. And now he stands,
+  - Listening the voice of the Immortal--sweet
+  - As melody that draws forth loving tears--
+  - Upon the utmost border of that land,
+  - And looks far forth, as one who veils his eyes
+  - From sunlight thrown up from a dazzling sea,
+  - That he may see the clearer; and the God
+  - Touches with his bright hand the traveller's eyes,
+  - And far things are brought near. He seems to see
+  - A world-wide empire, gather'd into bounds
+  - Of one fair valley, such the overflow
+  - Of things majestic, bright and beautiful.
+  - The aerial abysses, and the shapes,
+  - Cloudlike, of mountains curtain round, and shield
+  - The riches of the valley, laid with rows
+  - Of sun-smit columns, graven temples, tall
+  - Towers, and broad-based pyramids, that rise
+  - Thro' quivering lights, and silence, from the depths
+  - Of breathing gardens dark with odorous bowers,
+  - Into the purple of the morn, and take,
+  - Upon their fronts and summits, the first flash
+  - Of day like stars. And there were arches, spanning
+  - The dimpled rivers, that inverted all
+  - The carven structures with their open doors,
+  - Imaged therein; and he may see afar,
+  - Looking across that valley toward the hills,
+  - High terraced lawns that stepp'd into a lake
+  - Of azure sheen, a cup of clear cold dews
+  - Fresh from the peaks of snow; a crystal clear,
+  - That drew the trembling shadows of the trees
+  - And dove-wing'd clouds of summer. 'Tis a land,
+  - Where lovely shows respond to loving hearts,
+  - And Man and Nature are twin souls that pulse,
+  - Like golden chords in living unison.
+  - ''
+  - XV
+  - ''
+  - '"Again the vision changes, and the God'
+  - Touches with his bright hand the traveller's eyes,
+  - And far things are brought near; and he can see
+  - Great multitudes upon a mountain plain,
+  - Who stretch their arms rejoicing. They can see,
+  - Descending thence, an army, ev'n of those
+  - Who go forth conquering, but not with arms.
+  - And each immortal of that mighty host
+  - Bears in his hand a separate diadem,
+  - To crown withal each mortal man below;
+  - To bring him with each added year a power;
+  - To deal him daily strength, and bliss, and hope;
+  - And in the endless conquests over Time
+  - Aids him with his own might; brings him swift thoughts
+  - By day, and dreams and visions in the night,
+  - Such as no mortal hath beheld, or shall
+  - Behold, till that great day which is foredoom'd
+  - To lead a march of triumph through all years!
+  - ''
+  - XVI
+  - ''
+  - '"Then, on the other half, the artist strove'
+  - 'To tell us unimaginable things:'
+  - But woe belongs not to them, nor dismay.
+  - Behold, as in an amphitheatre,
+  - The whole world gather'd; 'tis a hemisphere
+  - Of living faces, whose astonished eyes
+  - Gaze upward to another hemisphere
+  - Of living faces; but the latter live
+  - No longer in this world. They stretch their arms
+  - Each to the other; and they seem to hold
+  - Converse, in music new and wonderful;
+  - And interchange divine antiphonies,
+  - As tho' they sang the very death of Death,
+  - And Heaven and Earth were joining in the song!
+  - ''
+  - XVII
+  - ''
+  - '"Such were the pictures on the ancient walls'
+  - I look'd on; but the soul that breathed from them
+  - Had reach'd my soul but dimly, had not he,
+  - Interpreter and guide, revealed to me
+  - The inner spirit of the silent forms.
+  - So that, inspired by his prophetic voice,
+  - Which gave them all his thought and poesy,
+  - Methought, I added life and motion to them,
+  - And fancy multiplied the artist's skill
+  - By changes manifold, as when, in dream,
+  - A simple action of the outer world
+  - Becomes a world-within. I saw and heard
+  - The Past and Future, as he spoke to me,
+  - And all the dead, cold marbles glow'd with life.
+  - These things by help of my far-seeing guide
+  - I understood, and stored up in my mind.
+  - And when his tongue was silent, and I thought
+  - He would no more have spoken, suddenly
+  - Lights, like twin stars, came up into his eyes,
+  - Tho' he seem'd blind to all things outward, deaf
+  - To every sound. He lifted up his arms,
+  - And with a prophet's voice he cried aloud,
+  - Looking across the illimitable sea.
+  - '''The great Atlantis shall arise again!'
+  - I stand upon the farthest promontory
+  - Of an old world, and look across a main
+  - Of purple waters endless; what is this
+  - I see before me? For it seems no more
+  - The restless, glancing ocean; it grows calm,
+  - Hush'd and immovable; its colours change
+  - With every movement, and the level plain
+  - Is moulded into solid substance, shaped
+  - 'Like hill and valley: heavens! it is a world,'
+  - A newborn world! The waters have gone down,
+  - The earth hath risen once more! but it is waste
+  - And silent, no green thing hath blossom'd there,
+  - And Man is not. Again I look upon
+  - The selfsame, boundless region; but it seems
+  - A thousand years are gone, and all is changed.
+  - The wilderness is clothed, the mountain-tops
+  - Are plumed with forests; but no column'd fanes
+  - Are there, no sacred places; all is still,
+  - And beautiful, beneath the azure air,
+  - As that old world, whereof the highpriest spake,
+  - The selfsame surging woods, and golden vales,
+  - Gardens and orchards; founts, and curving streams,
+  - And falling waters. Do I see once more
+  - The imperial city, as it stood of old?
+  - It stands upon the selfsame mount and plain.
+  - But where are the old bulwarks? where the zones,
+  - Alternately of land and sea, the walls,
+  - And towers, once unassailable by man?
+  - The gates are open, and the harbours full,
+  - And many nations throng the marts again,
+  - As in old time. I hear the sound of songs,
+  - And festal cheer, and not a voice is sad;
+  - All faces turn with faith upon each other;
+  - I mark no hateful frown, no angry word.
+  - Where are the temples of the early Gods?
+  - Are they cast down dishonour'd? Or do men
+  - Behold their faces so familiarly,
+  - That other worship is not needed now,
+  - But loving faith that makes obedience sure,
+  - And scatters phantoms of o'ershadowing fears,
+  - That lead the weak to folly, so that they,
+  - That tremble for their guilt, will sooner strive
+  - To cheat with a vain show the very Gods,
+  - Who judge the earth, than think upon their deeds?
+  - Where are the armed hosts that pass'd of old,
+  - Out of the gates into the morning plain,
+  - With thunderous tread, and lightnings, and the sound
+  - Of lifted standards, and of flowing songs?
+  - Where they, who laugh'd and sang, when others wept?
+  - I hear the music, and I see the pomp,
+  - As in the days before; but it is life,
+  - Not death, that calls for triumph; and the love
+  - Of many for their few, those kings of men
+  - Whose crowns are loving thoughts, and gentle deeds;
+  - Who rule their kind by serving them the best;
+  - Who give them life from their own living souls,
+  - As the blest sun the thankful earth at morn.
+  - The great Atlantis shall arise again!
+  - And yet, methinks, it is not that of old.
+  - Impulsive moods, and eager hopes have pass'd
+  - Into serenest noon of peaceful thought.
+  - Simplicity and innocence have clothed
+  - Their youthful limbs in wisdom; and the heart,
+  - Earnest and pure, is fixed on high resolves,
+  - And that pure heart is so wedded to man's hand,
+  - That what he wills he works, and what he works
+  - He wills; no dissonance 'twixt thought and act,
+  - As when sweet echoes, which sweet sounds beget,
+  - Fall back, and join themselves unto the sounds.
+  - The great Atlantis shall arise again!
+  - Oh! still I hope, I dream, I look beyond
+  - These vexed times, how long soe'er they last,
+  - Unto a bright futurity, the dawn
+  - "Of unrelapsing \xE6ons, when the world"
+  - Without us, and the living world within,
+  - Shall live their youth, a youthhood of all strength,
+  - And beauty, like the form of him, who steps
+  - At morning from his chamber, and throws back
+  - His deep hair, and looks up with sunny eyes
+  - Sunward; and knows, before the end of day,
+  - That, as the star unto the zenith runs,
+  - So he shall do great deeds, and win the praise
+  - Of thousands upon thousands, and shall hear
+  - The music and the shouting in his ears,
+  - And gain him countless welcomes, and a crown!
+  - That day shall open with the end of wars;
+  - That day shall see the nations flock together;
+  - And every hand shall fetch with loving care
+  - Some serviceable stone, or precious gem,
+  - To build into the pyramid of peace.
+  - And, as the young man, full of love and light,
+  - At peace with all, and concord with himself,
+  - Is radiant outward, and delights the hearts
+  - Of others, and takes back the love he gives;
+  - So the whole world that shall be--each to all,
+  - And all to each breathing goodwill--shall weld
+  - With sympathetic ardour, swift and sure,
+  - Issues of all things godlike, noblest arts,
+  - And faultless science. For the Gods shall bend
+  - "From heaven to hark the p\xE6ans of the earth;"
+  - And join the banquets of abundant powers,
+  - And waxing wonders; and themselves shall speed
+  - The work of mortals, till one day shall grow
+  - More fruit than many years of this sad time.
+  - And Man himself, in wisdom as a God,
+  - Shall talk with the Immortals, and shall hear,
+  - And see the things of the Eternal Life.
+  - ''
+  - XVIII
+  - ''
+  - '"That day that wanderer from the Eastern clime'
+  - Had ended all this wondrous handiwork,
+  - He call'd the wise together, and he said;
+  - '''I have depicted by archaic Art,'
+  - And bodied in imperishable form,
+  - What is recorded in the mystic lore,
+  - And dateless revelations of old Time.
+  - But whether all be true, or but a part,
+  - I know not; only He who sleepeth not,
+  - Whom walls of Space and Time imprison not,
+  - Can fully grasp the Future and the Past.
+  - Oft have I told ye whence I came, and oft
+  - Have own'd the ancients of this realm of yours,
+  - Mine ancestors. To other lands they pass'd,
+  - And bore with them their wisdom and their skill
+  - In knowledges and arts; yea, we have grown
+  - All stately flowers from that same goodly seed,
+  - Rivals of all the best we left behind.
+  - Whereof I leave ye--for I know I die--
+  - This long-wrought, now consummate work. I die
+  - With something of a melancholy joy,
+  - To think I leave ye that may bring delight
+  - To look on! and a knowledge, and a power
+  - To follow me in paths, where long ago
+  - Your own forefathers led us; so I pay
+  - Back the great gift of good they have bestow'd,
+  - With something of a warning to your souls
+  - That ye may flee, if this be possible,
+  - The coming night of evil o'er the earth,
+  - The shadow of whose wings myself have seen.
+  - For, O my friends, believe a dying man
+  - Whose ears have heard the whispers of the Gods,
+  - That watch about the world. The time is nigh
+  - When Evil, like a night that hath no morn,
+  - Shall pall the world--but I shall be away--'
+  - Ev'n while he spake his trembling accents faint
+  - Answer'd not to the brightness of his eye,
+  - But he pursued, 'When I am flown afar,
+  - Forget not all my words, tho' ye no more
+  - Remember me. But oh! if that I fear
+  - Should fall on this blest region, as on ours,
+  - And I, a living man, were with ye still,
+  - Rather than see it wasting, like a fire,
+  - That from a little spark grows more and more,
+  - Into a sea of flame, oh! liefer I
+  - Would cry to the Immortals night and morn,
+  - Would call on the great Gods, to make all vain
+  - The wrath of man, and under the deep sea
+  - Lay my dear country with its hills and streams,
+  - Lay me, and mine, and all I hear and see
+  - Around me, ay, ev'n all I love the best,
+  - And bid the waters save us from the fire!'
+  - He spake no more, and slowly in his eyes
+  - Were quenched the twin stars of his love and truth.
+  - And with grey finger, pointing to the wall,
+  - Whence frown'd the endless battle, he breath'd out
+  - His spirit, and they wept for him in vain;
+  - For none remember'd those foredooming words,
+  - Till the last dreadful night that made them true.'
+  - ''
+  - XIX
+  - ''
+  - '"Again the morning rose on our farewell;'
+  - The sails were set, the anchor was updrawn.
+  - The sea-walls of the city, as before,
+  - The towers and ramparts, throng'd with living forms,
+  - Silent as memory's ghostlike images,
+  - Phantasms we only seem to see and hear;
+  - Dead shadows of things quick and vital once.
+  - We saw them lift their arms into the air,
+  - And wave farewell; but not a voice was heard,
+  - Save of our men, and ev'n that was low,
+  - As tho' their hearts were loth to leave that home
+  - Of peace and beauty, for the stormy clime
+  - Of the great world without. Then, round the walls
+  - Of the weird city, rose a choral strain,
+  - Solemn and sweet, and floated o'er the sea,
+  - As tho' the guardian spirits of the place
+  - Bad us turn back to it, and look again
+  - Once more, but once, upon that lovely land,
+  - As one may look upon a dying face
+  - No eye shall see again for evermore.
+  - We felt as tho' we shook off with the morn
+  - Imagin'd joys, which Hecate and Night
+  - Mock our sad days withal--the haggard cares
+  - That meet us at the gate--and pass'd with sighs
+  - Among the warring hosts of mortal men.
+  - The sea was calm, blue as the cloudless air;
+  - Unwilling the sleepy zephyrs breathed;
+  - Our slumbrous bark crept through a slumbrous sea.
+  - All day we kept the western isle in view;
+  - Slowly it seem'd to sink, that fairy isle,
+  - Under the cruel waters, as of old
+  - The Motherland; and still we seem'd to hear
+  - The silver sweetness of the parting song,
+  - Fainter and fainter, till at eventide
+  - The enchanting mystery of sight and sound
+  - Drown'd in the flaming west from whence it rose.
+  - Again the wind sprang up, and snatch'd away
+  - Our bark thro' starlight onward to the east;
+  - And seem'd to warn us with its freshening voice
+  - To look no more for ever on the past.
+  - Beneath the stars I thought of the weird isle
+  - That seem'd to vanish; did it only seem?
+  - I know not; but the story that I told
+  - Stirr'd many more to venture after me
+  - Across the western waves; but nevermore
+  - Was found that land of melancholy souls.
+  - Did the fair island follow in the wake
+  - Of the first drowned world, as 'twere a child,
+  - Call'd by its mother's ghost, or little bark
+  - Drawn under by the rolling of a wreck?
+  - I know not; but when years and cares had dimm'd
+  - Its first bright image in my heart, methought,
+  - I must have dreamt it only, and the dream,
+  - More wonderful than other ghosts of sleep,
+  - Ruled o'er me, like an earthly memory first,
+  - And then dissolv'd into its elements,
+  - Old tales, and phantasies, at work to pour
+  - Their warm breath and their rainbow colours on
+  - Grey dust and ashes. Oh! I know not now,
+  - But fain would deem, like weary wayfarers,
+  - The magic waters in the wilderness
+  - Real, tho' they flee before me; fain would take
+  - The gardens, and the temples, and the towers,
+  - Wove of thin air and sunshine, for the home
+  - Of beings, nobler than the sons of men,
+  - A city builded of pure gold and pearl.
+  - And, if no eye had seen so fair a world,
+  - This let me dream some unborn age may see.'
+  - Thus did my grandsire speak, the mariner bold."
+  title: 'Atlantis: Part II'

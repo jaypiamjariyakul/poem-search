@@ -1,0 +1,325 @@
+_poet: john_donne
+metadata:
+  birth:
+    era: IS_AD
+    known: KNOWN_YEAR
+    num: 1572
+  death:
+    era: IS_AD
+    known: KNOWN_YEAR
+    num: 1631
+  name: John Donne
+poems:
+- _poem: song
+  text:
+  - Sweetest love, I do not go
+  - For weariness of thee,
+  - Nor in hope the world can show
+  - A fitter love for me;
+  - But since that I
+  - Must die at last, 'tis best
+  - To use myself in jest
+  - Thus by fained deaths to die.
+  - ''
+  - Yesternight the sun went hence,
+  - And yet is here today,
+  - He hath no desire nor sense,
+  - 'Nor half so short a way:'
+  - Then fear not me,
+  - But believe that I shall make
+  - Speedier journeys, since I take
+  - More wings and spurs than he.
+  - ''
+  - O how feeble is man's power,
+  - That if good fortune fall,
+  - Cannot add another hour,
+  - Nor a lost hour recall!
+  - But come bad chance,
+  - And we join to it our strength,
+  - And we teach it art and length,
+  - Itself o'er us to advance.
+  - ''
+  - When thou sigh'st, thou sigh'st not wind,
+  - But sigh'st my soul away,
+  - When thou weep'st, unkindly kind,
+  - My life's blood doth decay.
+  - It cannot be
+  - That thou lov'st me, as thou say'st,
+  - If in thine my life thou waste
+  - Thou art the best of me.
+  - ''
+  - Let not thy divining heart
+  - Forethink me any ill,
+  - Destiny may take thy part,
+  - And may thy fears fulfil;
+  - But think that we
+  - Are but turned aside to sleep;
+  - They who one another keep
+  - Alive, ne'er parted be.
+  title: Song
+- _poem: the_apparition
+  text:
+  - When by thy scorn, O murd'ress, I am dead,
+  - And that thou thinkst thee free
+  - From all solicitation from me,
+  - Then shall my ghost come to thy bed,
+  - And thee, fain'd vestal, in worse arms shall see;
+  - Then thy sick taper will begin to wink,
+  - And he, whose thou art then, being tired before,
+  - Will, if thou stir, or pinch to wake him, think
+  - Thou call'st for more,
+  - And in false sleep will from thee shrink,
+  - And then poor aspen wretch, neglected thou
+  - Bath'd in a cold quicksilver sweat wilt lie
+  - A verier ghost than I;
+  - What I will say I will not tell thee now,
+  - Lest that preserve thee; and since my love is spent,
+  - I had rather thou shouldst painfully repent,
+  - Than by my threat'nings rest still innocent.
+  title: The Apparition
+- _poem: the_canonization
+  text:
+  - For Godsake hold your tongue, and let me love,
+  - Or chide my palsy, or my gout,
+  - My five gray hairs, or ruin'd fortune flout,
+  - With wealth your state, your mind with arts improve,
+  - Take you a course, get you a place,
+  - Observe his honour, or his grace,
+  - Or the King's real, or his stamped face
+  - Contemplate, what you will, approve,
+  - So you will let me love.
+  - ''
+  - Alas, alas, who's injur'd by my love?
+  - What merchants' ships have my sighs drown'd?
+  - Who says my tears have overflow'd his ground?
+  - When did my colds a forward spring remove?
+  - When did the heats which my veins fill
+  - Add one more to the plaguey bill?
+  - Soldiers find wars, and lawyers find out still
+  - Litigous men, which quarrels move,
+  - Though she and I do love.
+  - ''
+  - Call us what you will, we are made such by love;
+  - Call her one, me another fly,
+  - We are tapers too, and at our own cost die,
+  - And we in us find the eagle and the dove.
+  - The phoenix riddle hath more wit
+  - By us, we two being one, are it.
+  - So to one neutral thing both sexes fit,
+  - We die and rise the same, and prove
+  - Mysterious by this love.
+  - ''
+  - We can die by it, if not live by love,
+  - And if unfit for tombs and hearse
+  - Our legend be, it will be fit for verse;
+  - And if no piece of chronicle we prove,
+  - We'll build in sonnets pretty rooms;
+  - As well a well wrought urn becomes
+  - The greatest ashes, as half-acre tombs,
+  - And by these hymns, all shall approve
+  - 'Us canoniz''d for love:'
+  - ''
+  - And thus invoke us; You whom reverend love
+  - Made one another's hermitage;
+  - You, to whom love was peace, that now is rage;
+  - Who did the whole world's soul contract, and drove
+  - Into the glasses of your eyes
+  - (So made such mirrors, and such spies,
+  - That they did all to you epitomize,)
+  - 'Countries, towns, courts: Beg from above'
+  - A pattern of your love!
+  title: The Canonization
+- _poem: the_ecstasy
+  text:
+  - Where, like a pillow on a bed
+  - A pregnant bank swell'd up to rest
+  - The violet's reclining head,
+  - Sat we two, one another's best.
+  - Our hands were firmly cemented
+  - With a fast balm, which thence did spring;
+  - Our eye-beams twisted, and did thread
+  - Our eyes upon one double string;
+  - So to'intergraft our hands, as yet
+  - Was all the means to make us one,
+  - And pictures in our eyes to get
+  - Was all our propagation.
+  - As 'twixt two equal armies fate
+  - Suspends uncertain victory,
+  - Our souls (which to advance their state
+  - Were gone out) hung 'twixt her and me.
+  - And whilst our souls negotiate there,
+  - We like sepulchral statues lay;
+  - All day, the same our postures were,
+  - And we said nothing, all the day.
+  - If any, so by love refin'd
+  - That he soul's language understood,
+  - And by good love were grown all mind,
+  - Within convenient distance stood,
+  - He (though he knew not which soul spake,
+  - Because both meant, both spake the same)
+  - Might thence a new concoction take
+  - And part far purer than he came.
+  - This ecstasy doth unperplex,
+  - We said, and tell us what we love;
+  - We see by this it was not sex,
+  - We see we saw not what did move;
+  - But as all several souls contain
+  - Mixture of things, they know not what,
+  - Love these mix'd souls doth mix again
+  - And makes both one, each this and that.
+  - A single violet transplant,
+  - The strength, the colour, and the size,
+  - (All which before was poor and scant)
+  - Redoubles still, and multiplies.
+  - When love with one another so
+  - Interinanimates two souls,
+  - That abler soul, which thence doth flow,
+  - Defects of loneliness controls.
+  - We then, who are this new soul, know
+  - Of what we are compos'd and made,
+  - For th' atomies of which we grow
+  - Are souls. whom no change can invade.
+  - But oh alas, so long, so far,
+  - Our bodies why do we forbear?
+  - They are ours, though they are not we; we are
+  - The intelligences, they the spheres.
+  - We owe them thanks, because they thus
+  - Did us, to us, at first convey,
+  - Yielded their senses' force to us,
+  - Nor are dross to us, but allay.
+  - On man heaven's influence works not so,
+  - But that it first imprints the air;
+  - So soul into the soul may flow,
+  - Though it to body first repair.
+  - As our blood labors to beget
+  - Spirits, as like souls as it can,
+  - Because such fingers need to knit
+  - That subtle knot which makes us man,
+  - So must pure lovers' souls descend
+  - T' affections, and to faculties,
+  - Which sense may reach and apprehend,
+  - Else a great prince in prison lies.
+  - To our bodies turn we then, that so
+  - Weak men on love reveal'd may look;
+  - Love's mysteries in souls do grow,
+  - But yet the body is his book.
+  - And if some lover, such as we,
+  - Have heard this dialogue of one,
+  - Let him still mark us, he shall see
+  - Small change, when we are to bodies gone.
+  title: The Ecstasy
+- _poem: the_funeral_donne
+  text:
+  - Whoever comes to shroud me, do not harm
+  - Nor question much
+  - That subtle wreath of hair about mine arm;
+  - The mystery, the sign you must not touch,
+  - For 'tis my outward soul,
+  - Viceroy to that which, unto heav'n being gone,
+  - Will leave this to control
+  - And keep these limbs, her provinces, from dissolution.
+  - ''
+  - For if the sinewy thread my brain lets fall
+  - Through every part
+  - Can tie those parts, and make me one of all,
+  - Those hairs, which upward grew, and strength and art
+  - Have from a better brain,
+  - Can better do't; except she meant that I
+  - By this should know my pain,
+  - As prisoners then are manacled, when they're condemn'd to die.
+  - ''
+  - Whate'er she meant by 't, bury it with me,
+  - For since I am
+  - Love's martyr, it might breed idolatry
+  - If into other hands these relics came.
+  - As 'twas humility
+  - T'afford to it all that a soul can do,
+  - So 'tis some bravery
+  - That, since you would have none of me, I bury some of you.
+  title: The Funeral
+- _poem: the_sun_rising
+  text:
+  - Busy old fool, unruly Sun,
+  - Why dost thou thus,
+  - Through windows, and through curtains call on us?
+  - Must to thy motions lovers' seasons run?
+  - Saucy pedantic wretch, go chide
+  - Late school-boys, and sour 'prentices,
+  - Go tell court-huntsmen that the King will ride,
+  - Call county ants to harvest offices;
+  - Love, all alike, no season knows, nor clime,
+  - Nor hours, days, months, which are the rags of time.
+  - ''
+  - Thy beams, so reverend, and strong
+  - Why shouldst thou think?
+  - I could eclipse and cloud them with a wink,
+  - 'But that I would not lose her sight so long:'
+  - If her eyes have not blinded thine,
+  - Look, and tomorrow late, tell me,
+  - Whether both the Indias of spice and mine
+  - Be where thou left'st them, or lie here with me.
+  - Ask for those kings whom thou saw'st yesterday,
+  - And thou shalt hear, 'All here in one bed lay.'
+  - ''
+  - She is all States, and all Princes, I;
+  - Nothing else is.
+  - Princes do but play us; compar'd to this,
+  - All honour's mimic; all wealth alchemy.
+  - Thou Sun art half as happy as we,
+  - In that the world's contracted thus;
+  - Thine age asks ease, and since thy duties be
+  - To warm the world, that's done in warming us.
+  - Shine here to us, and thou are every where;
+  - This bed thy centre is, these walls, thy sphere.
+  title: The Sun Rising
+- _poem: to_his_mistress_going_to_bed
+  text:
+  - Come, Madam, come, all rest my powers defy,
+  - Until I labor, I in labor lie.
+  - The foe oft-times having the foe in sight,
+  - Is tir'd with standing though he never fight.
+  - Off with that girdle, like heaven's Zone glittering,
+  - But a far fairer world encompassing.
+  - Unpin that spangled breastplate which you wear,
+  - That th'eyes of busy fools may be stopt there.
+  - Unlace your self, for that harmonious chime,
+  - Tells me from you, that now it is bed time.
+  - Off with that happy busk, which I envie,
+  - That still can be, and still can stand so nigh.
+  - Your gown going off, such beautious state reveals,
+  - As when from flow'ry meads th'hills shadow steals.
+  - Off with that wiry Coronet and show
+  - 'The hairy diadem which on you doth grow:'
+  - Now off with those shoes, and then softly tread
+  - In this, love's hallow'd temple, this soft bed.
+  - In such white robes, heaven's Angels us'd to be
+  - 'Receiv''d by men: thou Angel bringst with thee?'
+  - A heaven like Mahomet's Paradise, and though
+  - Ill spirits walk in white, we eas'ly know,
+  - By this these Angels from an evil sprite,
+  - Those set our hairs, but these our flesh upright.
+  - License my roving hands, and let them go,
+  - Behind, before, above, between, below.
+  - O my America! my new-found-land,
+  - My kingdom, safeliest when with one man man'd,
+  - 'My mine of precious stones: my empery,'
+  - How blest am I in this discovering thee!
+  - To enter in these bonds, is to be free;
+  - Then where my hand is set, my seal shall be.
+  - Full nakedness! All joys are due to thee,
+  - As souls unbodied, bodies uncloth'd must be,
+  - To taste whole joyes. Gems which you women use
+  - Are like Atlanta's balls, cast in mens views,
+  - That when a fool's eye lighteth on a gem,
+  - 'His earthly soul may covet theirs, not them:'
+  - Like pictures or like books gay coverings made
+  - For lay-men, are all women thus array'd.
+  - Themselves are mystic books, which only we
+  - (Whom their imputed grace will dignify)
+  - Must see rever'd. Then since that I may know;
+  - As liberally, as to a midwife show
+  - 'Thyself: cast all, yea, this white linen hence,'
+  - There is no penance due to innocence.
+  - To teach thee I am naked first; why than,
+  - What needst thou have more covering then a man?
+  title: To His Mistress Going to Bed

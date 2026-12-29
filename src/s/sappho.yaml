@@ -1,0 +1,719 @@
+_poet: sappho
+metadata:
+  birth:
+    era: IS_BC
+    known: KNOWN_YEAR
+    num: 630
+  death:
+    era: IS_BC
+    known: KNOWN_YEAR
+    num: 570
+  name: Sappho
+poems:
+- _poem: a_hymn_to_venus
+  text:
+  - O Venus, beauty of the skies,
+  - To whom a thousand temples rise,
+  - Gaily false in gentle smiles,
+  - Full of love-perplexing wiles;
+  - O goddess, from my heart remove
+  - The wasting cares and pains of love.
+  - ''
+  - If ever thou hast kindly heard
+  - A song in soft distress preferred,
+  - Propitious to my tuneful vow,
+  - A gentle goddess, hear me now.
+  - Descend, thou bright immortal guest,
+  - In all thy radiant charms confessed.
+  - ''
+  - Thou once didst leave almighty Jove
+  - 'And all the golden roofs above:'
+  - The car thy wanton sparrows drew,
+  - Hovering in air they lightly flew;
+  - As to my bower they winged their way
+  - I saw their quivering pinions play.
+  - ''
+  - The birds dismissed (while you remain)
+  - 'Bore back their empty car again:'
+  - Then you, with looks divinely mild,
+  - In every heavenly feature smiled,
+  - And asked what new complaints I made,
+  - And why I called you to my aid?
+  - ''
+  - What frenzy in my bosom raged,
+  - And by what cure to be assuaged?
+  - What gentle youth I would allure,
+  - Whom in my artful toils secure?
+  - Who does thy tender heart subdue,
+  - Tell me, my Sappho, tell me who?
+  - ''
+  - Though now he shuns thy longing arms,
+  - He soon shall court thy slighted charms;
+  - Though now thy offerings he despise,
+  - He soon to thee shall sacrifice;
+  - Though now he freezes, he soon shall burn,
+  - And be thy victim in his turn.
+  - ''
+  - Celestial visitant, once more
+  - Thy needful presence I implore.
+  - In pity come, and ease my grief,
+  - Bring my distempered soul relief,
+  - Favour thy suppliant's hidden fires,
+  - And give me all my heart desires.
+  title: A Hymn to Venus
+- _poem: a_lament_for_adonis
+  text:
+  - Fragments 62, 63, 59, 74, 66, 108 combined.
+  - ''
+  - Cytherea, thy dainty Adonis is dying!
+  - Ah, what shall we do?
+  - O Nymphs, let it echo, the voice of your crying,
+  - The greenwood through!
+  - ''
+  - O Forest-maidens, smite on the breast,
+  - Rend ye the delicate-woven vest!
+  - 'Let the wail ring wild and high:'
+  - '"Ah for Adonis!" cry.'
+  - O Sappho, how canst thou chant the bliss
+  - "Of Kypris \u2014 after such day as this?"
+  - "\"Oh Adonis, thou leavest me \u2014 woe for my lot!"
+  - And Eros, my servant, availeth me not!"
+  - So wails Cytherea, grief-distraught.
+  - "\"Who shall console me for thee? There is none \u2014"
+  - Not Ares my god-lover, passionate one
+  - Who sware in his jealousy forth to hale
+  - Hephaestus my spouse from his palace, if he
+  - Dared but to lift his eyes unto me.
+  - Not he can console me, Adonis, for thee!"
+  - ''
+  - Wail for Adonis, wail!
+  title: A Lament for Adonis
+- _poem: an_epithalamium
+  text:
+  - Fragments 91, 92, 99, 106, 104, 103, 100, 105, 101, 102, 96, 109, 93, 94, 97,
+    95, and 133 combined.
+  - ''
+  - Raise high the beams of the raftered hall,
+  - (Sing the Hymen-refrain!)
+  - Ye builders, of the bridal-dwelling!
+  - (Sing the Hymen-refrain!)
+  - "Lo, the bridegroom comes, as the War-god tall \u2014"
+  - (Sing the Hymen-refrain!)
+  - "Now nay \u2014 yet our tallest in stature excelling;"
+  - (Sing the Hymen-refrain!)
+  - For stately he towers above all the throng
+  - As the Lesbian singer towers among
+  - All alien poets, a prince of song.
+  - ''
+  - O happy bridegroom! it cometh to-day,
+  - The bridal thine heart hith longed for aye!
+  - At last shall she be thine own, the maid
+  - For whom thou hast sighed, for whom thou hast prayed.
+  - For none other maiden beneath the skies,
+  - O bridegroom, was like unto her in thine eyes.
+  - Whereunto may I liken thee, bridegroom dear?
+  - To a green vine-shoot in the spring of the year.
+  - Now, now let the bridegroom rejoice, for the bride
+  - Into the hall cometh joyful-eyed.
+  - Ethereal-pale is her lovely face.
+  - Hail, bridegroom! Hail, bride, queenly in grace!
+  - How goodly to see thy lord stands there!
+  - And his goodness will keep him for thee ever fair.
+  - "Ah, doth she, ah doth she regretfully brood? \u2014"
+  - Does her heart still yearn after maidenhood?
+  - 'Nay, not in this hour she cries:'
+  - '"Maidenhood, maidenhood, whither away'
+  - Forsaking me?"
+  - 'While maidenhood replies:'
+  - '"Not again unto thee shall I come for aye,'
+  - Not again unto thee!"
+  - No more, no more doth she chant
+  - 'Proud young virginity''s vaunt:'
+  - '"As the sweet-apple flames on the tip of a spray against the sky,'
+  - "At its uttermost point, which the gleaners forgat, and passed it by \u2014"
+  - O nay, they forgat it not, but they could not attain so high."
+  - But she thinks of the fate, an evil thing,
+  - That the years fast-fleeting to fair maids bring.
+  - When the roses are faded, the gold turns grey.
+  - "And the smoothness is furrowed, as singeth the lay \u2014"
+  - '"As the hyacinth-flower on the mountain-side that the shepherds tread'
+  - Underfoot, and low on the earth its bloom dark-splendid is shed."
+  - Lo, her hand into thine hath her father given.
+  - And thou leadest her home 'neath the Star of Even;
+  - To thy portal the bridal-train draws near.
+  - 'And the Chant Processional rings out clear:'
+  - '"Hail, Hesper, who bringest home all'
+  - That radiant Dawn scattered wide,
+  - Bringest back unto fold and stall
+  - The sheep and the goat, and thy call
+  - Brings the child to the mother's side.
+  - Let the rose-ringed Star of the Evenfall
+  - Usher thee on, love's willing thrall,
+  - Bride, garden of loves like roses blowing.
+  - Bride, loveliest image of Paphos' Queen!
+  - So pass to the bride-bower, pass within
+  - To the nuptial couch, for the sweet bestowing
+  - On the bridegroom, whose measure is overflowing.
+  - 'Of the bliss, wherein honoured is Hera: ''tis owned'
+  - Of the Marriage-goddess, the silver-throned."
+  title: An Epithalamium
+- _poem: clais
+  text:
+  - I have a daughter,
+  - "Cla\xEFs fair,"
+  - Poised like a golden flower in the air,
+  - Lydian treasures her limbs outshine
+  - "(Cla\xEFs, beloved one,"
+  - "Cla\xEFs mine!)"
+  title: "Cla\xEFs"
+- _poem: dica
+  text:
+  - With flowers fair adorn thy lustrous hair,
+  - Dica, amidst thy locks sweet blossoms twine,
+  - With thy soft hands, for so a maiden stands
+  - Accepted of the gods, whose eyes divine
+  - Are turned away from her--though fair as May
+  - She waits, but round whose locks no flowers shine.
+  title: Dica
+- _poem: evening_sappho
+  text:
+  - Children astray to their mothers, and goats to the herd,
+  - Sheep to the shepherd, through twilight the wings of the bird,
+  - All things that morning has scattered with fingers of gold,
+  - All things thou bringest, O Evening! at last to the fold.
+  title: Evening
+- _poem: forever_dead
+  text:
+  - Death shall be death forever unto thee,
+  - Lady, with no remembrance of thy name
+  - Then or thereafter; for thou gatherest not
+  - The roses of Pieria, loving gold
+  - Above the Muses, Even in Hades' House
+  - Wander thou shalt unmarked, flitting forlorn
+  - Among the shadowy, averted dead.
+  title: Forever Dead
+- _poem: grace
+  text:
+  - What country maiden charms thy heart,
+  - However fair, however sweet,
+  - Who has not learned by gracious Art
+  - To draw her dress around her feet?
+  title: Grace
+- _poem: hesperus_the_bringer
+  text:
+  - O Hesperus, thou bringest all good things--
+  - Home to the weary, to the hungry cheer,
+  - To the young bird the parent's brooding wings,
+  - The welcome stall to the o'erlabored steer;
+  - Whate'er our household gods protect of dear,
+  - Are gathered round us by thy look of rest;
+  - Thou bring'st the child too to its mother's breast.
+  title: Hesperus the Bringer
+- _poem: hymn_to_aphrodite
+  text:
+  - Daughter of Zeus and Immortal,
+  - Aphrodite, serene
+  - Weaver of spells, at thy portal
+  - Hear me and slay not, O Queen!
+  - ''
+  - As in the past, hither to me
+  - From thy far palace of gold,
+  - Drawn by the doves that o'erflew me,
+  - Come, as thou camest of old.
+  - ''
+  - Swiftly thy flock bore thee hither,
+  - Smiling, as turned I to thee,
+  - Spoke thou across the blue weather,
+  - '"Sappho, why callest thou me?"'
+  - ''
+  - '"Sappho, what Beauty disdains thee,'
+  - Sappho, who wrongest thine heart,
+  - Sappho, what evil now pains thee,
+  - Whence sped the dart?
+  - ''
+  - '"Flies from thee, soon she shall follow,'
+  - Turns from thee, soon she shall love,
+  - Seeking thee swift as the swallow,
+  - Ingrate though now she may prove."
+  - ''
+  - Come, once again to release me,
+  - Join with my fire thy fire,
+  - Freed from the torments that seize me,
+  - Give me, O Queen! my desire!
+  title: Hymn to Aphrodite
+- _poem: in_adoration
+  text:
+  - Blest as the immortal gods is he,
+  - The youth whose eyes may look on thee,
+  - Whose ears thy tongue's sweet melody
+  - May still devour.
+  - ''
+  - Thou smilest too!--sweet smile, whose charm
+  - Has struck my soul with wild alarm,
+  - And, when I see thee, bids disarm
+  - Each vital power.
+  - ''
+  - 'Speechless I gaze: the flame within'
+  - 'Runs swift o''er all my quivering skin:'
+  - My eyeballs swim; with dizzy din
+  - My brain reels round;
+  - ''
+  - And cold drops fall; and tremblings frail
+  - Seize every limb; and grassy pale
+  - I grow; and then--together fail
+  - Both sight and sound.
+  title: In Adoration
+- _poem: like_the_sweet_apple
+  text:
+  - Like the sweet apple that reddens
+  - At end of the bough--
+  - Far end of the bough--
+  - Left by the gatherer's swaying,
+  - Forgotten, so thou.
+  - Nay, not forgotten, ungotten,
+  - Ungathered (till now).
+  title: Like the Sweet Apple
+- _poem: love
+  text:
+  - Sweet mother, at the idle loom I lean,
+  - Weary with longing for the boy that still
+  - Remains a dream of loveliness--to fill
+  - My soul, my life, at Aphrodite's will.
+  title: Love
+- _poem: maidens_dancing_in_moonlight
+  text:
+  - Then, as the broad moon rose on high,
+  - The maidens stood the altar nigh;
+  - And some in graceful measure
+  - The well-loved spot danced round,
+  - With lightsome footsteps treading
+  - The soft and grassy ground.
+  title: Maidens Dancing in Moonlight
+- _poem: moonlight
+  text:
+  - The stars around the fair moon fade
+  - Against the night,
+  - When gazing full she fills the glade
+  - And spreads the seas with silvery light.
+  title: Moonlight
+- _poem: mother_i_cannot_mind_my_wheel
+  text:
+  - Mother, I cannot mind my wheel;
+  - My fingers ache, my lips are dry;
+  - Oh! if you felt the pain I feel!
+  - But oh, who ever felt as I!
+  title: Mother, I Cannot Mind My Wheel
+- _poem: my_garden
+  text:
+  - I've a garden, a garden of dreams,
+  - ''
+  - Where the cool breeze whispering sways
+  - Softly the apple-sprays,
+  - ''
+  - And from leaves that shimmer and quiver
+  - Down on mine eyelids streams
+  - A slumber-river.
+  title: My Garden
+- _poem: ode_to_a_loved_one
+  text:
+  - Blest as the immortal gods is he,
+  - The youth who fondly sits by thee,
+  - And hears and sees thee all the while
+  - Softly speak and sweetly smile.
+  - ''
+  - '''Twas this deprived my soul of rest,'
+  - And raised such tumults in my breast;
+  - For while I gazed, in transport tossed,
+  - 'My breath was gone, my voice was lost:'
+  - ''
+  - My bosom glowed; the subtle flame
+  - Ran quick through all my vital frame;
+  - O'er my dim eyes a darkness hung;
+  - My ears with hollow murmurs rung.
+  - ''
+  - In dewy damps my limbs were chilled;
+  - My blood with gentle horror thrilled;
+  - My feeble pulse forgot to play;
+  - I fainted, sank, and died away.
+  title: Ode to a Loved One
+- _poem: ode_to_anactoria
+  text:
+  - That man, whoever he may be,
+  - Who sits awhile to gaze on thee,
+  - Hearing thy lovely laugh, thy speech,
+  - Throned with the gods he seems to me;
+  - For when a moment to mine eyes
+  - Thy form discloses, silently
+  - I stand consumed with fires that rise
+  - Like flames around a sacrifice.
+  - Sight have I none, bells out of tune
+  - Ring in mine ears, my tongue lies dumb;
+  - Paler than grass in later June,
+  - Yet daring all
+  - (To thee I come).
+  title: Ode to Anactoria
+- _poem: on_the_tomb_of_a_priestess_of_artemis
+  text:
+  - Voiceless I speak, and from the tomb reply
+  - "Unto \xC6thopia, Leto's child, was I"
+  - Vowed by the daughter of Hermocleides,
+  - "Who was the son of Saona\xEFades."
+  - O virgin queen, unto my prayer incline,
+  - Bless him and cast thy blessing on our line.
+  title: On the Tomb of a Priestess of Artemis
+- _poem: one_girl
+  text:
+  - I
+  - ''
+  - Like the sweet apple which reddens upon the topmost bough,
+  - A-top on the topmost twig--which the pluckers forgot, somehow--
+  - Forget it not, nay, but got it not, for none could get it till now.
+  - ''
+  - II
+  - ''
+  - Like the wild hyacinth flower which on the hills is found,
+  - Which the passing feet of the shepherds for ever tear and wound,
+  - Until the purple blossom is trodden in the ground.
+  title: One Girl
+- _poem: orchard_song
+  text:
+  - Cool murmur of water through apple-wood
+  - Troughs without number
+  - The whole orchard fills, whilst the leaves
+  - Lend their music to slumber.
+  title: Orchard Song
+- _poem: sappho_to_her_girlfriends
+  text:
+  - Fragments 34, 77, 76, 61, 71, 48, 86, 83, 47, 129, and 32 combined.
+  - ''
+  - This is my song of maidens dear to me.
+  - Eranna, a slight girl I counted thee,
+  - When first I looked upon thy form and face,
+  - Slim as a reed, and all devoid of grace.
+  - But stately stature, grace and beauty came
+  - "Unto thee with the years \u2014 O, dost not shame"
+  - For this, Eranna, that thy pride hath grown
+  - Therewith? Alas for thee ! I have not known
+  - One beauty ever of more scornful mien,
+  - As though thou wert of all earth's daughters queen!
+  - Mnasidica is comelier, perchance,
+  - "Than my Gyrinna \u2014 ah, but sweetly rings"
+  - Gyrinna's matchless voice ! In rapture-trance
+  - I listen, listen, while Gyrinna sings.
+  - Hero of Gyara is fleet of foot
+  - As fawns, and as light-footed in the dance,
+  - The dance taught by the measures of my lute.
+  - "Ever-impassioned Gorgo! \u2014 is it strange"
+  - That I grow weary of the change on change
+  - "Of thine adored ones? \u2014 of thy rhapsodies"
+  - O'er each new girlfriend, while the old love dies?
+  - Joy to thee, daughter of a princely race,
+  - "For thy last dear one! Lie in her embrace \u2014"
+  - Till shines a new star on thy raptured eyes!
+  - Fonder of maids thou art, I trow, than she.
+  - The ghost who nightly steal young girls, to be
+  - In Hades of her woeful company.
+  - "This is my fair girl-garden: sweet they grow \u2014"
+  - Rose, violet, asphodel and lily's snow;
+  - And which the sweetest is, I do not know;
+  - For rosy arms and starry eyes are there.
+  - Honey-sweet voices and cheeks passing fair.
+  - And these shall men, I ween, remember long;
+  - For these shall bloom for ever in my song.
+  title: Sappho to Her Girlfriends
+- _poem: the_death_of_adonis
+  text:
+  - Fragments 108, 110, 115, 117, 116, 111, 114, and 113 combined.
+  - ''
+  - This is the lamentation-song
+  - "For Adonis \u2014 woe for Adonis, woe!"
+  - Thus wailed Aphrodite in anguish-throe,
+  - 'As she strove to hold him back from death:'
+  - '"Let thine heart not faint, O love! Be strong!'
+  - O me, it burns me, thy failing breath!
+  - It kindles through all my being a fire!
+  - My heart is aflame with despairing desire!"
+  - She calls to her Eros of golden wing,
+  - She bids him steep in the ice-cold spring
+  - "Fine linen, and lay on Adonis' brow: \u2014"
+  - '"O love, let its coolness revive thee now! . . .'
+  - "Vain, vain! \u2014 his eyes see me no more;"
+  - They are fixed in a gaze upon Hades' door!
+  - "They close \u2014 he sleeps \u2014 not the sleep of the dead!"
+  - Hush, stir not a pebble with heedless tread!
+  - No, no! this is death! Now remaineth to me
+  - "No sweetness on earth \u2014 nor honey nor bee!\""
+  title: The Death of Adonis
+- _poem: the_dust_of_timas
+  text:
+  - This dust was Timas; and they say
+  - That almost on her wedding day
+  - She found her bridal home to be
+  - The dark house of Persephone.
+  - ''
+  - And many maidens, knowing then
+  - That she would not come back again,
+  - Unbound their curls; and all in tears,
+  - They cut them off with sharpened shears.
+  title: The Dust of Timas
+- _poem: the_fishermans_tomb
+  text:
+  - Over the fisher Pelagon Meniscus his father set
+  - The oar worn by the wave, the trap, and the fishing net;--
+  - For all men, and for ever, memorials there to be
+  - Of the luckless life of the fisher, the labourer of the sea.
+  title: The Fisherman's Tomb
+- _poem: the_moon_and_stars
+  text:
+  - The stars that round the Queen of Night
+  - ''
+  - Like maids attend her
+  - Hide as in veils of mist their light
+  - When she, in full-orbed glory bright.
+  - O'er all the earth shines from her height,
+  - ''
+  - A silver splendour.
+  title: The Moon and Stars
+- _poem: the_silver_moon
+  text:
+  - The silver moon is set;
+  - The Pleiades are gone;
+  - Half the long night is spent, and yet
+  - I lie alone.
+  title: The Silver Moon
+- _poem: the_torments_of_love
+  text:
+  - Fragments 84, 45, 82, 36, 38, 37, 40, 80, 50, 55, and 42 combined.
+  - ''
+  - O Queens of Song, descend from your home.
+  - From the golden halls of Olumpus on high!
+  - O shell divine, now, now become
+  - Voiceful, to utter mine heart's wild cry!
+  - O Calliope, vouchsafe thine aid
+  - Unto one whom the Muse of Love hath betrayed!
+  - Ah me, I know not what to do
+  - Who am wildered all, in a strait betwixt two!
+  - I cry from a homeless heart storm-tossed
+  - As a child for her mother, a young child lost.
+  - Yet not after all-unattainable things
+  - Do I strain, nor I hope on passion's wings
+  - To soar to the heavens' empyreal blue.
+  - But oh, I yearn, how I yearn to slake
+  - My thirst where Love's feet brush the dew!
+  - For he who the strength of the mighty can break,
+  - He whose bitter sweetness no tongue may tell,
+  - The dragon whose onslaught none may quell,
+  - "Love \u2014 mine whole being doth Love's breath shake."
+  - ''
+  - 'Ah, sleep I cannot: soft-cushioned bed'
+  - Wooes never my wearied frame to sleep;
+  - No pillow brings rest to my throbbing head.
+  - From my couch, as one in a nightmare, I leap.
+  - Ever Eros is tossing to and fro
+  - My spirit, as when great storm-winds blow
+  - O'er a tempest-tormented mountain-steep,
+  - And down on its groaning oak-woods sweep;
+  - So groaneth my spirit, love-scourged so.
+  title: The Torments of Love
+- _poem: thy_form_is_lovely
+  text:
+  - Thy form is lovely and thine eyes are honeyed,
+  - O'er thy face the pale
+  - Clear light of love lies like a veil.
+  - Bidding thee rise,
+  - With outstretched hands,
+  - Before thee Aphrodite stands.
+  title: Thy Form is Lovely
+- _poem: to_a_bride
+  text:
+  - Bride, around whom the rosy leaves are flying,
+  - Sweet image of the Cyprian undying,
+  - The bed awaits thee; go, and with him lying,
+  - Give to the groom thy sweetness, softly sighing.
+  - May Hesperus in gladness pass before thee,
+  - And Hera of the silver throne bend o'er thee.
+  title: To a Bride
+- _poem: to_a_girl_in_a_garden
+  text:
+  - Fragments 121, 123, 122, and 126 combined.
+  - ''
+  - O soft and dainty maiden, from afar
+  - I watch you, as amidst the flowers you move,
+  - And pluck them, singing.
+  - ''
+  - 'More golden than all gold your tresses are:'
+  - Never was harp-note like your voice, my love,
+  - Your voice sweet-ringing.
+  title: To a Girl in a Garden
+- _poem: to_a_rich_vulgarian
+  text:
+  - Fragments 35, 67, 81, 72, 68 combined.
+  - ''
+  - "Thou fool \u2014 that thou shouldst plume thyself"
+  - On rich attire, on jewel-hoard,
+  - On dross of thine ill-gotten pelf,
+  - On carcanet and flashing ring,
+  - On meats and wines that load thy board!
+  - Ay, cup on cup past numbering
+  - Thou drainest with the drunken! Fool,
+  - Who hast not learnt in wisdom's school
+  - That wealth is an accursed thing
+  - Dislinked from goodness! Only when
+  - These twain are wedded, happiness
+  - True and abiding comes to bless
+  - The fleeting life of dying men.
+  - "Fool! \u2014 yet not as in wrath I speak:"
+  - Not I on thee would vengeance wreak.
+  - A quiet spirit dwells in me
+  - That scorns to bruise such worms as thee.
+  - Nay, but the inevitable Fate
+  - "Even now decrees thine after-state: \u2014"
+  - When thou art dead, so shalt thou lie
+  - 'Ever: thy very name shall die.'
+  - Thy sordid story not outlast
+  - Thy burial; for no part thou hast
+  - In Song-land's roses, whose perfume
+  - Breathes life immortal, o'er the tomb
+  - Triumphant. Unregarded all
+  - Shalt thou stray lost in Hades' hall
+  - Amidst the fameless dead forlorn,
+  - A vile, ignoble thing of scorn!
+  title: To a Rich Vulgarian
+- _poem: to_a_youth_who_wooed_a_woman_older_than_himself
+  text:
+  - Friend, woo me not so earnestly.
+  - Vain is thy prayer.
+  - Nay, if in truth thou lovest me.
+  - Hereafter spare
+  - My wearied ears a suit denied.
+  - Go, choose for thee a younger bride.
+  - Not I will brook to live with thee.
+  - An old wife to a young man tied,
+  - Doomed as the years fleet by to see
+  - A spouse who gazes hungry-eyed
+  - On such as she can never be.
+  - The young and fair.
+  - And waits to enshroud her clay with glee,
+  - And graveward bear.
+  title: To a Youth Who Wooed a Woman Older than Himself
+- _poem: to_anactoria
+  text:
+  - "Rushing war-hosts, horsemen or foot or galleys \u2014"
+  - These doth one call, those doth another, fairest
+  - 'Sights on earth: I say that my love of all is'
+  - Sweetest and rarest.
+  - "Hear the proof, which lightly, I wot, convinces: \u2014"
+  - '''Mid the comely, Helen would fain discover'
+  - One without peer, and of the goodly princes
+  - Chose for her lover
+  - Him who brought the glory of Troy to ruin!
+  - Reckless all of parent and child, she lavished
+  - On the alien love for her own undoing;
+  - Troyward was ravished.
+  - "Anactoria \u2014 she who contemns the blessing"
+  - Near at hand, is like to a reed wind-shaken.
+  - "Such are you! \u2014 love held in secure possessing"
+  - You have forsaken.
+  - Her whose footfall's music myself had rather
+  - Hear, and see her face in its beauty beaming.
+  - Than to gaze where horsemen and footmen gather
+  - Panoply-gleaming.
+  - What is best is set above man's attaining;
+  - Yet, if Fortune smiled on us once, 'tis better
+  - To recall with prayer and with upward-straining
+  - Than to forget her.
+  title: To Anactoria, who has forsaken a once-loved girlfriend of Sappho
+- _poem: to_atthis_the_inconstant
+  text:
+  - Fragments 33, 57A, 44, 41, 70, 58 combined.
+  - ''
+  - "I loved thee, Atthis, \u2014 even thee! \u2014"
+  - ''
+  - Ah, long ago!
+  - As Aphrodite's handmaid bright
+  - As gold wert thou then in my sight.
+  - A very queen of love to me
+  - ''
+  - Then didst thou show.
+  - "Fair gifts I sent thee \u2014 'broidery"
+  - Of golden thread whose shimmering light
+  - Flashed mid the purple on thy knee,
+  - ''
+  - A gleam and glow.
+  - 'Then I knew not thine heart aright:'
+  - ''
+  - But now I know!
+  - "Thou incarnate false inconstancy \u2014"
+  - ''
+  - To whom I grow
+  - "A thing to hate! \u2014 thou takest flight"
+  - "On wings of love to \u2014 who is she?"
+  - A rustic wench whose garments flow
+  - About her heels ungracefully!
+  - O yea, let thy false love requite
+  - Andromeda's worship! Take delight
+  - "In her \u2014 thou who from my love's height"
+  - Hast sunk so low!
+  title: To Atthis the Inconstant, who had forsaken her for Andromeda
+- _poem: to_one_false_in_love
+  text:
+  - Fragments 21, 22, 23 and 24 combined.
+  - ''
+  - O false as fair
+  - I am forgotten, then, by thee!
+  - Or haply on another shine
+  - The eyes that once looked into mine
+  - "Pretence of love \u2014 all faithlessly"
+  - ''
+  - Out! nought I care
+  - For such as can true love betray!
+  - 'Love on, forsworn, your little day:'
+  - ''
+  - Ye are nought to me.
+  title: To One False in Love
+- _poem: wedding_song
+  text:
+  - Workmen lift high
+  - The beams of the roof,
+  - "Hymen\xE6us!"
+  - ''
+  - Like Ares from sky
+  - Comes the groom to the bride,
+  - "Hymen\xE6us!"
+  - ''
+  - Than men who must die
+  - Stands he taller in pride,
+  - "Hymen\xE6us!"
+  title: Wedding Song
+- _poem: where_blooms_the_myrtle
+  text:
+  - O Muse, upon thy golden throne,
+  - Far in the azure, fair, alone.
+  - Sing what the Teian sweetly sang--
+  - The Teian sage whose lineage sprang
+  - Where blooms the myrtle in the gay
+  - Land of fair women far away.
+  title: Where Blooms the Myrtle
+- _poem: yea_thou_shalt_die
+  text:
+  - Yea, thou shalt die,
+  - And lie
+  - Dumb in the silent tomb;
+  - Nor to thy name
+  - Shall there be any fame
+  - 'In ages yet to be or years to come:'
+  - For of the flowering Rose,
+  - Which on Pieria blows,
+  - 'Thou hast no share:'
+  - But in sad Hades' house,
+  - Unknown, inglorious,
+  - '''Mid the dim shades that wander there'
+  - Shalt thou flit forth and haunt the filmy air.
+  title: Yea, Thou Shalt Die
+- _poem: youth_and_age
+  text:
+  - If love thou hast for me, not hate,
+  - Arise and find a younger mate;
+  - For I no longer will abide
+  - Where youth and age lie side by side.
+  title: Youth and Age

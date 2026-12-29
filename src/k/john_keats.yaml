@@ -1,0 +1,29 @@
+_poet: john_keats
+metadata:
+  birth:
+    era: IS_AD
+    known: KNOWN_YEAR
+    num: 1795
+  death:
+    era: IS_AD
+    known: KNOWN_YEAR
+    num: 1821
+  name: John Keats
+poems:
+- _poem: bright_star_would_i_were
+  text:
+  - Bright star, would I were stedfast as thou art--
+  - Not in lone splendour hung aloft the night
+  - And watching, with eternal lids apart,
+  - Like nature's patient, sleepless Eremite,
+  - The moving waters at their priestlike task
+  - Of pure ablution round earth's human shores,
+  - Or gazing on the new soft-fallen mask
+  - Of snow upon the mountains and the moors--
+  - No--yet still stedfast, still unchangeable,
+  - Pillow'd upon my fair love's ripening breast,
+  - To feel for ever its soft fall and swell,
+  - Awake for ever in a sweet unrest,
+  - Still, still to hear her tender-taken breath,
+  - And so live ever--or else swoon to death.
+  title: Bright Star, Would I Were Stedfast as Thou Art--

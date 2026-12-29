@@ -1,0 +1,56 @@
+_poet: robert_herrick
+metadata:
+  birth:
+    era: IS_AD
+    known: KNOWN_YEAR
+    num: 1591
+  death:
+    era: IS_AD
+    known: KNOWN_YEAR
+    num: 1674
+  name: Robert Herrick
+poems:
+- _poem: chop_cherry
+  text:
+  - Thou gav'st me leave to kiss,
+  - Thou gav'st me leave to woo;
+  - Thou mad'st me think, by this
+  - And that, thou lov'st me too.
+  - ''
+  - But I shall ne'er forget
+  - How, for to make thee merry
+  - Thou mad'st me chop, but yet
+  - Another snapp'd the cherry.
+  title: Chop-Cherry
+- _poem: to_the_virgins
+  text:
+  - Gather ye rosebuds while ye may,
+  - 'Old Time is still a-flying:'
+  - And this same flower that smiles to-day
+  - To-morrow will by dying.
+  - ''
+  - The glorious lamp of heaven, the sun,
+  - The higher he's a-getting,
+  - The sooner will his race be run,
+  - And nearer he's to setting.
+  - ''
+  - That age is best which is the first,
+  - When youth and blood are warmer;
+  - But being spent, the worse, and worst
+  - Times still succeed the former.
+  - ''
+  - Then be not coy, but use your time,
+  - 'And while ye may, go marry:'
+  - For having lost but once your prime,
+  - You may for ever tarry.
+  title: To the Virgins, to Make Much of Time
+- _poem: upon_julias_clothes
+  text:
+  - Whenas in silks my Julia goes,
+  - Then, then, methinks, how sweetly flows
+  - The liquefaction of her clothes!
+  - ''
+  - Next, when I cast mine eyes and see
+  - That brave vibration each way free,
+  - --O how that glittering taketh me!
+  title: Upon Julia's Clothes

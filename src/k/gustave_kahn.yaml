@@ -1,0 +1,216 @@
+_poet: gustave_kahn
+metadata:
+  birth:
+    era: IS_AD
+    known: KNOWN_YEAR
+    num: 1859
+  death:
+    era: IS_AD
+    known: KNOWN_YEAR
+    num: 1936
+  name: Gustave Kahn
+poems:
+- _poem: homage
+  text:
+  - THY arms with bracelets I will deck,
+  - and with a string of pearls thy neck,
+  - and with my lips thy lips.
+  - ''
+  - My fever-floods shall bear thy passion-ships,
+  - and I will bid thy courage flare,
+  - with all my soul in flame,
+  - ''
+  - and I will crown thy hair
+  - with acclamations I will tear
+  - from poets put to shame.
+  - ''
+  - And then thy pardon I will ask
+  - for having done so ill my task
+  - "of singing thy perfum\xE8d grace,"
+  - and queenly beauty of thy face.
+  title: Homage
+- _poem: i_dreamed_of_a_cruel_lad
+  text:
+  - I DREAMED of a cruel lad
+  - torturing a little bird he had,
+  - to feel its flanks palpitate.
+  - ''
+  - I dreamed of a world like a mother's breast
+  - with shades of siesta and slow wings fluttering rest,
+  - and alleys of white dreams.
+  - ''
+  - I dreamed as of a sister, chaste, serene,
+  - with the only lips of sweetness that have been,
+  - sister and wife she seems.
+  title: I Dreamed of a Cruel Lad
+- _poem: my_own
+  text:
+  - MY OWN is beautiful as floated perfume is--
+  - The other day she seemed an opening flower--
+  - My own is beautiful as Angel's flesh in springtime--
+  - The other evening all the sun was on my heart--
+  - ''
+  - Save from my own's lips there is no caress--
+  - The spirit's parks are decked below her lips--
+  - In clamour she is the Temple and in the crowd the verge--
+  - The welcoming of my own, the happy season.
+  - ''
+  - The other morning in her sadness was the night of winter--
+  - "the voice of my own, the fa\xEBry of sounds--"
+  - For all my life she is an opening flower--
+  - my own is beautiful as resurrection is.
+  title: My Own
+- _poem: old_wounds
+  text:
+  - Why pick at old wounds?
+  - It was so long ago.
+  - All is well finished that causes
+  - Remembrances of spring.
+  - ''
+  - Why dwell on the past?
+  - But your heart betrays
+  - That other old regret
+  - Of fond times with another.
+  title: Old Wounds
+- _poem: the_dying_lover
+  text:
+  - SO long as the child preferred to me such and such a
+  - player of the flute or singer to the zither,
+  - little I cared
+  - that she loved such and such a player of the flute or
+  - scratcher of the zither.
+  - ''
+  - By the cross-roads I have fallen struck, struck by the
+  - thrust of a sword.
+  - Whose? player of flute or scratcher of zither?
+  - ''
+  - How long the night is to be so slow in dying.
+  title: The Dying Lover
+- _poem: the_pilgrim_from_the_east
+  text:
+  - IT is a pilgrim coming from the East.
+  - There had been to seek a balmy flower
+  - which planted, in the gardens of Engaddi
+  - designed according to the loveliness
+  - Of Abishag and of the robes her dowry,
+  - Solomon, old Magician with smoked hands
+  - by an eternal prayer to beauty sent.
+  - ''
+  - He journeyed with his staff and cockle-shell,
+  - he slept by sounding waters of cool streams
+  - which under rosy laurels on white pebbles
+  - feign arabesques of silver dragon-flies.
+  - Then, since the mosques from janissaries suffered,
+  - who guarded them with scimitar in hand,
+  - he came in melancholy home again.
+  - ''
+  - He reared his staff against the chimney-stone,
+  - the staff of the long journey,
+  - and watched towards him kindle
+  - the gentle eyes he loved.
+  - And then his staff became a scented stem
+  - flowered with the great white lily he had found not.
+  - ''
+  - Good pilgrim home from the East,
+  - here in thy home is happiness,
+  - and not along the roads with ambush deaf,
+  - And the world is a masquerade,
+  - beside the sweet and delicate face
+  - that by thy hearth-stone smiles.
+  title: The Pilgrim From the East
+- _poem: the_three_girls_on_the_sea_shore
+  text:
+  - THE three girls on the sea-shore
+  - have seen the Virgin mother passing
+  - along the grave colonnades--
+  - ah! whence came you Virgin mother
+  - ''
+  - I was sitting at the prow
+  - sailing through the storms of waters
+  - steering towards the colonnade
+  - whence your eyes look on the sea
+  - ''
+  - Ah! Virgin mother you are alone
+  - your white robe is like a winding-sheet
+  - you have walked on the waters
+  - to come to the colonnade
+  - ''
+  - I have drowned pilot and skipper
+  - I have drowned the ship and the sailors
+  - because upon the storms upon the waters
+  - they would not believe in my mercy
+  - ''
+  - Ah! Virgin mother our dear smiles
+  - would draw the cord tight round their necks
+  - even to the very cries for mercy
+  - which they would have sent to the sky that is
+  - starred by your passage unto our colonnades
+  - ''
+  - Ah! others my merciful maids
+  - have believed who sleep under the waters
+  - I have drowned pilot and skipper
+  - and all alone I shall haunt the short colonnade
+  - my white robe is like a winding-sheet
+  - Ah! let not your smiles die alone.
+  - leave me all alone under the colonnade.
+  title: The Three Girls On the Sea-Shore
+- _poem: transgressions
+  text:
+  - Forgive the transgressions of my flesh, love,
+  - And my lying heart.
+  - It's a cruel illusion, this love of ours
+  - And ends, sad moment,
+  - We known not when.
+  - ''
+  - Every flower has its fragrance,
+  - And one must taste them all.
+  - All love,
+  - Let us speak the truth,
+  - Ends in torment.
+  title: Transgressions
+- _poem: when_the_king_came_to_his_tower
+  text:
+  - WHEN the King came to his tower
+  - the fair one came to him and said--O King
+  - ''
+  - Neither the wives of thy viziers beneath thy gaze like opening buds
+  - nor the far-exiled women weeping their barbarian woods
+  - betray the unknown men who turn by turn untie my arms
+  - ''
+  - To suffer far from thee is hard to the soul in flower,
+  - the soul with calling out in vain is languishing;
+  - this casket of sweets of thine, my body, take it for thyself;
+  - bless with thy hands the forehead I incline
+  - ''
+  - 'The King made answer from the tower:'
+  - ''
+  - This dream of thy coming to reach thy short lips in caress
+  - all the souls of my being were waiting for it in festal dress;
+  - for thy lips and for thy dreams escorted hither in state
+  - spread are the carpets and the lamps are lighted and the vows await.
+  - why wouldst thou tarry in lost laughs, where didst thou sleep?
+  - ''
+  - When the King slept upon the tower, the fair sad lady shivered.
+  - ''
+  - If thou didst know not it is errantry and truce
+  - love's moment swift that soothes the sting to sleep
+  - I know that it must be unique and as in dream
+  - as towards the shadows paled of death I drift.
+  title: When the King Came To His Tower
+- _poem: you_masks_of_the_masquerade
+  text:
+  - YOU masks of the masquerade,
+  - pass, you are not she,
+  - for whom my being staggers drunkenly,
+  - pass without me your parade.
+  - ''
+  - You barques to Ophir or to Thule tossing,
+  - pass, you do not carry in your keels
+  - her to whose lips my heart its being seals,
+  - pass without me your crossing.
+  - ''
+  - You songs of festivals from belfries timing
+  - tarry, if the one sung in your chiming
+  - is she who shall be ever loved of me
+  - and cradle me my Destiny.
+  title: You Masks of the Masquerade

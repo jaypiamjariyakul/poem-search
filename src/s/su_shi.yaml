@@ -1,0 +1,226 @@
+_poet: su_shi
+metadata:
+  birth:
+    era: IS_AD
+    known: KNOWN_YEAR
+    num: 1037
+  death:
+    era: IS_AD
+    known: KNOWN_YEAR
+    num: 1101
+  name: Su Shi
+poems:
+- _poem: flower_shadows
+  text:
+  - Thickly o'er the jasper terrace flower shadows play;
+  - In vain I call my garden boy to sweep them all away.
+  - They vanish when the sun sets in the west, but very soon
+  - They spring to giddy life again beneath the rising moon.
+  title: Flower Shadows
+- _poem: kwok_lun
+  text:
+  - A warrior bold,
+  - In Ho Sai old;
+  - Alas! but no one knows him now.
+  - Athwart the stream
+  - Where waters gleam,
+  - He sees the boats through billows plough.
+  - ''
+  - His piebald steed
+  - Has run to weed;
+  - Nor bears his master to the fray.
+  - His lance so long,
+  - In arm so strong,
+  - A beam, nor man, nor elf could stay.
+  - ''
+  - And now the toll,
+  - This noble soul,
+  - Must count the livelong summer's day.
+  - And fret himself,
+  - With hoarded pelf;
+  - And wear his wasted life away.
+  - ''
+  - From Western lands
+  - Our beaten bands
+  - Return; but he our land could save;
+  - He'd mount his steed,
+  - And take the lead
+  - Before ten thousand troopers brave.
+  - ''
+  - And foemen die,
+  - As arrows fly,
+  - And sheath themselves in quiv'ring flesh.
+  - Then from my car
+  - I'll watch afar
+  - My hero's valour rise afresh.
+  title: 'Kwok Lun: A Forgotten Knight of Old'
+- _poem: listening_to_a_lute_on_a_boat
+  text:
+  - In my boat I sat alone,
+  - And the hours were fast in flight,
+  - When the sound of music broke
+  - The stillness of the night.
+  - ''
+  - Sighing winds through fir-trees swept,
+  - Falling cascades murmured low,
+  - As the master touched his lute--
+  - So lovingly and slow.
+  - ''
+  - Clutching fast my lapelled coat,
+  - Rapture swayed me without bounds,
+  - As with every nerve intent,
+  - I listened to the sounds.
+  - ''
+  - Yet I longed to hear
+  - Ancient chimes on jadestone bell,
+  - Drawn forth by the Master's hand
+  - From lute he loved so well.
+  - ''
+  - Since the days of Chen and Wei,
+  - When confusion filled the land,
+  - Music rare of ancient style
+  - Has found but scant demand.
+  - ''
+  - Times and instruments alike,
+  - For a thousand years and more,
+  - Silent and forgotten lay,
+  - And few the loss deplore!
+  - ''
+  - One alone--the priceless lute--
+  - Change and storm and wreck survives,
+  - Watching nations rise and wane,
+  - As god of mortal lives.
+  - ''
+  - Music old is now decried,
+  - Light songs and ditties sought,
+  - Strains insipid, jerky turns,
+  - Light and crispy wrought.
+  - ''
+  - Instruments of wood remain,
+  - void of human feelings sweet,
+  - Which the soul of ancient song
+  - Never more may greet.
+  - ''
+  - Peaceful is the river now,
+  - Moon-beams play upon the scene,
+  - From the ceaseless din of life
+  - Night provides a pleasant screen.
+  - ''
+  - In the silence of this hour,
+  - Will you, Master, yet once more,
+  - Wen-wang's melodies revive,
+  - As in the days of yore?
+  title: Listening to a Lute in a Boat
+- _poem: mid_autumn_moon
+  text:
+  - Sunset clouds gather in the clear cold distance;
+  - The stars are silent--I turn to my jade plate.
+  - The goodness of this night will not last forever;
+  - Next year where will I watch the bright moon?
+  title: Mid-Autumn Moon
+- _poem: on_the_birth_of_his_son
+  text:
+  - Families, when a child is born,
+  - Want it to be intelligent.
+  - I, through intelligence,
+  - Having wrecked my whole life,
+  - Only hope the baby will prove
+  - Ignorant and stupid.
+  - Then he will crown a tranquil life
+  - By becoming a Cabinet Minister.
+  title: On the Birth of His Son
+- _poem: remembrance
+  text:
+  - To what can one compare our life on earth?
+  - To a flock of geese
+  - Waddling about in the snow
+  - Leaving a faint trace of their passage.
+  title: Remembrance
+- _poem: spring_evening
+  text:
+  - A spring evening--one priceless moment.
+  - The smell of fresh flowers and the glow of the moon.
+  - Sweet song drifts down from the balcony--beautiful.
+  - The garden swing hangs motionless as evening drips away.
+  title: Spring Evening
+- _poem: the_arbour_of_joyful_rain
+  text:
+  - Should Heaven rain pearls, the cold cannot wear them as clothes;
+  - Should Heaven rain jade, the hungry cannot use it as food.
+  - It has rained without cease for three days--
+  - Whose was the influence at work?
+  - Should you say it was that of your Governor,
+  - The Governor himself refers it to the Son of Heaven.
+  - But the Son of Heaven says "No! It was God."
+  - And God says "No! It was Nature."
+  - And as Nature lies beyond the ken of man,
+  - I christen this arbour instead.
+  title: The Arbour to Joyful Rain
+- _poem: the_song_of_the_cranes
+  text:
+  - Away! away! my birds, fly westwards now,
+  - To wheel on high and gaze on all below;
+  - To swoop together, pinions closed, to earth;
+  - To soar aloft once more among the clouds;
+  - To wander all day long in sedgy vale;
+  - To gather duckweed in the stony marsh.
+  - ''
+  - Come back! come back! beneath the lengthening shades,
+  - Your serge-clad master stands, guitar in hand.
+  - '''Tis he that feeds you from his slender store:'
+  - Come back! come back! nor linger in the west.
+  title: The Song of the Cranes
+- _poem: the_stork
+  text:
+  - In my garden dwells a stork,
+  - Docile, coming at a word.
+  - '''Hark! I call thee; come my stork,'''
+  - But the proud and lofty bird
+  - Stood stock still with look askance
+  - Though he heard me, heeding not,
+  - Head aslant with sidelong glance.
+  - '''Is it true thou knowest a lot?'''
+  - Said I then, 'Like Ka Yi's owl,
+  - Dost thou wish to talk with me?
+  - Art thou then no earth-born fowl?
+  - Heaven thou'st left this world to see?
+  - Canst thy soul with mine commune?
+  - Tell me, tell me, now I pray.'
+  - Soon his thoughts with mine attune,
+  - 'And I heard him slowly say:'
+  - '''Lone I stand above the throng'
+  - (Not for long below I stay).
+  - Perched on legs so tall and long--
+  - Listen as you will or nay--
+  - Spare my frame and spare my need;
+  - Am I then a toy for thee?
+  - Yield I not though thus you plead.'
+  - Solemn, silent, still stood he.
+  - '''Wilt thou baulk me thus?'' I cried,'
+  - '''Drive him up to where I sit.'''
+  - Stately stood he then, nor sighed
+  - Gesture none, nor spake, as fit
+  - Sovereign man be served by brute.
+  - Flung I then some grains of corn,
+  - Guerdon fit for birds, and fruit;
+  - But he moved not, as one born
+  - Thrones to fill, not meekly stand
+  - At my whim, and at my call
+  - Pick up food from my right hand.
+  - '''Oaf,'' he cried, and off he went.'
+  - '''Bird, Oh! Bird, Oh!'' then I thought'
+  - '''Why? Oh! why, thus am I sent--'
+  - Sent to office, it not sought?
+  - Yet I stay, nor try to go,
+  - As thou goest when thou would'st.
+  - Always to myself a foe.
+  - Would I could as, oh! thou could'st
+  - Leave my master's side and fly;
+  - Hie me from my office cares.
+  - By the brooklet then I'd lie,
+  - Catch the finny tribes with snares.
+  - In my cottage in the wood,
+  - Read my books and dream and think,
+  - Love o'er all the past to brood
+  - And the present with it link.'
+  title: The Stork

@@ -1,0 +1,611 @@
+_poet: edna_dean_proctor
+metadata:
+  birth:
+    era: IS_AD
+    known: KNOWN_YEAR
+    num: 1838
+  death:
+    era: IS_AD
+    known: KNOWN_YEAR
+    num: 1923
+  name: Edna Dean Proctor
+poems:
+- _poem: a_summer_day
+  text:
+  - O for a summer day when time was young
+  - And o'er the hills Aurora led the morn,
+  - While olive groves and fir-dark mountains rung
+  - To the clear winding of Diana's horn!
+  - And on the woody heights, his Nymphs among,
+  - Or Fauns eluding, in some cave forlorn,
+  - Great Pan from woven reeds sweet music flung
+  - To the soft winds that curled Demeter's corn.
+  - And, lapt in languor, by the crystal springs
+  - The white-armed Naiads leaned upon their urns,
+  - And Sylphs flew past on silent, rainbow wings,
+  - And Dryads whispered by the drooping ferns,
+  - Where, hid in myrtles from Apollo's ray,
+  - Resplendent Venus slept the noon away.
+  - ''
+  - And sea-crowned Nereus watched the snowy sails
+  - "Cross the \xC6gean in some golden quest,"
+  - While from Olympus stole celestial gales
+  - Perchance had ruffled glorious Juno's vest;
+  - And Jove's swift eagles soared above the vales,
+  - Lost in the Sun-god as they neared the west;
+  - And shepherds told of Hermes wondrous tales,
+  - And how Persephone was Pluto's guest--
+  - Till starry Night came down so still and fair
+  - That gods and men were lulled to like repose,
+  - And Sleep, the cherub, ere they were aware
+  - With poppies twined their morning wreath of rose,
+  - And, through the Ivory Gate, in blissful vision,
+  - They roamed the gardens of the realm Elysian.
+  title: A Summer Day
+- _poem: in_dreams
+  text:
+  - My love, my love, when falls the summer rain
+  - With soothing music on the midnight eaves,
+  - 'I dream a dream of mingled bliss and pain:'
+  - Deep in our heart-fields do I rove again,
+  - And bind with thee the ripe and shining sheaves.
+  - ''
+  - O Land of Joy! the purple mountains flinging
+  - Rich bars of shade across our sunny ease,
+  - The spicy blooms, the groves with bird-notes ringing,
+  - And, sweet through all, the wind a carol singing
+  - Of fairer morns to rise o'er rosy seas.
+  - ''
+  - Love's harvest clime, alas! is ours no more!
+  - For other hearts is heaped the golden grain!
+  - We may not glean where glad we reapt before,
+  - Nor sing the songs, nor wear the smiles we wore,
+  - Nor hear the wind blow sweet across the plain.
+  - ''
+  - Yet still, my love, when fall the summer showers
+  - With soothing music on the midnight eaves,
+  - 'I dream a dream that all my life o''erpowers:'
+  - Blithe in our heart-fields do I pluck the flowers,
+  - And bind with thee the ripe and shining sheaves.
+  title: In Dreams
+- _poem: indian_summer
+  text:
+  - '''Tis Indian Summer''s richest, latest day;'
+  - The skies are bending down, serenly blue;
+  - And, to the south wind's sigh, the branches sway
+  - With answering music as they lightly strew
+  - Upon the ground beneath, the gorgeous leaves
+  - Of russet-green and ruby-red and gold,
+  - So bright, my heart, sad as the south wind, grieves
+  - To see their glories sinking in the mould!
+  - And every gay and gladsome thing seems taking
+  - A lingering leave of grove and field and sky;
+  - Birds, all the glens and forest aisles forsaking,
+  - In croft and orchard sweet lament are making
+  - For roses dead and loveless winter nigh.
+  - The bees are hovering o'er the lonely flowers,
+  - The gift of mild September's sunny hours--
+  - Pale asters that have lived through frosty eves,
+  - And still in languid beauty tint their leaves
+  - Amid the mountain fern, that yet retains
+  - Its fragrant breath through all the autumnal rains,
+  - And meek immortelles that, till snows appear,
+  - Will mourn the buried splendors of the year;
+  - While squirrels haste with nuts and acorns brown
+  - That every waft above the wood brings down;
+  - And, on the wing, a golden butterfly,
+  - The last, the loveliest, is flitting by.
+  - So calm! so fair! yet well I know at morn
+  - Wild winds will blow till all the groves are shorn,
+  - And soft mists vanish and the mountains rise
+  - Cold and severe in melancholy skies.
+  - Now fades the sun from hill and stream and dell--
+  - O mellow Indian Summer! fare thee well!
+  title: Indian Summer
+- _poem: on_the_massachusetts_coast
+  text:
+  - (NIGHT)
+  - ''
+  - O the gloom of the night with the wind and the rain
+  - Howling in, beating in from the desolate main,
+  - And anon with a cry o'er the tempest prevailing
+  - Some wreck of the deep the wild ruins bewailing!
+  - From the Shoals to Nantucket the lights are half hid
+  - The rush and the roar of the breakers amid;
+  - Ships turn from their moorings; the boats are adrift;
+  - Not a merciful star looking down through a rift;
+  - But blackness and fear with the wind and the rain
+  - Howling in, beating in from the desolate main.
+  - ''
+  - (MORNING)
+  - ''
+  - Now the sun tips with fire every wave's tossing crest;
+  - The gulls are blown seaward, the wind's in the west;
+  - And the wide-rolling deep and the kelp-laden shore
+  - See cloud and fog fleeing to gray Labrador.
+  - The ships, all a-thrill with the joy of the breeze,
+  - Sail portward as light as the foam on the seas;
+  - Not a film in the sky--not a mote in the air--
+  - The blue seems the bright wall of heaven laid bare--
+  - And the gloom of the night and its ghostly cry scorning,
+  - We are glad in the azure and splendor of morning!
+  title: On the Massachusetts Coast
+- _poem: the_bird_at_greenwood
+  text:
+  - From the grave of a lovely maiden
+  - A white cross upward sprung,
+  - "And aloft on the carv\xE8d marble"
+  - A Bird in the sunset sung.
+  - ''
+  - The sky was a dome of glory
+  - As the sun dropped down in the sea,
+  - And the dusk of the purple shadows
+  - Fell over the graves and me.
+  - ''
+  - And winds from the meadows blowing,
+  - Whispered and died away,
+  - But the Bird sang on in the stillness
+  - Of the slowly waning day.
+  - ''
+  - Sweet as the hymns of angels
+  - Floating the valley o'er,
+  - Were the notes the twilight zephyrs
+  - Down from the white cross bore;
+  - ''
+  - And the loved ones slept no longer
+  - Under the daisied green,
+  - But smiled in immortal beauty
+  - The radiant clouds between.
+  - ''
+  - Sorrow and parting over,
+  - Lover and maid were there,
+  - And the mother pressed to her bosom
+  - The babe with its golden hair;
+  - ''
+  - While the Bird sang louder, clearer,
+  - A rich, exulting lay,
+  - Till the evening shades grew darker,
+  - And the vision passed away.
+  - ''
+  - Then the Singer with silent pinion
+  - Up from the white cross flew,
+  - Over the slumbering ocean,
+  - Into the deepening blue.
+  - ''
+  - Perhaps in a swaying willow
+  - It sought its sheltered nest,
+  - And, lulled by the leafy murmur,
+  - Stooped to delicious rest.
+  - ''
+  - Perhaps--by the latest crimson
+  - That lingered along the strand,
+  - Over the fading sunset
+  - It soared to the Deathless Land.
+  title: The Bird at Greenwood
+- _poem: the_bluebird
+  text:
+  - I am so blithe and glad today!
+  - At morn I heard a bluebird sing;
+  - The bluebird, warbling soul of spring,
+  - The prophet of the leafy May--
+  - And I knew the violets under the tree
+  - Would listen and look the bird to see,
+  - Peeping timidly, here and there,
+  - In purple and odor to charm the air;
+  - And the wind-flower lift its rose-veined cup,
+  - In the leaves of the old year buried up,
+  - And all the delicate buds that bloom
+  - On the moss-beds, deep in the forest gloom,
+  - Would stir in their slumber, and catch the strain,
+  - And dream of the sun and the April rain--
+  - For spring has come when the bluebird sings,
+  - And folds in the maple his glossy wings,
+  - And the wind may blow and the storm may fall,
+  - But the voice of summer is heard in all.
+  - ''
+  - I am so blithe and glad today!
+  - My heart, beside the bluebird, sings,
+  - And folds, serene, its weary wings,
+  - And knows the hours lead on to May.
+  title: The Bluebird
+- _poem: the_evening_angel
+  text:
+  - The snowy day was sinking down
+  - To gloomy eve, without a star,
+  - And winds, wild moaning from the sea,
+  - Swept inward o'er the harbor bar.
+  - ''
+  - Half dreaming, by the twilight fire,
+  - Of vanished loves and snow-piled graves,
+  - I sang a wind-like song that stole
+  - From the drear waste of memory's waves.
+  - ''
+  - The curtains o'er the windows fell;
+  - The clock ticked softly on the wall;
+  - The firelight glowed; but, in my heart,
+  - What drifting snows enveloped all!
+  - ''
+  - Still deeper grew the shadow's play;
+  - The wind blew wilder from the sea;
+  - When a warm hand was laid on mine,
+  - And lo! an Angel watched with me!
+  - ''
+  - A murmuring music filled the room;
+  - The air grew sweet with springtime flowers;
+  - The clock ticked softer on the wall,
+  - As loth to count immortal hours.
+  - ''
+  - No word the Angel spoke, but love
+  - So tender-true was in his smile,
+  - And on his brow such perfect peace,
+  - That I, who sighed and wept erewhile,
+  - ''
+  - Grew strong and tranquil in his glance;
+  - It was no atmosphere for tears;
+  - And, from his radiance, golden gleams
+  - Illumined past and coming years.
+  - ''
+  - I did not breathe a single prayer;
+  - I did not ask for love or joy;
+  - But all my quiet heart was full
+  - Of trust and faith without alloy.
+  - ''
+  - '* * * *'
+  - ''
+  - Now sank the snowy evening down
+  - To midnight gloom without a star,
+  - And winds, wild moaning from the sea,
+  - Swept inward o'er the harbor bar.
+  - ''
+  - But neither night nor wailing wind
+  - Could stir my soul's celestial calm;
+  - The Angel's holy peace was mine,
+  - And memory's waves were waves of balm!
+  title: The Evening Angel
+- _poem: the_grave_of_lincoln
+  text:
+  - Now must the storied Potomac
+  - Laurels forever divide;
+  - Now to the Sangamon fameless
+  - Give of its century's pride.
+  - Sangamon, stream of the prairies,
+  - Placidly westward that flows,
+  - Far in whose city of silence
+  - Calm he has sought his repose.
+  - Over our Washington's river
+  - Sunrise beams rosy and fair;
+  - Sunset on Sangamon fairer--
+  - Father and martyr lies there.
+  - ''
+  - Kings under pyramids slumber,
+  - Sealed in the Lybian sands;
+  - Princes in gorgeous cathedrals,
+  - Decked with the spoil of the lands;
+  - Kinglier, princelier sleeps he,
+  - Couched 'mid the prairies serene,
+  - Only the turf and the willow
+  - Him and God's heaven between;
+  - Temple nor column to cumber
+  - Verdure and bloom of the sod--
+  - So in the vale by Beth-peor
+  - Moses was buried by God.
+  - ''
+  - Break into blossom, O prairies!
+  - Snowy and golden and red;
+  - Peers of the Palestine lilies
+  - Heap for your Glorious Dead!
+  - Roses as fair as of Sharon,
+  - Branches as stately as palm,
+  - Odors as rich as the spices--
+  - Cassia and aloes and balm--
+  - Mary the loved and Salome,
+  - All with a gracious accord,
+  - Ere the first glow of the morning
+  - Brought to the tomb of the Lord.
+  - ''
+  - Wind of the West! breathe around him
+  - Soft as the saddened air's sigh,
+  - When to the summit of Pisgah
+  - Moses had journeyed to die;
+  - Clear as its anthem that floated
+  - Wide o'er the Moabite plain,
+  - Low with the wail of the people
+  - Blending its burdened refrain.
+  - Rarer, O wind! and diviner--
+  - Sweet as the breeze that went by,
+  - When over Olivet's mountain,
+  - Jesus was lost in the sky.
+  - ''
+  - Not for thy sheaves nor savannas
+  - Crown we thee, proud Illinois!
+  - Here in his grave is thy grandeur;
+  - Born of his sorrow thy joy.
+  - Only the tomb by Mount Zion,
+  - Hewn for the Lord, do we hold
+  - Dearer than his in thy prairies,
+  - Girdled with harvests of gold!
+  - Still for the world through the ages
+  - Wreathing with glory his brow,
+  - He shall be liberty's Saviour;
+  - Freedom's Jerusalem thou!
+  title: The Grave of Lincoln
+- _poem: the_kingdom_of_god
+  text:
+  - Through storm and sun the age draws on
+  - When Heaven and earth shall meet,
+  - For the Lord has said that glorious
+  - He will make the place of His feet;
+  - And the grass may die on the summer hills,
+  - The flower fade by the river,
+  - But our God is the same through endless years,
+  - And His word shall stand forever.
+  - ''
+  - And they shall meet in love that knows
+  - Nor race nor creed nor clime,
+  - For the world shall be one brotherhood
+  - In that celestial time;
+  - And happiness shall be the air,
+  - And righteousness the sod,
+  - And earth go singing on her way
+  - About the throne of God!
+  - ''
+  - '"What of the night?" O Watchman set'
+  - 'To mark dawn''s earliest ray:'
+  - '"The wind blows fair from the morning star,'
+  - Fair from the gates of day;
+  - And over sorrow and sighing shines
+  - The Dream of Galilee--
+  - The Kingdom of God that shall fill the earth
+  - As the waters fill the sea."
+  title: The Kingdom of God
+- _poem: the_mississippi
+  text:
+  - Down the silent Mississippi, with his saintly soul aflame,
+  - Twice a hundred years are numbered since Marquette, rejoicing, came.
+  - All the winter in his cabin high among the Huron snows,
+  - Gaining lore of forest hunters, tracing maps by firelight glows,
+  - Offering to the Blessed Virgin morn and evening vow and prayer
+  - That his eyes might view the River flowing southward broad and fair--
+  - Wondrous grace! upon its bosom, glad beneath the summer blue,
+  - Rapt in visions, lost in praises, lo! he guides his light canoe!
+  - ''
+  - Winding 'mid the wooded islands tangled deep with musky vines;
+  - Flower-enchanted, past the prairies with their dim horizon lines;
+  - By the fierce Missouri water, dark in gorge and cataract wiles,
+  - Down from nameless regions rolling, restless, thrice a thousand miles;
+  - Past Ohio, loveliest river, all its banks aflush with rose
+  - While the red-bud tints the woodlands and the lavish laurel blows;
+  - By the belts of odorous cedar, through the cypress-swamps below,
+  - Till he greats its wider grandeur, knows the secret of its flow;
+  - Fainting then from summer fervors, homeward turns in sacred awe,
+  - Dying humbly 'mid the Hurons by the windy Mackinaw.
+  - ''
+  - Then La Salle, impatient, fearless, took the Father's idle oar,
+  - Longing for the larger splendor, listening for the ocean roar!
+  - Under Bluffs that seek the beauty of the upper shores to win;
+  - Past the Arkansas, slow-drifting with its mountain tribute in;
+  - By the bend where sad De Soto, with his high Castialian pride,
+  - Lulled forever and lamented, sleeps, a king, beneath the tide;
+  - Through the forests, perfume-haunted, weird moss waving to and fro,
+  - (There the cottonwood towers stately, and the tall magnolias blow!)
+  - Past the bayous, still and sombre, where the alligator swims,
+  - And at noonday, on the shor, the paroquet his plumage trims;
+  - Gliding down by green savannas--ho! the wind blows cool and free!
+  - Bright, beyond, the Gulf is gleaming--lo! the River finds the Sea!
+  - Out of mystery, out of silence, now the mighty stream is won--
+  - Rear the cross, O joyful Boatman! chant sweet hymns at set of sun!
+  - ''
+  - Ah, La Salle, Marquette, De Soto! boatmen bold in song and story,
+  - Lighting up the river romance there are later deeds of glory.
+  - Lonely was the stream, the forest, as ye dropped, with measured calm,
+  - Down to golden zones of summer through the fresh world's breeze and balm;--
+  - But the Indian, silent gazing, half in welcome, half in fear;
+  - On the grassy plains the bison, in the dewy glades the deer;
+  - Not a sound to break the stillness save the song of woodland bird,
+  - Or the panther's cry at evening from the cypress thickets heard;
+  - Or the eagle's scream, as northward to his cooler lakes he flew,
+  - Fainter ringing down the valley till he faded in the blue.
+  - Twice a hundred years are numbered, and the red man roams no more
+  - Through the green aisles of the forest--by the reedy, open shore;
+  - With the startled deer and bison he has fled before the bands
+  - That your fleet canoes have followed from the wondering father-lands.
+  - Now a people build its borders; now the great fleets hasten down
+  - With the sheaves of many a prairie, with the wealth of many a town;
+  - Decks piled high from tropic harvest in the warmer realms below--
+  - Rice and sugar from the cane-fields, and the cotton's downy snow;
+  - Laden sea-craft inland sailing, rafts that find the current's fall,
+  - Smoke of steamer, call of pilot, from the Gulf to high St. Paul;
+  - And the thronged, exultant River is a nation's heart, whose hands
+  - Far to eastward, far to westward, touch the shining ocean sands.
+  - ''
+  - Will ye trust the strange recital--tale that only fiend should tell?
+  - When the nation's morn was fairest, black the night of Treason fell!
+  - Traitors claiming all the Southland, and the River once so free,
+  - Under forts and frowning ridges, rolling, alien, to the sea!
+  - Freedom's banner madly trampled, and the motto flaunted high,
+  - '"On the Slave we found Dominion--who shall dare our right deny?"'
+  - God of Justice! how our rally rang through all the startled air!
+  - Million-voiced, the North made answer, rising calm and strong from prayer!
+  - Caught the rifle, clasped the sabre, put the pen, the ploughshare by--
+  - Fathers, brothers, surging Southward when they heard the gathering cry,
+  - Till, from green Dakota uplands to the rocky isles of Maine,
+  - Every hamlet, every city, lent its bravest to the train;
+  - Freedom's flag above them waving, freedom's songs triumphant sung,
+  - Ne'er, I ween, to such an army, foe the gage of battle flung.
+  - ''
+  - Then they saw the captive River, and from every port and bay
+  - "Summoned straight each arm\xE8d vessel that at anchor watching lay--"
+  - From Pacific; from the islands where the spice-winds softly blow;
+  - Off the sultry Afric border; shores where Europe's olives grow.
+  - All too few;--in hill-side pastures 'neath the axe the stout oaks reel,
+  - Pines of Saginaw and Saco hewn for masts to meet the keel.
+  - Night and day the roaring forges shape the anchor, weld the chain,
+  - 'Round the ball, and cast the cannon: O their glows shall not be vain!'
+  - Day and night the engines labor, hammers ring and shuttles fly,
+  - Till the avenging fleet is fashioned, Southward set, with colors high.
+  - Homeward come the eager war-ships, scattered wide in foreign seas;
+  - Past the Indies, through the Gulf-way, all their canvas to the breeze!
+  - Right across the sandy shallows, up the channel broad and deep--
+  - Hark! their cannon's judgment thunder wakes the traitor city's sleep!
+  - Moated Jackson, strong St. Philip! ye were weak and powerless then;
+  - Low must crumble wall and bastien had ye thrice ten thousand men.
+  - Ye may man your casements newly, hurl your shot like hellish rain--
+  - Sweep your shells in fiery circles, strewing all your lines with slain.
+  - O, such ships were never anchored off the Nile or Trafalgar--
+  - See! they pass the boom, the fortress, steady, stormed from hull to spar!
+  - O, such men were never marshaled on the deck for seige or slaughter--
+  - Think how sank the bold Varuna, hero-freighted, 'neath the water!
+  - Forts are silenced, fleets are vanquished, shot nor flame can bear them down;
+  - Now, to God alone be glory! safe they come before the town.
+  - O, the foe by tent and fireside learned full well what Treason means,
+  - When the cannon, wrathful, deadly, lined the wharves of New Orleans;
+  - When they heard the rapturous music, caught the crews' victorious cheer,
+  - As again, on dome and fortress, rose the old flag, floating clear;
+  - 'Saw the pale, bewildered army flee in terror and dismay:'
+  - Now, to God alone be glory, 'twas a proud and joyful day!
+  - ''
+  - From St. Louis, down the River, nobly manned, the Gun-boats move;
+  - Woe to fort and recreant city when they round their prows above!
+  - Ah, what valor seized the islands! boasting Memphis gained again!
+  - Wrapt the rebel ships in ruin, wave and flame our allies then!
+  - Mile by mile the restless River from its tyrant rule they free,
+  - Till the fleet that left the prairies hails the fleet that sailed from sea!
+  - ''
+  - '"Patience yet, O greeting sailors! mark! Port Hudson, Vicksburg, wait,'
+  - Grimly couched on savage highlands, sworn to guard the River-gate.
+  - Call the soldiers from their campfires! man the guns! there's work to do
+  - Ere this barred and gloomy water you may sail unchallenged through."
+  - Then beneath the bluffs they anchored, while their armies in the rear
+  - Made the prisoned traitors tremble, slowly, surely, drawing near.
+  - How we waited for the tidings! "Will they never yield?" we cried;
+  - '"Must we hold them still beleaguered, hopeless, starving in their pride?"'
+  - Spring went fruitless down to summer; 'twas the Fourth day of July;
+  - When, to swell the roar of cannon and the anthems pealing high,
+  - Sudden flashed the words of triumph, lightning-borne from town to town,
+  - '"Haughty Vicksburg has surrendered! we have torn their colors down!"'
+  - And again, in clearest echo, ere the clamorous joy was still,
+  - '"We are masters of Port Hudson, and the River sail at will!"'
+  - So from Traitor's grasp forever was the Mississippi won;
+  - Praise the Lord, O shouting People! round the world the glad news run!
+  - ''
+  - '* * * * *'
+  - ''
+  - By the wave or in the woodland slumber still, O Boatman bold!
+  - Seaward down, through loyal levels, rolls the River as of old!
+  - Rolls the River, swift, resistless, scorning bounds and forts and foes,
+  - Undivided from the Passes to Itasca's lone repose.
+  - Hark! a murmur of thanksgiving! all its waves in music flow--
+  - Ransomed banks lean o'er to listen--joyous winds harmonious blow!
+  - On its breast in grander plenty through the ages yet unborn,
+  - Still shall float the teeming harvests--fairest cotton, golden corn;
+  - Cities gleam and orchards blossom; woodmen open to the sun
+  - Leagues of lowland, breadths of forest, where its tribute rivers run,
+  - Till a free and happy people fill the valley rich and wide,
+  - From the springs of great Missouri far to Alleghany's side;
+  - While above them, all unclouded, done with war and envious jars,
+  - Brighter through the circling ages shine the glorious Stripes and Stars!
+  - ''
+  - Then amid the yellow wheat-fields as they reap in summer days;
+  - Heap, when harvest-moons are shining, rustling sheaves of ripened maize;
+  - Pluck the grapes from purple hill-sides when the vintage crowns the year;
+  - Grind the cane and house the cotton that has cost no bondman dear;
+  - Choose untrammelled, righteous rulers, fit the country's name to bear;
+  - Hear the bells from bluff and prairie through the hush of Sabbath air;
+  - Shall they tell the thrilling story of the twice-won River o'er,
+  - And the Boatman and the Soldier honored be forevermore--
+  - "In the nation's song and record, freighted prose and wing\xE8d rhyme,"
+  - Light canoe and warship gliding, hallowed, down the stream of time!
+  title: The Mississippi
+- _poem: the_tryst_by_the_grand_canyon
+  text:
+  - A realm of dreams is that sublimest chasm
+  - Cleft by the gods in Arizona's plain,
+  - Where peak on peak, shrine, fortress, weird phantasm,
+  - Crowd the abyss and make our grandeur vain!
+  - Where, with the dawn, full many a dome and palace
+  - Fair as Aladdin's, fronts the terraced wall,
+  - And towering altar-pile and carven chalice
+  - Shine with the hues of heaven at evening's fall.
+  - ''
+  - Where, south, loom Karnaks on the wide horizon--
+  - Sphinx, temple, obelisk, to hail the sun;
+  - North, slow cloud-shadows pass like herds of bison
+  - Trailing across the gorges, bold and dun;
+  - Where, in its awful bed, the Colorado,
+  - Curbless, triumphant, to the hot Gulf goes,
+  - And dreams, in quiet pools, of mountain meadow,
+  - And the far splendor of Wyoming snows.
+  - ''
+  - There when the sun sets and the glows are paling,
+  - And sorrowing winds make moan by fane and tree--
+  - Such sorrow as through Hades went bewailing
+  - The glory vanished with Persephone--
+  - When mid their crags the mountain sheep are folded,
+  - And the cliff eagles to their eyries flown,
+  - While all the mighty forms the gods have moulded,
+  - Wrap them in purple dusk and grieve alone;
+  - ''
+  - When the fond moon has climbed the eastern mountains
+  - And silvered all her waiting peaks and pines
+  - Past Rio Grande's, Colorado's fountains--
+  - The Ancient People throng their wonted shrines.
+  - Silent as mists they steal by cliff and hollow;
+  - With soundless feet they thread the woodland ways;
+  - Only the wind, low-breathing, dares to follow
+  - Their flitting bands through pass and darkling maze.
+  - ''
+  - Hark! you may almost hear the incantations,
+  - The rhythmic dance, the chant, the murmured prayer,
+  - And, from afar, the faint reverberations
+  - Of cry and drum-beat thrilling through the air--
+  - The herald's call, perchance, when danger hovers,
+  - And chiefs and clans for council he must rouse,
+  - The laugh of children, speech of happy lovers
+  - Soft as the sighing in the cedar boughs.
+  - ''
+  - But ere day brightens Coconino's dimness,
+  - Or proud Francisco's peaks have caught its rose,
+  - Or with its flush the gray walls lose their grimness,
+  - Ah, whither?--and the night wind only knows--
+  - The night wind and the stars that watch forever
+  - Above the shrines where their brown children throng,
+  - And, swift beneath, the lone, triumphant river
+  - That bears their secret seaward with its song!
+  - ''
+  - A realm of dreams is that sublimest chasm
+  - Cleft by the gods in Arizona's plain,
+  - Where peak on peak, shrine, fortress, weird phantasm,
+  - Crowd the abyss and make our grandeur vain!
+  - Where festal sounds are heard if we but harken,
+  - And shy forms flit and meet till moonlight wanes,
+  - And the wind dies, and eerie shadows darken,
+  - For over peak and plain enchantment reigns.
+  title: The Tryst by the Grand Canyon
+- _poem: when_i_am_dead
+  text:
+  - When I am dead, O! let it be,
+  - Jesus! for blessed rest in Thee!
+  - Then, though my ear had never known
+  - The rapture of a loving tone,
+  - Nor tender kisses pressed my brow
+  - When heart to heart gave holiest vow,
+  - Nor fame's bewildering music stole
+  - Like a sweet fever through my soul--
+  - I shall lie down as kings do lie,
+  - In royal state and majesty;
+  - Nor cedar need, nor purple fold,
+  - Nor sculptured stone, nor fretted gold,
+  - But find my silent chamber there
+  - Than fairest couch of earth more fair,
+  - For Thou, the King of kings, shalt spread
+  - The pillow for my weary head.
+  - ''
+  - And whether, where I rest alone,
+  - Come foes to scorn or friends to moan,
+  - I shall not heed them--hid in joy,
+  - Nor friend can give, nor foe alloy;
+  - But peaceful sleep, as children slumber
+  - Whose mother's thoughts the minutes number,
+  - For Thou, the Lord, with love divine
+  - Shalt watch beside that grave of mine.
+  title: When I Am Dead

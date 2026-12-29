@@ -1,0 +1,49 @@
+_poet: ernest_raynaud
+metadata:
+  birth:
+    era: IS_AD
+    known: KNOWN_YEAR
+    num: 1864
+  death:
+    era: IS_AD
+    known: KNOWN_YEAR
+    num: 1938
+  name: Ernest Raynaud
+poems:
+- _poem: bruges
+  text:
+  - O THING of Spain in Flanders left behind,
+  - O idle Delta severed from the sea,
+  - Still worshipping a mystic Calvary,
+  - Singing the self-same tune time out of mind!
+  - ''
+  - The arms of Burgundy and Austria twined
+  - Their glories to be now this ash of thee;
+  - The swan that haunts thy lone canals is he
+  - Upon the proudest blazon e'er designed.
+  - ''
+  - I know thy quays, and nunneries, and the street
+  - Whose grassy cobbles echo to the feet
+  - Of some bedizined soldier of the line.
+  - ''
+  - Thy belfry as thou diest tells the hours,
+  - Shadowing thee like a relic in the shrine
+  - Of thy dead water strewn with willow-flowers.
+  title: Bruges
+- _poem: poets_forgotten
+  text:
+  - POETS forgotten! Unknown poets! Ye
+  - Beyond the reach of glory! Still I must
+  - Go seeking you along the desolate quay,
+  - And on old bookshelves mouldering in dust.
+  - ''
+  - And am rewarded when I find some great,
+  - Beautiful verse full of a rich heart's blood,
+  - And feel in pride that I am making good,
+  - In spite of gods, the injury of Fate.
+  - ''
+  - O roses faded in the weary years,
+  - O laurels languishing resigned to die,
+  - How many times, under my lamp, my tears
+  - Have made you bloom as in the days gone by!
+  title: Poets Forgotten

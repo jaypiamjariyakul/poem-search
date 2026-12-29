@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Poem Search</title>
+</head>
+<body>
+  <h1>Poem Search</h1>
+
+  <form id="search-form">
+    <input id="q" type="text" size="50" placeholder='e.g. "earthen pitcher" OR poet:"Yuan Zhen"' autofocus>
+    <button type="submit">Search</button>
+  </form>
+
+  <p><small>
+    Syntax: <code>"exact phrase"</code>, <code>AND</code> / <code>OR</code> / <code>NOT</code>,
+    <code>|</code>, <code>-exclude</code>, <code>prefix*</code>,
+    <code>poet:Name</code>, <code>title:Word</code>, <code>text:Word</code>
+  </small></p>
+
+  <p id="status">Loading index...</p>
+  <hr>
+  <div id="results"></div>
+  <p><button id="more" type="button" hidden>Show more</button></p>
+
+  <script>
+    const PAGE_SIZE = 50;
+    const form = document.getElementById("search-form");
+    const input = document.getElementById("q");
+    const statusEl = document.getElementById("status");
+    const resultsEl = document.getElementById("results");
+    const moreBtn = document.getElementById("more");
+
+    const worker = new Worker("./search.worker.js");
+    let ready = false;
+    let pendingQuery = new URLSearchParams(location.search).get("q") || "";
+    if (pendingQuery) input.value = pendingQuery;
+
+    let currentQuery = "";
+    let currentOffset = 0;
+
+    function escapeHtml(s) {
+      return String(s)
+        .replaceAll("&", "&amp;")
+        .replaceAll("<", "&lt;")
+        .replaceAll(">", "&gt;")
+        .replaceAll('"', "&quot;")
+        .replaceAll("'", "&#39;");
+    }
+
+    function renderHl(s) {
+      return escapeHtml(s)
+        .replaceAll("\u0001", "<mark>")
+        .replaceAll("\u0002", "</mark>");
+    }
+
+    function runSearch(q, offset = 0) {
+      q = q.trim();
+      if (!q) return;
+      currentQuery = q;
+      currentOffset = offset;
+
+      const url = new URL(location.href);
+      url.searchParams.set("q", q);
+      history.replaceState(null, "", url);
+
+      if (!ready) {
+        pendingQuery = q;
+        statusEl.textContent = "Still loading index; search queued...";
+        return;
+      }
+
+      moreBtn.hidden = true;
+      worker.postMessage({ type: "search", q, limit: PAGE_SIZE, offset });
+    }
+
+    form.addEventListener("submit", (e) => {
+      e.preventDefault();
+      runSearch(input.value, 0);
+    });
+
+    moreBtn.addEventListener("click", () => {
+      runSearch(currentQuery, currentOffset + PAGE_SIZE);
+    });
+
+    worker.addEventListener("message", ({ data }) => {
+      if (data.type === "progress") {
+        statusEl.textContent = data.text;
+        return;
+      }
+
+      if (data.type === "ready") {
+        ready = true;
+        statusEl.textContent = `Ready: ${data.poems.toLocaleString()} poems by ${data.poets.toLocaleString()} poets.`;
+        if (pendingQuery) {
+          const q = pendingQuery;
+          pendingQuery = "";
+          runSearch(q, 0);
+        }
+        return;
+      }
+
+      if (data.type === "error") {
+        statusEl.textContent = `Error: ${data.message}`;
+        return;
+      }
+
+      if (data.type === "results") {
+        const html = data.rows.map((item) => {
+          const dates = item.dates ? ` (${escapeHtml(item.dates)})` : "";
+          const id = escapeHtml(item.poem_id);
+          return `
+            <article id="${id}">
+              <p>
+                <strong>${renderHl(item.title_hl)}</strong> &mdash; ${renderHl(item.poet_hl)}${dates}
+                <small>[<a href="#${encodeURIComponent(item.poem_id)}">link</a>]</small>
+              </p>
+              <pre>${renderHl(item.snippet)}</pre>
+              <details>
+                <summary>Read full poem</summary>
+                <pre>${escapeHtml(item.text)}</pre>
+              </details>
+              <hr>
+            </article>
+          `;
+        }).join("");
+
+        if (data.offset === 0) {
+          resultsEl.innerHTML = html || "<p>No matches found.</p>";
+        } else {
+          resultsEl.insertAdjacentHTML("beforeend", html);
+        }
+
+        const shown = Math.min(data.offset + data.rows.length, data.total);
+        statusEl.textContent = `Showing ${shown} of ${data.total} result(s) for: ${data.q}`;
+        moreBtn.hidden = shown >= data.total;
+      }
+    });
+  </script>
+</body>
+</html>

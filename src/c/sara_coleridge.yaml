@@ -1,0 +1,110 @@
+_poet: sara_coleridge
+metadata:
+  birth:
+    era: IS_AD
+    known: KNOWN_YEAR
+    num: 1802
+  death:
+    era: IS_AD
+    known: KNOWN_YEAR
+    num: 1852
+  name: Sara Coleridge
+poems:
+- _poem: poppies
+  text:
+  - The Poppies Blooming all around
+  - My Herbert loves to see,
+  - Some pearly white, some dark as night,
+  - Some red as cramasie;
+  - ''
+  - He loves their colours fresh and fine
+  - As fair as fair may be,
+  - But little does my darling know
+  - How good they are to me.
+  - ''
+  - He views their clustering petals gay
+  - And shakes their nut-brown seeds.
+  - But they to him are nothing more
+  - Than other brilliant weeds;
+  - ''
+  - O how should'st thou with beaming brow
+  - With eye and cheek so bright
+  - Know aught of that blossom's pow'r,
+  - Or sorrows of the night!
+  - ''
+  - When poor mama long restless lies
+  - She drinks the poppy's juice;
+  - That liquor soon can close her eyes
+  - And slumber soft produce.
+  - ''
+  - O' then my sweet my happy boy
+  - Will thank the poppy flow'r
+  - Which brings the sleep to dear mama
+  - At midnight's darksome hour.
+  title: Poppies
+- _poem: providence
+  text:
+  - Entwined amid fresh springing grass
+  - Doth odorous thyme her sweets exhale;
+  - Those spicy leaves the flock will pass
+  - On scentless herbage to regale;
+  - ''
+  - While bees, that with the faintest streak
+  - Of early dawn the fields explore,
+  - Will that rejected nectar seek,
+  - And revel in the balmy store.
+  - ''
+  - The Maker and the Lord of all,
+  - Who gives to men their daily bread--
+  - Who marks each little sparrow's fall,
+  - And watches o'er the infant's head;
+  - ''
+  - Great God, who bids the waves retreat--
+  - Who made the sky, the earth, and sea--
+  - Spreads for the flock their pasture sweet,
+  - And guards the portion of the bee.
+  - ''
+  - All these their Maker's law fulfil;
+  - 'By Nature led, they cannot stray:'
+  - But we, with choice of good and ill,
+  - Must learn to take the better way.
+  title: Providence
+- _poem: signs_of_rain
+  text:
+  - THE Thrush has been silent for many a long day,
+  - But now he sings loudly, and what does he say?
+  - He says that he thinks there will soon be a shower,
+  - And he shall have earth-worms and slugs to devour.
+  - ''
+  - The Swan has been brushing the stream with her wing,
+  - And soon we shall hear the glad Nightingale sing;
+  - The Woodpecker drums, though she lately was drooping,
+  - The Deer in the park to yon hillock are trooping.
+  - ''
+  - The Swallows are darting and wheeling about,
+  - A change in the weather they none of them doubt;
+  - The Rooks are discussing the very same matter--
+  - While homeward returning how loudly they chatter!
+  title: Signs of Rain
+- _poem: the_nightingale
+  text:
+  - In April comes the Nightingale,
+  - That sings when day's departed;
+  - The poets call her Philomel,
+  - And vow she's broken-hearted.
+  - ''
+  - To them her soft, sweet, ling'ring note
+  - Is like the sound of sorrow;
+  - But some aver, no need hath she
+  - The voice of grief to borrow.
+  - ''
+  - No, 'tis the merry Nightingale,
+  - Her pipe is clear and thrilling;
+  - No anxious care, no keen regret,
+  - Her little breast is filling.
+  - ''
+  - She grieves when boys have robb'd her nest,
+  - But so would Stork or Starling;
+  - What mother would not weep and cry
+  - To lose her precious darling?
+  title: The Nightingale

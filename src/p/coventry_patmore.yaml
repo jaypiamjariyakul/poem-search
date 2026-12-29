@@ -1,0 +1,83 @@
+_poet: coventry_patmore
+metadata:
+  birth:
+    era: IS_AD
+    known: KNOWN_YEAR
+    num: 1823
+  death:
+    era: IS_AD
+    known: KNOWN_YEAR
+    num: 1896
+  name: Coventry Patmore
+poems:
+- _poem: a_farewell
+  text:
+  - With all my will, but much against my heart,
+  - We two now part.
+  - My Very Dear,
+  - Our solace is, the sad road lies so clear.
+  - It needs no art,
+  - With faint, averted feet
+  - And many a tear,
+  - In our opposed paths to persevere.
+  - Go thou to East, I West.
+  - We will not say
+  - There's any hope, it is so far away
+  - But, O, my Best,
+  - When the one darling of our widowhead,
+  - The nursling Grief,
+  - Is dead,
+  - And no dews blur our eyes
+  - To see the peach-bloom come in evening skies,
+  - Perchance we may,
+  - Where now this night is day,
+  - And even through faith of still averted feet,
+  - Making full circle of our banishment,
+  - Amazed meet;
+  - The bitter journey to the bourne so sweet
+  - Seasoning the termless feast of our content
+  - With tears of recognition never dry.
+  title: A Farewell
+- _poem: the_azalea
+  text:
+  - There, where the sun shines first
+  - Against our room,
+  - She train'd the gold Azalea, whose perfume
+  - She, Spring-like, from her breathing grace dispersed.
+  - Last night the delicate crests of saffron bloom,
+  - For this their dainty likeness watch'd and nurst,
+  - Were just at point to burst.
+  - At dawn I dream'd, O God, that she was dead,
+  - And groan'd aloud upon my wretched bed,
+  - And waked, ah, God, and did not waken her,
+  - But lay, with eyes still closed,
+  - Perfectly bless'd in the delicious sphere
+  - By which I knew so well that she was near,
+  - My heart to speechless thankfulness composed.
+  - Till 'gan to stir
+  - A dizzy somewhat in my troubled head--
+  - It was the azalea's breath, and she was dead!
+  - The warm night had the lingering buds disclosed,
+  - And I had fall'n asleep with to my breast
+  - A chance-found letter press'd
+  - In which she said,
+  - '"So, till to-morrow eve, my Own, adieu!'
+  - Parting's well-paid with soon again to meet,
+  - Soon in your arms to feel so small and sweet,
+  - Sweet to myself that am so sweet to you!'
+  title: The Azalea
+- _poem: the_revelation
+  text:
+  - An idle poet, here and there,
+  - Looks round him; but, for all the rest,
+  - The world, unfathomably fair,
+  - Is duller than a witling's jest.
+  - Love wakes men, once a lifetime each;
+  - They lift their heavy lids, and look;
+  - And, lo, what one sweet page can teach
+  - They read with joy, then shut the book.
+  - And some give thanks, and some blaspheme,
+  - And most forget; but, either way,
+  - That and the Child's unheeded dream
+  - Is all the light of all their day.
+  title: The Revelation

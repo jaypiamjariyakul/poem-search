@@ -1,0 +1,100 @@
+_poet: henri_de_regnier
+metadata:
+  birth:
+    era: IS_AD
+    known: KNOWN_YEAR
+    num: 1864
+  death:
+    era: IS_AD
+    known: KNOWN_YEAR
+    num: 1936
+  name: "Henri de R\xE9gnier"
+poems:
+- _poem: chrysilla
+  text:
+  - O GODDESS, when the sands at last are run,
+  - Let me not see slow Time at my bed-head
+  - Cutting without regret or tears the thread
+  - Of an importunate life too long outspun.
+  - ''
+  - Arm rather Love, who from mine hour of birth
+  - Hath hated me, and who were fain to make,
+  - With his last arrow, from the heart he brake
+  - Its pale, thin crimson flow upon the earth.
+  - ''
+  - But no! Send me my Youth at eventide,
+  - Silent, and naked, lovely as a bride,
+  - And let her shed the petals of a rose
+  - ''
+  - Into the fountain weeping me farewell,
+  - And I shall need no dart nor scythe, but close
+  - Mine eyes, and wander to the asphodel.
+  title: Chrysilla
+- _poem: for_the_gate_of_the_courtesans
+  text:
+  - IF to the town thou come some morning, to
+  - Join the sweet, frivolous, futile sisters who
+  - Bestow their love and sell their beauty, wait
+  - Before thou enter my returnless gate,
+  - Whose folding-doors are mirrors; there descry
+  - Thy coming self, thou who art tempted by
+  - The gold, it may be, and the banquet's hum,
+  - Thou from a vast and distant country come,
+  - Thou who still pure, and innocently bare,
+  - Smilest, with autumn's russet in thy hair,
+  - And summer's fruits upon thy breast embossed,
+  - And thy soft skin like fabled sea-caves mossed,
+  - And in thy warmest flesh's secret fold
+  - The form of rosy shells the seas have rolled,
+  - And beauty of dawn and shadow, and the scent
+  - Of flowers and gardens, woods and sea-weed blent!
+  - Tarry, ere the ineffable alms thou bring
+  - Of being both the autumn and the spring
+  - To those who far from dawn and harvests live.
+  - Listen, thou mayest yet return, but if
+  - Thou must, I open, glad to see thee pass,
+  - Laughing and double past my double glass.
+  title: For the Gate of the Courtesans
+- _poem: the_visitor
+  text:
+  - THE calm house with the key left in the door,
+  - The table where these fruits sweet to the core
+  - And the clear water-glass show side by side
+  - In the deep ebony; two roads that glide
+  - Towards the horizon shortened by the hills
+  - That dam the sea; so that as clear as rills,
+  - That know not why, my simple laughter rings,
+  - Even as they laugh who never other things
+  - Have sought, except the fountain blue among
+  - High roses, and with grapes their trellis hung,
+  - And in the evening of their life both joy
+  - And melancholy, days that do not cloy
+  - 'Though each is like to each as glove to glove:'
+  - This knew I when thou camest in to me, Love
+  - And didst with woman's mouth bite my ripe fruit,
+  - And drink my water cool from the tree's root,
+  - And, sitting down, didst fold thy wings divine
+  - Over the stones of this fireside of mine.
+  title: The Visitor
+- _poem: the_yellow_moon
+  text:
+  - NOW with a yellow moon this long day ends.
+  - Soft risen in the poplars she with rest
+  - Floods all the air with which the odour blends
+  - From the wet reeds that hide the water's breast.
+  - ''
+  - Did we two know, when over the baked soil
+  - And pointed stubble in a sun that parched,
+  - And on the arid sands we tramped in toil,
+  - With bleeding footprints showing where we marched,
+  - ''
+  - Did we two know, when Love was wild to scorch
+  - Our hearts, and rend them with a hopeless pain,
+  - Did we two know, when in our hearts his torch
+  - Flickered and failed, what sweet ash would remain
+  - ''
+  - At our life's eve, and that this bitter day
+  - Would by a yellow moon be soothed to rest,
+  - Rounded o'er poplars, and by reeds that sway,
+  - And breathe the odours of the water's breast?
+  title: The Yellow Moon

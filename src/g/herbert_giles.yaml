@@ -1,0 +1,35 @@
+_poet: herbert_giles
+metadata:
+  birth:
+    era: IS_AD
+    known: KNOWN_YEAR
+    num: 1845
+  death:
+    era: IS_AD
+    known: KNOWN_YEAR
+    num: 1935
+  name: Herbert Giles
+poems:
+- _poem: you_will_die
+  text:
+  - You have coats and robes,
+  - But you do not trail them;
+  - You have chariots and horses.
+  - But you do not ride them.
+  - By and by you will die,
+  - And another will enjoy them.
+  - ''
+  - You have courtyards and halls,
+  - But they are not sprinkled and swept;
+  - You have bells and drums,
+  - But they are not struck.
+  - By and by you will die,
+  - And another will possess them.
+  - ''
+  - You have wine and food;
+  - Why not play daily on your lute,
+  - That you may enjoy yourself now
+  - And lengthen your days?
+  - By and by you will die,
+  - And another will take your place.
+  title: You Will Die

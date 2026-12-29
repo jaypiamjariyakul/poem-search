@@ -1,0 +1,52 @@
+_poet: percy_bysshe_shelley
+metadata:
+  birth:
+    era: IS_AD
+    known: KNOWN_YEAR
+    num: 1792
+  death:
+    era: IS_AD
+    known: KNOWN_YEAR
+    num: 1822
+  name: Percy Bysshe Shelley
+poems:
+- _poem: loves_philosophy
+  text:
+  - The Fountains mingle with the Rivers
+  - And the Rivers with the Oceans,
+  - The winds of Heaven mix forever
+  - With a sweet emotion;
+  - Nothing in the world is single;
+  - All things by a law divine
+  - In one spirit meet and mingle.
+  - Why not I with thine? --
+  - ''
+  - See the mountains kiss high Heaven
+  - And the waves clasp one another;
+  - No sister-flower would be forgiven
+  - If it disdained its brother,
+  - And the sunlight clasps the earth
+  - 'And the moonbeams kiss the sea:'
+  - What is all this sweet work worth
+  - If thou kiss not me?
+  title: Love's Philosophy
+- _poem: to
+  text:
+  - One word is too often profaned
+  - For me to profane it,
+  - One feeling too falsely disdained
+  - For thee to disdain it;
+  - One hope is too like despair
+  - For prudence to smother,
+  - And pity from thee more dear
+  - Than that from another.
+  - ''
+  - I can give not what men call love,
+  - But wilt thou accept not
+  - The worship the heart lifts above
+  - And the Heavens reject not,--
+  - The desire of the moth for the star,
+  - Of the night for the morrow,
+  - The devotion to something afar
+  - From the sphere of our sorrow?
+  title: To----

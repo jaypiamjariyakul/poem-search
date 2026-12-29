@@ -1,0 +1,5 @@
+site/poems.sqlite.gz
+site/meta.json
+site/vendor/
+node_modules/
+__pycache__/

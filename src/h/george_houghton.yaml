@@ -1,0 +1,1311 @@
+_poet: george_houghton
+metadata:
+  birth:
+    era: IS_AD
+    known: KNOWN_YEAR
+    num: 1850
+  death:
+    era: IS_AD
+    known: KNOWN_YEAR
+    num: 1891
+  name: George Houghton
+poems:
+- _poem: ambition
+  text:
+  - The palace with its splendid dome,
+  - That nearest to the sky aspires,
+  - Is first to challenge storms that roam
+  - Above it, and call down their fires.
+  title: Ambition
+- _poem: anniversary_hymn
+  text:
+  - There have been nobler days, my friends,
+  - And ruddier skies than ours,
+  - When men wrought deeds, but God the ends,
+  - And faiths grew into powers.
+  - ''
+  - There have been loftier stations too,
+  - When youths wore souls of men,
+  - Because they had great deeds to do--
+  - Greatness was goodness then.
+  - ''
+  - And prouder destinies have been,
+  - When truth was saved from harm,
+  - Smitten, the miracles of sin
+  - By man's God-muscled arm.
+  - ''
+  - Yet epochs, stations, destinies
+  - Are not mere births of time;
+  - 'Sublimely do what in us lies:'
+  - This is to be sublime!
+  title: Anniversary Hymn
+- _poem: battle_of_the_ford
+  text:
+  - Impression left after listening to story narrated by a French cavalry officer.
+  - ''
+  - Far off the eye could catch the sea aglimmer
+  - Against the west,--now but a shimmer,--
+  - And tremulous, with each wink its line grew dimmer;
+  - ''
+  - Till now a massed-up blur alone remains,
+  - Stabbed through by lightning; pommel and reins
+  - Blooded with sword-thrusts and long trickling stains.
+  - ''
+  - Keen was the crackle of the steady thunder,
+  - Shriller the screaming shot, and under
+  - My horse's hoofs they tore the world asunder.
+  - ''
+  - The lightnings keen! but just above the bridge
+  - Flamed a live furnace, and the ridge
+  - Of tents ran fire, even to the river's edge.
+  - ''
+  - Its current, curdled, dammed the purple tide
+  - With wrecks; the torrent, stupefied,
+  - Shrank from the heroes who down-dropping died.
+  - ''
+  - Night was disguised, an unsunned monster day;
+  - And daybreak, coming, snatched the gray
+  - Smoke muffle, and close hid her face away.
+  title: Battle of the Ford
+- _poem: columbus
+  text:
+  - He failed. He reached to grasp Hesperides,
+  - To track the footsteps of the sun, that flies
+  - Toward some far-western couch, and watch it rise,--
+  - But fell on unknown sand-reefs, chains, disease.
+  - ''
+  - He won. With splendid daring, from the seas'
+  - Hard, niggard fist he plucked the prize,
+  - And gave a virgin world to Europe's eyes,
+  - Where gold-dust choked the streams, and spice the breeze.
+  - ''
+  - He failed fulfillment of the task he planned,
+  - And dropped a weary head on empty hand,
+  - Unconscious of the vaster deed he'd done;
+  - But royal legacy to Ferdinand
+  - 'He left: a key to doorways gilt with sun,--'
+  - And proudest title of "World-father" won!
+  title: Columbus
+- _poem: daisy
+  text:
+  - I gave my little girl back to the daisies,
+  - From them it was that she took her name;
+  - I gave my precious one back to the daisies,
+  - From where they caught their color, she came;
+  - And now, when I look in the face of a daisy,
+  - My little girl's face I see, I see!
+  - My tears, down dropping, with theirs commingle,
+  - And they give my precious one back to me.
+  title: Daisy
+- _poem: dead_cedars
+  text:
+  - By noonday, stranded skeletons they seem,
+  - Of behemoths borne from some far, tropic stream,
+  - In some bright-blossoming period of old;
+  - By moonlight, spectres, with long ghostly hands,
+  - Trenching a magic circle in the sands,
+  - Lest stumbling footstep fire the night with gold.
+  title: Dead Cedars
+- _poem: evening
+  text:
+  - A level sea,
+  - A film of blue
+  - Covering the coast-line;
+  - A sail or two;
+  - ''
+  - A ship asleep
+  - On the offing's breast,
+  - A blood-red ball
+  - Low down in the west;
+  - ''
+  - A poplar perched
+  - High on the hill,
+  - Black 'gainst the crimson,
+  - Stark and still.
+  - ''
+  - Now fades the great ball,--
+  - It was the sun,--
+  - And sky and ocean
+  - Melt into one.
+  - ''
+  - Now the mists, like a tide,
+  - Slowly lift and lift,
+  - Till all the landscape
+  - Is set adrift.
+  title: Evening
+- _poem: four_leaf_clover
+  text:
+  - '"If one find a four-leaf clover"'
+  - (She said, sitting on the grass),
+  - '"He can wish whate''er he likes to,--'
+  - And that wish shall come to pass."
+  - ''
+  - '"Do you say so?" Then down kneeling'
+  - '''Mong the sorrel and cropt grass,'
+  - Looked I for a four-leaf clover
+  - And my wish to come to pass.
+  - ''
+  - Long I searched among the sorrel,
+  - Close beside me she searched too;
+  - Now and then some commonplaces
+  - Broke the silence,--but it grew.
+  - ''
+  - For my heart was full of yearning,
+  - And my mouth of eager words,
+  - But I dared not give them utterance,--
+  - So I hearkened to the birds;
+  - ''
+  - And kept looking, looking, looking,
+  - While beside me she looked too,--
+  - Two bent figures in the twilight,
+  - Green hills paling into blue.
+  - ''
+  - '"Ha! I have one!" "Yes, and wished for?"--'
+  - '"You! and shall it be?" I cried.'
+  - Eyes cast down, she asked demurely,
+  - '"Hath the clover not replied?"'
+  title: Four-Leaf Clover
+- _poem: immortality
+  text:
+  - That alone is august which is gazed upon by the noble,
+  - That alone is gladsome which eyes full of gladness discover;
+  - Night-time is but a name for the darkness man nurtures within him,
+  - Storm but a symbol of sin in a soul that is stained and unshriven.
+  - Act but thine own true part, as He who created hath purposed,
+  - Then are the waters thine, the winds all forces of nature;
+  - Thine too the seasons, their fruits, which they redden but to surrender,
+  - Thine too the years, and thine all time--everlasting and fearless!
+  title: Immortality
+- _poem: longing
+  text:
+  - I hear in the twitter of birds her song,
+  - I hear her step in the rustling grass,
+  - Her laugh on the evening breeze--and I long
+  - To see my Margaret pass.
+  - ''
+  - I see her eyes in the sparkling dew,
+  - Her hair in the tasseled corn, soft fanned,
+  - Her form in the drifting cloud--and I long
+  - To hold my Margaret's hand.
+  - ''
+  - I feel her pulse in the river's flow,
+  - In the summer rain, that drips and drips,
+  - Her breath on the perfumed breeze--and I long
+  - To taste my Margaret's lips!
+  title: Longing
+- _poem: maid_marie
+  text:
+  - Soft sunset kissed the castle court,
+  - And kissed the curtains where she lay;
+  - Listless she looked, while white as milk
+  - Her doves came hovering o'er the bay;
+  - On mantel, bench, and bed they sat,
+  - On cornice-mold and carved stairway,
+  - And cooing sadly, waited still;--
+  - Done was the sweet June day.
+  - ''
+  - Treading their perch with restless feet,
+  - Sore grieved each feathered carrier grew;
+  - Then came the whir of their countless wings
+  - (Save one that to her bosom drew),
+  - While through the lattice and low porch,
+  - Afar into the heavens blue,
+  - Where past the clouds a pathway led,
+  - Bearing her soul they flew.
+  title: Maid Marie
+- _poem: midday
+  text:
+  - A tall, drest elm,
+  - That guards the grindstone's place and helps to sift
+  - The glare and fervor from the midday sun,
+  - When from the meadow comes the glistening scythe
+  - To cool its brilliance with a watery edge,
+  - And tease the ear of the o'erheated day
+  - With its keen rasp, far sounding.
+  title: Midday
+- _poem: niagara
+  text:
+  - Idol I found thee, unfeeling, challenging man but to mock him,
+  - Whispering to one that is weak of voids that are vast and almighty,
+  - Hinting of things heaven-high to one not winged like an eagle,
+  - Telling of changeless parts to a leaflet that reddens to perish;
+  - Ever, as nearer I fared, the mighter, less merciful found thee,
+  - Till, after listening long, I faltered, forlorn and disheartened;
+  - Wearied of ceaseless strife, and yearned for some peaceful seclusion,
+  - Where to the chorusing throng both ear and eye might be shuttered;
+  - Hated the turmoil of life, where sounds that are sweetest are strangled,
+  - And into discord clash those martial measures, that struggling,
+  - Should through the din of the dismalest fight, with quavering echoes,
+  - Nerve the warrior anew, and fire his soul with devotion.
+  title: Niagara
+- _poem: rest
+  text:
+  - I love this old, red house,
+  - Where many a summer night I've lain at ease
+  - Behind that upper window looking east,
+  - And many a midnight willed to ward off sleep,
+  - Preferring the sweet melody of the waves,
+  - More restful.
+  title: Rest
+- _poem: restlessness
+  text:
+  - Weary with waiting, we climb to the hill-tops nearest to heaven,
+  - Find only floating fogs, and air to meagre to nourish;
+  - Seeking the depths of the sea, we drop our plummets and feel them,
+  - Draw them in empty, or yellowed with clay, that melts and tells nothing;
+  - "Forests we thread, wide prairies unfenced, and drench\xE9d morasses,"
+  - Strike, with the fervor of youth, to the heart of the tenantless deserts,
+  - Turn every boulder, still hoping to find beneath them some prophet.--
+  - Find only thistles unsunn'd, green sloth, and passionless creatures.
+  - Youth flitted by us, we faint, then sink in the ruts of our fathers;
+  - Shift as we may with the old beliefs, and beat on our bosoms;
+  - Seek less and hunger less keenly, still sorrow for self and for others,
+  - Striving, by travail and tears, life's deeper meaning to strangle;
+  - Drag from sunset to sunset, too fainting to fear for the morrow,
+  - Suffer, complain of our loads, but catch at their withes as they leave us,
+  - Letting the song-birds escape, perceiving not till they've fluttered,--
+  - Bitterly weeping then, as we watch them die in the distance.
+  - Struggling, we snatch at straws; call out, expecting no answer;
+  - Pray, but without any faith; grow laggard and laugh at our anguish;
+  - Sin, and with wine-cup deadened, scoff at the dread of hereafter,--
+  - And, because all seems lost, besiege Death's doorway with gladness.
+  - Better we had not been, for what is the goal of such striving?
+  - Bubbles that glitter perchance, to burst in thin air as they glitter!
+  - Comets that cleave the night, to leave the night but the darker!
+  - Smudge that bursts into flame, but only in smoke to be smothered!
+  - Out of the gifts of our spring, that only is beautiful counted
+  - Which with the day-dawn breaks bud, and dies ere the dew-drops have left it;
+  - Smiles there are no healthfuler clime, where forms that are fair never perish,
+  - But in a life-giving ether grow fairer with ripening seasons?
+  - Iroquois god, I adore thee, because thou art lasting and mighty,
+  - Turn and gaze at thee, going, as on an all-marvelous vision,
+  - Dread thee, thou art so serene,--but hate thee with hatred most bitter,
+  - Taunter of all who dabble thy foam, and think to discover.
+  title: Restlessness
+- _poem: sandy_hook
+  text:
+  - White sand and cedars; cedars, sand;
+  - Light-houses here and there; a strand
+  - Strewn o'er with driftwood; tangled weeds;
+  - A squad of fish-hawks poised above
+  - The nets, too anxious-eyed to move;
+  - "Flame-flowering cactus; wing\xE9d seeds,"
+  - That on a sea of sunshine lie
+  - Unfanned, save by some butterfly;
+  - A sun now reddening toward the west;--
+  - And under and through all one hears
+  - That mellow voice, old as the years,
+  - The waves' low monotone of unrest.
+  - So wanes the summer afternoon
+  - In drowsy stillness, and the moon
+  - Appears; when sudden, round about
+  - The wind-cocks wheel,--hoarse fog-horns shout
+  - A warning, and in gathering gloom
+  - Against the sea's white anger loom
+  - Tall shapes of wreckers, torch in hand,
+  - Rattling their life-boats down the sand!
+  title: Sandy Hook
+- _poem: scarred
+  text:
+  - Far nobler the sword that is nicked and worn,
+  - Far fairer the flag that is grimy and torn,
+  - Than when, to the battle, fresh they were borne.
+  - ''
+  - He was tried and found true; he stood the test;
+  - '''Neath whirlwinds of doubt, when all the rest'
+  - Crouched down and submitted, he fought best.
+  - ''
+  - There are wounds on his breast that can never be healed,
+  - There are gashes that bleed, and may not be sealed,
+  - But wounded and gashed, he won the field.
+  - ''
+  - And others may dream in their easy-chairs,
+  - And point their white hands to the scars he bears,
+  - But the palm and the laurel are his--not theirs!
+  title: Scarred
+- _poem: the_big_bell
+  text:
+  - A beacon overlooked the shore;
+  - Within a big bell hung;
+  - And three stout men stood at the rope
+  - Whenever it was swung.
+  - ''
+  - In storms and tumults it was heard,
+  - Loud crying through the gloom,
+  - Or at the menace of strange craft,
+  - And fear was in its boom.
+  - ''
+  - It chanced, one day, that to the wharf
+  - Came Esther, Joseph's wife,
+  - And on the wet sand played her boy,
+  - The pearl of Esther's life.
+  - ''
+  - He chased the ripples up and down,
+  - He stoned the swooping birds,
+  - And called upon the tall gray cliff
+  - And made it speak his words.
+  - ''
+  - '"Mamma! mamma!" The woman turned,'
+  - He was not on the beach,--
+  - Green breakers snatched and hurried him
+  - Far out beyond her reach.
+  - ''
+  - She saw his curls; one sob to heaven
+  - The piteous mother sent;
+  - Then struggling up the stony chasm,
+  - Her breathing well-nigh spent,
+  - ''
+  - She sprang within the tower door,
+  - She seized the hempen coil,
+  - And at the dozen shivering peals
+  - Each laborer left his toil.
+  - ''
+  - '"O woe is me! O grievous woe!"'
+  - The booming message rang,
+  - '"Oh! hasten, yeoman! Woe is me!"'
+  - It cried,--"Clang-clang, clang-clang!"
+  - ''
+  - They placed the boy safe in her arms,
+  - And still the big bell hummed;
+  - And Joseph bore them to his home,
+  - Before the bell was dumbed.
+  - ''
+  - The tower still stands beside the sea;
+  - Within, the bell is hung;
+  - But never yet hath man been known
+  - Who waked its mighty tongue.
+  title: The Big Bell
+- _poem: the_black_boars
+  text:
+  - I
+  - ''
+  - The Black Boars crouch, a huddling pile,
+  - Without York-Harbor half a mile;
+  - And there, at ebbing of the tides,
+  - They wallow, sunning their shaggy sides,
+  - And pant and grumble all the while.
+  - ''
+  - About them the flat sea is broke,
+  - And fleecy foam-clouds, white like smoke,
+  - Lift heavenward and then landward drift
+  - Athwart the meadow, where they sift
+  - Soft rain o'er the driver and his yoke.
+  - ''
+  - '"Wh-hoish! my beauties!" Martin said,'
+  - '"Cheer up, my bonny one; courage, Ned!'
+  - Another hour is all I ask,
+  - But we must haste to end our task,--
+  - For the Boars bode storm ere day be dead."
+  - ''
+  - Far down the river, beyond the bridge,
+  - Ruth caught their grunting, but a ridge
+  - Of yellow sand-dunes hid the view;
+  - Blue sky she saw, and sunshine, too,
+  - That laughed on her flowering window-ledge.
+  - ''
+  - Work-weary she arose, pushed back
+  - Her girlish ringlets thick and black,
+  - And peering 'neath one shading hand,
+  - Perceived upon the river sand
+  - Her Elsie's barrow and small track.
+  - ''
+  - The tall clock told that it grew late;
+  - Once more she twirled her wheel of fate;
+  - The soft wool stretched and brake in two,
+  - The kitten caught it as it flew,--
+  - And chiding her, Ruth sought the gate.
+  - ''
+  - The sea lay motionless; afar
+  - White smacks were tacking toward the bar;
+  - Adown the hill filed home-bound herds;
+  - She watched a few fast-flying birds,
+  - And following, missed the evening star.
+  - ''
+  - With sudden creak of the weather-vane,
+  - Wind-scuds, with gray squalls in their train,
+  - Came flocking from the misty south,
+  - Throwing a gloom o'er the harbor mouth,--
+  - A half-felt fear throbbed through her brain.
+  - ''
+  - The river was still a line of light,
+  - Unflecked save by one dory's flight,
+  - That toward the darkened offing sped;
+  - '"Thank God!" the mother fondly said,'
+  - '"It''s none of mine helms that boat tonight!"'
+  - ''
+  - For suddenly it seemed to her
+  - As if the Black Boars nearer were;
+  - A sound of laughter wandered by,
+  - And echoed back a low, sad cry,
+  - That sighed in the poplars, now astir.
+  - ''
+  - II
+  - ''
+  - Now Martin from the meadow strode,
+  - His oxen bent 'neath their clover load;
+  - Big rain-drops pattered on the barn,
+  - From the spinning-wheel trailed tangled yarn,--
+  - He called, then sauntered to the road.
+  - ''
+  - Down dropped night's curtains; hand in hand
+  - Roamed floods of the air and sea and land;
+  - And by the lightning's fitful glows
+  - Stalked from the sea huge, hooded rows
+  - Of breakers, thundering up the strand.
+  - ''
+  - III
+  - ''
+  - Snarled, drifting lily-pads still told
+  - An ebbing tide, and on it rolled
+  - A boat, Ruth tugging at the oars,--
+  - Too late she gave ear to the Boars,
+  - And pierced the treachery they foretold.
+  - ''
+  - Each wind-blast bore the name she cried;
+  - The wreckers from the shore descried
+  - Her ghostly figure, and were afraid,
+  - 'For to each other low thy said:'
+  - '"The Boar-King claims tonight a bride!"'
+  - ''
+  - The pounding surf now sounds more near;
+  - Her straining eyes in the gloom austere
+  - Shape flitting pairs of eyeballs bright,
+  - And rude, rough hands from left and right
+  - Her garments plucking, first wake fear.
+  - ''
+  - The swamping boat now rolls, now flies,
+  - A shuttlecock between sea and skies;
+  - And toppling giddily in air,
+  - Below she sees the wild Boars' lair,
+  - And looks straight into their bloodshot eyes.
+  - ''
+  - IV
+  - ''
+  - Gray broke the drizzly dawn, and found
+  - Full half the sleepless town's-folk bound
+  - Along the streaming ocean front,
+  - Some wading, some in skiff or punt,
+  - Searching the sand and the marshes drowned.
+  - ''
+  - 'Sad was the scene it woke to show:'
+  - Two shattered boats by the Boars crushed low;
+  - The father, stricken, found them there,--
+  - Like silkweed shone the tangled hair
+  - That bound together their breasts of snow.
+  title: The Black Boars
+- _poem: the_carpenter
+  text:
+  - I
+  - ''
+  - I'm sad, I'm sad, for the joy I had
+  - Is wrecked like a craft in mid-sea;
+  - It's strange, but suddenly youth's fond hope
+  - Seems lost forever to me.
+  - ''
+  - Oho! how slow the shavings go;
+  - But let me do what I can,--
+  - For man, for man was meant for labor,
+  - And labor was meant for man.
+  - ''
+  - II
+  - ''
+  - I'm glad, I'm glad, for the grief I had
+  - Has blown like a cloud away;
+  - My heart, my plane, let us laugh together,
+  - For night has bloomed into day.
+  - ''
+  - Hi, hi! how spry the shavings fly!
+  - I'll work as well as I can,--
+  - For man, for man was meant for labor,
+  - And labor was meant for man.
+  - ''
+  - III
+  - ''
+  - O, weary the hour that ushers toil,
+  - And heavy the moan of the plane,
+  - When labor is not the labor of love,
+  - And can be never again.
+  - ''
+  - Oho! how slow the shavings go;
+  - But let us do what we can,--
+  - For man, for man was meant for labor,
+  - And labor was meant for man.
+  - ''
+  - IV
+  - ''
+  - But light is endeavor that hath a heart;
+  - O, sweet those sunshiny days,
+  - When every bird-call carols of hope,
+  - And joy speaks a thousand ways.
+  - ''
+  - Hi, hi! how spry the shavings fly!
+  - I'll work as well as I can,--
+  - For man, for man was meant for labor,
+  - And labor was meant for man.
+  title: The Carpenter
+- _poem: the_gateway
+  text:
+  - A Vacation Episode
+  - ''
+  - We crossed the pasture-land together,
+  - I knew that now my time drew near,
+  - And hastened, longing for the moment,
+  - Yet lingering, holding back in fear.
+  - ''
+  - I wished the sunshine would not flicker
+  - Across the river in my eyes;
+  - Then hers she shaded with her bonnet--
+  - How could I talk through that disguise!
+  - ''
+  - I wished the catbird would not whistle,
+  - I paused till he grew tired and still;
+  - And then the frogs took up the music,
+  - And lambs came bleating from the hill.
+  - ''
+  - Now all was silent; in the stubble
+  - The crickets even held their peace;
+  - But yet I waited, wishing only
+  - That all the crickets would not cease.
+  - ''
+  - I saw the gateway as we neared it,
+  - I shaped my mouth and formed the word,
+  - When from her bonnet, bent demurely,
+  - A little laugh I thought I heard.
+  - ''
+  - A ploughboy passing, smiled and nodded,
+  - I bit my lip and blushed for shame;
+  - Then stooped to pick a blood-red berry,--
+  - '''Twas sour, and speechless I became.'
+  - ''
+  - I leaned upon the bars; she fluttered
+  - A farewell signal back to me;
+  - I turned, I staggered from the roadway,--
+  - Gray fog came drifting from the sea.
+  title: The Gateway
+- _poem: the_handsel_ring
+  text:
+  - '"Here, O lily-white lady mine,'
+  - Here by thy warrior sire's own shrine,
+  - Handsel I thee by this golden sign,
+  - This sunshiny thing."
+  - ''
+  - Weeping she reached her hand so slim,
+  - Smiled, though her eyes were wet and dim,
+  - 'Saying: "I swear, by Heaven, by him,'
+  - And by this handsel ring!"
+  - ''
+  - But as she bended her eyes abashed,
+  - Out of his fingers the jewel flashed,
+  - On the gray flags of the kirk it clashed,
+  - That treacherous thing;
+  - ''
+  - Clashed and bounded, and circled, and sped,
+  - Till through a crevice it flamed and fled,--
+  - Down in the tomb of the knightly dead
+  - Darted the handsel ring.
+  - ''
+  - '"Matters not, darling! Ere day be o''er,'
+  - Goldsmiths shall forge for thy hands a score;
+  - Let not thy heart be harried and sore;
+  - For a little thing!"
+  - ''
+  - '"Nay! but behold what broodeth there!'
+  - See the cold sheen of his silvery hair!
+  - Look how his eyeballs roll and stare,
+  - Seeking thy handsel ring!"
+  - ''
+  - '"I see nothing, my precious, my own!'
+  - '''T is a black vision that sorrow hath sown;'
+  - Haste, let us hence, for dark it hath grown,
+  - And moths are on wing."
+  - ''
+  - '"Nay, but his shrunken fist, behold,'
+  - Looses his lance-hilt and scatters the mold!
+  - What is that his long fingers hold?
+  - Christ! 't is our handsel ring!"
+  - ''
+  - And when the bridegroom bends over her,
+  - Neither the lips nor the eyelids stir;
+  - Naught to her, now, but music and myrrh,--
+  - Needless his handsel ring.
+  title: The Handsel Ring
+- _poem: the_harper
+  text:
+  - No wonder, harp, thou likest well to lie
+  - Thus nestled to her bosom;--so would I!
+  - No wonder thy soft, rapturous undertone,
+  - When her flushed cheek creeps nearer to thine own!
+  - No wonder her white buskin and lithe thigh
+  - Thrill thee from head to heel with half-drawn sigh;
+  - And that whene'er her hands caress thy breast,
+  - Thou sendest forth a shudder of unrest!
+  - No wonder that whene'er thou leanest nearer,
+  - Thou singest ever louder, ever clearer,--
+  - Now laughing, while a smile lights up her lips,
+  - Now weeping, while a tear-drop from her slips;
+  - And then, from very ecstasy, again
+  - Breakest to laughter--half delight, half pain,
+  - Which ripples to each listener and awakes
+  - That boyhood glee that Time too soon o'ertakes,--
+  - But then, like all our glee, before it flies
+  - Strikes on the thorn beneath the rose, and dies.
+  - No wonder, passionate harp, thou lov'st to lie
+  - Half buried on her bosom;--so would I!
+  title: The Harper
+- _poem: the_manor_lord
+  text:
+  - Beside the landsman knelt a dame,
+  - And slowly pushed the pages o'er;
+  - Still by the hearthfire's spending flame
+  - She waited, while a hollow roar
+  - Came from the chimney, and the breath
+  - Of twice seven hounds upon the floor;
+  - And save the old man's labored moan,
+  - The night had no sound more.
+  - ''
+  - The fire flickered; with a start
+  - The master hound upflung his head;
+  - Sudden he whined, when with one spring
+  - Each hunter bounded from his bed,--
+  - And through rent blind and bolted door
+  - All voiceless every creature fled;
+  - 'The blinking watcher closed her book:'
+  - '"Amen, our lord is dead!"'
+  title: The Manor Lord
+- _poem: the_mummy_and_the_rose
+  text:
+  - On a picture by F. S. Church, representing a mummy's head contrasted with a rose
+    bloom.
+  - ''
+  - Grim contrast! 'Gainst a background weird as night,
+  - A mummy's head, with smirking jaws apart,
+  - And cerements of coarse linen clasping tight
+  - Its snaky locks, that seem to writhe and dart.
+  - ''
+  - Before it, smiling, flushed with recent flight
+  - (For Morning wore it near her throbbing heart),
+  - Each crumpled petal dewy yet, and bright,
+  - A half-blown rose!--Thy pulses well may start!
+  - ''
+  - 'Profane, almost, the fancy thus confessed:'
+  - This fragile thing, like gauntlet girt with lace,
+  - Flung in the withered cheek of Time,--sad jest;
+  - And sorrier still, that this lean, lecherous face
+  - So close to blushing innocence should slip,--
+  - Dead Past and Maiden Present lip to lip!
+  title: The Mummy and the Rose
+- _poem: the_nest_in_the_haw
+  text:
+  - I
+  - ''
+  - A haw, with branches of bloom;
+  - And a bird on the topmost,
+  - Sitting and swinging,
+  - And merrily singing,--
+  - O'er all the sunshiny meadow
+  - Her glad music flinging.
+  - ''
+  - II
+  - ''
+  - A brook is under the haw,
+  - With pads and white blossoms;
+  - And eddying, curling,
+  - It gives them a twirling,
+  - And half drowns the tender white lilies
+  - With foaming and whirling.
+  - ''
+  - III
+  - ''
+  - But out of the brook there slides
+  - A serpent gold-crested;
+  - Star-bright are his eyes,
+  - But his lips are lies,--
+  - He spoils the nest of the redbreast,
+  - And wounded she flies.
+  title: The Nest in the Haw
+- _poem: the_reaper
+  text:
+  - The wheat-stalks are heavy and white,
+  - They slant beside the wall,
+  - And lean against each other,
+  - Lest they should faint and fall.
+  - ''
+  - Beneath them the poppies crouch,
+  - Knee-deep in their crimson bloom,
+  - And partridge and shuffling woodchuck
+  - Glide shyly into the gloom.
+  - ''
+  - Among them the brown bee strays,
+  - Oft stops to feed his fill,
+  - And bears his burden of sweetness
+  - Homeward over the hill.
+  - ''
+  - And over them, to and fro,
+  - The yellow butterfly wheels,
+  - Then, catching a flash of sunshine,
+  - Wafts it across the fields.
+  - ''
+  - The reaper leans on his scythe,
+  - And watches the river flow,
+  - He watches a boat on its bosom,
+  - And the rowers as they row.
+  - ''
+  - His hopes are part of its freight,
+  - And, gazing with misty eyes,
+  - A tempest of sudden ruin
+  - Drives through the darkened skies.
+  - ''
+  - For the reaping time has come,
+  - And waiting the reaper stands,
+  - But the running river snatches
+  - The harvest from his hands.
+  title: The Reaper
+- _poem: the_red_rider
+  text:
+  - They fetched the fierce pretender
+  - A captive to King Thorald's hall,
+  - And king and all his courtier train
+  - Were merrymaking at his fall.
+  - ''
+  - '"How now, ye spurred Red Rider!'
+  - Where now thine iron-pointed pen,
+  - That wrote such royal promises
+  - To tempt my swords and serving men!
+  - ''
+  - '"Write now thy name, Red Rider,'
+  - Upon the face of this fair wall,
+  - That these my guests may drink thy health,
+  - Whene'er they gather in my hall."
+  - ''
+  - Then straightway to the dais
+  - The knight approached with kingly stride,
+  - And from its scabbard snatched the blade
+  - That sparkled by King Thorald's side.
+  - ''
+  - None stirred; death-still the chamber;
+  - Till leapt a shriek from every part,
+  - As to the hilt the stranger thrust
+  - The dagger, nigh his own hot heart.
+  - ''
+  - And smearing then his finger
+  - From off the dripping, gory thing,
+  - He scrawled across the marble wall
+  - 'These words of scarlet: "Eckhart, King."'
+  - ''
+  - '''T was written, and close wrapping'
+  - His soldier's cloak about his face,
+  - He tottered to his brother's throne,--
+  - Then fell--and fear fell on the place.
+  - ''
+  - And prone were all the people,
+  - While shrill the queen and jester cried;--
+  - For claimant-king, king-claimant, both,
+  - That fatal festal night had died.
+  title: The Red Rider
+- _poem: the_seashore
+  text:
+  - To sit on the sand and read fine tales,
+  - To follow the slant of the whitened sails,
+  - And the clouds, to the south of the harbor's mouth,
+  - That shift and drift like a shoal of whales.
+  - ''
+  - To watch the waves as they kiss the land,
+  - To catch their foam in one's hollow hand,
+  - To hold it and feel the cool drops steal
+  - Through all one's being as through dry sand.
+  - ''
+  - To laugh with the boys who know nothing of care,
+  - To drift with their skiffs, nobody knows where,
+  - Till, drunken with day-dreams, life's mystery seems
+  - Dissolved in the wine of the slumberous air.
+  - ''
+  - The breeze is soft as the breath of a fan,
+  - But it faints on cheeks that are thin and wan,--
+  - Too thin for the heart's rill ever to fill,
+  - Too pale for the sunshine ever to tan.
+  - ''
+  - Land, ocean, and air--the sun declines,
+  - And twilight, with soft pink fingers, twines
+  - A woof of the three, till one can scarce see
+  - The bound 'tween things earthly and things divine.
+  - ''
+  - Ye fairy ships, and ye ships of air,
+  - That trail with my thoughts beyond life's care,--
+  - With canvas like milk, and sheets of silk,
+  - Stoop down, and I'll sail with thee anywhere!
+  title: The Sea-Shore
+- _poem: the_shepherdess
+  text:
+  - A hill of heather 'gainst a yellow sky;
+  - And on its top, as on a buttress high,
+  - A shape, a moving form, from rock to rock
+  - With hands uplifted leading home the flock.
+  - ''
+  - As on the living picture wends its way,
+  - A silhouette upon the fading day,
+  - The figure stops, and one by one, aright,
+  - The sheep pass by, and downward, out of sight.
+  - ''
+  - And after them the figure follows down,
+  - Grows short and shorter, till the heather brown
+  - Alone is left, and one uplifted hand,--
+  - Then purple twilight covers up the land.
+  title: The Shepherdess
+- _poem: the_summer_storm
+  text:
+  - In a scurry of clouds
+  - Sudden day fell,
+  - What ho! ye swallows!
+  - All is not well.
+  - ''
+  - With broken flights
+  - They wheel through the sky,
+  - And sea-gulls, wailing,
+  - Go hurrying by.
+  - ''
+  - Up to the bars
+  - The cattle fare,
+  - And cries from the sheep-cote
+  - Fill all the air.
+  - ''
+  - O'er the frightened sea
+  - The storm-cloud leaps,
+  - And its shadow behind
+  - Like a garment sweeps.
+  - ''
+  - The slant rain beats
+  - The sea into froth,
+  - The hoarse winds have left
+  - Their home in the north.
+  - ''
+  - High over the beach
+  - Blows white foam-sleet,
+  - On gray rock-walls
+  - The green tides beat.
+  - ''
+  - The reef is drowned,
+  - Boone Light is wiped out;
+  - '"It comes! it comes!"'
+  - The women-folk shout.
+  - ''
+  - Now all is blotted,
+  - The world is no more,--
+  - But water, and wind,
+  - And the sea's uproar.
+  title: The Summer Storm
+- _poem: the_three_poplars
+  text:
+  - A picture from Normandy.
+  - ''
+  - Three of them--lithe Lombard poplars--
+  - Stand half wading in the brook,
+  - And stoop to hold it like a mirror,
+  - O'er which they lean and look.
+  - ''
+  - Lonely, maybe--not unlikely!
+  - Level is that Norman reach;
+  - Full three good leagues it westward stretches,
+  - Then dips into sand-beach.
+  - ''
+  - Far to southward, far to northward,
+  - Shine the grain-fields, gold and green,
+  - That pant beneath the summer noonday;
+  - The Vire road shines between.
+  - ''
+  - Poppies, red like living embers,
+  - Burn among the ripened wheat;
+  - And butterflies, above the corn-flowers,
+  - Like sparks fly, vivid, fleet.
+  - ''
+  - Far to eastward, the horizon
+  - Lifts into a ridge of blue--
+  - There lie the hills, and just below them
+  - A minster looms up too.
+  - ''
+  - Now the noon, with poppies drunken,
+  - Down its heavy head hath laid;
+  - Barley reapers, prone, are napping
+  - Beneath their sheaves new-made.
+  - ''
+  - And the three trees, dozing, dreaming,
+  - Taste again Italian skies,
+  - Flooding the land so full of sunlight
+  - That every shadow dies.
+  - ''
+  - Suddenly there comes a whisper
+  - That the sea, portentous, sends;
+  - The stillness all at once grows solemn--
+  - A hush of death descends.
+  - ''
+  - Dim upon the far horizon,
+  - Lo, the wheat-fields shimmer white;
+  - They lift and drop, they flash and darken,
+  - Like billowy seas of light.
+  - ''
+  - Vineyards sway, and bean and hop-fields
+  - Kneel before some unseen power;
+  - A horseman, posting down the highway,
+  - Builds up a dusty tower.
+  - ''
+  - Swift, across the meadows sweeping,
+  - Nears the tide and neareth still;
+  - It smites the brook, and breaks its mirror,--
+  - It is the wind's fierce will!
+  - ''
+  - Just behind, rain chariots follow,
+  - Heavy-wheeled they rush and roll,
+  - Approaching ever nearer, nearer,--
+  - Fear lends the trees a soul.
+  - ''
+  - Wheat, down-thrown, is trampled under
+  - As though smitten by a flail;
+  - And wild, with slim white arms embracing,
+  - The poplars turn death-pale.
+  title: The Three Poplars
+- _poem: the_tzigans_pot
+  text:
+  - I
+  - ''
+  - I am the Tzigans' pot;
+  - I have come from a far-away no-man's-land,
+  - Hung heavy in many a swarthy hand,
+  - The homeless mate of a hearthless race,
+  - Who, as they wander from place to place,
+  - Still cling to their Tzigans' pot.
+  - ''
+  - II
+  - ''
+  - I am the Tzigans' pot;
+  - When daylight fades into dusk and damp,
+  - I help the womenfolk cheer the camp
+  - With my brushwood fire, whose friendly glow
+  - Soon brightens the boughs and the faces below
+  - That circle the bubbling pot.
+  - ''
+  - III
+  - ''
+  - I am the Tzigans' pot;
+  - That many a boisterous noon hath known,
+  - When bitter the sleety blasts have blown,
+  - When frosty feet have crept close to mine,
+  - And children's voices, chilled to a whine,
+  - Have blest the warm Tzigans' pot.
+  - ''
+  - IV
+  - ''
+  - I am a Tzigans' pot,
+  - And dreary daybreaks remember too,
+  - When mouths were many and leeks were few;
+  - But never, while I'd a gourdful still,
+  - Was any who hungered refused his fill
+  - By the rover, the Tzigans' pot.
+  title: The Tzigans' Pot
+- _poem: the_winter_court_at_nidaros
+  text:
+  - Long were the night-times on that slip of shore,
+  - Hedged in on one hand by the snow-capped hills,
+  - And to the westward by the main, upheaved
+  - And hillocky, that walled them from the world.
+  - ''
+  - Now Magnus, clept the Proper, best of men,
+  - On shoulders broad bore up the royal red
+  - In streeted Nidaros,--a peaceful man,
+  - More proud to be a father than a king;
+  - And he, content to see his people glad,
+  - With rubicond, round face--a smiling sun,--
+  - Made them the more so.
+  - ''
+  - Yet would seasons fall
+  - When even pampered sloth grew wearisome;
+  - When for long time the north-glow's dream of day,
+  - By snow-wrack fenced and ever thickening fog,
+  - Left heaven free race-course for the hurricane,
+  - When from the smoking surface of the sea
+  - The gypsy lanterns of the moor-ild fled,
+  - And flickering went out; and tardily
+  - The moonless nights dragged into sunless days,--
+  - Each night so like its mates in heaviness
+  - And each succeeding day so like the night,
+  - That to the yawning world of Nidaros
+  - The slowly trickling sand-glass on the shelf
+  - Seemed clogged in the throat, and the black bat of Time
+  - Clipt of its wings.
+  - ''
+  - Oft in such straits as this,
+  - Like a barred dungeon-keep became the court,--
+  - Each kaemper prisoned by his own camp-fire,
+  - Each skipper all too safely left astrand,
+  - Each huntsman to his own hole bayed and barked
+  - By wolf-packs, famine-driven from the hills.
+  - Then, ever watchful, down upon them charged
+  - The Spirit of Unrest, the Quarrelsome,
+  - Sloth's ever-ready handmaid,--locks unkempt,
+  - Tempests of passion in her eyes,--who sprang
+  - With easy stride across that steed untamed,
+  - The roaring North-Wind, fretting his white flanks
+  - With bony thigh, and heel, and willowy scourge,--
+  - And dropt into their midst. Unwelcome guest,
+  - She pushed unbidden to their banquet-hall;
+  - And, planted ghostlike at the upper board,
+  - A hollow-eyed and scowling seneschal,
+  - Sucked the light breath of wick and smoking brand,
+  - Unspiced the dishes, turned to dissonance
+  - The flourish of the trumpet that foretold
+  - Each change of platter; and from every mouth,
+  - Though full-fed and with laughter puckered, stole
+  - All mirth and mask of it.
+  - ''
+  - But ever then
+  - Ere hate of fellowship and hate of all
+  - Had time to mutter into voiced complaint
+  - And thrust its clamor to the royal ear,
+  - Would Magnus read it ambushed in the eye
+  - ANd torpid tongue, and ready-witted speed
+  - Slim pages to each chamber of his house,
+  - Proclaiming, "Vesper being rung this night,
+  - We will to guest-hall, and the skald shall sound
+  - The masterful exploits of Harold's days;"
+  - Or "Lady Valborg's lips, by song-craft stirred,
+  - Have to her harp a tender ballad taught;"
+  - Or "He of Flanders with his jugglery
+  - Shall play the herbrest and astound our ears;"
+  - Or "With us lodge we a far-traveled guest,
+  - Late from our neighbor isle of Angle-Land,
+  - Whose tales of the last tournay, warming us,
+  - Shall deck with summer-glow our dingy walls,
+  - Shall filch from each all thought of present ill,
+  - Kindle the tinder of each ashen cheek,
+  - And with a youngling's ardor kiss away
+  - The frown from every forehead."
+  - ''
+  - Then post-haste
+  - Throughout the skali, honeycombed and vast,--
+  - Itself a petty realm, shorn from the rest
+  - By stress of weather,--with light pattering feet
+  - And tongues untethered would the pages flit,
+  - Coursing the windy flights and passage-ways,
+  - Pushing unheralded in every room,
+  - E'en ladies' bower, their tossing yellow hair;
+  - And summer would steal back to darkened eyes,
+  - And yawns and sighs to ready laughter yield.
+  - ''
+  - Thus, one mid-winter time, when sleet and frost
+  - Beleaguering the palace-prison walls,
+  - So closely sat that few had ventured forth
+  - For a full sennight, ran the welcome word.
+  - Promptly the meal was served, the vesper chimed,
+  - The praying priest cut short his "Amen,"
+  - And the long guest-hall thronged to furthest bench
+  - By all the household, ringed in babbling groups
+  - About the bonfires, roaring down their midst.
+  - ''
+  - 'Knight, squire, and house-carle sat as equals here:'
+  - Some backward swaying, propt upon one arm,
+  - Scanning the pictured carpets on the walls;
+  - Some burying pale cheeks between both fists
+  - To follow those that gamed; still more with bairn
+  - Or goodwife at their sides, or favorite hound;
+  - While some, bow-backed, unruffled hugged their knees,
+  - And leaned to listen for the twentieth time
+  - To some spent tale. And though impatient all,
+  - Each suddenly found much that must be said,--
+  - For time being afield, like pack unleashed
+  - All sped to join the chase, tongues running wild;
+  - And whether rat or roebuck were the quest
+  - Mattered but little.
+  - ''
+  - Garrulous the hour
+  - Ere from the threshold of the royal rooms
+  - Swept in the court and courtiers; whereupon
+  - With much ado of bench and buskined foot,
+  - Crushing sweet odor from the cedar sprays,
+  - All else arose; and the high-constable
+  - With staff of office overtopped the din,
+  - 'Sounding the salutation: "Hail, all hail!'
+  - Hail to King Magnus! and our new-come guest!"
+  - ''
+  - Whereto, with mighty echo, as of billows
+  - That storm a rock-walled shore, adown the hall
+  - 'Resounded the fair words of welcome: "Hail!'
+  - Hail to King Magnus! and our new-come guest!"
+  title: The Winter Court at Nidaros
+- _poem: the_witch_of_york
+  text:
+  - Up o'er the hill and broken wall
+  - There stole a weird form, bent but tall;
+  - And softly through our unlatched door
+  - She crept unbidden, and before
+  - The hearth-fire crouching, gazed upon us all.
+  - ''
+  - All looked, none spake; the chimney sighed;
+  - The cat mewed drearily and tried
+  - To go but could not; close and dim
+  - The room became, and ghastly grim
+  - The ghosts that fell on us and multiplied.
+  - ''
+  - We heard the gusts ride through the pines,
+  - We heard them twist from the trellised vines
+  - The bean-blows; and the scowling west
+  - Sent up a growl of hoarse unrest,
+  - As of some hungry beast that frets and whines.
+  - ''
+  - Lean spectres seemed to spur the wind,
+  - Weird doubts and fancies stormed the mind,
+  - And doubt is fear, and what is fear
+  - But anguish!--"Say! what lurketh near?
+  - Shall our tomorrow cruel prove, or kind?"
+  - ''
+  - Then from her breast the creature drew
+  - Her fate-pack; moodily she blew
+  - And deftly shuffled black with red;
+  - Till Esther gaped and whispering said
+  - To Robert, "One would think she thought she knew."
+  - ''
+  - Whereat, the eyes of the woman-witch
+  - First sparkled, then grew black as pitch;
+  - We shivered at her evil look,
+  - Her ear-rings in the glamour shook,
+  - And we could see her neck-cords writhe and twitch.
+  - ''
+  - The low clouds huddled overhead
+  - In black disorder; on the shed
+  - We watched the sunshine, charging, beat
+  - 'Them back, then struggle and retreat:'
+  - '"Come, woman, come! ''t will soon be time for bed!"'
+  - ''
+  - She passed the pack; the maiden broke
+  - 'It into three; then Robert spoke:'
+  - '"Tell, mother, this my sister''s fate."'
+  - The woman only muttered, "Wait!"
+  - And silent, fanned the embers into smoke.
+  - ''
+  - The dim light lit the topmost card,
+  - She looked upon it long and hard,
+  - Then peering through her grisly brow
+  - Glared upward at the girl--"Now, now,
+  - Will I unlock my lips; mind you each card!
+  - ''
+  - '"Ace hearts: sole child, and of love''s bed;'
+  - 'A spade twice next: both parents dead;'
+  - Black tenners twice in turn--beware!
+  - Though comely shaped, thy features fair,
+  - Thy feet in snares I see, webs round thy head.
+  - ''
+  - '"No sister thou!--black seven: no kin;'
+  - Aha! queen clover, treacherous then!
+  - Well may thy pouting mouth turn pale,
+  - Within a deuce, beneath swollen sail
+  - Thou fliest from some sorrow or some sin.
+  - ''
+  - '"The second deal holds more. Still pain!'
+  - "Within a tr\xE9s behold thy stain"
+  - A smoke to blur and blind the skies,
+  - A fire kindled, that thine eyes
+  - May quench not though they should dissolve as rain.
+  - ''
+  - '"Black still and clover: in a one'
+  - A coffin; now third deal, and done.
+  - 'Hearts six, and dabbled o''er with red:'
+  - Within that space thy wooer dead;
+  - 'Spades seven: to thee are left seven years to run."'
+  - ''
+  - Aghast we stood; she spake no more,
+  - But flung the cards across the floor,
+  - And up the yawning chimney's throat,
+  - With wind-rush and one thunder note,
+  - She swept.--We looked, and saw the buttoned door.
+  - ''
+  - We heard the swallows cry and call,
+  - Then late, the storm's long looked-for brawl;
+  - And louder, shriller than the last,
+  - Up through the cavernous flue one blast
+  - Sucked flame and fuel, cat and cards,--and all!
+  title: The Witch of York
+- _poem: wynhilda
+  text:
+  - I
+  - ''
+  - Thou shalt not whimper, daughter mine!
+  - No selfish season this for sighs!
+  - There are kine to milk, and paths to be digged,
+  - And the hind--hear how it grieves and cries!
+  - Fresh snow on the roof-tree lieth thick,
+  - Still heavy the drifts weigh down the skies;
+  - This be a day to do and dare,--
+  - Then up, Wynhilda,--dry thine eyes!
+  - ''
+  - II
+  - ''
+  - It's not from the handwork I hold back,
+  - It's not for frost I fret and weep;
+  - My fingers are willing,--but faith grows faint,--
+  - O prithee, mother, let me sleep!
+  - ''
+  - III
+  - ''
+  - Weak words, thy words, Wynhilda mine!
+  - These days, bear-fierce, must hearts be dead;
+  - Though Edwald sleep face-down tonight,
+  - And firebrand show his bosom red
+  - With axe and war-bill, vain by tears!
+  - This morn's no morn to hang the head;
+  - Our clansman's woe is our common woe,--
+  - And death were his proudest marriage-bed!
+  - ''
+  - IV
+  - ''
+  - Nay, stay thy chiding, mother mine!
+  - I've flown this night to the field, rock-girt;
+  - I weep, but not for Edwald slain,--
+  - A caitiff he skulked, alone unhurt!
+  title: Wynhilda
+- _poem: yesterday
+  text:
+  - While King Karl at midnight feasted,
+  - Sudden, springing from his chair,
+  - With clenched hand he smote his forehead,
+  - Wailing, "Lost! beyond repair!"
+  - ''
+  - '"Nay, my lord," his courtiers answered,'
+  - '"Do but name your royal will,'
+  - Serried spears and flashing banners
+  - Shall command the Meuse stand still!"
+  - ''
+  - '"Nay again!" the pale king stammered,'
+  - While still clanged the cloister bell,
+  - '''Lost, beyond all snares most cunning!'
+  - Hear'st thou not its good-bye knell?
+  - ''
+  - '"All my bow-men and my stallions,'
+  - "All my fleet of beak\xE9d ships,"
+  - Powerless are to fetch or find it
+  - When, as now, the treasure slips;
+  - ''
+  - All the marble in my quarries,
+  - All my barley, sack on sack,
+  - All my crowns of crusted jewels
+  - Cannot buy the bounty back!"
+  title: Yesterday
+- _poem: york_harbor
+  text:
+  - Below this spire, a town,
+  - Where, truant from the city dials, come
+  - The lazy hours to lose themselves in dreams
+  - And sweet forgetfulness of summer heat;
+  - An idle sort of place, where all day long
+  - It seems like evening with the day's work done,
+  - Where men haste not, because there is no haste,
+  - And toil but little, for they've little need;
+  - A restful corner, where the August breeze,
+  - From softly listening, finger on the lip,
+  - At length from listlessness falls fast asleep,
+  - Till there is no sound heard save, now and then,
+  - Low thunder of a wagon on the bridge,
+  - Some shrill cicada from his citadel
+  - Beneath a thistle, challenging the noon,
+  - The whet of scythe and heavy hoist of sail,
+  - The dip of unseen oars, monotonous,
+  - And softly breathing waves that doze below,
+  - Too weak to more than turn themselves, complain,
+  - And doze again.
+  title: York-Harbor

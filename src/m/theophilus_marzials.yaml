@@ -1,0 +1,130 @@
+_poet: theophilus_marzials
+metadata:
+  birth:
+    era: IS_AD
+    known: KNOWN_YEAR
+    num: 1850
+  death:
+    era: IS_AD
+    known: KNOWN_YEAR
+    num: 1920
+  name: Theophilus Marzials
+poems:
+- _poem: a_nightpiece
+  text:
+  - Endymion sleeps along the distant hills,
+  - Calm in the cool clear kissing of the moon,
+  - That all the far deep night with one long loving fills
+  - And crystal light,
+  - And silver shakes and spills,
+  - Where down the smooth sward-slopes a runnel trills
+  - Like green bemolten jewels; and the squills,
+  - A starting here and there in slender height,
+  - Tremble like twinkling stars with dew-drop light
+  - Along his neck, where, lost in slumbering,
+  - His sleep-slack finger ever curbs the string,
+  - And bends his shepherd-had enclosing tight
+  - His comely head; while in the silent night,
+  - There at his fair foot white
+  - Just slipt unheeding from his sandal-shoon,
+  - Two blooms on one tall straight narcissus bend to left and right,
+  - White in the silver moon,
+  - And whisper a love-tune.
+  - ''
+  - Under thy window in the dank grass deep
+  - I've laid me down a-thinking, love, of thee;
+  - The slim bell flowers and bending blades around me creep,
+  - And overhead,
+  - You lie, my love, asleep!
+  - To sleep have I come hither, but to sleep
+  - Unknown to thee or any; for in trill and cheep
+  - The nightingales shall sweeter sing instead,
+  - And calm the moonbeams creep along thy bed,
+  - Till at the window thou shalt take thy stand,
+  - Thy fair face slumbering, leaning on thy hand,
+  - And all in the calm moon besilvered;
+  - And gazing in the night, my love, thou'lt shed
+  - Thy beauty in the world's deep drowsihed,
+  - Flooding the distant hills, the full-leaved tree,
+  - The stream, the wood, the world, the deep sky overhead,
+  - Till all shall bend and murmur, love, with thee,
+  - I' the full light, as they sleep,
+  - Of that calm orb, thy beauty, that can sweep
+  - Thro' the most secret cells of all deep things, and steep
+  - Them through and through with love most tranquilly,
+  - And love, asleep, as yet I sleep,
+  - In me
+  - Shall creep
+  - That sweet strange wondrous consciousness of thee.
+  title: A Nightpiece
+- _poem: spring_marzials
+  text:
+  - I stand as on the verge of life; 'tis Spring,
+  - When springs are welling ere they brim away;
+  - When waking birds just cheep and shake their wing,
+  - And clouds come winding in the virgin day.
+  - I look through fruit-boughs with sprout and spray,
+  - Down loam-hills loosed by shoots where thick dews cling,
+  - From out the deep sky night yet dreams away,
+  - Down lush marsh woods and waters wandering.
+  - I stand between the past and the pursuing,
+  - Between the dream'd of deed and the undone,
+  - With all the earth on tiptoe for the doing,
+  - And breathless for the start-word of the sun;
+  - And dreaming drifts away and big with song
+  - My full heart fails when it should be most strong.
+  title: Spring
+- _poem: the_ghost_of_love
+  text:
+  - The wan witch at the creepy midnight hour,
+  - When the wild moon was flying to its full,
+  - Went huddling round a damned convent's tower,
+  - From out the crumbling slabs or tombs to pull
+  - Some lecherous leaf or shrieking mandrake-flower.
+  - Beneath she heard the dead men's voices dull;
+  - Around she felt the cold souls creep and cower;
+  - In hand she held a grinning damned's skull!
+  - ''
+  - Then through the ruin'd cloisters, strangely white,
+  - T'wards the struck moon, all swathed in colod grave-bands,
+  - She saw dead Love wringing his hollow hands,
+  - And gliding grimmer than a dank tomb-light.
+  - ''
+  - And with a shriek she rush'd across his path--
+  - And now the hell-worm all her body hath!
+  title: The Ghost of Love
+- _poem: the_guild_of_her_beauty
+  text:
+  - What cunning craftsman coin'd the thread
+  - Of gold her hair so fair and fine?
+  - What gardener laid her bosom-bed
+  - Where long her lily arms entwine?
+  - ''
+  - What dyer such rich red has wrung
+  - For crimson of her lips and cheeks?
+  - What master has so tuned her tongue
+  - To make such music when she speaks?
+  - ''
+  - What alchemist has blown her breast
+  - To such a white quick leap of fire,
+  - That when I lay me there to rest
+  - I'm all consumed with desire?
+  title: The Guild of Her Beauty
+- _poem: the_love_token
+  text:
+  - She has griffins twain to guard her gate,
+  - A mastiff-hound to watch in her hall,
+  - A page for her train when she walks in state,
+  - And minstrels and maidens around her to wait,
+  - And lovers and gallants at beck and call;
+  - But ah! she left her shutter a-jar
+  - For the cool to climb over the window-bar!
+  - ''
+  - The griffins grinn'd in the moonlight green,
+  - The hound by the grim red embers slept;
+  - I scraped a chord on my mandoline,
+  - "A chord, Pard\xE8, that might ruin a queen!"
+  - And softly a-down the garden I crept;
+  - And, ah! the song slid thro' the shutter a-jar,
+  - And the lady lean'd over the window-bar!
+  title: The Love Token

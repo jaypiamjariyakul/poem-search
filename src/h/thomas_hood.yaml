@@ -1,0 +1,46 @@
+_poet: thomas_hood
+metadata:
+  birth:
+    era: IS_AD
+    known: KNOWN_YEAR
+    num: 1799
+  death:
+    era: IS_AD
+    known: KNOWN_YEAR
+    num: 1845
+  name: Thomas Hood
+poems:
+- _poem: on_the_death_of_the_giraffe
+  text:
+  - They say, God wot!
+  - 'She died upon the spot:'
+  - But then in spots she was so rich,--
+  - I wonder which?
+  title: On the Death of the Giraffe
+- _poem: ruth
+  text:
+  - She stood breast-high amid the corn,
+  - Clasp'd by the golden light of morn,
+  - Like the sweetheart of the sun,
+  - Who many a glowing kiss had won.
+  - ''
+  - On her cheek an autumn flush,
+  - Deeply ripen'd;--such a blush
+  - In the midst of brown was born,
+  - Like red poppies grown with corn.
+  - ''
+  - Round her eyes her tresses fell,
+  - Which were blackest none could tell,
+  - But long lashes veil'd a light,
+  - That had else been all too bright.
+  - ''
+  - And her hat, with shady brim,
+  - Made her tressy forehead dim;
+  - Thus she stood amid the stooks,
+  - Praising God with sweetest looks:--
+  - ''
+  - Sure, I said, Heav'n did not mean,
+  - Where I reap thou shouldst but glean,
+  - Lay thy sheaf adown and come,
+  - Share my harvest and my home.
+  title: Ruth

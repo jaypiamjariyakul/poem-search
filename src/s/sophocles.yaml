@@ -1,0 +1,851 @@
+_poet: sophocles
+metadata:
+  birth:
+    era: IS_BC
+    known: KNOWN_YEAR
+    num: 497
+  death:
+    era: IS_BC
+    known: KNOWN_YEAR
+    num: 405
+  name: Sophocles
+poems:
+- _poem: a_sailors_life
+  text:
+  - A weary life is that the sailors lead,
+  - To whom no gift from Heaven or Fortune sent
+  - Could offer worthy recompense. Poor souls,
+  - Adventuring traffic far on slender chance,
+  - They save, or gain, or lose all utterly.
+  title: A Sailor's Life
+- _poem: agamemnons_vengeance
+  text:
+  - Chorus from Electra
+  - ''
+  - I
+  - ''
+  - If wisdom fail me not,
+  - As seer misled by doubtful auguries,
+  - And wanting counsel wise,
+  - She comes, true augur with foreshadowing tread,
+  - Vengeance, with hands that bear
+  - 'The might of righteousness:'
+  - 'She comes, my child, full soon, in hot pursuit:'
+  - And through my veins there springs a courage new,
+  - Hearing but now these dreams
+  - That come with favouring gale;
+  - For he, thy father, King of all Hellenes,
+  - Will not forget for aye,
+  - Nor will that hatchet with its double edge,
+  - Wrought out in bronze of old,
+  - Which laid him low in death
+  - With vilest contumely.
+  - ''
+  - II
+  - ''
+  - And She shall also come,
+  - Dread form, with many a foot, and many a hand,
+  - Erinnyes shod with brass,
+  - 'Who lieth still in ambush terrible:'
+  - For there has come to those
+  - For whom it was not right,
+  - The hot embrace of marriage steeped in blood,
+  - Of evil omen, bed and bride alike;
+  - But, above all, this thought
+  - Fills heart and soul, that ne'er
+  - The boding sign will come unblamed to those
+  - Who did the deed, or shared;
+  - Lo! men can find no prophecies in dreams,
+  - Nor yet in words divine,
+  - Unless it gain its goal,
+  - This vision of the night.
+  title: Agamemnon's Vengeance
+- _poem: almighty_love
+  text:
+  - Not mortal men alone does Love assail,
+  - No, nor yet women, but it leaves its stamp
+  - Upon the souls of Gods, and passes on
+  - To mighty ocean. Zeus omnipotent
+  - Is powerless to avert it, and submits
+  - And yields full willingly.
+  title: Almighty Love
+- _poem: an_awful_purity
+  text:
+  - Chorus from Oedipus Rex
+  - ''
+  - O that 'twere mine to keep
+  - An awful purity,
+  - In words and deeds whose laws on high are set
+  - "Through heaven's clear \xE6ther spread,"
+  - Whose birth Olympos boasts,
+  - Their one, their only sire,
+  - Whom man's frail flesh begat not,
+  - Nor in forgetfulness
+  - Shall lull to sleep of death;
+  - In them our God is great,
+  - In them He grows not old for evermore.
+  title: An Awful Purity
+- _poem: antigone_in_her_tomb
+  text:
+  - O tomb, my bridal chamber, vaulted home.
+  - Guarded right well for ever, where I go
+  - To join mine own, of whom the greatest part
+  - Among the dead doth Persephassa hold;
+  - And I, of all the last and saddest, wend
+  - My way below, life's little span unfilled,
+  - And yet I go, and feed myself with hopes
+  - That I shall meet them, by my father loved,
+  - Dear to my mother, well-beloved of thee,
+  - 'Thou darling brother: I, with these my hands,'
+  - Washed each dear corpse, arrayed you, poured libations,
+  - In rites of burial; and in care for thee,
+  - Thy body, Polneices, honouring,
+  - I gain this recompense. And yet in sight
+  - Of all that rightly judge the deed was good;
+  - I had not done it had I come to be
+  - A mother with her children--had not dared,
+  - Though 'twere a husband dead that mouldered there,
+  - Against my country's will to bear this toil.
+  - And am I asked what law constrained me thus?
+  - I answer, had I lost a husband dear,
+  - I might have had another; other sons
+  - By other spouse, if one were lost to me;
+  - But when my father and my mother sleep
+  - In Hades, then no brother more can come.
+  - And therefore, giving thee the foremost place,
+  - I seemed in Creon's eyes, O brother dear,
+  - To sin in boldest daring. Therefore now
+  - He leads me, having taken me by force,
+  - Cut off from marriage bed and marriage song,
+  - Untasting wife's true joy, or maiden's bliss,
+  - With infant at her breast, but all forlorn,
+  - Bereaved of friends, in utter misery,
+  - Alive, I tread the chambers of the dead.
+  - What law of Heaven have I transgressed against?
+  - What use for me, ill-starred one, still to look
+  - To any God for succour, or to call
+  - On any friend for aid? For holiest deed
+  - I bear this charge of rank unholiness.
+  - If acts like these the Gods on high approve,
+  - We, taught by pain, shall own that we have sinned;
+  - But if these sin, I pray they suffer not
+  - Worse evils than the wrongs they do to me.
+  title: Antigone in Her Tomb
+- _poem: ares_the_destroyer
+  text:
+  - Chorus from Oedipus the King
+  - ''
+  - Ares the destroyer drive away!
+  - Who now, though hushed the din
+  - Of brazen shield and spear,
+  - With fiercest battle-cry
+  - Wars on me mightily.
+  - Bid him go back in flight,
+  - Retreat from this our land,
+  - Or to the ocean bed,
+  - Where Amphitrite sleeps,
+  - Or to that haven of the homeless sea
+  - Which sweeps the Thracian shore.
+  - If waning night spares aught,
+  - 'That doth the day assail:'
+  - Do thou, then, Sire almighty,
+  - Wielding the lightning's strength,
+  - Blast him with thy dread fiery thunderbolts.
+  title: Ares the Destroyer
+- _poem: avenger_of_the_dead
+  text:
+  - Chorus from Electra
+  - ''
+  - I
+  - ''
+  - See ye, where Ares, breathing slaughter still,
+  - Speeds on his onward way,
+  - Slaughter that none may check;
+  - E'en at this very hour, beneath the roof,
+  - They go who track all evil deeds of guile,
+  - The hands whom none escape;
+  - And lo! my soul's dream doth not tarry long
+  - Floating in wild suspense;
+  - ''
+  - II
+  - ''
+  - For now beneath the roof-tree he has passed,
+  - The avenger of the dead,
+  - Treading with subtle feet,
+  - E'en to his father's high ancestral halls,
+  - And in his hands bears slaughter newly edged;
+  - And Hermes, Maia's son,
+  - Hiding their counsel, leads them to the goal,
+  - Leads on, and tarries not.
+  title: Avenger of the Dead
+- _poem: battle_of_two_brothers
+  text:
+  - Chorus from Antigone
+  - ''
+  - I
+  - ''
+  - O light of yon bright sun,
+  - Fairest of all that ever shone on Thebes,
+  - Thebes with her seven high gates,
+  - Thou didst appear that day,
+  - Eye of the golden dawn,
+  - "O'er Dirk\xE9's streams advancing,"
+  - Driving with quickened curb,
+  - In haste of headlong flight,
+  - The warrior who, in panoply of proof,
+  - From Argos came, with shield of glittering white;
+  - Whom Polyneikes brought,
+  - Roused by the strife of tongues
+  - Against our fatherland,
+  - As eagle shrieking shrill,
+  - He hovered o'er our land,
+  - With snow-white wing bedecked,
+  - Begirt with myriad arms,
+  - And flowing horsehair crests.
+  - ''
+  - II
+  - ''
+  - He stood above our towers,
+  - Encircling, with his spears all blood-bestained,
+  - The portals of our gates;
+  - He went, before he filled
+  - His jaw with blood of men,
+  - "Ere the pine-fed Heph\xE6stos"
+  - Had seized our crown of towers.
+  - So loud the battle din
+  - That Ares loves was raised around his rear,
+  - A conflict hard e'en for his dragon foe.
+  - For breath of haughty speech
+  - Zeus hateth evermore;
+  - And seeing them advance,
+  - With mighty rushing stream,
+  - And clang of golden arms,
+  - With brandished fire he hurls
+  - One who rushed eagerly
+  - From topmost battlement
+  - To shout out, "Victory!"
+  - ''
+  - III
+  - ''
+  - Crashing to earth he fell,
+  - Down-smitten, with his torch,
+  - Who came, with madman's haste,
+  - Drunken, with frenzied soul,
+  - And swept o'er us with blasts,
+  - The whirlwind blasts of hate.
+  - Thus on one side they fare,
+  - And Ares great, like war-horse in his strength,
+  - Smiting now here, now there,
+  - Brought each his several fate.
+  - For seven chief warriors at the seven gates met,
+  - Equals with equals matched,
+  - To Zeus, the Lord of War,
+  - Left tribute, arms of bronze;
+  - All but the hateful ones,
+  - Who, from one father and one mother sprung,
+  - Stood wielding, hand to hand,
+  - Their two victorious spears,
+  - And had their doom of death as common lot.
+  - ''
+  - IV
+  - ''
+  - But now, since Victory,
+  - Of mightiest name, hath come
+  - To Thebes, of chariots proud,
+  - Joying and giving joy,
+  - After these wars just past,
+  - Learn ye forgetfulness,
+  - And all night long, with dance and voice of hymns,
+  - Let us go round in state
+  - To all the shrines of Gods,
+  - While Bacchus, making Thebes resound with dance,
+  - Begins the strain of joy;
+  - But, lo! our country's king,
+  - Creon, Menoekeus' son,
+  - New ruler, by new change,
+  - And providence of God,
+  - Comes to us, steering on some new device;
+  - For, lo! he hath convened,
+  - By herald's loud command,
+  - This council of the elders of our land.
+  title: Battle of Two Brothers
+- _poem: chorus_from_ajax
+  text:
+  - Fair Salamis, the billow's roar
+  - Wanders around thee yet;
+  - And sailors gaze upon thy shore
+  - Firm in the Ocean set.
+  - Thy son is in a foreign clime
+  - Where Ida feeds her countless flocks,
+  - Far from thy dear remembered rocks,
+  - Worn by the waste of time--
+  - Comfortless, nameless, hopeless--save
+  - In the dark prospect of the yawning grave.
+  - And Ajax, in his deep distress
+  - Allied to our disgrace,
+  - Hath cherished in his loneliness
+  - The bosom friend's embrace.
+  - Frenzy hath seized thy dearest son,
+  - Who from thy shores in glory came
+  - The first in valor and in fame;
+  - The deeds that he hath done
+  - Seem hostile all to hostile eyes;
+  - The sons of Atreus see them and despise.
+  - ''
+  - Woe to the mother, in her close of day,
+  - Woe to her desolate heart, and temples gray,
+  - When she shall hear
+  - Her loved one's story whispered in her ear!
+  - '"Woe, woe!" will be the cry--'
+  - No quiet murmur like the tremulous wail
+  - Of the lone bird, the querulous nightingale--
+  - But shrieks that fly
+  - Piercing, and wild, and loud, shall mourn the tale;
+  - And she will beat her breast, and rend her hair,
+  - Scattering the silver locks that Time hath left her there.
+  - ''
+  - "Oh! when the pride of Gr\xE6cia's noblest race"
+  - Wanders, as now, in darkness and disgrace,
+  - When Reason's day
+  - Sets rayless--joyless--quenched in cold decay,
+  - Better to die, and sleep
+  - The never-waking sleep, than linger on,
+  - 'And dare to live, when the soul''s life is gone:'
+  - But thou shalt weep,
+  - Thou wretched father, for thy dearest son,
+  - Thy best beloved, by inward Furies torn,
+  - The deepest, bitterest curse thine ancient house hath borne!
+  title: Chorus from Ajax
+- _poem: disease_of_love
+  text:
+  - A pleasant ill is this disease of love,
+  - 'And ''twere not ill to sketch its likeness thus:'
+  - "When sharp cold spreads through all the \xE6ther clear,"
+  - And children seize a crystal icicle,
+  - At first they firmly hold their new-found joy;
+  - But in the end the melting mass nor cares
+  - 'To slip away, nor is it good to keep:'
+  - So those that love, the self-same strong desire
+  - Now leads to action, now to idleness.
+  title: Disease of Love
+- _poem: electras_song
+  text:
+  - O holy light of day,
+  - And air with earth commensurate,
+  - Many the wailing songs,
+  - Many the echoing blow,
+  - On bosom stained with blood
+  - Thou heardest, when the night
+  - Of murky darkness ceased;
+  - And how, in all my vigils of the night
+  - I wail my hapless sire,
+  - "It knows, the loath\xE8d bed of hated house;--"
+  - My sire, whom Ares fierce and murderous,
+  - On alien shore received not as a guest,
+  - But she, my mother, and her paramour,
+  - "\xC6gisthos, with the blood-stained hatchet, smote"
+  - As those that timber fell
+  - Smite down with lofty oak.
+  - And thou, my father, hast no pity gained
+  - From any one but me,
+  - Though thou a death hast died
+  - So grievous and so foul to look upon.
+  - ''
+  - But I at least will ne'er
+  - Refrain mine eyes from weeping, while I live,
+  - Nor yet my voice from wail;
+  - Not while I see this day,
+  - And yon bright twinkling stars;
+  - But, like a nightingale
+  - Of its young brood bereaved,
+  - Before the gates I speak them forth to all.
+  - O house of Hades and Persephone,
+  - O Hermes of the abyss, and thou, dread Curse,
+  - And ye, Erinnyes, daughters of the Gods,
+  - Ye dreaded Ones who look
+  - On all who perish, slain unrighteously,
+  - On all whose bed is stealthily defiled,
+  - Come ye, and help, avenge my father's death;
+  - Send me my brother here,
+  - For I alone must fail,
+  - Sorrow's great burden in the balance cast.
+  title: Electra's Song
+- _poem: gods_counsel
+  text:
+  - I know that God is ever such as this,
+  - Darkly disclosing counsels to the wise;
+  - But to the simple, speaking fewest words,
+  - Plain teacher found.
+  title: God's Counsel
+- _poem: grief
+  text:
+  - Chorus from Antigone
+  - ''
+  - Blessed are those whose life no woe doth taste!
+  - For unto those whose house
+  - The Gods have shaken, nothing fails of curse
+  - Or woe, that creeps to generations far.
+  - E'en thus a wave, (when spreads,
+  - With blasts from Thracian coasts,
+  - The darkness of the deep,)
+  - Up from the sea's abyss
+  - Hither and thither rolls the black sand on,
+  - And every jutting peak,
+  - Swept by the storm-wind's strength,
+  - Lashed by the fierce wild waves,
+  - Re-echoes with the far-resounding roar.
+  title: Grief
+- _poem: ill_fated_oedipus
+  text:
+  - Chorus from Oedipus the King
+  - ''
+  - I
+  - ''
+  - Ah, race of mortal men,
+  - How as a thing of nought
+  - I count ye, though ye live;
+  - For who is there of men
+  - That more of blessing knows,
+  - Than just a little while
+  - To seem to prosper well,
+  - And, having seemed, to fall?
+  - With thee as pattern given,
+  - Thy destiny, e'en thine,
+  - Ill-fated Oedipus,
+  - I count nought human blest.
+  - ''
+  - II
+  - ''
+  - For he, with wondrous skill,
+  - Taking his aim, did hit
+  - Success, in all things blest;
+  - And did, O Zeus! destroy
+  - The Virgin with claws bent,
+  - And sayings wild and dark;
+  - And against many deaths
+  - A tower and strong defense
+  - 'Did for my country rise:'
+  - And so thou king art named,
+  - With highest glory crowned,
+  - Ruling in mighty Thebes.
+  - ''
+  - III
+  - ''
+  - And now, who lives than thou more miserable?
+  - Who equals thee in wild woes manifold,
+  - In shifting turns of life?
+  - Ah, noble one, our Oedipus!
+  - For whom the same wide harbour
+  - Sufficed for sire and son,
+  - 'In marriage rites to enter:'
+  - Ah how, ah, wretched one,
+  - How could thy father's bed
+  - Receive thee, and so long,
+  - Even till now, be dumb?
+  - ''
+  - IV
+  - ''
+  - Time, who sees all things, he hath found thee out,
+  - Against thy will, and long ago condemned
+  - The wedlock none may wed,
+  - Begetter and begotten.
+  - Ah, child of Laios! would
+  - I ne'er had seen thy face!
+  - I mourn with wailing lips,
+  - Mourn sore exceedingly.
+  - '''Tis simplest truth to say,'
+  - By thee from death I rose,
+  - By thee in death I sleep.
+  title: Ill-fated Oedipus
+- _poem: kyprian_queen
+  text:
+  - Not Kyprian only, children, is she called,
+  - Who rules o'er Kypros, but bears many names.
+  - Hades is she, and Might imperishable,
+  - And raving Madness, and untamed Desire,
+  - And bitter Lamentation. All is hers,
+  - Or earnest, or in calm, or passionate;
+  - For still where'er is life she winds within
+  - The inmost heart. Where finds this Goddess not
+  - Her easy prey? She masters all the tribe
+  - Of fish that swim the waters, she prevails
+  - O'er all four-footed beasts that walk the earth.
+  - Her wing directs the course of wandering birds,
+  - Mighty o'er beasts, and men, and Gods above.
+  - What God in wrestling throws she not thrice o'er?
+  - Yea, if 'twere lawful to speak all the truth,
+  - She sways the breast of Zeus. All weaponless,
+  - Without or spear or sword, the Kyprian queen
+  - Cuts short the schemes of mortals or of Gods.
+  title: Kyprian Queen
+- _poem: man
+  text:
+  - Chorus from Antigone
+  - ''
+  - I
+  - ''
+  - Many the forms of life,
+  - Wondrous and strange to see,
+  - But nought than man appears
+  - More wondrous and more strange.
+  - He, with the wintry gales,
+  - O'er the white foaming sea,
+  - '''Mid wild waves surging round,'
+  - 'Wendeth his way across:'
+  - Earth, of all Gods, from ancient days to first,
+  - Unworn and undecayed.
+  - He, with his ploughs that travel o'er and o'er,
+  - Furrowing with horse and mule,
+  - Wears ever year by year.
+  - ''
+  - II
+  - ''
+  - The thoughtless tribe of birds,
+  - The beasts that roam the fields,
+  - The brood in sea-depths born,
+  - He takes them all in nets
+  - Knotted in snaring mesh.
+  - Man, wonderful in skill.
+  - And by his subtle arts
+  - He holds in sway the beasts
+  - That roam the fields, or tread the mountain's height;
+  - And brings the binding yoke
+  - Upon the neck of horse with shaggy mane,
+  - Or bull on the mountain crest,
+  - Untameable in strength.
+  - ''
+  - III
+  - ''
+  - And speech, and thought as swift as wind,
+  - And tempered mood for higher life of states,
+  - These he has learnt, and how to flee
+  - Or the clear cold of frost unkind,
+  - Or darts of storm and shower,
+  - Man all-providing. Unprovided, he
+  - Meeteth no chance the coming days may bring;
+  - Only from Hades, still
+  - He fails to escape,
+  - Though skill of art may teach him how to flee
+  - From depths of fell disease incurable.
+  - ''
+  - IV
+  - ''
+  - So, gifted with a wondrous might,
+  - Above all fancy's dreams, with skill to plan,
+  - Now unto evil, now to good,
+  - He turns. While holding fast the laws,
+  - His country's sacred rights,
+  - That rest upon the oath of Gods on high,
+  - 'High in the State: an outlaw from the State,'
+  - When loving, in his pride,
+  - The thing that is not good;
+  - Ne'er may he share my hearth, nor yet my thoughts,
+  - Who worketh deeds of evil like to this.
+  title: Man
+- _poem: old_age_and_youth
+  text:
+  - Chorus from Oedipus at Colonus
+  - ''
+  - What man is he that yearneth
+  - For length unmeasured of days?
+  - Folly mine eye discerneth
+  - Encompassing all his ways.
+  - For years over-running the measure
+  - 'Small change thee in evil wise:'
+  - Grief draweth nigh thee; and pleasure,
+  - Behold it is hid from thine eyes.
+  - This to their wage have they
+  - Which overlive their day.
+  - And He that looseth from labor
+  - Doth one with other befriend,
+  - Whom bride nor bridesmen attend,
+  - Song, nor sound of the tabor,
+  - Death, that maketh an end.
+  - ''
+  - Thy portion esteem I highest,
+  - Who was not even begot;
+  - Thine next, being born who diest
+  - And straightway again art not.
+  - With follies light as the feather
+  - Doth Youth to man befall;
+  - Then evils gather together,
+  - There wants not one of them all--
+  - Wrath, envy, discord, strife,
+  - The sword that seeketh life.
+  - And sealing the sum of trouble
+  - Doth tottering Age draw nigh,
+  - Whom friends and kinsfolk fly,
+  - Age, upon whom redouble
+  - All sorrows under the sky.
+  - ''
+  - This man, as me, even so,
+  - Have the evil days overtaken;
+  - And like as a cape sea-shaken
+  - With tempest at earth's last verges
+  - And shock of all winds that blow,
+  - His head the seas of woe,
+  - The thunders of awful surges
+  - Ruining overflow;
+  - Blown from the fall of eve,
+  - Blown from the dayspring forth,
+  - Blown from the noon in heaven,
+  - Blown from night and the North.
+  title: Old Age and Youth
+- _poem: parting_words
+  text:
+  - From Philoctetes
+  - ''
+  - Come, then, I leave this isle,
+  - 'And speak my parting words:'
+  - Farewell, O roof, long time
+  - My one true guard and friend;
+  - And ye, O nymphs that sport
+  - In waters or in fields;
+  - Strong roar of waves that break
+  - On jutting promontory,
+  - Where oft my head was wet,
+  - (Though hid in far recess,)
+  - With blasts of stormy South;
+  - And oft the mount that bears
+  - The name of Hermes gave
+  - Its hollow, loud lament,
+  - Echoing my stormy woe;
+  - And now, ye streams and fount,
+  - Lykian, where haunt the wolves,
+  - We leave you, leave you now,
+  - Who ne'er had dreamt of this.
+  - Farewell, O Lemnos, girt by waters round,
+  - With fair breeze send me on
+  - Right well, that none may blame,
+  - Where Fate, the mighty, leads,
+  - Counsel of friends, and God,
+  - Who worketh this in might invicible.
+  title: Parting Words
+- _poem: prosperity_and_fate
+  text:
+  - We should not speak of one that prospers well
+  - As happy, till his life have run its course,
+  - And reached its goal. An evil spirit's gift
+  - In shortest time has oft laid low the state
+  - Of one full rich in great prosperity,
+  - When the change comes, and so the Gods appoint.
+  title: Prosperity and Fate
+- _poem: prosperity_of_the_godless
+  text:
+  - Strange is it that the godless, who have sprung
+  - From evil-doers, should fare prosperously,
+  - While good men, born of noble stock, should be
+  - By adverse fortune vexed. It was ill done
+  - For the Gods thus to order lives of men.
+  - What ought to be is this, that godly souls
+  - Should from the Gods gain some clear recompense,
+  - And the unjust pay some clear penalty;
+  - So none would prosper who are base of soul.
+  title: Prosperity of the Godless
+- _poem: return_of_the_hero
+  text:
+  - Chorus from The Maidens of Trachis
+  - ''
+  - I
+  - ''
+  - Soon will the clear-voiced flute return to you
+  - With no unfitting strain,
+  - But like a lyre with hymn
+  - And song the Gods approve;
+  - For, lo! the hero whom Zeus owns as son,
+  - Of fair Alcmena born, hastes home to us,
+  - With trophies of high worth.
+  - ''
+  - II
+  - ''
+  - Him we, (for twelve long months,
+  - Still waiting, knowing nought of all that passed,)
+  - Counted as wanderer far upon the sea;
+  - And she, his dear-loved wife,
+  - Weeping with many tears,
+  - Full sadly wore her saddened heart away,
+  - But Ares, roused to rage,
+  - Hath freed us from our dark and troublous days.
+  - ''
+  - III
+  - ''
+  - Ah may he come, yea, come!
+  - Let not his ship of many oars lie to,
+  - Before this city welcomes his approach;
+  - Leaving the island hearth,
+  - Where he his victim slays,
+  - Thence may he come, yea, come with strong desire,
+  - Tempered by suasive spell,
+  - Of that rich unguent, as the Monster spake.
+  title: Return of the Hero
+- _poem: song_of_philoctetes
+  text:
+  - Chorus from Philoctetes
+  - ''
+  - I
+  - ''
+  - O cave of hollow rock,
+  - Now hot, now icy cold,
+  - And I was doomed, ah me!
+  - To leave thee never more;
+  - But e'en in death thou still wilt be to me
+  - My one true helping friend.
+  - O woe, woe, woe!
+  - O home most full of grief,
+  - My grief, me miserable!
+  - What now shall come to me
+  - As day succeeds to day?
+  - Whence shall I, in my woe,
+  - Find hope of food to live?
+  - Ah, now the swift-winged birds
+  - Will soar in loftiest flight,
+  - High through the whistling wind;
+  - For I am powerless.
+  - ''
+  - II
+  - ''
+  - O miserable me!
+  - OUtraged with foulest wrong,
+  - Who for the years to come
+  - In woe, no helper near,
+  - Shall henceforth, dwelling here, consume away,
+  - (Ah me! ah me!)
+  - Gaining no food for life
+  - From those my swift-winged darts,
+  - With firm hands grasping them;
+  - But unsuspected words
+  - Of guileful mind deceived;
+  - Would I might see the man
+  - Whose heart devised these things,
+  - Bearing these pains of mine
+  - As long as I have borne!
+  - ''
+  - III
+  - ''
+  - Ah, woe is me! he sits,
+  - Where the shore is white with waves,
+  - And laughs within himself,
+  - And tosses in his hands
+  - What fed my wretched life,
+  - By none else borne till now.
+  - O bow, of me beloved,
+  - Torn from my loving grasp,
+  - Surely, if thou can'st feel,
+  - Thou lookest piteously
+  - On me, the bosom friend of Heracles,
+  - Who never more shall bend thee as of old;
+  - But now thou changest hands,
+  - Art wielded by a man of many wiles,
+  - And seest foul deceits,
+  - A man thou needs must loathe and execrate,
+  - Ten thousand plots from shameful deeds upspringing,
+  - Such as none else contrived.
+  - ''
+  - IV
+  - ''
+  - "O all ye wing\xE8d game,"
+  - And tribes of bright-eyed deer,
+  - Who on these high lawns fed,
+  - No more from this my home
+  - Will ye allure me forth.
+  - I wield not in my hands
+  - The strength I had of old
+  - (Ah me!) from those my darts;
+  - Full carelessly this place
+  - Is barred against you now,
+  - No longer fearful; come ye, now 'tis well
+  - That ye in turn should glut your ravenous maw
+  - With this my spotted flesh.
+  - Soon I shall end my life; for whence can I
+  - Find means withal to live?
+  - Who thus can feed upon the empty winds,
+  - Gaining no more what earth brings forth to men,
+  - The giver of their life?
+  title: Song of Philoctetes
+- _poem: the_life_of_woman
+  text:
+  - I by myself am nought; yea, oftentimes
+  - So look I upon all our womenkind,
+  - That we are nothing. Young, we lead a life
+  - Of all most joyous, in our father's house,
+  - For want of knowledge is our kindly nurse;
+  - But when we come to marriageable years,
+  - Then are we pushed and bartered for away
+  - From household gods and from our parents dear--
+  - Some unto alien husbands, some to men
+  - Of stronger race, and some to homes full strange,
+  - 'Or full of turmoil: and when one night bind us,'
+  - We needs must bear, and think of it as right.
+  title: The Life of Woman
+- _poem: the_vine_of_bacchus
+  text:
+  - There stretcheth by the sea
+  - A fair Euboean shore, and o'er it creeps
+  - The vine of Bacchus, each day's growth complete.
+  - In morning brightness all the land is green
+  - With tendrils fair and spreading. Noontide comes,
+  - 'And then the unripe cluster forms apace:'
+  - The day declines, and purple grow the grapes;
+  - At eve the whole bright vintage is brought in,
+  - And the mixed wine poured out.
+  title: The Vine of Bacchus
+- _poem: the_wheel_of_god
+  text:
+  - In many a turning of the wheel of God
+  - My fate revolves and changes all its mood;
+  - E'en as the moon's face never keepeth still
+  - For but two nights in one position fixed,
+  - But from its hiding-place first comes as new,
+  - With brightening face, and thenceforth waxeth full;
+  - And when it gains its noblest phase of all,
+  - Wanes off again, and comes to nothingness.
+  title: The Wheel of God
+- _poem: undying_love
+  text:
+  - Chorus from Antigone
+  - ''
+  - O Love, in every battle victor owned;
+  - Now on a maiden's soft and blooming cheek,
+  - In secret ambush hid;
+  - Now o'er the broad sea wandering at will,
+  - And now in shepherd's folds;
+  - Of all the Undying Ones none 'scape from thee,
+  - Nor yet of mortal men
+  - Whose lives are measured as a fleeting day;
+  - And who has thee is frenzied in his soul.
+  title: Undying Love
+- _poem: wealth_sophocles
+  text:
+  - Riches gain friends, gain honours--further still,
+  - Gain highest sovereignty for those who sit
+  - In low estate. The rich have no men foes;
+  - And if they have, these still conceal their hate.
+  - A wondrous power has wealth to wind its way
+  - Or on plain ground, or heights that none may tread,
+  - Where one that's poor, although 'twere close at hand
+  - Would fail to gain the thing his heart desires.
+  - The form unsightly and of no esteem
+  - 'It makes both wise of speech and fair to see:'
+  - It only has the power of joy or grief,
+  - It only knows the art of hiding ill.
+  title: Wealth
+- _poem: wisdom
+  text:
+  - Chorus from Antigone
+  - ''
+  - Man's highest blessedness,
+  - In wisdom chiefly stands;
+  - And in the things that touch upon the Gods,
+  - '''Tis best in word or deed'
+  - To shun unholy pride;
+  - Great words of boasting bring great punishments,
+  - And so to grey-haired age
+  - Teach wisdom at the last.
+  title: Wisdom
+- _poem: wives
+  text:
+  - No greater evil can a man endure
+  - Than a bad wife, nor find a greater good
+  - Than one both good and wise; and each man speaks
+  - As judging by the experience of his life.
+  title: Wives

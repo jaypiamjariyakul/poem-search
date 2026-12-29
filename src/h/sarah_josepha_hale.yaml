@@ -1,0 +1,272 @@
+_poet: sarah_josepha_hale
+metadata:
+  birth:
+    era: IS_AD
+    known: KNOWN_YEAR
+    num: 1788
+  death:
+    era: IS_AD
+    known: KNOWN_YEAR
+    num: 1879
+  name: Sarah Josepha Hale
+poems:
+- _poem: birds
+  text:
+  - If ever I see,
+  - On bush or tree,
+  - Young birds in a pretty nest,
+  - I must not, in my play,
+  - Steal the birds away,
+  - To grieve their mother's breast.
+  - ''
+  - My mother I know,
+  - Would sorrow so,
+  - Should I be stolen away--
+  - So I'll speak to the birds,
+  - In my softest words,
+  - Nor hurt them in my play.
+  title: Birds
+- _poem: marys_lamb
+  text:
+  - Mary had a little lamb,
+  - Its fleece was white as snow,
+  - And everywhere that Mary went
+  - The lamb was sure to go;
+  - He followed her to school one day--
+  - That was against the rule,
+  - It made the children laugh and play,
+  - To see a lamb at school.
+  - ''
+  - And so the Teacher turned him out,
+  - But still he lingered near,
+  - And waited patiently about,
+  - Till Mary did appear;
+  - And then he ran to her, and laid
+  - His head upon her arm,
+  - As if he said--'I'm not afraid--
+  - You'll keep me from all harm.'
+  - ''
+  - '''What makes the lamb love Mary so?'''
+  - The eager children cry--
+  - '''O, Mary loves the lamb, you know,'''
+  - The Teacher did reply;--
+  - '''And you each gentle animal'
+  - In confidence may bind,
+  - And make them follow at your call,
+  - If you are always _kind_.'
+  title: Mary's Lamb
+- _poem: my_country
+  text:
+  - America! my own dear land--
+  - O, 'tis a lovely land to me;
+  - I thank my God that I was born
+  - Where man is free!
+  - ''
+  - Our land--it is a glorious land--
+  - And wide it spreads from sea to sea--
+  - And sister States in Union join
+  - And all are free.
+  - ''
+  - And equal laws we all obey--
+  - To kings we never bend the knee--
+  - We may not own no Lord but God
+  - Where all are free.
+  - ''
+  - We've lofty hills and sunny vales
+  - And streams that roll to either sea--
+  - And through this large and varied land
+  - Alike we're free.
+  - ''
+  - You hear the sounds of healthful toil,
+  - And youth's gay shout and childhood's glee,
+  - And every one in safety dwells,
+  - And all are free.
+  - ''
+  - We're brothers all from South to North,
+  - One bond will draw us to agree--
+  - We love this country of our birth--
+  - We love the free--
+  - ''
+  - We love the name of Washington,
+  - I lisped it on my father's knee--
+  - And we shall ne'er forget the _name_
+  - While we are free.
+  - ''
+  - My Land, my own dear native Land,
+  - Thou art a lovely land to me;
+  - I bless my God that I was born
+  - Where man is free!
+  title: My Country
+- _poem: my_mothers_sweet_kiss
+  text:
+  - I have learned my lesson,
+  - And mother said
+  - She would give me a kiss
+  - When I went to bed--
+  - I do not want sugar-plums,
+  - Candy and cake,
+  - They make my mind dull,
+  - And my head to ache.
+  - ''
+  - My mother's sweet kiss
+  - Is my best reward--
+  - To gain her smile
+  - I will study hard--
+  - And when I am good,
+  - She has always said
+  - She would give me a kiss
+  - When I went to bed.
+  title: My Mother's Sweet Kiss
+- _poem: spring
+  text:
+  - The pleasant Spring has come again,
+  - The pretty birds are here,
+  - The grass grows in the gentle rain,
+  - And buds and flowers appear--
+  - I love to see the sky so clear,
+  - And all things look so gay--
+  - The fairest month in all the year
+  - Is sweet and sunny May.
+  - ''
+  - And well I know the cold deep snow
+  - And winter storms are past,
+  - And merrily now to school I'll go,
+  - Nor fear the chilling blast--
+  - I love the sun, the gentle wind,
+  - And bird, and flower, and bud,
+  - And well I love my teacher kind,
+  - But best I love my God.
+  title: Spring
+- _poem: summer_morning
+  text:
+  - How beautiful the morning,
+  - When summer days are long;
+  - O, we will rise betimes and hear
+  - The wild-bird's happy song--
+  - For when the sun pours down his ray
+  - The bird will cease to sing;
+  - She'll seek the cool and silent shade,
+  - And sit with folded wing.
+  - ''
+  - Up in the morning early--
+  - '''Tis Nature''s gayest hour!'
+  - There's pearls of dew upon the grass
+  - And fragrance on the flower.
+  - Up in the morning early,
+  - And we will bound abroad,
+  - And fill our hearts with melody,
+  - And raise our songs to God.
+  title: Summer Morning
+- _poem: the_mississippi_river
+  text:
+  - Shadowed beneath those awful piles of stone,
+  - Where Liberty has found a Pisgah height,
+  - O'erlooking all the land she loves to bless,
+  - The jagged rocks and icy towers her guard,
+  - Whose splintered summits seize the warring clouds,
+  - And roll them, broken, like a host o'erthrown,
+  - Adown the mountain's side, scattering their wealth
+  - Of powdered pearl and liquid diamond drops--
+  - There is thy source--great River of the West!
+  - ''
+  - Slowly, like youthful Titan gathering strength
+  - To war with heaven and win himself a name,
+  - The stream moves onward through the dark ravines,
+  - Rending the roots of overarching trees,
+  - To form its narrow channel, where the star,
+  - That fain would bathe its beauty in the wave,
+  - Like lover's glance steals, trembling, through the leaves,
+  - That veil the waters with a vestal's care;
+  - And few of human form have ventured there,
+  - Save the swart savage in his bark canoe.
+  - ''
+  - But now it deepens, struggles, rushes on;
+  - Like goaded war-horse, bounding o'er the foe,
+  - It clears the rocks it may not spurn aside,
+  - Leaping, as Curtius leaped adown the gulf,
+  - "And rising, like Ant\xE6us from the fall,"
+  - Its course majestic through the land pursues,
+  - And the broad River o'er the Valley reigns!
+  - ''
+  - It reigns alone. The tributary streams
+  - Are humble vassals, yielding to its sway.
+  - And when the wild Missouri fain would join
+  - A rival in the race--as Jacob seized
+  - On his red brother's birthright, even so
+  - The swelling Mississippi grasps that wave,
+  - And, rebaptizing, makes the waters one.
+  - ''
+  - It reigns alone--and Earth the sceptre feels;--
+  - Her ancient trees are bowed beneath the wave,
+  - Or, rent like reeds before the whirlwind's swoop.
+  - Toss on the bosom of the maddened flood,
+  - A floating forest, till the waters, calmed,
+  - Like slumbering anaconda gorged with prey,
+  - Open a haven to the moving mass,
+  - Or form an island in the dark abyss.
+  - ''
+  - It reigns alone. Old Nile would ne'er bedew
+  - The lands it blesses with its fertile tide.
+  - Even sacred Ganges, joined with Egypt's flood,
+  - Would shrink beside this wonder of the West!
+  - Ay, gather Europe's royal rivers all--
+  - The snow-swelled Neva, with an empire's weight
+  - On her broad breast, she yet may overwhelm;
+  - Dark Danube, hurrying, as by foe pursued,
+  - Through shaggy forests and from palace walls,
+  - To hide its terrors in a sea of gloom;
+  - The castled Rhine, whose vine-crowned waters flow,
+  - The fount of fable and the source of song;
+  - The rushing Rhone, in whose cerulean depths
+  - The loving sky seems wedded with the wave;
+  - The yellow Tiber, choked with Roman spoils,
+  - A dying miser shrinking 'neath his gold;
+  - And Seine, where Fashion glasses fairest forms;
+  - And Thames, that bears the riches of the world;
+  - Gather their waters in one ocean mass--
+  - Our Mississippi, rolling proudly on,
+  - Would sweep them from its path, or swallow up,
+  - Like Aaron's rod, these streams of fame and song!
+  - And thus the peoples, from the many lands,
+  - Where these old streams are household memories,
+  - Mingle beside our river, and are one,
+  - And join to swell the strength of Freedom's tide,
+  - That from the fount of Truth is flowing on,
+  - To sweep earth's thousand tyrannies away.
+  - ''
+  - How wise, how wonderful the works of God!
+  - And, hallowed by his goodness, all are good.
+  - The creeping glowworm, the careering sun,
+  - Are kindled from the effluence of his light;
+  - The ocean and the acorn-cup are filled
+  - By gushings from the fountain of his love.
+  - He poured the Mississippi's torrent forth,
+  - And heaved its tide above the trembling land--
+  - Grand type how Freedom lifts the citizen
+  - Above the subject masses of the world--
+  - And marked the limits it may never pass.
+  - Trust in his promises, and bless his power,
+  - Ye dwellers on its banks, and be at peace.
+  - ''
+  - And ye, whose way is on this warrior wave,
+  - When the swollen waters heave with ocean's might,
+  - And storms and darkness close the gate of heaven,
+  - And the frail bark, fire-driven, bounds quivering on,
+  - As though it rent the iron-shroud of night,
+  - And struggled with the demons of the flood--
+  - Fear nothing! He who shields the folded flower,
+  - When tempests rage, is ever present here.
+  - Lean on "our Father's" breast in faith and prayer,
+  - And sleep--his arm of love is strong to save.
+  - ''
+  - Great Source of being, beauty, light, and love--
+  - Creator--Lord--the waters worship thee!
+  - Ere thy creative smile had sown the flowers--
+  - Ere the glad hills leaped upward, or the earth,
+  - With swelling bosom, waited for her child--
+  - Before eternal Love had lit the sun,
+  - Or Time had traced his dial-plate in the stars--
+  - The joyful anthem of the waters flowed;
+  - And Chaos like a frightened felon fled,
+  - While on the deep the Holy Spirit moved.
+  title: The Mississippi River

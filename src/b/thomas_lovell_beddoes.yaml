@@ -1,0 +1,33 @@
+_poet: thomas_lovell_beddoes
+metadata:
+  birth:
+    era: IS_AD
+    known: KNOWN_YEAR
+    num: 1803
+  death:
+    era: IS_AD
+    known: KNOWN_YEAR
+    num: 1849
+  name: Thomas Lovell Beddoes
+poems:
+- _poem: lines
+  text:
+  - How lovely is the heaven of this night,
+  - How deadly still its earth. The forest brute
+  - Has crept into his cave, and laid himself
+  - 'Where sleep has made him harmless like the lamb:'
+  - The horrid snake, his venom now forgot,
+  - Is still and innocent as the honied flower
+  - Under his head:--and man, in whom are met
+  - Leopard and snake--and all the gentleness
+  - And beauty of the young lamb and the bud,
+  - Has let his ghost out, put his thoughts aside
+  - And lent his senses unto death himself;
+  - Whereby the King and beggar all lie down
+  - On straw or purple-tissue, are but bones
+  - And air, and blood, equal to one another
+  - 'And to the unborn and buried: so we go'
+  - Placing ourselves among the unconceived
+  - And the old ghosts, wantonly, smilingly,
+  - For sleep is fair and warm.
+  title: Lines

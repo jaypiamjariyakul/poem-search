@@ -1,0 +1,232 @@
+_poet: leonidas_of_tarentum
+metadata:
+  birth:
+    era: IS_BC
+    known: KNOWN_CENTURY
+    num: 3
+  death:
+    era: IS_BC
+    known: KNOWN_CENTURY
+    num: 3
+  name: Leonidas of Tarentum
+poems:
+- _poem: a_fig_tree
+  text:
+  - Democritus fig-loving shouldst thou see,
+  - 'Bear him this message, traveller, from me:'
+  - The luscious fruit, maturely beautiful,
+  - Weighs upon me, and waits for him to cull;
+  - But fence is none; so, if he wish to taste,
+  - '''tis fit that thou and he should both make haste.'
+  title: A Fig-Tree
+- _poem: aristodice
+  text:
+  - O holy Mother! on the peak
+  - Of Dindyma, and on those summits bleak
+  - "That frown on Phrygia's scorch\xE8d plain,"
+  - Holding thy throne--with fav'ring aspect deign
+  - "To smile on Aristodic\xE8,"
+  - "Seilen\xE8's virgin child, that she"
+  - May grow in beauty and her charms improve
+  - To fulness, and invite connubial love.
+  - For this, thy porch she seeks, with tribute rare,
+  - And o'er thine altars strews her votive hair.
+  title: "Aristodic\xE8"
+- _poem: fair_kypris
+  text:
+  - Fair Kypris, rising from her mother's breast,
+  - Her beauty with the salt sea foam aglow,
+  - Apelles saw and bade the loveliest
+  - Vision of joy upon his canvas grow.
+  - A living form, which seems to breathe and move!
+  - She draws her taper fingers through her hair;
+  - In her calm eye shines soft the light of love;
+  - Her quince-shaped breasts her wondrous charms declare.
+  - Then, then Athena and great Hera yield
+  - Confessing, "Zeus, for her we quit the field."
+  title: Fair Kypris
+- _poem: fortunes_favour
+  text:
+  - They say that I am small and frail,
+  - And cannot live in stormy seas;
+  - It may be so; yet every sail
+  - Makes shipwreck in the swelling breeze.
+  - Not strength nor size can then hold fast;
+  - 'But Fortune''s favour, Heaven''s decree:'
+  - Let others trust in oar and mast;
+  - But may the gods take care of me.
+  title: Fortune's Favour
+- _poem: home
+  text:
+  - Cling to thy home! If there the meanest shed
+  - Yield thee a hearth and shelter for thine head,
+  - And some poor plot, with vegetables stored,
+  - Be all that Heaven allots thee for thy board,
+  - Unsavoury bread, and herbs that scatter'd grow,
+  - Wild on the river's brink or mountain's brow,
+  - Yet e'en this cheerless mansion shall provide
+  - More heart's repose than all the world beside.
+  title: Home
+- _poem: honor_well_the_shades
+  text:
+  - Shepherds that on this mountain ridge abide,
+  - Tending your goats and fleecy flocks alway,
+  - A little favour, but most grateful, pay
+  - Cleitagoras, nor be the boon denied!
+  - For sake of mother earth, and by the bride
+  - Of Hades under earth, let sheep I pray,
+  - Bleat near me, and the shepherd softly play
+  - From the scarred rock across the pasture wide.
+  - ''
+  - Ah! but, in early spring, cull meadowsweet,
+  - Neighbour, and weave a garland for my tomb;
+  - And with ewe's milk be the stone edge bedewed
+  - When the lambs play about their mother's feet.
+  - So shall you honour well the shades, from whom
+  - Are thanks--and from the dead is gratitude.
+  title: Honor Well the Shades
+- _poem: melo_and_satyra
+  text:
+  - Melo and Satyra to the Muses these--
+  - The tuneful race of Antigenides,
+  - To the Pimpleian Muses, whom of late
+  - Duteous they served, these offerings dedicate.
+  - Melo this flute, whose notes in silver chase
+  - Her swift lips follow'd, and this box-wood case,
+  - And amorous Satyra, this vocal reed,
+  - Oft by her tuneful breath, with wanton heed,
+  - Waken'd to song, while Comus' revellers round
+  - Clapp'd loud their hands, responsive to the sound,
+  - From festive eve, until the first faint ray
+  - Broke through the portals of rejoicing day.
+  title: Melo and Satyra
+- _poem: my_deathless_song
+  text:
+  - Far from Tarentum's native soil I lie,
+  - Far from the land beloved of infancy.
+  - '''Tis dreadful to resign this mortal breath;'
+  - But in a stranger-clime 'tis worse than death.
+  - It is not life to pass our fever'd age
+  - In ceaseless wanderings o'er the world's wide stage;
+  - But me the Muse has ever loved, and given
+  - Sweet joys to counterpoise the curse of heaven;
+  - Nor lets my memory decay, but long
+  - To distant times preserve my deathless song.
+  title: My Deathless Song
+- _poem: philosophys_subjection
+  text:
+  - Venus, at Rhodo's prayer this stick, and these
+  - Sandals, the spoil of sage Posochares;
+  - This dirty leather flask, this wallet torn,
+  - 'Suffer thy sanctuary to adorn:'
+  - Trophies not rich but glorious, for they prove
+  - Philosophy's subjection unto Love.
+  title: Philosophy's Subjection
+- _poem: the_fisherman
+  text:
+  - Theris the old, the waves that harvested,
+  - More keen than birds that labour in the sea,
+  - With spear and net, by shore and rocky bed
+  - Not with the well-mannered galley, laboured he;
+  - Him not the Star of Storms, nor sudden sweep
+  - Of wind with all his years hath smitten and bent.
+  - But in his hut of reeds he fell asleep,
+  - 'As fades a lamp when all the oil is spent:'
+  - This tomb nor wife nor children raised, but we
+  - His fellow-toilers, fishers of the sea.
+  title: The Fisherman
+- _poem: the_last_journey
+  text:
+  - With courage seek the kingdom of the dead;
+  - The path before you lies,
+  - It is not hard to find, nor tread;
+  - No rocks to climb, no lanes to thread;
+  - But broad, and straight, and even still,
+  - And ever gently slopes down-hill;
+  - You cannot miss it, though you shut your eyes.
+  title: The Last Journey
+- _poem: the_music_lover
+  text:
+  - Not solely from the summer's sultry heat
+  - Seek I in shady glades a cool retreat,
+  - And sip up dew, and utter from the pine
+  - Music unbought, the traveller's joy and mine;
+  - But on the shining point of Pallas' spear
+  - I perch a warlike grasshopper; for dear
+  - As I to Muses, is to me the maid
+  - Whose skill inventive first the flute essayed.
+  title: The Music Lover
+- _poem: the_spinning_woman
+  text:
+  - Morning and evening, sleep she drove away,
+  - Old Platthis--warding hunger from the door,
+  - And still to wheel and distaff hummed her lay
+  - Hard by the gates of Eld, and bent and hoar;
+  - Plying her loom until the dawn was gray,
+  - 'The long course of Athene did she tread:'
+  - With withered hand by withered knee she spun
+  - Sufficient for the loom of goodly thread,
+  - Till all her work and all her days were done.
+  - And in her eightieth year she saw the wave
+  - Of Acheron--old Platthis--kind and brave.
+  title: The Spinning Woman
+- _poem: the_tomb_of_crethon
+  text:
+  - I am the tomb of Crethon; here you read
+  - His name; himself is number'd with the dead;
+  - Who once had wealth not less than Gyges' gold;
+  - Who once was rich in stable, stall, and fold;
+  - Who once was blest above all living men--
+  - With lands, how narrow now, how ample then!
+  title: The Tomb of Crethon
+- _poem: these_spoils_are_not_mine
+  text:
+  - These spoils are not mine.
+  - Who has hung up on the coping-stone
+  - This graceless gift to Mars?
+  - The cones of the helmets are unbroken;
+  - The shining shields are bloodless;
+  - And unbroken are the fragile spears.
+  - My whole face is red with shame;
+  - And from my forehead sweat drops
+  - On my breast, as if from a fountain.
+  - With such things let a person adorn a private chapel,
+  - Or an eating-room for men, or a hall,
+  - Or a bridal chamber;
+  - But let spoils stained with blood
+  - Adorn the temple of Mars,
+  - Who pursues on horse-back;
+  - For with such are we delighted.
+  title: These Spoils Are Not Mine
+- _poem: tis_time_to_sail
+  text:
+  - '''Tis time to sail--the swallow''s note is heard,'
+  - Who chattering down the soft west wind is come,
+  - The fields are all aflower, the waves are dumb
+  - Which erst the winnowing blast of winter stirred.
+  - ''
+  - Loose cable, friend, and bid your anchor rise,
+  - Crowd all your canvas at Priapus' hest,
+  - Who tells you from the harbours--"Now 'twere best,
+  - Sailor, to sail upon your merchandise."
+  title: '''Tis Time to Sail'
+- _poem: tranquility
+  text:
+  - Unnumbered were the ages past, O man,
+  - Before thy day began.
+  - Unnumbered, too, the ages yet shall be,
+  - That Hades hath for thee.
+  - ''
+  - What store of life, then, doth to thee remain?
+  - Scarce as it were a grain!
+  - Scanty thy life and short--nor mayest thou
+  - Even enjoy it now;
+  - For it is hateful, and its poisoned breath
+  - "More dire than loath\xE8d death."
+  - ''
+  - Then scorn this stormy life of thine and shun--
+  - As I indeed have done,
+  - I, Pheido, son of Krita--and like me,
+  - Seek the still haven of tranquility,
+  - The haven of dark Hades' silent sea.
+  title: Tranquility

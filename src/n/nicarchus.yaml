@@ -1,0 +1,104 @@
+_poet: nicarchus
+metadata:
+  birth:
+    era: IS_AD
+    known: KNOWN_CENTURY
+    num: 1
+  death:
+    era: IS_AD
+    known: KNOWN_CENTURY
+    num: 1
+  name: Nicarchus
+poems:
+- _poem: a_starry_seer
+  text:
+  - A starry seer's oracular abodes
+  - One sought, to know if he should sail for Rhodes,
+  - When thus the sage, "I rede thee, let thy ship
+  - Be new, and choose the summer for thy trip;
+  - Safe then thou'lt leave, and save regain this spot,
+  - If those confounded pirates catch thee not."
+  title: A Starry Seer
+- _poem: dead_thrushes
+  text:
+  - The birds of Stymphalus
+  - Vexed not so the Arcadians,
+  - As those dead thrushes vexed me
+  - With their dry bones,
+  - Very harpies,
+  - Ten of them,
+  - A dry drachma's worth.
+  - Out on you, wretched creatures,
+  - True bats of the fields.
+  title: Dead Thrushes
+- _poem: foreign_flesh
+  text:
+  - No one, Charidemus,
+  - Can constantly sleep with his own wife
+  - And take heart-felt pleasure in it.
+  - Our nature is so fond of titillation,
+  - Such a luster after foreign flesh,
+  - That it persists in seeking the illusion
+  - Of a strange case.
+  title: Foreign Flesh
+- _poem: nicarete
+  text:
+  - She that of old spun with Athene wise, NIcarete,
+  - Hath burned her looms and webs in sacrifice, Cypris, to thee!
+  - '"Begone!" she cries, "ye starveling works that wasted'
+  - Our flower in spring,"
+  - And garlands hath she ta'en, and lyre, and hasted
+  - 'With them that sing:'
+  - And merrily she lives in love and pleasure,
+  - And still a tithe
+  - Of all her gain she vows, in honest measure,
+  - To Cypris blithe!
+  title: Nicarete
+- _poem: niconoe
+  text:
+  - Niconoe was once in her prime, I admit that,
+  - But her prime was when Deucalion looked on the vast waters.
+  - Of those times we have no knowledge,
+  - But of her now we know that she should seek
+  - Not a husband, but a tomb.
+  title: Niconoe
+- _poem: stephanus
+  text:
+  - Stephanus was poor and a gardener,
+  - But now having got on well and become rich,
+  - He has suddenly turned into Philostephanus,
+  - Adding five fine letters to the original Stephanus,
+  - And in due time he will be Hippocratippiades or,
+  - Owing to his extravagance, Dionysiopeganodorus.
+  - But in all the market he is still
+  - Stephanus.
+  title: Stephanus
+- _poem: the_old_prostitute
+  text:
+  - A handsome old woman
+  - (Who deny it?)
+  - You know she was,
+  - When she was young;
+  - But then she asked for money
+  - While now she is ready to pay her mount.
+  - You will find her an artist,
+  - And when she has had something to drink
+  - Then all the more you will have her submissive
+  - To whatever you want.
+  - For she drinks, if you consent,
+  - Three or four pints,
+  - And then things are topsy-turvy with her;
+  - She clings, she scratches,
+  - She plays the pathic;
+  - And if one gives her anything,
+  - She accepts it,
+  - If not,
+  - The pleasure is her payment.
+  title: The Old Prostitute
+- _poem: the_raven
+  text:
+  - The gloom of death is on the raven's wing,
+  - 'The song of death is in the raven''s cries:'
+  - But when Demophilus begins to sing,
+  - The raven dies.
+  title: The Raven

@@ -1,0 +1,279 @@
+_poet: robert_southey
+metadata:
+  birth:
+    era: IS_AD
+    known: KNOWN_YEAR
+    num: 1774
+  death:
+    era: IS_AD
+    known: KNOWN_YEAR
+    num: 1843
+  name: Robert Southey
+poems:
+- _poem: gods_judgment_on_hatto
+  text:
+  - The summer and autumn had been so wet,
+  - That in winter the corn was growing yet,
+  - '''Twas a piteous sight to see all around'
+  - The grain lie rotting on the ground.
+  - ''
+  - Every day the starving poor
+  - Crowded around Bishop Hatto's door,
+  - For he had a plentiful last-year's store,
+  - And all the neighbourhood could tell
+  - His granaries were furnish'd well.
+  - ''
+  - At last Bishop Hatto appointed a day
+  - To quiet the poor without delay;
+  - He bade them to his great Barn repair,
+  - And they should have food for the winter there.
+  - ''
+  - Rejoiced such tidings good to hear,
+  - The poor folk flock'd from far and near;
+  - The great barn was full as it could hold
+  - Of women and children, and young and old.
+  - ''
+  - Then when he saw it could hold no more,
+  - Bishop Hatto he made fast the door;
+  - And while for mercy on Christ they call,
+  - He set fire to the Barn and burnt them all.
+  - ''
+  - '"I''faith ''tis an excellent bonfire!" quoth he,'
+  - '"And the country is greatly obliged to me,'
+  - For ridding it in these times forlorn
+  - Of Rats that only consume the corn."
+  - ''
+  - So then to his palace returned he,
+  - And he sat down to supper merrily,
+  - And he slept that night like an innocent man;
+  - But Bishop Hatto never slept again.
+  - ''
+  - In the morning as he enter'd the hall
+  - Where his picture hung against the wall,
+  - A sweat like death all over him came,
+  - For the Rats had eaten it out of the frame.
+  - ''
+  - As he look'd there came a man from his farm--
+  - He had a countenance white with alarm;
+  - '"My Lord, I open''d your granaries this morn,'
+  - And the Rats had eaten all your corn."
+  - ''
+  - Another came running presently,
+  - And he was pale as pale could be,
+  - '"Fly! my Lord Bishop, fly," quoth he,'
+  - '"Ten thousand Rats are coming this way,...'
+  - The Lord forgive you for yesterday!"
+  - ''
+  - '"I''ll go to my tower on the Rhine," replied he,'
+  - '"''Tis the safest place in Germany;'
+  - The walls are high and the shores are steep,
+  - And the stream is strong and the water deep."
+  - ''
+  - Bishop Hatto fearfully hasten'd away,
+  - And he crost the Rhine without delay,
+  - And reach'd his tower, and barr'd with care
+  - All the windows, doors, and loop-holes there.
+  - ''
+  - He laid him down and closed his eyes;...
+  - But soon a scream made him arise,
+  - He started and saw two eyes of flame
+  - On his pillow from whence the screaming came.
+  - ''
+  - He listen'd and look'd;... it was only the Cat;
+  - And the Bishop he grew more fearful for that,
+  - For she sat screaming, mad with fear
+  - At the Army of Rats that were drawing near.
+  - ''
+  - For they have swum over the river so deep,
+  - And they have climb'd the shores so steep,
+  - And up the Tower their way is bent,
+  - To do the work for which they were sent.
+  - ''
+  - They are not to be told by the dozen or score,
+  - By thousands they come, and by myriads and more,
+  - Such numbers had never been heard of before,
+  - Such a judgment had never been witness'd of yore.
+  - ''
+  - Down on his knees the Bishop fell,
+  - And faster and faster his beads did he tell,
+  - As louder and louder drawing near
+  - The gnawing of their teeth he could hear.
+  - ''
+  - And in at the windows and in at the door,
+  - And through the walls helter-skelter they pour,
+  - And down from the ceiling and up through the floor,
+  - From the right and the left, from behind and before,
+  - From within and without, from above and below,
+  - And all at once to the Bishop they go.
+  - ''
+  - They have whetted their teeth against the stones,
+  - 'And now they pick the Bishop''s bones:'
+  - They gnaw'd the flesh from every limb,
+  - For they were sent to do judgment on him!
+  title: God's Judgment on Hatto
+- _poem: the_battle_of_blenheim
+  text:
+  - It was a summer evening,
+  - Old Kaspar's work was done,
+  - And he before his cottage door
+  - Was sitting in the sun,
+  - And by him sported on the green
+  - His little grandchild Wilhelmine.
+  - ''
+  - She saw her brother Peterkin
+  - Roll something large and round
+  - Which he beside the rivulet
+  - In playing there had found;
+  - He came to ask what he had found,
+  - That was so large, and smooth, and round.
+  - ''
+  - Old Kaspar took it from the boy,
+  - Who stood expectant by;
+  - And then the old man shook his head,
+  - And with a natural sigh,
+  - '"''Tis some poor fellow''s skull," said he,'
+  - '"Who fell in the great victory.'
+  - ''
+  - '"I find them in the garden,'
+  - For there's many here about;
+  - And often when I go to plough,
+  - The ploughshare turns them out!
+  - For many thousand men," said he,
+  - '"Were slain in that great victory."'
+  - ''
+  - '"Now tell us what ''twas all about,"'
+  - Young Peterkin, he cries;
+  - And little Wilhelmine looks up
+  - With wonder-waiting eyes;
+  - '"Now tell us all about the war,'
+  - And what they fought each other for."
+  - ''
+  - '"It was the English," Kaspar cried,'
+  - '"Who put the French to rout;'
+  - But what they fought each other for
+  - I could not well make out;
+  - But everybody said," quoth he,
+  - '"That ''twas a famous victory.'
+  - ''
+  - '"My father lived at Blenheim then,'
+  - Yon little stream hard by;
+  - They burnt his dwelling to the ground,
+  - And he was forced to fly;
+  - So with his wife and child he fled,
+  - Nor had he where to rest his head.
+  - ''
+  - '"With fire and sword the country round'
+  - Was wasted far and wide,
+  - And many a childing mother then,
+  - And new-born baby died;
+  - But things like that, you know, must be
+  - At every famous victory.
+  - ''
+  - '"They said it was a shocking sight'
+  - After the field was won;
+  - For many thousand bodies here
+  - Lay rotting in the sun;
+  - But things like that, you know, must be
+  - After a famous victory.
+  - ''
+  - '"Great praise the Duke of Marlbro'' won,'
+  - And our good Prince Eugene."
+  - '"Why, ''twas a very wicked thing!"'
+  - Said little Wilhelmine.
+  - '"Nay ... nay ... my little girl," quoth he,'
+  - '"It was a famous victory."'
+  - ''
+  - '"And everybody praised the Duke'
+  - Who this great fight did win."
+  - '"But what good came of it at last?"'
+  - Quoth little Peterkin.
+  - '"Why, that I cannot tell," said he,'
+  - '"But ''twas a famous victory."'
+  title: The Battle of Blenheim
+- _poem: the_inchcape_rock
+  text:
+  - No stir in the air, no stir in the sea,
+  - The Ship was still as she could be;
+  - Her sails from heaven received no motion,
+  - Her keel was steady in the ocean.
+  - ''
+  - Without either sign or sound of their shock,
+  - "The waves flow\u2019d over the Inchcape Rock;"
+  - So little they rose, so little they fell,
+  - They did not move the Inchcape Bell.
+  - ''
+  - The Abbot of Aberbrothok
+  - Had placed that bell on the Inchcape Rock;
+  - On a buoy in the storm it floated and swung,
+  - And over the waves its warning rung.
+  - ''
+  - "When the Rock was hid by the surge\u2019s swell,"
+  - The Mariners heard the warning Bell;
+  - And then they knew the perilous Rock,
+  - And blest the Abbot of Aberbrothok
+  - ''
+  - The Sun in the heaven was shining gay,
+  - All things were joyful on that day;
+  - "The sea-birds scream\u2019d as they wheel\u2019d round,"
+  - And there was joyance in their sound.
+  - ''
+  - The buoy of the Inchcape Bell was seen
+  - A darker speck on the ocean green;
+  - "Sir Ralph the Rover walk\u2019d his deck,"
+  - "And fix\u2019d his eye on the darker speck."
+  - ''
+  - He felt the cheering power of spring,
+  - It made him whistle, it made him sing;
+  - His heart was mirthful to excess,
+  - "But the Rover\u2019s mirth was wickedness."
+  - ''
+  - His eye was on the Inchcape Float;
+  - "Quoth he, \u201CMy men, put out the boat,"
+  - And row me to the Inchcape Rock,
+  - "And I\u2019ll plague the Abbot of Aberbrothok.\u201D"
+  - ''
+  - "The boat is lower\u2019d, the boatmen row,"
+  - And to the Inchcape Rock they go;
+  - Sir Ralph bent over from the boat,
+  - And he cut the bell from the Inchcape Float.
+  - ''
+  - Down sank the Bell with a gurgling sound,
+  - The bubbles rose and burst around;
+  - "Quoth Sir Ralph, \u201CThe next who comes to the Rock,"
+  - "Won\u2019t bless the Abbot of Aberbrothok.\u201D"
+  - ''
+  - "Sir ralph the Rover sail\u2019d away,"
+  - "He scour\u2019d the seas for many a day;"
+  - "And now grown rich with plunder\u2019d store,"
+  - "He steers his course for Scotland\u2019s shore."
+  - ''
+  - "So thick a haze o\u2019erspreads the sky,"
+  - They cannot see the sun on high;
+  - The wind hath blown a gale all day,
+  - At evening it hath died away.
+  - ''
+  - On the deck the Rover takes his stand,
+  - So dark it is they see no land.
+  - "Quoth Sir Ralph, \u201CIt will be lighter soon,"
+  - "For there is the dawn of the rising Moon.\u201D"
+  - ''
+  - "\u201CCanst hear,\u201D said one, \u201Cthe breakers roar?"
+  - "For methinks we should be near the shore.\u201D"
+  - "\u201CNow, where we are I cannot tell,"
+  - "But I wish we could hear the Inchcape Bell.\u201D"
+  - ''
+  - They hear no sound, the swell is strong,
+  - Though the wind hath fallen they drift along;
+  - Till the vessel strikes with a shivering shock,
+  - "\u201COh Christ! It is the Inchcape Rock!\u201D"
+  - ''
+  - Sir Ralph the Rover tore his hair,
+  - He curst himself in his despair;
+  - The waves rush in on every side,
+  - The ship is sinking beneath the tide.
+  - ''
+  - But even is his dying fear,
+  - One dreadful sound could the Rover hear;
+  - A sound as if with the Inchcape Bell,
+  - The Devil below was ringing his knell.
+  title: The Inchcape Rock

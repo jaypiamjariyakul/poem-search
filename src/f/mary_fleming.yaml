@@ -1,0 +1,31 @@
+_poet: mary_fleming
+metadata:
+  birth:
+    era: IS_AD
+    known: KNOWN_YEAR
+    num: 1542
+  death:
+    era: IS_AD
+    known: KNOWN_YEAR
+    num: 1584
+  name: Mary Fleming
+poems:
+- _poem: spring_song
+  text:
+  - The glad, mad hills
+  - All veined with rills,
+  - Are glowing a glory
+  - Of infinite green,
+  - And a lyric laughter flashes round
+  - With the onyx-emerald sheen.
+  - ''
+  - To the birth foam toss,
+  - To the throb of the glade,
+  - to the pulse of the wheat,
+  - To the surge of the blade,
+  - to the beat of the flood,
+  - To the reel of the blood,
+  - Dance! lilt! swing!
+  - And off! Awing
+  - With the gold-throat oriole.
+  title: Spring Song

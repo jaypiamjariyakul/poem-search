@@ -1,0 +1,423 @@
+_poet: w_b_yeats
+metadata:
+  birth:
+    era: IS_AD
+    known: KNOWN_YEAR
+    num: 1864
+  death:
+    era: IS_AD
+    known: KNOWN_YEAR
+    num: 1939
+  name: W. B. Yeats
+poems:
+- _poem: a_poet_to_his_beloved
+  text:
+  - I bring you with reverent hands
+  - The book of my numberless dreams;
+  - White woman that passion has worn
+  - As the tide wears the dove-gray sands,
+  - And with heart more old than the horn
+  - 'That is brimmed from the pale fire of time:'
+  - White woman with numberless dreams
+  - I bring you my passionate rhyme.
+  title: A Poet To His Beloved
+- _poem: a_woman_homer_sung
+  text:
+  - If any man drew near
+  - When I was young,
+  - I thought, "He holds her dear,"
+  - And shook with hate and fear.
+  - But oh, 'twas bitter wrong
+  - If he could pass her by
+  - With an indifferent eye.
+  - ''
+  - Whereon I wrote and wrought,
+  - And now, being gray,
+  - I dream that I have brought
+  - To such a pitch my thought
+  - That coming time can say,
+  - '"He shadowed in a glass'
+  - What thing her body was."
+  - ''
+  - For she had fiery blood
+  - When I was young,
+  - And trod so sweetly proud
+  - As 'twere upon a cloud,
+  - A woman Homer sung,
+  - That life and letters seem
+  - But an heroic dream.
+  title: A Woman Homer Sung
+- _poem: aedh_pleads_with_the_elemental_powers
+  text:
+  - THE POWERS whose name and shape no living creature knows
+  - Have pulled the Immortal Rose;
+  - And though the Seven Lights bowed in their dance and wept,
+  - The Polar Dragon slept,
+  - 'His heavy rings uncoiled from glimmering deep to deep:'
+  - When will he wake from sleep?
+  - ''
+  - Great powers of falling wave and wind and windy fire,
+  - With your harmonious choir
+  - Encircle her I love and sing her into peace,
+  - That my old care may cease;
+  - Unfold your flaming wings and cover out of sight
+  - The nets of day and night.
+  - ''
+  - Dim Powers of drowsy thought, let her no longer be
+  - Like the pale cup of the sea,
+  - When winds have gathered and sun and moon burned dim
+  - Above its cloudy rim;
+  - But let a gentle silence wrought with music flow
+  - Whither her footsteps go.
+  title: Aedh Pleads With the Elemental Powers
+- _poem: aedh_tells_of_the_rose_in_his_heart
+  text:
+  - All things uncomely and broken, all things worn out and old,
+  - The cry of a child by the roadway, the creak of a lumbering cart,
+  - The heavy steps of the ploughman, splashing the wintry mould,
+  - Are wronging your image that blossoms a rose in the deeps of my heart.
+  - ''
+  - The wrong of unshapely things is a wrong too great to be told;
+  - I hunger to build them anew and sit on a green knoll apart,
+  - With the earth and the sky and the water, remade, like a casket of gold
+  - For my dreams of your image that blossoms
+  - A rose in the deeps of my heart.
+  title: Aedh Tells of the Rose in His Heart
+- _poem: aedh_wishes_his_beloved_were_dead
+  text:
+  - Were you but lying cold and dead,
+  - And lights were paling out of the West,
+  - You would come hither, and bend your head,
+  - And I would lay my head on your breast;
+  - And you would murmur tender words,
+  - 'Forgiving me, because you were dead:'
+  - Nor would you rise and hasten away,
+  - Though you have the will of the wild birds,
+  - But know your hair was bound and wound
+  - 'About the stars and moon and sun:'
+  - O would beloved that you lay
+  - Under the dock-leaves in the ground,
+  - While lights were paling one by one.
+  title: Aedh Wishes His Beloved Were Dead
+- _poem: brown_penny
+  text:
+  - I whispered, 'I am too young,'
+  - And then, 'I am old enough';
+  - Wherefore I threw a penny
+  - To find out if I might love.
+  - '''Go and love, go and love, young man,'
+  - If the lady be young and fair.'
+  - Ah, penny, brown penny, brown penny,
+  - I am looped in the loops of her hair.
+  - ''
+  - O love is the crooked thing,
+  - There is nobody wise enough
+  - To find out all that is in it,
+  - For he would be thinking of love
+  - Till the stars had run away
+  - And the shadows eaten the moon.
+  - Ah, penny, brown penny, brown penny,
+  - One cannot begin it too soon.
+  title: Brown Penny
+- _poem: down_by_the_salley_gardens
+  text:
+  - Down by the salley gardens my love and I did meet;
+  - She passed the salley gardens with little snow-white feet.
+  - She bid me take love easy, as the leaves grow on the tree;
+  - But I, being young and foolish, with her would not agree.
+  - ''
+  - In a field by the river my love and I did stand,
+  - And on my leaning shoulder she laid her snow-white hand.
+  - She bid me take life easy, as the grass grows on the weirs;
+  - But I was young and foolish, and now am full of tears.
+  title: Down by the Salley Gardens
+- _poem: hanrahan_laments_because_of_his_wanderings
+  text:
+  - O WHERE is our Mother of Peace
+  - Nodding her purple hood?
+  - For the winds that awakened the stars
+  - Are blowing through my blood.
+  - I would that the death-pale deer
+  - Had come through the mountain side,
+  - And trampled the mountain away,
+  - And drunk up the murmuring tide;
+  - For the winds that awakened the stars
+  - Are blowing through my blood,
+  - And our Mother of Peace has forgot me
+  - Under her purple hood.
+  title: Hanrahan Laments Because of His Wanderings
+- _poem: his_dream
+  text:
+  - I swayed upon the gaudy stern
+  - The butt end of a steering oar,
+  - And everywhere that I could turn
+  - Men ran upon the shore.
+  - ''
+  - And though I would have hushed the crowd
+  - There was no mother's son but said,
+  - '"What is the figure in a shroud'
+  - Upon a gaudy bed?"
+  - ''
+  - And fishes bubbling to the brim
+  - Cried out upon that thing beneath,
+  - It had such dignity of limb,
+  - By the sweet name of Death.
+  - ''
+  - Though I'd my finger on my lip,
+  - What could I but take up the song?
+  - And fish and crowd and gaudy ship
+  - Cried out the whole night long,
+  - ''
+  - Crying amid the glittering sea,
+  - Naming it with ecstatic breath,
+  - Because it had such dignity
+  - By the sweet name of Death.
+  title: His Dream
+- _poem: into_the_twilight
+  text:
+  - Out-worn heart, in a time out-worn,
+  - Come clear of the nets of wrong and right;
+  - Laugh heart again in the gray twilight,
+  - Sigh, heart, again in the dew of the morn.
+  - ''
+  - Your mother Eire is always young,
+  - Dew ever shining and twilight gray;
+  - Though hope fall from you and love decay,
+  - Burning in fires of a slanderous tongue.
+  - ''
+  - 'Come, heart, where hill is heaped upon hill:'
+  - For there the mystical brotherhood
+  - Of sun and moon and hollow and wood
+  - And river and stream work out their will;
+  - ''
+  - And God stands winding His lonely horn,
+  - And time and the world are ever in flight;
+  - And love is less kind than the gray twilight,
+  - And hope is less dear than the dew of the morn.
+  title: Into the Twilight
+- _poem: never_give_all_the_heart
+  text:
+  - Never give all the heart, for love
+  - Will hardly seem worth thinking of
+  - To passionate women if it seem
+  - Certain, and they never dream
+  - That it fades out from kiss to kiss;
+  - For everything that's lovely is
+  - But a brief, dreamy, kind delight.
+  - O never give the heart outright,
+  - For they, for all smooth lips can say,
+  - Have given their hearts up to the play.
+  - And who could play it well enough
+  - If deaf and dumb and blind with love?
+  - He that made this knows all the cost,
+  - For he gave all his heart and lost.
+  title: Never Give All the Heart
+- _poem: no_second_troy
+  text:
+  - Why should I blame her that she filled my days
+  - With misery, or that she would of late
+  - Have taught to ignorant men most violent ways,
+  - Or hurled the little streets upon the great,
+  - Had they but courage equal to desire?
+  - What could have made her peaceful with a mind
+  - That nobleness made simple as a fire,
+  - With beauty like a tightened bow, a kind
+  - That is not natural in age like this,
+  - Being high and solitary and most stern?
+  - Why, what could she have done being what she is?
+  - Was there another Troy for her to burn?
+  title: No Second Troy
+- _poem: reconciliation
+  text:
+  - Some may have blamed you that you took away
+  - The verses that could move them on the day
+  - When, the ears being deafened, the sight of the eyes blind
+  - With lightning you went from me, and I could find
+  - Nothing to make a song about but kings,
+  - Helmets, and swords, and half-forgotten things
+  - That were like memories of you--but now
+  - We'll out, for the world lives as long ago;
+  - And while we're in our laughing, weeping fit,
+  - Hurl helmets, crowns, and swords into the pit.
+  - But, dear, cling close to me; since you were gone,
+  - My barren thoughts have chilled me to the bone.
+  title: Reconciliation
+- _poem: song_of_the_old_mother
+  text:
+  - I rise in the dawn, and I kneel and blow
+  - Till the seed of the fire flicker and glow;
+  - And then I must scrub and bake and sweep
+  - Till stars are beginning to blink and peep;
+  - And the young lie long and dream in their bed
+  - Of the matching of ribbons for bosom and head,
+  - And their day goes over in idleness,
+  - 'And they sigh if the wind but lift a tress:'
+  - While I must work because I am old,
+  - And the seed of the fire gets feeble and cold.
+  title: The Song of the Old Mother
+- _poem: the_heart_of_the_woman
+  text:
+  - O WHAT to me the little room
+  - That was brimmed up with prayer and rest;
+  - He bade me out into the gloom,
+  - And my breast lies upon his breast.
+  - ''
+  - O what to me my mother's care,
+  - The house where I was safe and warm;
+  - The shadowy blossom of my hair
+  - Will hide us from the bitter storm.
+  - ''
+  - O hiding hair and dewy eyes,
+  - I am no more with life and death,
+  - My heart upon his warm heart lies,
+  - My breath is mixed into his breath.
+  title: The Heart of the Woman
+- _poem: the_host_of_the_air
+  text:
+  - O'Driscoll drove with a song,
+  - The wild duck and the drake,
+  - From the tall and the tufted reeds
+  - Of the drear Hart Lake.
+  - ''
+  - And he saw how the reeds grew dark
+  - At the coming of night tide,
+  - And dreamed of the long dim hair
+  - Of Bridget his bride.
+  - ''
+  - He heard while he sang and dreamed
+  - A piper piping away,
+  - And never was piping so sad,
+  - And never was piping so gay.
+  - ''
+  - And he saw young men and young girls
+  - Who danced on a level place
+  - And Bridget his bride among them,
+  - With a sad and a gay face.
+  - ''
+  - The dancers crowded about him,
+  - And many a sweet thing said,
+  - And a young man brought him red wine
+  - And a young girl white bread.
+  - ''
+  - But Bridget drew him by the sleeve,
+  - Away from the merry bands,
+  - To old men playing at cards
+  - With a twinkling of ancient hands.
+  - ''
+  - The bread and the wine had a doom,
+  - For these were the host of the air;
+  - He sat and played in a dream
+  - Of her long dim hair.
+  - ''
+  - He played with the merry old men
+  - And thought not of evil chance,
+  - Until one bore Bridget his bride
+  - Away from the merry dance.
+  - ''
+  - He bore her away in his arms,
+  - The handsomest young man there,
+  - And his neck and his breast and his arms
+  - Were drowned in her long dim hair.
+  - ''
+  - O'Driscoll scattered the cards
+  - 'And out of his dream awoke:'
+  - Old men and young men and young girls
+  - Were gone like a drifting smoke;
+  - ''
+  - But he heard high up in the air
+  - A piper piping away,
+  - And never was piping so sad,
+  - And never was piping so gay.
+  title: The Host of the Air
+- _poem: the_hosting_of_the_sidhe
+  text:
+  - The host is riding from Knocknarea
+  - And over the grave of Clooth-na-bare;
+  - Caolte tossing his burning hair
+  - 'And Niamh calling Away, come away:'
+  - Empty your heart of its mortal dream.
+  - The winds awaken, the leaves whirl round,
+  - Our cheeks are pale, our hair is unbound,
+  - Our breasts are heaving, our eyes are a-gleam,
+  - Our arms are waving, our lips are apart;
+  - And if any gaze on our rushing band,
+  - We come between him and the deed of his hand,
+  - We come between him and the hope of his heart.
+  - The host is rushing 'twixt night and day,
+  - And where is there hope or deed as fair?
+  - Caolte tossing his burning hair,
+  - And Niamh calling Away, come away.
+  title: The Hosting of the Sidhe
+- _poem: the_moods
+  text:
+  - TIME drops in decay,
+  - Like a candle burnt out,
+  - And the mountains and woods
+  - Have their day, have their day;
+  - What one in the rout
+  - Of the fire-born moods,
+  - Has fallen away?
+  title: The Moods
+- _poem: the_secret_rose
+  text:
+  - Far off, most secret, and inviolate Rose,
+  - Enfold me in my hour of hours; where those
+  - Who sought thee in the Holy Sepulchre,
+  - Or in the wine vat, dwell beyond the stir
+  - And tumult of defeated dreams; and deep
+  - Among pale eyelids, heavy with the sleep
+  - Men have named beauty. Thy great leaves enfold
+  - The ancient beards, the helms of ruby and gold
+  - Of the crowned Magi; and the king whose eyes
+  - Saw the Pierced Hands and Rood of elder rise
+  - In druid vapour and make the torches dim;
+  - Till vain frenzy awoke and he died; and him
+  - Who met Fand walking among the flaming dew
+  - By a gray shore where the wind never blew,
+  - And lost the world and Emer for a kiss;
+  - And him who drove the gods out of their liss,
+  - And till a hundred morns had flowered red,
+  - Feasted and wept the barrows of his dead;
+  - And the proud dreaming king who flung the crown
+  - And sorrow away, and calling bard and clown
+  - Dwelt among wine-stained wanderers in deep woods;
+  - And him who sold tillage, and house, and goods,
+  - And sought through lands and islands numberless years,
+  - Until he found with laughter and with tears,
+  - A woman, of so shining loveliness,
+  - That men threshed corn at midnight by a tress,
+  - A little stolen tress. I, too, await
+  - The hour of thy great wind of love and hate.
+  - When shall the stars be blown about the sky,
+  - Like the sparks blown out of a smithy, and die?
+  - Surely thine hour has come, thy great wind blows,
+  - Far off, most secret, and inviolate Rose?
+  title: The Secret Rose
+- _poem: the_travail_of_passion
+  text:
+  - When the flaming lute-thronged angelic door is wide;
+  - When an immortal passion breathes in mortal clay;
+  - Our hearts endure the scourge, the plaited thorns, the way
+  - Crowded with bitter faces, the wounds in palm and side,
+  - 'The hyssop-heavy sponge, the flowers by Kidron stream:'
+  - We will bend down and loosen our hair over you,
+  - That it may drop faint perfume, and be heavy with dew,
+  - Lilies of death-pale hope, roses of passionate dream.
+  title: The Travail of Passion
+- _poem: when_you_are_old
+  text:
+  - When you are old and grey and full of sleep,
+  - And nodding by the fire, take down this book,
+  - And slowly read, and dream of the soft look
+  - Your eyes had once, and of their shadows deep;
+  - ''
+  - How many loved your moments of glad grace,
+  - And loved your beauty with love false or true,
+  - But one man loved the pilgrim soul in you,
+  - And loved the sorrows of your changing face;
+  - ''
+  - And bending down beside the glowing bars,
+  - Murmur, a little sadly, how Love fled
+  - And paced upon the mountains overhead
+  - And hid his face amid a crowd of stars.
+  title: When You Are Old

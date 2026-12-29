@@ -1,0 +1,38 @@
+_poet: alcman
+metadata:
+  birth:
+    era: IS_BC
+    known: KNOWN_CENTURY
+    num: 7
+  death:
+    era: IS_BC
+    known: KNOWN_CENTURY
+    num: 7
+  name: Alcman
+poems:
+- _poem: desire
+  text:
+  - Maidens with voices like honey for sweetness, that breathe desire,
+  - See I faint; for no sea-bird I, as I would be, nor tire
+  - Over the foam-flowers flying with halcyons ever on wing,
+  - Keeping a careless heart, a sea-blue bird of the Spring.
+  title: Desire
+- _poem: slumbering_are_the_mountains
+  text:
+  - Slumbering are the mountains, crest and chasm,
+  - Ravine and precipice,
+  - And every creeping thing on the earth's dark breast,
+  - Beasts in their forest lairs and the tribes of the bees,
+  - 'And monsters within the depths of the purple seas:'
+  - Slumbering too are the birds
+  - Their swift wings laid to rest.
+  title: Slumbering are the Mountains
+- _poem: the_mountain_summits_sleep
+  text:
+  - The mountain summits sleep, glens, cliffs, and caves
+  - Are silent;--all the black earth's reptile brood,
+  - The bees, the wild beasts of the mountain wood;
+  - In depths beneath the dark red ocean's waves
+  - Its monsters rest; whilst, wrapt in bower and spray,
+  - Each bird is hush'd, that stretch'd its pinions to the day.
+  title: The Mountain Summits Sleep

@@ -1,0 +1,95 @@
+_poet: bayard_taylor
+metadata:
+  birth:
+    era: IS_AD
+    known: KNOWN_YEAR
+    num: 1825
+  death:
+    era: IS_AD
+    known: KNOWN_YEAR
+    num: 1878
+  name: Bayard Taylor
+poems:
+- _poem: peach_blossom
+  text:
+  - Nightly the hoar-frost freezes
+  - The young grass of the field,
+  - Nor yet have blander breezes
+  - The buds of the oak unsealed;
+  - Not yet pours out the vine
+  - His airy resinous wine;
+  - But over the southern slope
+  - The wands of the peach-tree first
+  - Into rosy beauty burst;
+  - A breath, and the sweet buds ope!
+  - A day, and the orchards bare,
+  - Like maids in haste to be fair,
+  - Lightly themselves adorn
+  - With a scarf the Spring at the door
+  - Has sportively flung before,
+  - Or a stranded cloud of the morn!
+  - ''
+  - Afar, through the mellow hazes
+  - Where the dreams of June are stayed,
+  - The hills, in their vanishing mazes,
+  - Carry the flush, and fade!
+  - Southward they fall, and reach
+  - To the bay and the ocean beach,
+  - Where the soft, half-Syrian air
+  - Blows from the Chesapeake's
+  - Inlets, coves, and creeks
+  - On the fields of Delaware!
+  - And the rosy lakes of flowers,
+  - That here alone are ours,
+  - Spread into seas that pour
+  - Billow and spray of pink,
+  - Even to the blue wave's brink,
+  - All down the Eastern Shore!
+  title: Peach-Blossom
+- _poem: the_song_of_the_camp
+  text:
+  - "\u201CGIVE us a song!\u201D the soldiers cried,"
+  - The outer trenches guarding,
+  - When the heated guns of the camps allied
+  - Grew weary of bombarding.
+  - The dark Redan, in silent scoff,
+  - Lay, grim and threatening, under;
+  - And the tawny mound of the Malakoff
+  - No longer belched its thunder.
+  - There was a pause. A guardsman said,
+  - "\u201CWe storm the forts to-morrow;"
+  - Sing while we may, another day
+  - "Will bring enough of sorrow.\u201D"
+  - "They lay along the battery\u2019s side,"
+  - 'Below the smoking cannon:'
+  - Brave hearts, from Severn and from Clyde,
+  - And from the banks of Shannon.
+  - They sang of love, and not of fame;
+  - "Forgot was Britain\u2019s glory:"
+  - Each heart recalled a different name,
+  - "But all sang \u201CAnnie Laurie.\u201D"
+  - Voice after voice caught up the song,
+  - Until its tender passion
+  - "Rose like an anthem, rich and strong,\u2014"
+  - Their battle-eve confession.
+  - Dear girl, her name he dared not speak,
+  - But, as the song grew louder,
+  - "Something upon the soldier\u2019s cheek"
+  - Washed off the stains of powder.
+  - Beyond the darkening ocean burned
+  - "The bloody sunset\u2019s embers,"
+  - While the Crimean valleys learned
+  - How English love remembers.
+  - And once again a fire of hell
+  - Rained on the Russian quarters,
+  - With scream of shot, and burst of shell,
+  - And bellowing of the mortars!
+  - "And Irish Nora\u2019s eyes are dim"
+  - For a singer, dumb and gory;
+  - And English Mary mourns for him
+  - "Who sang of \u201CAnnie Laurie.\u201D"
+  - Sleep, soldiers! still in honored rest
+  - 'Your truth and valor wearing:'
+  - "The bravest are the tenderest,\u2014"
+  - The loving are the daring.
+  title: The Song of the Camp

@@ -1,0 +1,293 @@
+_poet: john_imlah
+metadata:
+  birth:
+    era: IS_AD
+    known: KNOWN_YEAR
+    num: 1799
+  death:
+    era: IS_AD
+    known: KNOWN_YEAR
+    num: 1846
+  name: John Imlah
+poems:
+- _poem: a_poets_atlantis
+  text:
+  - Away! away! we will sail the sea,
+  - To find some sweet and flowery isle,
+  - In the waste of waters, far and free
+  - From worldly grief and worldling's guile;
+  - Where the earth blooms ever fair beneath,
+  - The smile of a genial sky above,
+  - There no more the bitter sigh to breathe,
+  - But in bowers of bliss to live and love!
+  - ''
+  - O! may our barque, with favouring gale,
+  - A haven reach on such a shore,
+  - Like the Edens traced in eastern tale,
+  - Or the fairly lands of fabled lore;
+  - Where life would be one delicious dream
+  - Of the after bliss we hope above,
+  - Reflecting, like some stainless stream,
+  - The hues of heaven, the light of love!
+  - ''
+  - Without regard, and without regret,
+  - We'll quit all we have valued here,
+  - Our wrongs forgive, and our woes forget,
+  - In the joy and peace of another sphere;
+  - Where the morning breaks with an angel's smile,
+  - And the eve descends like a dark-wing'd dove,
+  - O! for a home in that sinless isle,
+  - In its bowers of bliss to live and love!
+  title: A Poet's Atlantis
+- _poem: ellen_mar
+  text:
+  - It was the spring-time of the year,
+  - When flowers were budding new,
+  - And smiled like fond and trembling hopes,
+  - Through morning's shining dew!
+  - Yet fairer was the blushing cheek,
+  - The blue eye brighter far,
+  - That won the love of many a heart,
+  - That sighed for Ellen Mar.
+  - ''
+  - '"Why joins not Ellen in the dance,'
+  - The village maiden's trip,
+  - With rapture sparkling in her eye,
+  - And smiling on her lip?"
+  - A seeming stranger question'd thus,
+  - All weary from the war,
+  - '"Ah! no, till Ronald Graeme return,'
+  - No joy for Ellen Mar."
+  - ''
+  - Down drops the cloak that wrapp'd his breast,
+  - The cap that veiled his brow,
+  - Rejoice thee, Ellen, for thou art
+  - A happy maiden now.
+  - The morning sun beheld them meet,
+  - And evening's dewy star
+  - Saw Ronald Graeme plight lasting truth
+  - And love to Ellen Mar!
+  title: Ellen Mar
+- _poem: faery_land
+  text:
+  - O! Had I an enchanter's wand,
+  - And could con the words of potent spell,
+  - I would hie away to the dreamy land
+  - Where the merry elves and the fairies dwell,
+  - Some purple bell or bud of gold
+  - My home and my hiding place should be,
+  - And more dear would the floweret's silken fold
+  - Than a marble palace be to me!
+  - ''
+  - On my fragment couch ere the morning ray,
+  - To be rock'd to rest by the zephyr's sigh,
+  - In the sweetest slumber during day,
+  - Nor wake till the moon was bright and high,
+  - O! then on the dewy green hill-side,
+  - Deftly to dance through the mystic maze,
+  - And quick as thought in the blossom hide
+  - From the early shepherd's wond'ring gaze!
+  title: Faery Land
+- _poem: scotland
+  text:
+  - Old Scotland, thou art waste and wild,
+  - And cold the sky above thee;
+  - Yet I have loved thee from a child,
+  - And will for ever love thee!
+  - Where first the warm and living breath
+  - Heaved my unconscious bosom,
+  - And would I o'er my bed of death
+  - Thy heather-bells may blossom!
+  - ''
+  - I love thee for the joys of yore,
+  - by burn, by brae, and wildwood;
+  - For border lay, and bardic lore,
+  - So cherished from my childhood;
+  - And thine the unconquered hills that rang,
+  - Of old, from cliff and corrie,
+  - To Fingal's fame as Ossian sang
+  - The ancient strain and story!
+  - ''
+  - Where Wallace wight with doughty deed,
+  - Thy hallowed cause asserted,
+  - And, though he won the martyr's meed,
+  - The southron thrall averted.
+  - Where led the Bruce of Bannockburn
+  - His band of warrior brothers,
+  - And made the Saxon monarch mourn,
+  - With Saxon maids and mothers;--
+  - ''
+  - Thy sons still like their sires of eild,
+  - The valiant--the victorious--
+  - Have coped, in many a later field,
+  - With gallant men and glorious,
+  - Still with thy lion-rampant forth,
+  - Shall march in martial order,--
+  - A Donald from the Alpine North--
+  - A Douglas from the Border!
+  title: Scotland
+- _poem: the_fair_summer_flowers
+  text:
+  - The fair summer flowers
+  - Are faded and flown,
+  - The leaves of the bowers
+  - Wan-stricken and strown;
+  - Like the hopes of my bosom,
+  - All vanished and o'er,
+  - They are blighted, to blossom
+  - No more--never more!
+  - ''
+  - Yet flowers in the valley
+  - And leaves on the bower,
+  - Shall again flourish gaily
+  - To sunshine and shower;
+  - O! as fair will they blossom
+  - As those gone before,
+  - But new hopes in my bosom,
+  - No more--never more!
+  title: The Fair Summer Flowers
+- _poem: the_homesick_heart
+  text:
+  - How fondly loves the home-sick heart
+  - To ponder o'er the past,
+  - And pines for scenes then far apart,
+  - To dwell--to die at last;
+  - Though richer vales, and balmier gales,
+  - May tempt the wanderer's stay,
+  - His heart will long to be among
+  - Some scenes far, far away!
+  - ''
+  - O! memory ne'er can charm us so
+  - As when it bids appear
+  - The fields and friends of long ago,
+  - The distant and the dear!
+  - Though clime and care may waste and wear
+  - The frame to dull decay,
+  - They never will through change and chill
+  - The love, far, far away!
+  - ''
+  - Yet there for joy to come relies
+  - the heart when faint and low,
+  - to have some green vale glad our eyes,
+  - Its breeze upon our brow!
+  - Again beneath the sky to breathe,
+  - Where dawn'd life's chequer'd day,
+  - What thoughts will burn--what feelings yearn,
+  - When home is far away!
+  title: The Home-Sick Heart
+- _poem: the_moon_shone_calmly_bright
+  text:
+  - The moon shone calmly bright
+  - Upon the slumb'ring scene,
+  - Ten thousand stars shone out that night,
+  - Around their placid queen;
+  - A ship hath left the shore,--
+  - Where shall that good ship be,
+  - Ere fill the moon one bright horn more?--
+  - Deep--deep in the booming sea.
+  - ''
+  - '"Hark!--heard ye not, but now,'
+  - A wild unearthly cry,"
+  - They ask with troubled breast and brow,
+  - And startled ear and eye--
+  - '"Was''t the water-spirit''s shriek?'
+  - What may the boding be?"
+  - And a moment blanch'd the brownest cheek,
+  - On the deep and booming sea.
+  - ''
+  - '"What fear?--the breeze to night'
+  - Can scarce a ripple wake,
+  - And slow moves our ship with her wings of white,
+  - Like a swan o'er a moonlit lake!"
+  - Ah! little dreamt they then
+  - The change so soon to be,
+  - And arose the songs of jovial men
+  - On the deep and booming sea!
+  - ''
+  - '''Tis morn--but such a morn'
+  - May bark ne'er brave again,
+  - Through vaulting billows--tempest-torn,
+  - Toils the reeling ship in vain!
+  - The waves are hushed and blue,
+  - But where--oh! where is she,
+  - The good ship with her gallant crew?
+  - Deep--down in the booming sea!
+  title: The Moon Shone Calmly Bright
+- _poem: the_shades_of_eve_are_falling
+  text:
+  - The shades of eve are falling
+  - On sunset's rosy air,
+  - The convent bell is calling
+  - To pensive thought and prayer;
+  - The dew drops gem-like glisten,
+  - The stars burn bright above,
+  - Then listen--lady, listen,
+  - The tale of thy true love.
+  - ''
+  - The breath of Even whispers,
+  - Its tale through leafy bough,
+  - Love's vigil and love's vespers
+  - Are held and hallow'd now;
+  - For now all scene is sweetest,
+  - Beneath, around, above,
+  - And now the moment's meetest,
+  - To list the lay of love!
+  title: The Shades of Eve are Falling
+- _poem: to_sea
+  text:
+  - To sea! to sea! and give the gale,
+  - My jovial freres, the bending sail,
+  - And shape our course through foam and spray,
+  - To other shores--away! away!
+  - The soft, the parting hour is past,
+  - Then crowd the canvas on the mast,
+  - The breeze comes fresh, our bark goes free,
+  - My gallant mates! to sea! to sea!
+  - ''
+  - As Arab scours the waste, we sweep
+  - The trackless desert of the deep.
+  - Now hark! the glad wind harps aloud
+  - Its fitful strain on sheet and shroud;
+  - Now mark the billows leap along
+  - Rejoicing in the joyous song
+  - The seaman trolls with boundless glee--
+  - Bear on my bark! to sea! to sea!
+  - ''
+  - Who turns to trace, with tearful eye,
+  - The land that fades 'tween sea and sky?
+  - Dash off the drop that starts to streak,
+  - With maudlin stain, a seaman's cheek!
+  - To all we love and leave behind
+  - Farewell! and welcome wave and wind!
+  - Good speed with them, and speed with thee,
+  - My gallant ship! to sea! to sea!
+  title: To Sea
+- _poem: young_mary
+  text:
+  - Young Mary by the burn,
+  - O lo'ed her o'er them a'!
+  - But Mary by the burn
+  - She's wedded and awa',
+  - She's wedded and awa',
+  - And I maun hope nae mair,
+  - But live to love thro' a'
+  - The future o' despair!
+  - ''
+  - The laverock lo'es the morn,
+  - The merle the evening close,
+  - The lintie lo'es the thorn,
+  - The nightingale the rose;
+  - Sae lo'ed I Mary's bower,
+  - But how I lo'ed hersel',
+  - O! words wad need the power
+  - O' Angel's tongue to tell!
+  - ''
+  - Young Mary to yon burn,
+  - That wimples in the west,
+  - May never mair return
+  - To bless as she hath bless'd.
+  - My blessings gang the gate,
+  - My love and peace ha'e gane,
+  - Tho' mine maun be his fate
+  - Wha lives and loves in vain!
+  title: Young Mary
