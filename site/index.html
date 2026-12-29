@@ -2,35 +2,40 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Poem Search</title>
+  <style>
+    /* Keep browser defaults; only stop long lines and the search input overflowing small screens. */
+    input[type="search"] { max-width: 100%; }
+    pre { white-space: pre-wrap; overflow-wrap: anywhere; }
+  </style>
 </head>
 <body>
-  <!-- 1. Bare-bones page layout (no CSS, pure browser defaults) -->
+  <!-- 1. Bare-bones page layout -->
   <h1>Poem Search</h1>
 
   <form id="search-form">
-    <input id="q" type="text" size="50" placeholder='e.g. "earthen pitcher" OR poet:"Yuan Zhen"' autofocus>
+    <input id="q" type="search" size="50" placeholder='e.g. "remember me" OR poet:"Christina Rossetti"' autofocus>
     <button type="submit">Search</button>
   </form>
 
   <p><small>
-    Syntax: <code>"exact phrase"</code>, <code>AND</code> / <code>OR</code> / <code>NOT</code>,
-    <code>|</code>, <code>-exclude</code>, <code>prefix*</code>,
-    <code>poet:Name</code>, <code>title:Word</code>, <code>text:Word</code>
+    Syntax: <code>"exact phrase"</code>, <code>"phrase"*</code>,
+    <code>AND</code> / <code>OR</code> / <code>NOT</code>, <code>|</code>,
+    <code>-exclude</code>, <code>(...)</code>, <code>prefix*</code>,
+    <code>poet:"Full Name"</code>, <code>title:Word</code>, <code>text:Word</code>
   </small></p>
 
-  <!-- One line used for loading progress, result counts, and any error messages -->
+  <!-- Loading progress, result counts, and errors -->
   <p id="status">Loading index...</p>
   <hr>
 
-  <!-- Search result articles get inserted inside this div -->
   <div id="results"></div>
 
-  <!-- Hidden until a search has more hits than we are currently showing -->
   <p><button id="more" type="button" hidden>Show more</button></p>
 
   <script>
-    // --- 2. Grab the HTML elements and set up simple page state ---
+    // --- 2. Elements and page state ---
     const PAGE_SIZE = 50;
 
     const form = document.getElementById("search-form");
@@ -40,13 +45,14 @@
     const moreBtn = document.getElementById("more");
 
     let workerReady = false;
+    let workerFailed = false;
+    let workerError = "";
     let currentQuery = "";
     let currentOffset = 0;
+    let latestRequestId = 0;
 
 
-    // --- 3. Check the address bar for an existing ?q=... search ---
-    // Lets people bookmark or share a search link and have it run automatically
-    // once the database finishes loading.
+    // --- 3. Check the address bar for an initial ?q=... search ---
     const urlParams = new URLSearchParams(window.location.search);
     let pendingQuery = (urlParams.get("q") || "").trim();
     if (pendingQuery) {
@@ -55,14 +61,10 @@
 
 
     // --- 4. Start the background Web Worker ---
-    // search.worker.js downloads, decompresses, and searches the SQLite file in a
-    // separate thread so the browser tab stays responsive while it works.
     const worker = new Worker("./search.worker.js");
 
 
     // --- 5. Text-escaping and highlight helpers ---
-    // Turns characters like <, >, and & into safe text so stray punctuation in a
-    // poem never breaks the page's HTML tags.
     function escapeHtml(text) {
       return text
         .replaceAll("&", "&amp;")
@@ -72,9 +74,7 @@
         .replaceAll("'", "&#39;");
     }
 
-    // The worker wraps matched words in invisible \u0001 and \u0002 markers.
-    // We escape the poem text FIRST, then swap those markers into real <mark> tags
-    // (which the browser highlights in yellow by default).
+    // Escape poem text FIRST, then convert \u0001/\u0002 markers to <mark> tags.
     function highlightHtml(text) {
       return escapeHtml(text)
         .replaceAll("\u0001", "<mark>")
@@ -82,15 +82,9 @@
     }
 
 
-    // --- 6. Turn one database row into a block of HTML ---
-    // Each poem gets an id and a [link] anchor so you can jump to it via #poem_id.
-    // <details> gives a built-in click-to-expand toggle with zero extra JavaScript.
+    // --- 6. Render one database row ---
     function makeResultHtml(item) {
-      let datesText = "";
-      if (item.dates) {
-        datesText = ` (${escapeHtml(item.dates)})`;
-      }
-
+      const datesText = item.dates ? ` (${escapeHtml(item.dates)})` : "";
       const idAttr = escapeHtml(`${item.poet_id}/${item.poem_id}`);
       const idHash = `${encodeURIComponent(item.poet_id)}/${encodeURIComponent(item.poem_id)}`;
 
@@ -110,10 +104,29 @@
       `;
     }
 
+    // After initial results render, honor a #poet/poem deep link if present.
+    function scrollToHashTarget() {
+      if (window.location.hash.length <= 1) {
+        return;
+      }
+      try {
+        const targetId = decodeURIComponent(window.location.hash.slice(1));
+        const target = document.getElementById(targetId);
+        if (target) {
+          const details = target.querySelector("details");
+          if (details) {
+            details.open = true;
+          }
+          target.scrollIntoView();
+        }
+      } catch {
+        // Ignore malformed percent-encoding in the URL hash.
+      }
+    }
+
 
     // --- 7. Send a search request to the worker ---
-    // offset = 0 starts a brand new search; offset = 50, 100, ... asks for the next page.
-    function runSearch(rawQuery, offset) {
+    function runSearch(rawQuery, offset, clearHash) {
       const q = rawQuery.trim();
       if (!q) {
         return;
@@ -122,13 +135,20 @@
       currentQuery = q;
       currentOffset = offset;
 
-      // Update ?q=... in the address bar without reloading the page.
-      const url = new URL(window.location.href);
-      url.searchParams.set("q", q);
-      window.history.replaceState(null, "", url);
+      if (offset === 0) {
+        const url = new URL(window.location.href);
+        url.searchParams.set("q", q);
+        if (clearHash) {
+          url.hash = "";
+        }
+        window.history.replaceState(null, "", url);
+      }
 
-      // If the user hits Enter before the index finishes loading, remember the
-      // query and run it automatically the moment the worker says "ready".
+      if (workerFailed) {
+        statusEl.textContent = `Error: ${workerError} (reload the page to retry)`;
+        return;
+      }
+
       if (!workerReady) {
         pendingQuery = q;
         statusEl.textContent = "Still loading index; search queued...";
@@ -136,8 +156,10 @@
       }
 
       moreBtn.hidden = true;
+      const requestId = ++latestRequestId;
       worker.postMessage({
         type: "search",
+        id: requestId,
         q: q,
         limit: PAGE_SIZE,
         offset: offset,
@@ -145,36 +167,33 @@
     }
 
 
-    // --- 8. Wire up the Search button/Enter key and the "Show more" button ---
+    // --- 8. Wire up form submit and "Show more" ---
     form.addEventListener("submit", function (event) {
-      // Stop the browser from doing a full page reload on form submit.
       event.preventDefault();
-      runSearch(input.value, 0);
+      runSearch(input.value, 0, true);
     });
 
     moreBtn.addEventListener("click", function () {
-      runSearch(currentQuery, currentOffset + PAGE_SIZE);
+      runSearch(currentQuery, currentOffset + PAGE_SIZE, false);
     });
 
 
-    // --- 9. Handle messages (and hard crashes) coming back from the worker ---
-    // If search.worker.js is missing or throws a syntax error, show it immediately
-    // instead of leaving the page stuck on "Loading index..." forever.
+    // --- 9. Handle worker messages and hard crashes ---
     worker.addEventListener("error", function (event) {
       const detail = event.message || "failed to load or run search.worker.js";
+      workerFailed = true;
+      workerError = detail;
       statusEl.textContent = `Worker error: ${detail}`;
     });
 
     worker.addEventListener("message", function (event) {
       const data = event.data;
 
-      // Loading percentage updates while downloading/decompressing poems.sqlite.gz
       if (data.type === "progress") {
         statusEl.textContent = data.text;
         return;
       }
 
-      // Database is loaded and ready to query
       if (data.type === "ready") {
         workerReady = true;
         statusEl.textContent = `Ready: ${data.poems.toLocaleString()} poems by ${data.poets.toLocaleString()} poets.`;
@@ -182,50 +201,49 @@
         if (pendingQuery) {
           const q = pendingQuery;
           pendingQuery = "";
-          runSearch(q, 0);
+          runSearch(q, 0, false);
         }
         return;
       }
 
-      // Expected error reported by the worker (e.g. bad search syntax or failed fetch)
       if (data.type === "error") {
+        // Ignore errors from superseded search requests.
+        if (data.id !== undefined && data.id !== latestRequestId) {
+          return;
+        }
+        if (!workerReady) {
+          workerFailed = true;
+          workerError = data.message;
+        }
         statusEl.textContent = `Error: ${data.message}`;
         return;
       }
 
-      // Search results came back
       if (data.type === "results") {
+        // Ignore out-of-order responses from earlier requests.
+        if (data.id !== undefined && data.id !== latestRequestId) {
+          return;
+        }
+
         let html = "";
         for (const item of data.rows) {
           html += makeResultHtml(item);
         }
 
         if (data.offset === 0) {
-          // Fresh search: replace whatever was previously on screen.
-          if (html) {
-            resultsEl.innerHTML = html;
-          } else {
-            resultsEl.innerHTML = "<p>No matches found.</p>";
-          }
+          resultsEl.innerHTML = html || "<p>No matches found.</p>";
+          scrollToHashTarget();
         } else {
-          // "Show more": append to the end without touching existing HTML.
-          // (Using innerHTML += would rebuild the whole list and collapse any
-          // <details> poems the user already clicked open.)
+          // Append without rebuilding existing DOM so open <details> stay open.
           resultsEl.insertAdjacentHTML("beforeend", html);
         }
 
         const shown = Math.min(data.offset + data.rows.length, data.total);
         statusEl.textContent = `Showing ${shown} of ${data.total} result(s) for: ${data.q}`;
-
-        if (shown < data.total) {
-          moreBtn.hidden = false;
-        } else {
-          moreBtn.hidden = true;
-        }
+        moreBtn.hidden = shown >= data.total;
         return;
       }
 
-      // Fail loudly if we ever change message types in the worker and forget to update this file.
       statusEl.textContent = `Unknown worker message type: ${data.type}`;
     });
   </script>
