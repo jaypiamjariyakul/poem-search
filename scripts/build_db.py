@@ -19,85 +19,113 @@ META_FILE = SITE_DIR / "meta.json"
 
 # --- 2. Date formatting helpers ---
 # The YAML stores birth/death as separate pieces (era, known, num).
-# These helpers turn them into one readable string like "525–455 BCE" or "19th c."
+# These helpers turn them into one readable string like "525–455 BCE",
+# "19th c.", or "b. 1846" — or "" when both dates are unknown.
 def ordinal(n):
-  # English exceptions: 11th, 12th, 13th (not 11st, 12nd, 13rd)
-  if 10 <= (n % 100) <= 20:
+    # English exceptions: 11th, 12th, 13th (not 11st, 12nd, 13rd)
+    if 10 <= (n % 100) <= 20:
+        return f"{n}th"
+    last_digit = n % 10
+    if last_digit == 1:
+        return f"{n}st"
+    if last_digit == 2:
+        return f"{n}nd"
+    if last_digit == 3:
+        return f"{n}rd"
     return f"{n}th"
-  last_digit = n % 10
-  if last_digit == 1:
-    return f"{n}st"
-  if last_digit == 2:
-    return f"{n}nd"
-  if last_digit == 3:
-    return f"{n}rd"
-  return f"{n}th"
 
 
-def format_one_date(date_info):
-  num = date_info["num"]
-  known = date_info["known"]
-  era = date_info["era"]
+def format_one_date(date_info, path, field_name):
+    known = date_info["known"]
+    era = date_info["era"]
+    num = date_info["num"]
 
-  if known == "KNOWN_YEAR":
-    text = str(num)
-  elif known == "KNOWN_CENTURY":
-    text = f"{ordinal(num)} c."
-  else:
-    raise ValueError(f"Unknown 'known' value: {known!r}")
+    # Unknown date shape seen in the corpus:
+    #   known: UNKNOWN, era: NONE, num: null
+    # Crash loudly if an UNKNOWN entry unexpectedly carries an era or number.
+    if known == "UNKNOWN":
+        if era != "NONE" or num is not None:
+            raise ValueError(
+                f"{path} ({field_name}): expected era='NONE' and num=None "
+                f"for UNKNOWN, got era={era!r}, num={num!r}"
+            )
+        return None
 
-  if era == "IS_BC":
-    return f"{text} BCE"
-  if era == "IS_AD":
-    return text
-  raise ValueError(f"Unknown 'era' value: {era!r}")
+    # For known dates, num must be present (not null).
+    if num is None:
+        raise ValueError(
+            f"{path} ({field_name}): missing num for known={known!r}"
+        )
+
+    if known == "KNOWN_YEAR":
+        text = str(num)
+    elif known == "KNOWN_CENTURY":
+        text = f"{ordinal(num)} c."
+    else:
+        raise ValueError(f"{path} ({field_name}): unknown 'known' value {known!r}")
+
+    if era == "IS_BC":
+        return f"{text} BCE"
+    if era == "IS_AD":
+        return text
+    raise ValueError(f"{path} ({field_name}): unknown 'era' value {era!r}")
 
 
-def format_dates(metadata):
-  birth = format_one_date(metadata["birth"])
-  death = format_one_date(metadata["death"])
+def format_dates(metadata, path):
+    birth = format_one_date(metadata["birth"], path, "birth")
+    death = format_one_date(metadata["death"], path, "death")
 
-  # Example: born and died in the 19th c. -> "19th c."
-  if birth == death:
-    return birth
+    # Both unknown -> empty string (index.html omits the parentheses).
+    if birth is None and death is None:
+        return ""
 
-  # Example: "525 BCE" and "455 BCE" -> "525–455 BCE"
-  if birth.endswith(" BCE") and death.endswith(" BCE"):
-    return f"{birth.removesuffix(' BCE')}\u2013{death}"
+    # Only one known -> "b. 1846" or "d. 455 BCE".
+    if death is None:
+        return f"b. {birth}"
+    if birth is None:
+        return f"d. {death}"
 
-  # Example: "43 BCE" and "17" -> "43 BCE–17 CE"
-  if birth.endswith(" BCE") and not death.endswith(" BCE"):
-    return f"{birth}\u2013{death} CE"
+    # Example: born and died in the 19th c. -> "19th c."
+    if birth == death:
+        return birth
 
-  # Example: "1564" and "1616" -> "1564–1616"
-  return f"{birth}\u2013{death}"
+    # Example: "525 BCE" and "455 BCE" -> "525–455 BCE"
+    if birth.endswith(" BCE") and death.endswith(" BCE"):
+        return f"{birth.removesuffix(' BCE')}\u2013{death}"
+
+    # Example: "43 BCE" and "17" -> "43 BCE–17 CE"
+    if birth.endswith(" BCE") and not death.endswith(" BCE"):
+        return f"{birth}\u2013{death} CE"
+
+    # Example: "530" and "582" -> "530–582"
+    return f"{birth}\u2013{death}"
 
 
 # --- 3. Find all YAML files ---
 SITE_DIR.mkdir(parents=True, exist_ok=True)
 yaml_files = sorted(SRC_DIR.rglob("*.yaml"))
 if not yaml_files:
-  raise SystemExit(f"No .yaml files found under {SRC_DIR}")
+    raise SystemExit(f"No .yaml files found under {SRC_DIR}")
 
 
 # --- 4. Start a fresh SQLite database and create its tables ---
 # Delete any leftover raw .sqlite file so we never append onto old data.
 if RAW_DB.exists():
-  RAW_DB.unlink()
+    RAW_DB.unlink()
 
 conn = sqlite3.connect(RAW_DB)
 
 # Main table holding the actual poem data we display in search results.
 conn.execute("""
-  CREATE TABLE poems (
-    id INTEGER PRIMARY KEY,
-    poet_id TEXT NOT NULL,
-    poem_id TEXT NOT NULL UNIQUE,
-    poet TEXT NOT NULL,
-    dates TEXT NOT NULL,
-    title TEXT NOT NULL,
-    text TEXT NOT NULL
-  )
+    CREATE TABLE poems (
+        id INTEGER PRIMARY KEY,
+        poet_id TEXT NOT NULL,
+        poem_id TEXT NOT NULL UNIQUE,
+        poet TEXT NOT NULL,
+        dates TEXT NOT NULL,
+        title TEXT NOT NULL,
+        text TEXT NOT NULL
+    )
 """)
 
 # FTS5 is SQLite's built-in keyword search index.
@@ -105,12 +133,12 @@ conn.execute("""
 # storing a second full copy of every poem inside the search index.
 # tokenize='unicode61' splits on words cleanly without stemming ("die" won't match "dying").
 conn.execute("""
-  CREATE VIRTUAL TABLE poems_fts USING fts5(
-    poet, title, text,
-    content='poems',
-    content_rowid='id',
-    tokenize='unicode61'
-  )
+    CREATE VIRTUAL TABLE poems_fts USING fts5(
+        poet, title, text,
+        content='poems',
+        content_rowid='id',
+        tokenize='unicode61'
+    )
 """)
 
 
@@ -122,35 +150,35 @@ seen_poems = set()
 poem_count = 0
 
 for path in yaml_files:
-  with open(path, "r", encoding="utf-8") as f:
-    data = yaml.safe_load(f)
+    with open(path, "r", encoding="utf-8") as f:
+        data = yaml.safe_load(f)
 
-  poet_id = data["_poet"]
-  if poet_id in seen_poets:
-    raise ValueError(f"Duplicate _poet {poet_id!r} in {path}")
-  seen_poets.add(poet_id)
+    poet_id = data["_poet"]
+    if poet_id in seen_poets:
+        raise ValueError(f"Duplicate _poet {poet_id!r} in {path}")
+    seen_poets.add(poet_id)
 
-  metadata = data["metadata"]
-  poet_name = metadata["name"]
-  dates = format_dates(metadata)
+    metadata = data["metadata"]
+    poet_name = metadata["name"]
+    dates = format_dates(metadata, path)
 
-  for poem in data["poems"]:
-    poem_id = poem["_poem"]
-    if not poem_id:
-      raise ValueError(f"Empty _poem in {path}")
-    if poem_id in seen_poems:
-      raise ValueError(f"Duplicate _poem {poem_id!r} in {path}")
-    seen_poems.add(poem_id)
+    for poem in data["poems"]:
+        poem_id = poem["_poem"]
+        if not poem_id:
+            raise ValueError(f"Empty _poem in {path}")
+        if poem_id in seen_poems:
+            raise ValueError(f"Duplicate _poem {poem_id!r} in {path}")
+        seen_poems.add(poem_id)
 
-    title = poem["title"]
-    text = "\n".join(poem["text"])
+        title = poem["title"]
+        text = "\n".join(poem["text"])
 
-    conn.execute(
-      "INSERT INTO poems (poet_id, poem_id, poet, dates, title, text) "
-      "VALUES (?, ?, ?, ?, ?, ?)",
-      (poet_id, poem_id, poet_name, dates, title, text),
-    )
-    poem_count += 1
+        conn.execute(
+            "INSERT INTO poems (poet_id, poem_id, poet, dates, title, text) "
+            "VALUES (?, ?, ?, ?, ?, ?)",
+            (poet_id, poem_id, poet_name, dates, title, text),
+        )
+        poem_count += 1
 
 
 # --- 6. Build and shrink the search index ---
@@ -181,15 +209,15 @@ RAW_DB.unlink()
 # Short hash lets index.html append ?v=<hash> to bust old browser caches on updates.
 digest = hashlib.sha256(db_bytes).hexdigest()[:12]
 meta = {
-  "hash": digest,
-  "poems": poem_count,
-  "poets": len(seen_poets),
-  "bytes_raw": len(db_bytes),
-  "bytes_gz": GZ_DB.stat().st_size,
+    "hash": digest,
+    "poems": poem_count,
+    "poets": len(seen_poets),
+    "bytes_raw": len(db_bytes),
+    "bytes_gz": GZ_DB.stat().st_size,
 }
 META_FILE.write_text(json.dumps(meta, indent=2) + "\n", encoding="utf-8")
 
 print(
-  f"Built {poem_count} poems from {len(seen_poets)} poets: "
-  f"{meta['bytes_gz']:,} bytes gz (hash {digest})"
+    f"Built {poem_count} poems from {len(seen_poets)} poets: "
+    f"{meta['bytes_gz']:,} bytes gz (hash {digest})"
 )
