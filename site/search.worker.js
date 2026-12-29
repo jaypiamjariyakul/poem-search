@@ -329,7 +329,7 @@ self.addEventListener("message", function (event) {
       total = countRows[0].total;
 
       rows = queryAll(
-        `SELECT poem_id, poet, dates, title, text,
+        `SELECT poet_id, poem_id, poet, dates, title, text,
                 poet AS poet_hl,
                 title AS title_hl,
                 substr(text, 1, 220) AS snippet
@@ -350,7 +350,7 @@ self.addEventListener("message", function (event) {
       total = countRows[0].total;
 
       rows = queryAll(
-        `SELECT p.poem_id, p.poet, p.dates, p.title, p.text,
+        `SELECT p.poet_id, p.poem_id, p.poet, p.dates, p.title, p.text,
                 highlight(poems_fts, 0, ?, ?) AS poet_hl,
                 highlight(poems_fts, 1, ?, ?) AS title_hl,
                 snippet(poems_fts, 2, ?, ?, '...', 24) AS snippet

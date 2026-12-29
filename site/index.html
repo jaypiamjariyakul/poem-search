@@ -91,8 +91,8 @@
         datesText = ` (${escapeHtml(item.dates)})`;
       }
 
-      const idAttr = escapeHtml(item.poem_id);
-      const idHash = encodeURIComponent(item.poem_id);
+      const idAttr = escapeHtml(`${item.poet_id}/${item.poem_id}`);
+      const idHash = `${encodeURIComponent(item.poet_id)}/${encodeURIComponent(item.poem_id)}`;
 
       return `
         <article id="${idAttr}">

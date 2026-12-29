@@ -1,8 +1,10 @@
+import contextlib
 import gzip
 import hashlib
 import json
 import sqlite3
 from pathlib import Path
+
 import yaml
 
 # --- 1. File locations ---
@@ -53,9 +55,7 @@ def format_one_date(date_info, path, field_name):
 
     # For known dates, num must be present (not null).
     if num is None:
-        raise ValueError(
-            f"{path} ({field_name}): missing num for known={known!r}"
-        )
+        raise ValueError(f"{path} ({field_name}): missing num for known={known!r}")
 
     if known == "KNOWN_YEAR":
         text = str(num)
@@ -101,123 +101,135 @@ def format_dates(metadata, path):
     return f"{birth}\u2013{death}"
 
 
-# --- 3. Find all YAML files ---
-SITE_DIR.mkdir(parents=True, exist_ok=True)
-yaml_files = sorted(SRC_DIR.rglob("*.yaml"))
-if not yaml_files:
-    raise SystemExit(f"No .yaml files found under {SRC_DIR}")
+def main():
+    # --- 3. Find all YAML files ---
+    SITE_DIR.mkdir(parents=True, exist_ok=True)
+    yaml_files = sorted(SRC_DIR.rglob("*.yaml"))
+    if not yaml_files:
+        raise SystemExit(f"No .yaml files found under {SRC_DIR}")
 
+    # Delete any leftover raw .sqlite file so we never append onto old data.
+    RAW_DB.unlink(missing_ok=True)
 
-# --- 4. Start a fresh SQLite database and create its tables ---
-# Delete any leftover raw .sqlite file so we never append onto old data.
-if RAW_DB.exists():
-    RAW_DB.unlink()
+    # try...finally guarantees the temporary raw .sqlite file is deleted
+    # even if a YAML error crashes the build halfway through.
+    try:
+        # --- 4. Create the SQLite database and tables ---
+        # contextlib.closing() guarantees conn.close() runs when this block ends.
+        with contextlib.closing(sqlite3.connect(RAW_DB)) as conn:
+            # UNIQUE (poet_id, poem_id) allows different poets to share a poem slug
+            # (e.g. both having "autumn"), while blocking duplicates within one poet.
+            conn.execute("""
+                CREATE TABLE poems (
+                    id INTEGER PRIMARY KEY,
+                    poet_id TEXT NOT NULL,
+                    poem_id TEXT NOT NULL,
+                    poet TEXT NOT NULL,
+                    dates TEXT NOT NULL,
+                    title TEXT NOT NULL,
+                    text TEXT NOT NULL,
+                    UNIQUE (poet_id, poem_id)
+                )
+            """)
 
-conn = sqlite3.connect(RAW_DB)
+            # FTS5 is SQLite's built-in keyword search index.
+            # content='poems' reads text from `poems` instead of storing a second copy.
+            # tokenize='unicode61' splits on words cleanly without stemming.
+            conn.execute("""
+                CREATE VIRTUAL TABLE poems_fts USING fts5(
+                    poet, title, text,
+                    content='poems',
+                    content_rowid='id',
+                    tokenize='unicode61'
+                )
+            """)
 
-# Main table holding the actual poem data we display in search results.
-conn.execute("""
-    CREATE TABLE poems (
-        id INTEGER PRIMARY KEY,
-        poet_id TEXT NOT NULL,
-        poem_id TEXT NOT NULL UNIQUE,
-        poet TEXT NOT NULL,
-        dates TEXT NOT NULL,
-        title TEXT NOT NULL,
-        text TEXT NOT NULL
+            # --- 5. Read every YAML file and insert its poems ---
+            # Direct dict lookups (data["..."]) fail fast if a field is missing.
+            seen_poets = set()
+            poem_count = 0
+
+            for path in yaml_files:
+                with open(path, "r", encoding="utf-8") as f:
+                    data = yaml.safe_load(f)
+
+                poet_id = data["_poet"]
+                if not poet_id:
+                    raise ValueError(f"Empty _poet in {path}")
+                if poet_id in seen_poets:
+                    raise ValueError(f"Duplicate _poet {poet_id!r} in {path}")
+                seen_poets.add(poet_id)
+
+                metadata = data["metadata"]
+                poet_name = metadata["name"]
+                dates = format_dates(metadata, path)
+
+                # Reset per poet so two different poets may share a _poem slug.
+                seen_poems = set()
+
+                for poem in data["poems"]:
+                    poem_id = poem["_poem"]
+                    if not poem_id:
+                        raise ValueError(f"Empty _poem in {path}")
+                    if poem_id in seen_poems:
+                        raise ValueError(
+                            f"Duplicate _poem {poem_id!r} for poet {poet_id!r} in {path}"
+                        )
+                    seen_poems.add(poem_id)
+
+                    title = poem["title"]
+                    lines = poem["text"]
+                    # Guard against a plain string slipping in (join() would split it by character).
+                    if not isinstance(lines, list):
+                        raise TypeError(
+                            f"{path} ({poem_id}): expected 'text' to be a list, got {type(lines).__name__}"
+                        )
+                    text = "\n".join(lines)
+
+                    conn.execute(
+                        "INSERT INTO poems (poet_id, poem_id, poet, dates, title, text) "
+                        "VALUES (?, ?, ?, ?, ?, ?)",
+                        (poet_id, poem_id, poet_name, dates, title, text),
+                    )
+                    poem_count += 1
+
+            # --- 6. Build and shrink the search index ---
+            # 'rebuild' populates poems_fts from `poems` in one shot.
+            # 'optimize' merges internal index chunks for smaller size and faster queries.
+            conn.execute("INSERT INTO poems_fts(poems_fts) VALUES('rebuild')")
+            conn.execute("INSERT INTO poems_fts(poems_fts) VALUES('optimize')")
+            conn.commit()
+
+            # Explicitly keep DELETE journal mode (no -wal/-shm sidecar files),
+            # then VACUUM to pack the database file tightly.
+            conn.execute("PRAGMA journal_mode = DELETE")
+            conn.execute("VACUUM")
+
+        # Read the finished, closed database bytes before the finally block deletes RAW_DB.
+        db_bytes = RAW_DB.read_bytes()
+    finally:
+        RAW_DB.unlink(missing_ok=True)
+
+    # --- 7. Gzip the database and write meta.json ---
+    # mtime=0 leaves out the current timestamp so identical data produces identical bytes.
+    GZ_DB.write_bytes(gzip.compress(db_bytes, compresslevel=9, mtime=0))
+
+    # Short hash lets index.html append ?v=<hash> to bust old browser caches on updates.
+    digest = hashlib.sha256(db_bytes).hexdigest()[:12]
+    meta = {
+        "hash": digest,
+        "poems": poem_count,
+        "poets": len(seen_poets),
+        "bytes_raw": len(db_bytes),
+        "bytes_gz": GZ_DB.stat().st_size,
+    }
+    META_FILE.write_text(json.dumps(meta, indent=2) + "\n", encoding="utf-8")
+
+    print(
+        f"Built {poem_count} poems from {len(seen_poets)} poets: "
+        f"{meta['bytes_gz']:,} bytes gz (hash {digest})"
     )
-""")
-
-# FTS5 is SQLite's built-in keyword search index.
-# content='poems' tells it to read text from the `poems` table instead of
-# storing a second full copy of every poem inside the search index.
-# tokenize='unicode61' splits on words cleanly without stemming ("die" won't match "dying").
-conn.execute("""
-    CREATE VIRTUAL TABLE poems_fts USING fts5(
-        poet, title, text,
-        content='poems',
-        content_rowid='id',
-        tokenize='unicode61'
-    )
-""")
 
 
-# --- 5. Read every YAML file and insert its poems ---
-# We use direct dict lookups (data["..."]) on purpose: if a field is missing
-# or renamed, Python crashes immediately instead of silently skipping it.
-seen_poets = set()
-seen_poems = set()
-poem_count = 0
-
-for path in yaml_files:
-    with open(path, "r", encoding="utf-8") as f:
-        data = yaml.safe_load(f)
-
-    poet_id = data["_poet"]
-    if poet_id in seen_poets:
-        raise ValueError(f"Duplicate _poet {poet_id!r} in {path}")
-    seen_poets.add(poet_id)
-
-    metadata = data["metadata"]
-    poet_name = metadata["name"]
-    dates = format_dates(metadata, path)
-
-    for poem in data["poems"]:
-        poem_id = poem["_poem"]
-        if not poem_id:
-            raise ValueError(f"Empty _poem in {path}")
-        if poem_id in seen_poems:
-            raise ValueError(f"Duplicate _poem {poem_id!r} in {path}")
-        seen_poems.add(poem_id)
-
-        title = poem["title"]
-        text = "\n".join(poem["text"])
-
-        conn.execute(
-            "INSERT INTO poems (poet_id, poem_id, poet, dates, title, text) "
-            "VALUES (?, ?, ?, ?, ?, ?)",
-            (poet_id, poem_id, poet_name, dates, title, text),
-        )
-        poem_count += 1
-
-
-# --- 6. Build and shrink the search index ---
-# Because poems_fts points to `poems` (content='poems'), inserting into `poems`
-# doesn't update the index automatically. 'rebuild' populates it in one go.
-conn.execute("INSERT INTO poems_fts(poems_fts) VALUES('rebuild')")
-
-# 'optimize' merges internal search index chunks for faster queries and smaller size.
-conn.execute("INSERT INTO poems_fts(poems_fts) VALUES('optimize')")
-conn.commit()
-
-# DELETE journal mode makes sure SQLite doesn't expect extra -wal/-shm sidecar files,
-# and VACUUM rewrites the database file to pack everything tightly with no wasted space.
-conn.execute("PRAGMA journal_mode = DELETE")
-conn.execute("VACUUM")
-conn.close()
-
-
-# --- 7. Gzip the database and write meta.json ---
-# Compress the database ourselves so users download far fewer bytes.
-# mtime=0 leaves out the current timestamp so identical data produces identical bytes.
-db_bytes = RAW_DB.read_bytes()
-GZ_DB.write_bytes(gzip.compress(db_bytes, compresslevel=9, mtime=0))
-
-# Remove the uncompressed .sqlite file so only the .gz version gets deployed to Pages.
-RAW_DB.unlink()
-
-# Short hash lets index.html append ?v=<hash> to bust old browser caches on updates.
-digest = hashlib.sha256(db_bytes).hexdigest()[:12]
-meta = {
-    "hash": digest,
-    "poems": poem_count,
-    "poets": len(seen_poets),
-    "bytes_raw": len(db_bytes),
-    "bytes_gz": GZ_DB.stat().st_size,
-}
-META_FILE.write_text(json.dumps(meta, indent=2) + "\n", encoding="utf-8")
-
-print(
-    f"Built {poem_count} poems from {len(seen_poets)} poets: "
-    f"{meta['bytes_gz']:,} bytes gz (hash {digest})"
-)
+if __name__ == "__main__":
+    main()
