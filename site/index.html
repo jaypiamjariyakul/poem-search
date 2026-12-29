@@ -4,8 +4,74 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Poem Search</title>
+  <script>
+    // Apply any saved theme override before first paint to avoid a light/dark flash.
+    try {
+      const saved = localStorage.getItem("theme");
+      if (saved === "light" || saved === "dark") {
+        document.documentElement.dataset.theme = saved;
+      }
+    } catch {
+      // No action.
+    }
+  </script>
   <style>
     /* Keep browser defaults; only stop long lines and the search input overflowing small screens. */
+
+    /*==================================================*/
+    /* Themes for dark and light modes.                 */
+    /*==================================================*/
+    :root {
+      color-scheme: light;
+      --bg: #ffffff;
+      --fg: #000000;
+      --link: #0000ee;
+      --link-visited: #551a8b;
+      --mark-bg: #ffff00;
+      --mark-fg: #000000;
+    }
+    :root[data-theme="dark"] {
+      color-scheme: dark;
+      --bg: #141414;
+      --fg: #e6e6e6;
+      --link: #7ab8ff;
+      --link-visited: #c49bff;
+      --mark-bg: #665200;
+      --mark-fg: #fff3b0;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root:not([data-theme="light"]) {
+        color-scheme: dark;
+        --bg: #141414;
+        --fg: #e6e6e6;
+        --link: #7ab8ff;
+        --link-visited: #c49bff;
+        --mark-bg: #665200;
+        --mark-fg: #fff3b0;
+      }
+    }
+    body {
+      background: var(--bg);
+      color: var(--fg);
+    }
+    a {
+      color: var(--link);
+    }
+    a:visited {
+      color: var(--link-visited);
+    }
+    mark {
+      background: var(--mark-bg);
+      color: var(--mark-fg);
+    }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
     input[type="search"] {
       max-width: 100%;
     }
@@ -13,35 +79,79 @@
       white-space: pre-wrap;
       overflow-wrap: anywhere;
     }
-    h1 a {
-      color: inherit; text-decoration: none;
+    h1 a,
+    h1 a:visited {
+      color: inherit;
+      text-decoration: none;
     }
 
-    /* TODO can this be a button? */
-    @media (prefers-color-scheme: dark) {
-      html {
-        color-scheme: dark;
+    /*==================================================*/
+    /* Print-friendly.                                  */
+    /*==================================================*/
+    .print-header {
+      display: none;
+    }
+    .print-btn {
+      background: none;
+      border: 0;
+      padding: 0;
+      font: inherit;
+      vertical-align: baseline;
+      color: var(--link);
+      text-decoration: underline;
+      cursor: pointer;
+    }
+
+    @media print {
+      /* Match dark-mode selector specificity so printing is always black-on-white. */
+      :root,
+      :root[data-theme="dark"],
+      :root:not([data-theme="light"]) {
+        color-scheme: light;
+        --bg: #ffffff;
+        --fg: #000000;
+        --link: #000000;
+        --link-visited: #000000;
+        --mark-bg: transparent;
+        --mark-fg: inherit;
       }
-      body {
-        background: #141414;
-        color: #e6e6e6;
+
+      /* Hide interactive chrome even during manual Ctrl+P / Cmd+P. */
+      #theme-toggle,
+      #search-form,
+      #browse,
+      #more,
+      .poem-actions {
+        display: none !important;
       }
-      a {
-        color: #7ab8ff;
+
+      /* Isolate the chosen poem when triggered by a [print] button. */
+      body.printing-poem > :not(#results),
+      body.printing-poem #results > :not(.print-target),
+      body.printing-poem .print-target .result-snippet,
+      body.printing-poem .print-target summary,
+      body.printing-poem .print-target hr {
+        display: none !important;
       }
-      a:visited {
-        color: #c49bff;
+      body.printing-poem .print-target .print-header {
+        display: block;
       }
-      mark {
-        background: #665200;
-        color: #fff3b0;
+      body.printing-poem .print-target mark {
+        background: transparent;
+        color: inherit;
+      }
+      body.printing-poem .print-target pre {
+        margin-top: 0;
       }
     }
   </style>
 </head>
 <body>
   <!-- 1. Bare-bones page layout -->
-  <h1><a href="./">Poem Search</a></h1>
+  <header>
+    <h1><a href="./">Poem Search</a></h1>
+    <button id="theme-toggle" type="button" hidden>Theme: Auto</button>
+  </header>
 
   <form id="search-form">
     <input id="q" type="search" size="50" placeholder='e.g. "remember me when" OR poet:"Christina Rossetti"' autofocus>
@@ -94,6 +204,67 @@
     const poetTreeEl = document.getElementById("poet-tree");
     const resultsEl = document.getElementById("results");
     const moreBtn = document.getElementById("more");
+    const themeBtn = document.getElementById("theme-toggle");
+
+    //====================================================
+    // 2b. Theme toggle (Auto -> Light -> Dark -> Auto)
+    //====================================================
+    const THEME_KEY = "theme";
+    const THEME_MODES = ["auto", "light", "dark"];
+    const THEME_NAMES = { auto: "Auto", light: "Light", dark: "Dark" };
+
+    function getSavedTheme() {
+      try {
+        const val = localStorage.getItem(THEME_KEY);
+        return val === "light" || val === "dark" ? val : "auto";
+      } catch {
+        return "auto";
+      }
+    }
+
+    // Keep in-memory state so cycling still works if localStorage is blocked.
+    let currentTheme = getSavedTheme();
+
+    function applyTheme(mode) {
+      if (mode === "light" || mode === "dark") {
+        document.documentElement.dataset.theme = mode;
+      } else {
+        delete document.documentElement.dataset.theme;
+      }
+      const next = THEME_MODES[(THEME_MODES.indexOf(mode) + 1) % THEME_MODES.length];
+      themeBtn.textContent = `Theme: ${THEME_NAMES[mode]}`;
+      themeBtn.setAttribute(
+        "aria-label",
+        `Theme: ${THEME_NAMES[mode]}. Switch to ${THEME_NAMES[next]}.`
+      );
+    }
+
+    applyTheme(currentTheme);
+    themeBtn.hidden = false;
+
+    themeBtn.addEventListener("click", function () {
+      const next = THEME_MODES[(THEME_MODES.indexOf(currentTheme) + 1) % THEME_MODES.length];
+      currentTheme = next;
+      try {
+        if (next === "auto") {
+          localStorage.removeItem(THEME_KEY);
+        } else {
+          localStorage.setItem(THEME_KEY, next);
+        }
+      } catch {
+        // Storage unavailable; keep the choice in memory for this tab.
+      }
+      applyTheme(next);
+    });
+
+    window.addEventListener("storage", function (event) {
+      if (event.key === THEME_KEY || event.key === null) {
+        currentTheme = getSavedTheme();
+        applyTheme(currentTheme);
+      }
+    });
+
+
 
     let workerReady = false;
     // Track hard load failures so later form submits don't overwrite the error
@@ -154,9 +325,9 @@
         <article id="${idAttr}">
           <p>
             <strong>${highlightHtml(item.title_hl)}</strong> &mdash; ${highlightHtml(item.poet_hl)}${datesText}
-            <small>[<a href="#${idHash}">link</a>]</small>
+            <small class="poem-actions">[<a href="#${idHash}">link</a>] [<button type="button" class="print-btn" aria-label="Print poem">print</button>]</small>
           </p>
-          <pre>${highlightHtml(item.snippet)}</pre>
+          <pre class="result-snippet">${highlightHtml(item.snippet)}</pre>
           <details>
             <summary>Read full poem</summary>
             <pre>${escapeHtml(item.text)}</pre>
@@ -202,15 +373,19 @@
     // [link] sits inside <details> above <pre> rather than inside <summary> so
     // clicking it doesn't awkwardly toggle the disclosure in browsers.
     function makePoetPoemHtml(item) {
+      const datesText = item.dates ? ` (${escapeHtml(item.dates)})` : "";
       const idAttr = escapeHtml(`${item.poet_id}/${item.poem_id}`);
       const idHash = `${encodeURIComponent(item.poet_id)}/${encodeURIComponent(item.poem_id)}`;
       const title = item.title || "(Untitled)";
 
       return `
         <article id="${idAttr}">
+          <p class="print-header">
+            <strong>${escapeHtml(title)}</strong> &mdash; ${escapeHtml(item.poet)}${datesText}
+          </p>
           <details>
             <summary>${escapeHtml(title)}</summary>
-            <p><small>[<a href="#${idHash}">link</a>]</small></p>
+            <p class="poem-actions"><small>[<a href="#${idHash}">link</a>] [<button type="button" class="print-btn" aria-label="Print poem">print</button>]</small></p>
             <pre>${escapeHtml(item.text)}</pre>
           </details>
         </article>
@@ -340,6 +515,53 @@
     moreBtn.addEventListener("click", function () {
       runSearch(currentQuery, currentOffset + PAGE_SIZE, false);
     });
+
+    // Single-poem print helper: temporarily expands the poem, isolates it via
+    // body.printing-poem, and restores everything on `afterprint` (not `finally`,
+    // so browsers with async print previews capture the isolated DOM).
+    let activePrintCleanup = null;
+
+    function printPoem(article) {
+      if (activePrintCleanup) {
+        activePrintCleanup();
+      }
+
+      const details = article.querySelector("details");
+      const wasOpen = details ? details.open : false;
+
+      if (details) {
+        details.open = true;
+      }
+      document.body.classList.add("printing-poem");
+      article.classList.add("print-target");
+
+      function cleanup() {
+        window.removeEventListener("afterprint", cleanup);
+        document.body.classList.remove("printing-poem");
+        article.classList.remove("print-target");
+        if (details) {
+          details.open = wasOpen;
+        }
+        activePrintCleanup = null;
+      }
+
+      activePrintCleanup = cleanup;
+      window.addEventListener("afterprint", cleanup);
+      window.print();
+    }
+
+    // Delegated listener so appended "Show more" results work without rebinding.
+    resultsEl.addEventListener("click", function (event) {
+      const btn = event.target.closest("button.print-btn");
+      if (!btn) {
+        return;
+      }
+      const article = btn.closest("article");
+      if (article) {
+        printPoem(article);
+      }
+    });
+
 
     // Single delegated listener handles all poet links inside the browse tree.
     poetTreeEl.addEventListener("click", function (event) {

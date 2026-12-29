@@ -8,6 +8,7 @@ Intent is to add other useful public-domain poems from other sources too, e.g. W
 
 All of these are optional.
 
+- [ ] Clean up or simplify/improve architecture/flow? Currently works & seems good but could be more streamlined... (avoid spaghetti code)
 - [ ] Add proper dark mode support - currently CSSified
 - [ ] Make it either even more Geocities-esque or modernize the site...
 - [ ] Semantic search? Currently it's a symbolic search
