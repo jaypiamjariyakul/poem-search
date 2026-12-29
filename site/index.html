@@ -273,6 +273,9 @@
     let workerError = "";
     let currentQuery = "";
     let currentOffset = 0;
+    let readyStatusText = "Loading index...";
+    // Track query string separately so hash-only Back/Forward skips re-querying.
+    let lastSearch = window.location.search;
     // Monotonic ID attached to every search/poet request so out-of-order worker
     // replies from superseded actions are silently ignored.
     let latestRequestId = 0;
@@ -415,7 +418,20 @@
 
 
     // --- 7. Send search and poet-browse requests to the worker ---
-    function runSearch(rawQuery, offset, clearHash) {
+    function syncUrl(url, pushHistory) {
+      if (pushHistory && url.href !== window.location.href) {
+        window.history.pushState(null, "", url);
+      } else {
+        window.history.replaceState(null, "", url);
+      }
+      lastSearch = window.location.search;
+    }
+
+    function runSearch(rawQuery, {
+      offset      = 0,
+      clearHash   = false,
+      pushHistory = true
+    }) {
       const q = rawQuery.trim();
       if (!q) {
         return;
@@ -434,7 +450,7 @@
         if (clearHash) {
           url.hash = "";
         }
-        window.history.replaceState(null, "", url);
+        syncUrl(url, pushHistory);
       }
 
       if (workerFailed) {
@@ -464,7 +480,7 @@
 
     // Request all poems for one poet directly by `poet_id`. Leaves whatever is
     // typed in `#q` alone so users don't lose an in-progress search query.
-    function runPoetBrowse(poetId, clearHash) {
+    function runPoetBrowse(poetId, clearHash, pushHistory = true) {
       const id = poetId.trim();
       if (!id) {
         return;
@@ -481,7 +497,7 @@
       if (clearHash) {
         url.hash = "";
       }
-      window.history.replaceState(null, "", url);
+      syncUrl(url, pushHistory);
 
       if (workerFailed) {
         statusEl.textContent = `Error: ${workerError} (reload the page to retry)`;
@@ -509,11 +525,11 @@
     // --- 8. Wire up form submit, "Show more", and poet-tree clicks ---
     form.addEventListener("submit", function (event) {
       event.preventDefault();
-      runSearch(input.value, 0, true);
+      runSearch(input.value, { clearHash : true });
     });
 
     moreBtn.addEventListener("click", function () {
-      runSearch(currentQuery, currentOffset + PAGE_SIZE, false);
+      runSearch(currentQuery, { offset : (currentOffset + PAGE_SIZE) });
     });
 
     // Single-poem print helper: temporarily expands the poem, isolates it via
@@ -581,6 +597,38 @@
       runPoetBrowse(link.dataset.poet, true);
     });
 
+    // Replay ?poet=, ?q=, or clean home state on browser Back/Forward.
+    window.addEventListener("popstate", function () {
+      if (window.location.search === lastSearch) {
+        return;
+      }
+      lastSearch = window.location.search;
+      browseEl.open = false;
+
+      const params = new URLSearchParams(window.location.search);
+      const poetId = (params.get("poet") || "").trim();
+      const q = poetId ? "" : (params.get("q") || "").trim();
+
+      if (poetId) {
+        runPoetBrowse(poetId, false, false);
+      } else if (q) {
+        input.value = q;
+        runSearch(q, { pushHistory : false });
+      } else {
+        latestRequestId++;
+        currentQuery = "";
+        currentOffset = 0;
+        pendingPoet = "";
+        pendingQuery = "";
+        input.value = "";
+        resultsEl.innerHTML = "";
+        moreBtn.hidden = true;
+        statusEl.textContent = workerFailed
+          ? `Error: ${workerError} (reload the page to retry)`
+          : readyStatusText;
+      }
+    });
+
 
     // --- 9. Handle worker messages and hard crashes ---
     worker.addEventListener("error", function (event) {
@@ -600,7 +648,8 @@
 
       if (data.type === "ready") {
         workerReady = true;
-        statusEl.textContent = `Ready: ${data.poems.toLocaleString()} poems by ${data.poets.toLocaleString()} poets.`;
+        readyStatusText = `Ready: ${data.poems.toLocaleString()} poems by ${data.poets.toLocaleString()} poets.`;
+        statusEl.textContent = readyStatusText;
         // Populate the A-Z tree immediately, then execute whichever initial URL
         // action was queued (?poet= takes priority over ?q=). Pass clearHash=false
         // so #poet/poem deep links survive the initial render.
@@ -609,11 +658,11 @@
         if (pendingPoet) {
           const poetId = pendingPoet;
           pendingPoet = "";
-          runPoetBrowse(poetId, false);
+          runPoetBrowse(poetId, false, false);
         } else if (pendingQuery) {
-          const q = pendingQuery;
+          const queryNow = pendingQuery;
           pendingQuery = "";
-          runSearch(q, 0, false);
+          runSearch(queryNow, {pushHistory : false});
         }
         return;
       }

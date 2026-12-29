@@ -20,8 +20,7 @@ jobs:
           python-version: "3.12"
 
       - name: Install PyYAML
-        # Pin an exact version once verified (e.g. pyyaml==x.y.z or -r requirements.txt).
-        run: pip install pyyaml
+        run: pip install "pyyaml==<verified-version>"
 
       - uses: actions/setup-node@v4
         with:
@@ -30,8 +29,7 @@ jobs:
       - name: Fetch FTS5-enabled SQLite WASM into site/vendor
         run: |
           mkdir -p site/vendor
-          # Pin an exact version once verified (e.g. sql.js-fts5@x.y.z).
-          npm install --no-save --no-audit --no-fund sql.js-fts5
+          npm install --no-save --no-audit --no-fund "sql.js-fts5@<verified-version>"
           cp node_modules/sql.js-fts5/dist/sql-wasm.js site/vendor/
           cp node_modules/sql.js-fts5/dist/sql-wasm.wasm site/vendor/
 

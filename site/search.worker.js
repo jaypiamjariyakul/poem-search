@@ -524,7 +524,7 @@ self.addEventListener("message", function (event) {
                 title AS title_hl
          FROM poems
          WHERE id NOT IN (SELECT rowid FROM poems_fts WHERE poems_fts MATCH ?)
-         ORDER BY poet, title, id
+         ORDER BY poet COLLATE NOCASE, title COLLATE NOCASE, id
          LIMIT ? OFFSET ?`,
         [parsed.fts, limit, offset]
       );
