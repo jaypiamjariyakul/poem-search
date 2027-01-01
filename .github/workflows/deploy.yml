@@ -19,21 +19,18 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Install PyYAML
-        # TODO: Pin an exact version once verified (e.g. pyyaml==x.y.z or -r requirements.txt).
-        run: pip install pyyaml
+      - name: Install Python dependencies
+        run: pip install -r requirements.txt
 
       - uses: actions/setup-node@v4
         with:
           node-version: "22"
 
-      - name: Fetch FTS5-enabled SQLite WASM into site/vendor
-        run: |
-          mkdir -p site/vendor
-          # TODO: Pin an exact version once verified (e.g. sql.js-fts5@x.y.z).
-          npm install --no-save --no-audit --no-fund sql.js-fts5
-          cp node_modules/sql.js-fts5/dist/sql-wasm.js site/vendor/
-          cp node_modules/sql.js-fts5/dist/sql-wasm.wasm site/vendor/
+      - name: Install pinned Node dev dependencies
+        run: npm ci --no-audit --no-fund
+
+      - name: Copy FTS5-enabled SQLite WASM into site/vendor
+        run: npm run build:vendor
 
       - name: Verify FTS5 is compiled in
         run: |
@@ -60,6 +57,12 @@ jobs:
 
       - name: Build poems.sqlite.gz and meta.json
         run: python scripts/build_db.py
+
+      - name: Compile TypeScript into site/
+        run: npm run build
+
+      - name: Run query and SQL tests
+        run: npm test
 
       - name: Upload Pages artifact
         if: github.event_name != 'pull_request'

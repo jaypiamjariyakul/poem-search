@@ -1,0 +1,16 @@
+{
+  "name": "poem-search",
+  "private": true,
+  "scripts": {
+    "build:vendor": "node -e \"const fs=require('fs'); fs.mkdirSync('site/vendor',{recursive:true}); for (const f of ['sql-wasm.js','sql-wasm.wasm']) fs.copyFileSync('node_modules/sql.js-fts5/dist/'+f,'site/vendor/'+f);\"",
+    "build:app": "tsc -p ts/tsconfig.app.json",
+    "build:worker": "tsc -p ts/tsconfig.worker.json",
+    "build": "npm run build:app && npm run build:worker",
+    "check": "tsc -p ts/tsconfig.app.json --noEmit && tsc -p ts/tsconfig.worker.json --noEmit",
+    "test": "node --test tests/worker.test.js"
+  },
+  "devDependencies": {
+    "sql.js-fts5": "1.4.0",
+    "typescript": "7.1.2"
+  }
+}

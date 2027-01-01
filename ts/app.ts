@@ -1,27 +1,56 @@
+// Helper for required page elements: verifies both presence and element subclass.
+function requireEl<T extends HTMLElement>(id: string, ctor: abstract new () => T): T {
+  const el = document.getElementById(id);
+  if (!el) {
+    throw new Error(`Missing required element #${id}`);
+  }
+  if (!(el instanceof ctor)) {
+    throw new Error(`Element #${id} is not a ${ctor.name}`);
+  }
+  return el;
+}
 
 // Mini script to get the copyright year.
-document.getElementById("site-copyright-year").textContent = String(new Date().getFullYear());
+requireEl("site-copyright-year", HTMLSpanElement).textContent = String(
+  new Date().getFullYear()
+);
 
 // --- 2. Elements and page state ---
 const PAGE_SIZE = 50;
 
-const form = document.getElementById("search-form");
-const input = document.getElementById("q");
-const statusEl = document.getElementById("status");
-const browseEl = document.getElementById("browse");
-const poetTreeEl = document.getElementById("poet-tree");
-const resultsEl = document.getElementById("results");
-const moreBtn = document.getElementById("more");
-const themeBtn = document.getElementById("theme-toggle");
+const form = requireEl("search-form", HTMLFormElement);
+const input = requireEl("q", HTMLInputElement);
+const statusEl = requireEl("status", HTMLParagraphElement);
+const browseEl = requireEl("browse", HTMLDetailsElement);
+const poetTreeEl = requireEl("poet-tree", HTMLDivElement);
+const resultsEl = requireEl("results", HTMLDivElement);
+const moreBtn = requireEl("more", HTMLButtonElement);
+const themeBtn = requireEl("theme-toggle", HTMLButtonElement);
 
 //====================================================
 // 2b. Theme toggle (Auto -> Light -> Dark -> Auto)
 //====================================================
-const THEME_KEY = "theme";
-const THEME_MODES = ["auto", "light", "dark"];
-const THEME_NAMES = { auto: "Auto", light: "Light", dark: "Dark" };
+type ThemeMode = "auto" | "light" | "dark";
 
-function getSavedTheme() {
+const THEME_KEY = "theme";
+const THEME_NAMES: Record<ThemeMode, string> = {
+  auto: "Auto",
+  light: "Light",
+  dark: "Dark",
+};
+
+function nextTheme(mode: ThemeMode): ThemeMode {
+  switch (mode) {
+    case "auto":
+      return "light";
+    case "light":
+      return "dark";
+    case "dark":
+      return "auto";
+  }
+}
+
+function getSavedTheme(): ThemeMode {
   try {
     const val = localStorage.getItem(THEME_KEY);
     return val === "light" || val === "dark" ? val : "auto";
@@ -31,15 +60,15 @@ function getSavedTheme() {
 }
 
 // Keep in-memory state so cycling still works if localStorage is blocked.
-let currentTheme = getSavedTheme();
+let currentTheme: ThemeMode = getSavedTheme();
 
-function applyTheme(mode) {
+function applyTheme(mode: ThemeMode): void {
   if (mode === "light" || mode === "dark") {
     document.documentElement.dataset.theme = mode;
   } else {
     delete document.documentElement.dataset.theme;
   }
-  const next = THEME_MODES[(THEME_MODES.indexOf(mode) + 1) % THEME_MODES.length];
+  const next = nextTheme(mode);
   themeBtn.textContent = `Theme: ${THEME_NAMES[mode]}`;
   themeBtn.setAttribute(
     "aria-label",
@@ -51,7 +80,7 @@ applyTheme(currentTheme);
 themeBtn.hidden = false;
 
 themeBtn.addEventListener("click", function () {
-  const next = THEME_MODES[(THEME_MODES.indexOf(currentTheme) + 1) % THEME_MODES.length];
+  const next = nextTheme(currentTheme);
   currentTheme = next;
   try {
     if (next === "auto") {
@@ -65,14 +94,12 @@ themeBtn.addEventListener("click", function () {
   applyTheme(next);
 });
 
-window.addEventListener("storage", function (event) {
+window.addEventListener("storage", function (event: StorageEvent) {
   if (event.key === THEME_KEY || event.key === null) {
     currentTheme = getSavedTheme();
     applyTheme(currentTheme);
   }
 });
-
-
 
 let workerReady = false;
 // Track hard load failures so later form submits don't overwrite the error
@@ -88,7 +115,6 @@ let lastSearch = window.location.search;
 // replies from superseded actions are silently ignored.
 let latestRequestId = 0;
 
-
 // --- 3. Check the address bar for an initial ?poet=... or ?q=... ---
 // Lets shared/bookmarked links auto-run once the worker finishes loading.
 // ?poet= wins if both query parameters appear; leave #q blank in that case
@@ -100,13 +126,15 @@ if (pendingQuery) {
   input.value = pendingQuery;
 }
 
-
 // --- 4. Start the background Web Worker ---
 const worker = new Worker("./search.worker.js");
 
+function sendToWorker(msg: WorkerInMessage): void {
+  worker.postMessage(msg);
+}
 
 // --- 5. Text-escaping and highlight helpers ---
-function escapeHtml(text) {
+function escapeHtml(text: string): string {
   return text
     .replaceAll("&", "&amp;")
     .replaceAll("<", "&lt;")
@@ -117,17 +145,14 @@ function escapeHtml(text) {
 
 // Escape poem text FIRST, then convert \u0001/\u0002 sentinels into <mark> tags
 // so stray angle brackets in poem text can never inject HTML.
-function highlightHtml(text) {
+function highlightHtml(text: string): string {
   return escapeHtml(text)
     .replaceAll("\u0001", "<mark>")
     .replaceAll("\u0002", "</mark>");
 }
 
-
 // --- 6. Rendering helpers ---
-// Search hit card: shows highlighted title/poet, matched snippet, and a
-// collapsed full-text disclosure.
-function makeResultHtml(item) {
+function makeResultHtml(item: SearchResultRow): string {
   const datesText = item.dates ? ` (${escapeHtml(item.dates)})` : "";
   const idAttr = escapeHtml(`${item.poet_id}/${item.poem_id}`);
   const idHash = `${encodeURIComponent(item.poet_id)}/${encodeURIComponent(item.poem_id)}`;
@@ -149,16 +174,16 @@ function makeResultHtml(item) {
 }
 
 // Group the worker's pre-sorted poetList by folder letter using Map (which
-// preserves SQLite's ORDER BY letter, poet order). Real ?poet=... anchors
-// keep middle-click / open-in-new-tab working natively while plain clicks
-// get intercepted below to query the in-memory worker directly.
-function renderPoetTree(poetList) {
-  const groups = new Map();
+// preserves SQLite's ORDER BY letter, poet order).
+function renderPoetTree(poetList: PoetSummary[]): void {
+  const groups = new Map<string, PoetSummary[]>();
   for (const p of poetList) {
-    if (!groups.has(p.letter)) {
-      groups.set(p.letter, []);
+    let list = groups.get(p.letter);
+    if (!list) {
+      list = [];
+      groups.set(p.letter, list);
     }
-    groups.get(p.letter).push(p);
+    list.push(p);
   }
 
   if (groups.size === 0) {
@@ -179,11 +204,7 @@ function renderPoetTree(poetList) {
   poetTreeEl.innerHTML = html;
 }
 
-// Per-poet browse entry: omits snippets since there is no search match and
-// collapses every poem to just its title (falling back to "(Untitled)").
-// [link] sits inside <details> above <pre> rather than inside <summary> so
-// clicking it doesn't awkwardly toggle the disclosure in browsers.
-function makePoetPoemHtml(item) {
+function makePoetPoemHtml(item: PoemRow): string {
   const datesText = item.dates ? ` (${escapeHtml(item.dates)})` : "";
   const idAttr = escapeHtml(`${item.poet_id}/${item.poem_id}`);
   const idHash = `${encodeURIComponent(item.poet_id)}/${encodeURIComponent(item.poem_id)}`;
@@ -203,9 +224,7 @@ function makePoetPoemHtml(item) {
   `;
 }
 
-// After initial search or poet results render, honor a #poet/poem deep link
-// by expanding its <details> block and scrolling it into view.
-function scrollToHashTarget() {
+function scrollToHashTarget(): void {
   if (window.location.hash.length <= 1) {
     return;
   }
@@ -224,9 +243,8 @@ function scrollToHashTarget() {
   }
 }
 
-
 // --- 7. Send search and poet-browse requests to the worker ---
-function syncUrl(url, pushHistory) {
+function syncUrl(url: URL, pushHistory: boolean): void {
   if (pushHistory && url.href !== window.location.href) {
     window.history.pushState(null, "", url);
   } else {
@@ -235,11 +253,16 @@ function syncUrl(url, pushHistory) {
   lastSearch = window.location.search;
 }
 
-function runSearch(rawQuery, {
-  offset      = 0,
-  clearHash   = false,
-  pushHistory = true
-}) {
+interface RunSearchOptions {
+  offset?: number;
+  clearHash?: boolean;
+  pushHistory?: boolean;
+}
+
+function runSearch(
+  rawQuery: string,
+  { offset = 0, clearHash = false, pushHistory = true }: RunSearchOptions
+): void {
   const q = rawQuery.trim();
   if (!q) {
     return;
@@ -248,9 +271,6 @@ function runSearch(rawQuery, {
   currentQuery = q;
   currentOffset = offset;
 
-  // Sync the URL on a fresh search (remove ?poet= so the address bar matches
-  // what's on screen). Only clear #... on user-triggered searches so initial
-  // ?q=...#poet/poem links still jump to the target poem.
   if (offset === 0) {
     const url = new URL(window.location.href);
     url.searchParams.set("q", q);
@@ -266,8 +286,6 @@ function runSearch(rawQuery, {
     return;
   }
 
-  // If the user submits before loading finishes, queue this search and drop
-  // any queued initial ?poet= view.
   if (!workerReady) {
     pendingQuery = q;
     pendingPoet = "";
@@ -277,28 +295,24 @@ function runSearch(rawQuery, {
 
   moreBtn.hidden = true;
   const requestId = ++latestRequestId;
-  worker.postMessage({
+  sendToWorker({
     type: "search",
     id: requestId,
-    q: q,
+    q,
     limit: PAGE_SIZE,
-    offset: offset,
+    offset,
   });
 }
 
-// Request all poems for one poet directly by `poet_id`. Leaves whatever is
-// typed in `#q` alone so users don't lose an in-progress search query.
-function runPoetBrowse(poetId, clearHash, pushHistory = true) {
+function runPoetBrowse(poetId: string, clearHash: boolean, pushHistory = true): void {
   const id = poetId.trim();
   if (!id) {
     return;
   }
 
-  // Clear search pagination state so "Show more" cannot reuse an old query.
   currentQuery = "";
   currentOffset = 0;
 
-  // Switch the URL to ?poet=<id> and drop ?q=; keep #... on initial deep links.
   const url = new URL(window.location.href);
   url.searchParams.set("poet", id);
   url.searchParams.delete("q");
@@ -312,7 +326,6 @@ function runPoetBrowse(poetId, clearHash, pushHistory = true) {
     return;
   }
 
-  // If triggered before the worker finishes loading, replace any queued search.
   if (!workerReady) {
     pendingPoet = id;
     pendingQuery = "";
@@ -322,30 +335,27 @@ function runPoetBrowse(poetId, clearHash, pushHistory = true) {
 
   moreBtn.hidden = true;
   const requestId = ++latestRequestId;
-  worker.postMessage({
+  sendToWorker({
     type: "poet",
     id: requestId,
     poet_id: id,
   });
 }
 
-
 // --- 8. Wire up form submit, "Show more", and poet-tree clicks ---
-form.addEventListener("submit", function (event) {
+form.addEventListener("submit", function (event: SubmitEvent) {
   event.preventDefault();
-  runSearch(input.value, { clearHash : true });
+  runSearch(input.value, { clearHash: true });
 });
 
 moreBtn.addEventListener("click", function () {
-  runSearch(currentQuery, { offset : (currentOffset + PAGE_SIZE) });
+  runSearch(currentQuery, { offset: currentOffset + PAGE_SIZE });
 });
 
-// Single-poem print helper: temporarily expands the poem, isolates it via
-// body.printing-poem, and restores everything on `afterprint` (not `finally`,
-// so browsers with async print previews capture the isolated DOM).
-let activePrintCleanup = null;
+// Restore DOM on `afterprint` (not `finally`) so async print previews capture the isolated DOM.
+let activePrintCleanup: (() => void) | null = null;
 
-function printPoem(article) {
+function printPoem(article: HTMLElement): void {
   if (activePrintCleanup) {
     activePrintCleanup();
   }
@@ -359,7 +369,7 @@ function printPoem(article) {
   document.body.classList.add("printing-poem");
   article.classList.add("print-target");
 
-  function cleanup() {
+  function cleanup(): void {
     window.removeEventListener("afterprint", cleanup);
     document.body.classList.remove("printing-poem");
     article.classList.remove("print-target");
@@ -374,38 +384,41 @@ function printPoem(article) {
   window.print();
 }
 
-// Delegated listener so appended "Show more" results work without rebinding.
-resultsEl.addEventListener("click", function (event) {
+resultsEl.addEventListener("click", function (event: MouseEvent) {
+  if (!(event.target instanceof Element)) {
+    throw new Error("Expected click event target to be an Element.");
+  }
   const btn = event.target.closest("button.print-btn");
   if (!btn) {
     return;
   }
-  const article = btn.closest("article");
-  if (article) {
-    printPoem(article);
+  const article = btn.closest<HTMLElement>("article");
+  if (!article) {
+    throw new Error("Print button is not inside an <article> element.");
   }
+  printPoem(article);
 });
 
-
-// Single delegated listener handles all poet links inside the browse tree.
-poetTreeEl.addEventListener("click", function (event) {
-  const link = event.target.closest("a[data-poet]");
+poetTreeEl.addEventListener("click", function (event: MouseEvent) {
+  if (!(event.target instanceof Element)) {
+    throw new Error("Expected click event target to be an Element.");
+  }
+  const link = event.target.closest<HTMLAnchorElement>("a[data-poet]");
   if (!link) {
     return;
   }
-  // Let modified or non-primary clicks (e.g. Ctrl/Cmd/middle-click) open
-  // ?poet=... in a new tab/window using the browser's default link behavior.
   if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey || event.button !== 0) {
     return;
   }
   event.preventDefault();
-  // Collapse the outer directory to show the selected poet immediately; any
-  // expanded letter folders stay open if the user reopens "Browse by poet".
+  const poetId = link.dataset.poet;
+  if (!poetId) {
+    throw new Error("Clicked poet link is missing a non-empty data-poet attribute.");
+  }
   browseEl.open = false;
-  runPoetBrowse(link.dataset.poet, true);
+  runPoetBrowse(poetId, true);
 });
 
-// Replay ?poet=, ?q=, or clean home state on browser Back/Forward.
 window.addEventListener("popstate", function () {
   if (window.location.search === lastSearch) {
     return;
@@ -421,7 +434,7 @@ window.addEventListener("popstate", function () {
     runPoetBrowse(poetId, false, false);
   } else if (q) {
     input.value = q;
-    runSearch(q, { pushHistory : false });
+    runSearch(q, { pushHistory: false });
   } else {
     latestRequestId++;
     currentQuery = "";
@@ -437,111 +450,118 @@ window.addEventListener("popstate", function () {
   }
 });
 
-
 // --- 9. Handle worker messages and hard crashes ---
-worker.addEventListener("error", function (event) {
+function handleUnknownMessage(msg: never): never {
+  const type = (msg as { type?: unknown }).type;
+  const text = `Unknown worker message type: ${String(type)}`;
+  statusEl.textContent = text;
+  throw new Error(text);
+}
+
+worker.addEventListener("error", function (event: ErrorEvent) {
   const detail = event.message || "failed to load or run search.worker.js";
   workerFailed = true;
   workerError = detail;
   statusEl.textContent = `Worker error: ${detail}`;
 });
 
-worker.addEventListener("message", function (event) {
-  const data = event.data;
-
-  if (data.type === "progress") {
-    statusEl.textContent = data.text;
-    return;
+worker.addEventListener("message", function (event: MessageEvent<unknown>) {
+  const raw = event.data;
+  if (typeof raw !== "object" || raw === null || !("type" in raw) || typeof raw.type !== "string") {
+    const text = "Worker sent a malformed message (missing string type).";
+    statusEl.textContent = `Worker error: ${text}`;
+    throw new Error(text);
   }
 
-  if (data.type === "ready") {
-    workerReady = true;
-    readyStatusText = `Ready: ${data.poems.toLocaleString()} poems by ${data.poets.toLocaleString()} poets.`;
-    statusEl.textContent = readyStatusText;
-    // Populate the A-Z tree immediately, then execute whichever initial URL
-    // action was queued (?poet= takes priority over ?q=). Pass clearHash=false
-    // so #poet/poem deep links survive the initial render.
-    renderPoetTree(data.poetList || []);
-
-    if (pendingPoet) {
-      const poetId = pendingPoet;
-      pendingPoet = "";
-      runPoetBrowse(poetId, false, false);
-    } else if (pendingQuery) {
-      const queryNow = pendingQuery;
-      pendingQuery = "";
-      runSearch(queryNow, {pushHistory : false});
-    }
-    return;
-  }
-
-  if (data.type === "error") {
-    // Ignore errors from superseded search or poet requests.
-    if (data.id !== undefined && data.id !== latestRequestId) {
+  const data = raw as WorkerOutMessage;
+  switch (data.type) {
+    case "progress":
+      statusEl.textContent = data.text;
       return;
-    }
-    if (!workerReady) {
-      workerFailed = true;
-      workerError = data.message;
-    }
-    statusEl.textContent = `Error: ${data.message}`;
-    return;
-  }
 
-  if (data.type === "results") {
-    // Ignore out-of-order responses from earlier requests.
-    if (data.id !== undefined && data.id !== latestRequestId) {
+    case "ready": {
+      if (!Array.isArray(data.poetList)) {
+        const text = "Worker 'ready' message is missing poetList array.";
+        statusEl.textContent = `Worker error: ${text}`;
+        throw new Error(text);
+      }
+      workerReady = true;
+      readyStatusText = `Ready: ${data.poems.toLocaleString()} poems by ${data.poets.toLocaleString()} poets.`;
+      statusEl.textContent = readyStatusText;
+      renderPoetTree(data.poetList);
+
+      if (pendingPoet) {
+        const poetId = pendingPoet;
+        pendingPoet = "";
+        runPoetBrowse(poetId, false, false);
+      } else if (pendingQuery) {
+        const queryNow = pendingQuery;
+        pendingQuery = "";
+        runSearch(queryNow, { pushHistory: false });
+      }
       return;
     }
 
-    let html = "";
-    for (const item of data.rows) {
-      html += makeResultHtml(item);
+    case "error":
+      if (data.id !== undefined && data.id !== latestRequestId) {
+        return;
+      }
+      if (!workerReady) {
+        workerFailed = true;
+        workerError = data.message;
+      }
+      statusEl.textContent = `Error: ${data.message}`;
+      return;
+
+    case "results": {
+      if (data.id !== latestRequestId) {
+        return;
+      }
+
+      let html = "";
+      for (const item of data.rows) {
+        html += makeResultHtml(item);
+      }
+
+      if (data.offset === 0) {
+        resultsEl.innerHTML = html || "<p>No matches found.</p>";
+        scrollToHashTarget();
+      } else {
+        resultsEl.insertAdjacentHTML("beforeend", html);
+      }
+
+      const shown = Math.min(data.offset + data.rows.length, data.total);
+      statusEl.textContent = `Showing ${shown} of ${data.total} result(s) for: ${data.q}`;
+      moreBtn.hidden = shown >= data.total;
+      return;
     }
 
-    if (data.offset === 0) {
-      resultsEl.innerHTML = html || "<p>No matches found.</p>";
+    case "poet_results": {
+      if (data.id !== latestRequestId) {
+        return;
+      }
+
+      if (data.rows.length === 0) {
+        resultsEl.innerHTML = `<p>No poems found for poet: ${escapeHtml(data.poet_id)}</p>`;
+        statusEl.textContent = `No poet found for: ${data.poet_id}`;
+        moreBtn.hidden = true;
+        return;
+      }
+
+      const datesText = data.dates ? ` (${escapeHtml(data.dates)})` : "";
+      let html = `<h2>${escapeHtml(data.poet)}${datesText}</h2>`;
+      for (const item of data.rows) {
+        html += makePoetPoemHtml(item);
+      }
+
+      resultsEl.innerHTML = html;
       scrollToHashTarget();
-    } else {
-      // Append without rebuilding existing DOM so open <details> stay open.
-      resultsEl.insertAdjacentHTML("beforeend", html);
-    }
-
-    const shown = Math.min(data.offset + data.rows.length, data.total);
-    statusEl.textContent = `Showing ${shown} of ${data.total} result(s) for: ${data.q}`;
-    moreBtn.hidden = shown >= data.total;
-    return;
-  }
-
-  if (data.type === "poet_results") {
-    // Ignore stale poet responses if the user started a search or clicked another poet.
-    if (data.id !== undefined && data.id !== latestRequestId) {
-      return;
-    }
-
-    // Unknown ?poet= slug: show a clear empty state instead of a blank screen.
-    if (data.rows.length === 0) {
-      resultsEl.innerHTML = `<p>No poems found for poet: ${escapeHtml(data.poet_id)}</p>`;
-      statusEl.textContent = `No poet found for: ${data.poet_id}`;
+      statusEl.textContent = `Showing ${data.rows.length} poem(s) by ${data.poet}${data.dates ? ` (${data.dates})` : ""}.`;
       moreBtn.hidden = true;
       return;
     }
 
-    // Render the poet heading plus a collapsed <details> entry for every poem,
-    // expand/scroll to any #poet/poem hash target, and keep "Show more" hidden
-    // because all poems for a poet are loaded in one shot.
-    const datesText = data.dates ? ` (${escapeHtml(data.dates)})` : "";
-    let html = `<h2>${escapeHtml(data.poet)}${datesText}</h2>`;
-    for (const item of data.rows) {
-      html += makePoetPoemHtml(item);
-    }
-
-    resultsEl.innerHTML = html;
-    scrollToHashTarget();
-    statusEl.textContent = `Showing ${data.rows.length} poem(s) by ${data.poet}${data.dates ? ` (${data.dates})` : ""}.`;
-    moreBtn.hidden = true;
-    return;
+    default:
+      handleUnknownMessage(data);
   }
-
-  statusEl.textContent = `Unknown worker message type: ${data.type}`;
 });
