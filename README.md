@@ -1,8 +1,20 @@
 # Poem Search
 
 Page to store poems and make them searchable.
-So far, taken from archives of BlackCatPoems, filtered for only public-domain poems - please do let me know if any of the listed poems are not (and if so which ones).
-Intent is to add other useful public-domain poems from other sources too, e.g. Wikimedia, Gutenberg.
+
+## Motivation
+
+As of February 2024, the website Black Cat Poems was shut down - most recent snapshot [here](https://web.archive.org/web/20250219043626/https://blackcatpoems.com/).
+
+As an artist who enjoys trawling through poetry, public domain or otherwise, and using them in my other artistic endeavors, it was disheartening to find that there hasn't been an archive of this site, or rather its contents.
+
+As such, I wanted to preserve as much of the poetry from that site as possible, sticking exclusively to public-domain poetry, and improve upon the website's organization.
+
+Given so, please do let me know if any of the listed poems are not (and if so which ones).
+
+I planned to also include public-domain poems from other sources too, e.g. Wikisource, Gutenberg.
+
+***
 
 ## TO-DO
 
